@@ -72,9 +72,9 @@ Open research items. Each one is a job for one subagent at most.
 
 ## Heilbronn
 
-- [ ] Add Heilbronn as a third city in the dropdown (`data/cities.json`, `data/heilbronn.json`).
-- [ ] Find every dorm open to students: Studierendenwerk Heidelberg (runs the Heilbronn houses), Bildungscampus / Dieter Schwarz Stiftung, church and foundation houses, and private ones. Then run the same rounds as Zurich at a smaller scale, with the budget rules above:
-  - official details: rent, room types, how and when to apply, waiting time
-  - Google Maps rating and all reviews first, then comments elsewhere on the internet
-  - transit to where computer science students have lectures (TUM Campus Heilbronn at the Bildungscampus), using a local transport API (e.g. EFA-BW or bahn.de)
-- [ ] Commit and push when finished.
+- [x] Added as a third city (Dec 2026): 24 residences from one Sonnet research pass (`research/heilbronn/details.json`), travel times from EFA-BW (`tools/transit_heilbronn.py`), built with `research/heilbronn/build_heilbronn.py`.
+- [ ] **Google Maps rating and reviews** for the 24 houses (browser recipe in `research/zurich/recipe_gmaps.md`); results go to `research/heilbronn/google.json` as `[{id, rating, rev}]`, which the build script already reads.
+- [ ] **Comments outside Google Maps** (Reddit r/Heilbronn, TUM Heilbronn student groups, WG-Gesucht ads).
+- [ ] **Rents not published**: THE PLAZE, Stay4Job, Albrecht, Studibude, Lohtor, Käthchenhof, E|1 and the three i Live houses. W|27 and GEWO rents are TUM 2024 figures.
+- [ ] **Unconfirmed**: whether Rosenberg Quartier still takes students; approximate markers for Käthchenhof, Wohnraum Heilbronn, Stadtsiedlung, WH|1, E|1.
+- [ ] **Best time to apply** (`apply` estimates, as for Zurich) once the Heilbronn timeline is known. STW Heidelberg: apply by 15 Jul for the winter semester.

@@ -1,0 +1,697 @@
+{
+ "caecilienstrasse-39": {
+  "conn": {
+   "door": 17,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Heilbronn Cäcilienstraße Ost",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "31",
+     "text": "Heilbronn Cäcilienstraße Ost → Heilbronn Hallenbad Soleo",
+     "time": "8 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "5 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 18
+   }
+  ]
+ },
+ "max-planck-str-27": {
+  "conn": {
+   "door": 27,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Sontheim Jörg-Ratgeb-Platz",
+     "time": "6 min"
+    },
+    {
+     "kind": "bus",
+     "line": "64",
+     "text": "Sontheim Jörg-Ratgeb-Platz → Heilbronn Allee Post Ost",
+     "time": "10 min"
+    },
+    {
+     "kind": "bus",
+     "line": "32",
+     "text": "Heilbronn Allee Post Ost → Heilbronn Hallenbad Soleo",
+     "time": "4 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "5 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 30
+   }
+  ]
+ },
+ "gustav-berger-haus": {
+  "conn": {
+   "door": 27,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Sontheim Jörg-Ratgeb-Platz",
+     "time": "6 min"
+    },
+    {
+     "kind": "bus",
+     "line": "64",
+     "text": "Sontheim Jörg-Ratgeb-Platz → Heilbronn Allee Post Ost",
+     "time": "10 min"
+    },
+    {
+     "kind": "bus",
+     "line": "32",
+     "text": "Heilbronn Allee Post Ost → Heilbronn Hallenbad Soleo",
+     "time": "4 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "5 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 30
+   }
+  ]
+ },
+ "w27": {
+  "conn": {
+   "door": 18,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Heilbronn Südstraße Ost",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "31",
+     "text": "Heilbronn Südstraße Ost → Heilbronn Hallenbad Soleo",
+     "time": "9 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "5 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 21
+   }
+  ]
+ },
+ "urban-living": {
+  "conn": {
+   "door": 22,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Heilbronn Südbahnhof Süd",
+     "time": "6 min"
+    },
+    {
+     "kind": "bus",
+     "line": "64",
+     "text": "Heilbronn Südbahnhof Süd → Heilbronn Allee Post Ost",
+     "time": "5 min"
+    },
+    {
+     "kind": "bus",
+     "line": "31",
+     "text": "Heilbronn Allee Post Ost → Heilbronn Hallenbad Soleo",
+     "time": "4 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "5 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 24
+   }
+  ]
+ },
+ "campus-living-paulinenstrasse": {
+  "conn": {
+   "door": 6,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "6 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 12
+   }
+  ]
+ },
+ "i-live-suedbahnhof": {
+  "conn": {
+   "door": 22,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Heilbronn Stuttgarter Brücke",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "10",
+     "text": "Heilbronn Stuttgarter Brücke → Heilbronn Allee Post Ost",
+     "time": "7 min"
+    },
+    {
+     "kind": "bus",
+     "line": "31",
+     "text": "Heilbronn Allee Post Ost → Heilbronn Hallenbad Soleo",
+     "time": "4 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "5 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 25
+   }
+  ]
+ },
+ "paula": {
+  "conn": {
+   "door": 6,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "6 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 12
+   }
+  ]
+ },
+ "roberta": {
+  "conn": {
+   "door": 25,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Sontheim Jörg-Ratgeb-Platz",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "64",
+     "text": "Sontheim Jörg-Ratgeb-Platz → Heilbronn Allee Post Ost",
+     "time": "10 min"
+    },
+    {
+     "kind": "bus",
+     "line": "32",
+     "text": "Heilbronn Allee Post Ost → Heilbronn Hallenbad Soleo",
+     "time": "4 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "5 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 28
+   }
+  ]
+ },
+ "puropartment": {
+  "conn": {
+   "door": 17,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Heilbronn Hbf/Willy-Brandt-Pl.",
+     "time": "5 min"
+    },
+    {
+     "kind": "s",
+     "line": "S4",
+     "text": "Heilbronn Hbf/Willy-Brandt-Pl. → Heilbronn  Rathaus",
+     "time": "2 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "10 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 23
+   }
+  ]
+ },
+ "the-plaze": {
+  "conn": {
+   "door": 9,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Heilbronn Harmonie/Kunsthalle",
+     "time": "2 min"
+    },
+    {
+     "kind": "bus",
+     "line": "42",
+     "text": "Heilbronn Harmonie/Kunsthalle → Heilbronn Hallenbad Soleo",
+     "time": "2 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "5 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 12
+   }
+  ]
+ },
+ "lohtor": {
+  "conn": {
+   "door": 8,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "8 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 16
+   }
+  ]
+ },
+ "e1-josef-schwarz-schule": {
+  "conn": {
+   "door": 14,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Europapl./Bildungscampus West",
+     "time": "8 min"
+    },
+    {
+     "kind": "bus",
+     "line": "5",
+     "text": "Europapl./Bildungscampus West → Heilbronn Hallenbad Soleo",
+     "time": "1 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "5 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 16
+   }
+  ]
+ },
+ "wh1-wollhaus-living": {
+  "conn": {
+   "door": 15,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Heilbronn Allee Post Ost",
+     "time": "6 min"
+    },
+    {
+     "kind": "bus",
+     "line": "31",
+     "text": "Heilbronn Allee Post Ost → Heilbronn Hallenbad Soleo",
+     "time": "4 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "5 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 16
+   }
+  ]
+ },
+ "app-one": {
+  "conn": {
+   "door": 22,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Sontheim Wertwiesen",
+     "time": "2 min"
+    },
+    {
+     "kind": "bus",
+     "line": "31",
+     "text": "Sontheim Wertwiesen → Heilbronn Hallenbad Soleo",
+     "time": "15 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "5 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 25
+   }
+  ]
+ },
+ "app-two": {
+  "conn": {
+   "door": 22,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Sontheim Jörg-Ratgeb-Platz",
+     "time": "1 min"
+    },
+    {
+     "kind": "bus",
+     "line": "64",
+     "text": "Sontheim Jörg-Ratgeb-Platz → Heilbronn Allee Post Ost",
+     "time": "10 min"
+    },
+    {
+     "kind": "bus",
+     "line": "31",
+     "text": "Heilbronn Allee Post Ost → Heilbronn Hallenbad Soleo",
+     "time": "4 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "5 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 25
+   }
+  ]
+ },
+ "albrecht": {
+  "conn": {
+   "door": 5,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "5 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 14
+   }
+  ]
+ },
+ "stay4job": {
+  "conn": {
+   "door": 6,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "6 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 13
+   }
+  ]
+ },
+ "meine-studibude": {
+  "conn": {
+   "door": 20,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Böckingen Sonnenbrunnen",
+     "time": "4 min"
+    },
+    {
+     "kind": "s",
+     "line": "S41",
+     "text": "Böckingen Sonnenbrunnen → Heilbronn  Rathaus",
+     "time": "6 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "10 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 26
+   }
+  ]
+ },
+ "wohnraum-heilbronn": {
+  "conn": {
+   "door": 15,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Heilbronn Allee Post Ost",
+     "time": "6 min"
+    },
+    {
+     "kind": "bus",
+     "line": "31",
+     "text": "Heilbronn Allee Post Ost → Heilbronn Hallenbad Soleo",
+     "time": "4 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "5 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 16
+   }
+  ]
+ },
+ "stadtsiedlung-mikroapartments": {
+  "conn": {
+   "door": 13,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Heilbronn Klinikum Heilbronn",
+     "time": "1 min"
+    },
+    {
+     "kind": "bus",
+     "line": "42",
+     "text": "Heilbronn Klinikum Heilbronn → Heilbronn Hallenbad Soleo",
+     "time": "7 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "5 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 15
+   }
+  ]
+ },
+ "rosenberg-quartier": {
+  "conn": {
+   "door": 17,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Heilbronn Cäcilienstraße Ost",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "31",
+     "text": "Heilbronn Cäcilienstraße Ost → Heilbronn Hallenbad Soleo",
+     "time": "8 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "5 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 18
+   }
+  ]
+ },
+ "kaethchenhof": {
+  "conn": {
+   "door": 10,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "10 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 16
+   }
+  ]
+ },
+ "rheno-silesia": {
+  "conn": {
+   "door": 26,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Sontheim Ackermann",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "32",
+     "text": "Sontheim Ackermann → Heilbronn Hallenbad Soleo",
+     "time": "17 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "5 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 29
+   }
+  ]
+ },
+ "pension-heilbronn": {
+  "conn": {
+   "door": 22,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Böckingen Kreuzgrund",
+     "time": "11 min"
+    },
+    {
+     "kind": "bus",
+     "line": "41",
+     "text": "Böckingen Kreuzgrund → Heilbronn Hallenbad Soleo",
+     "time": "6 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "5 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 24
+   }
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+"""Merge details.json, transit.json and google.json (when present) into data/heilbronn.json. Rerunnable."""
+import json, os, re
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HERE, "..", "..", "data", "heilbronn.json")
+L = lambda f: json.load(open(os.path.join(HERE, f), encoding="utf-8")) if os.path.exists(os.path.join(HERE, f)) else None
+
+details = L("details.json")
+transit = L("transit.json") or {}
+google = {g["id"]: g for g in (L("google.json") or [])}
+
+DROP = {"pension-heilbronn"}  # a guesthouse, not student housing
+CHIP_TEXT = {  # shorter wording for the chips
+    "Yes, TUM Campus Heilbronn students (STW Heidelberg handles social services for the campus)": "Yes, TUM Heilbronn students",
+    "Yes, open to students of all Heilbronn institutions": "Yes, all Heilbronn students",
+    "Yes, any Heilbronn institution": "Yes, all Heilbronn students",
+    "Yes in 2024 slide deck": "Yes (TUM list, 2024)",
+}
+SHARE = {"private": "own", "Private": "own"}
+AREAS = [
+    {"id": "center", "label": "Centre & Bildungscampus", "style": "solid", "legend": "Solid · centre, walk or short ride to campus", "town": "Heilbronn"},
+    {"id": "city", "label": "Rest of Heilbronn", "style": "dashed", "legend": "Dashed · elsewhere in Heilbronn (Sontheim, Böckingen, Neckargartach)", "town": "Heilbronn"},
+]
+
+dorms = []
+for e in details:
+    if e.get("id") == "_general" or e.get("offmap") or e["id"] in DROP:
+        continue
+    x = {k: e[k] for k in ("name", "short", "op", "street", "url", "ch", "how", "when", "rent", "wait", "note", "area", "lng", "lat") if e.get(k) is not None}
+    x["chips"] = [[k, CHIP_TEXT.get(t, t)] for k, t in e.get("chips", [])]
+    x["rooms"] = [{**{k: v for k, v in r.items() if v is not None}, **({"bath": SHARE.get(r["bath"], r["bath"])} if r.get("bath") else {}),
+                   **({"kitchen": SHARE.get(r["kitchen"], r["kitchen"])} if r.get("kitchen") else {})} for r in e.get("rooms", [])]
+    if e.get("parts"):
+        x["parts"] = e["parts"]
+    x["other"] = e.get("facts_other") or []
+    g = google.get(e["id"])
+    if g and g.get("rating"):
+        x["rating"], x["rev"] = g["rating"], g.get("rev") or {"good": [], "bad": [], "basis": "no written reviews."}
+    else:
+        x["rating"], x["rev"] = "Not looked up yet", {"good": [], "bad": [], "basis": "not looked up yet (see TODO.md)."}
+    t = transit.get(e["id"])
+    if t:
+        x["conn"] = {"station": "TUM Campus Heilbronn", "door": t["conn"]["door"], "steps": t["conn"]["steps"]}
+        x["campus"] = t["conn"]["door"]
+        x["also"] = t.get("also", [])
+    dorms.append(x)
+
+dorms.sort(key=lambda d: ([a["id"] for a in AREAS].index(d["area"]), d.get("campus", 999)))
+
+offmap = [{"name": o["name"], "url": o["url"], "note": re.sub(r"\s+", " ", o.get("note", ""))[:160]} for o in details if o.get("offmap")]
+pad = .008
+lngs, lats = [d["lng"] for d in dorms], [d["lat"] for d in dorms]
+city = {
+    "title": "Student dorms in Heilbronn",
+    "description": "student dorms in Heilbronn, with travel times to TUM Campus Heilbronn",
+    "view": [[round(min(lngs) - pad, 4), round(min(lats) - pad, 4)], [round(max(lngs) + pad, 4), round(max(lats) + pad, 4)]],
+    "campus": "TUM Campus Heilbronn (Bildungscampus 2)",
+    "transitSource": "EFA-BW timetable (HNV), Monday about 8:00",
+    "reviewsRead": "Dec 2026",
+    "hub": {"name": "TUM Campus", "badge": "TUM", "color": "#3070b3", "section": "Getting to TUM Campus Heilbronn", "legend": "TUM Campus Heilbronn sites"},
+    "stops": [["TUM Bildungscampus", 9.21756, 49.14669, "TUM", True], ["TUM Etzelstraße", 9.21672, 49.15414, "TUM", True]],
+    "offmap": offmap,
+}
+data = {
+    "city": city,
+    "areas": AREAS,
+    "channels": {
+        "queue": {"legend": "Waiting list · Studierendenwerk Heidelberg"},
+        "select": {"legend": "The flat or house chooses"},
+        "market": {"legend": "First come, first served · private apartments"},
+    },
+    "templates": {},
+    "dorms": dorms,
+}
+json.dump(data, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+print(len(dorms), "dorms;", sum("conn" in d for d in dorms), "with transit;", len(offmap), "off the map")

@@ -4,10 +4,11 @@ Interactive map of student dorms (Studentenwohnheime) with how to apply, rent, w
 
 - **Munich (Garching)**: dorms along the U6 (Garching to Münchner Freiheit) and nearby areas, timed to TUM Garching-Forschungszentrum.
 - **Zurich**: dorms in and around Zurich, timed to ETH Zentrum (computer science, CAB), with times to ETH Hönggerberg and UZH Informatik as well.
+- **Heilbronn**: Studierendenwerk Heidelberg halls and private student apartments, timed to TUM Campus Heilbronn (Bildungscampus).
 
 Live page: https://alyxhou00.github.io/garching-dorms-map/ (add `#zurich` to open a city directly)
 
-Basemap: OpenFreeMap, © OpenMapTiles, data © OpenStreetMap contributors. U6 track from OpenStreetMap. Zurich timetable data from search.ch.
+Basemap: OpenFreeMap, © OpenMapTiles, data © OpenStreetMap contributors. U6 track from OpenStreetMap. Zurich timetable data from search.ch, Heilbronn from EFA-BW (NVBW).
 
 ---
 
@@ -15,7 +16,7 @@ Basemap: OpenFreeMap, © OpenMapTiles, data © OpenStreetMap contributors. U6 tr
 
 Add one object to `dorms` in the city's file (`data/munich.json`, `data/zurich.json`), copying an existing entry. You need at least `short` (map label), `name`, `area` (an `id` from `areas`), `ch` (`queue` waiting list, `select` the house chooses, `market` first come first served), `lng`/`lat`, `chips`, `how`, `when`, `rent`, `wait`, `rooms` and `rev`. Dorms that share rules can use `"template": "<id>"` from `templates` instead of `how` and `when`. A new area only needs one entry in `areas`.
 
-Then run `python tools/check_data.py --fix`: it checks the fields and ids and keeps the file format consistent. For Zurich, `python tools/transit_zurich.py <short>` fills in the connection and travel times.
+Then run `python tools/check_data.py --fix`: it checks the fields and ids and keeps the file format consistent. For Zurich, `python tools/transit_zurich.py <short>` fills in the connection and travel times; for Heilbronn, `python tools/transit_heilbronn.py` then `python research/heilbronn/build_heilbronn.py`.
 
 ### How to add a city
 
@@ -34,7 +35,7 @@ Optional dorm fields: `apply` (`{date, text}`: estimated best time to apply; the
 **Some personal comments:**
 - TODO: Add functionalities for finding WGs in the future. Any (unofficial) APIs? 
 - Preferred location for a WG: Garching, Ismaning, (Unterföhring), M Schwabing-Freimann?
-- TODO: Add Zurich, Heilbronn, Stuttgart for comparison?
+- TODO: Stuttgart for comparison?
 
 **Other towns nearby:**
 

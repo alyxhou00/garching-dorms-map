@@ -1,0 +1,1160 @@
+[
+ {
+  "id": "caecilienstrasse-39",
+  "name": "Wohnheim Cäcilienstraße 39",
+  "short": "Cäcilienstr. 39",
+  "op": "Studierendenwerk Heidelberg",
+  "street": "Cäcilienstraße 39, 74072 Heilbronn",
+  "url": "https://www.stw.uni-heidelberg.de/en/student-living/dorms/caecilienstrasse-39/",
+  "lng": 9.2183995,
+  "lat": 49.1376343,
+  "area": "center",
+  "ch": "queue",
+  "ch_why": "Waiting list at Studierendenwerk Heidelberg; places offered in turn.",
+  "chips": [
+   [
+    "ok",
+    "Yes, TUM Campus Heilbronn students (STW Heidelberg handles social services for the campus)"
+   ],
+   [
+    "check",
+    "Long waiting list; one application per person per semester"
+   ]
+  ],
+  "how": "Apply once per semester with the online form on the Studierendenwerk Heidelberg website; places are offered in turn from the waiting list",
+  "when": "Applications are possible about 9 months ahead; allocation and tenancy agreements start 15 July (winter semester) and 15 January (summer semester)",
+  "rent": "€399–405 incl. utilities, internet and IP-TV · furnished single apartment (about 20 m²)",
+  "wait": "Very limited capacity and long waiting lists, per the university's own note for Bildungscampus students (hs-heilbronn.de)",
+  "note": "Built 2018, 82 single apartments, washers/dryers in the building, 2 wheelchair-suitable rooms, bicycle parking, very limited car parking. Fixed-term contract, minimum one semester.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "82 single apartments · about 20 m² · €399–405",
+    "bath": "private",
+    "kitchen": "private"
+   }
+  ],
+  "places": 82,
+  "facts_other": [
+   "TUM Heilbronn lists the walk to campus as 14 min and the rent as €319.50 in a 2024 slide deck (TUM Service Point PDF, outdated)",
+   "The STW page says about 2 km to the Bildungscampus, with good bus connections (stw.uni-heidelberg.de)"
+  ],
+  "sources": [
+   "https://www.stw.uni-heidelberg.de/en/student-living/online-application/",
+   "https://mgt.tum.de/campuses/heilbronn/living-in-heilbronn",
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students",
+   "https://www.stw.uni-heidelberg.de/wp-content/uploads/2025/04/wo-allg_infos.pdf",
+   "https://chn.tum.de/fileadmin/chn.tum.de/Download_Center/tum-campus-heilbronn-student-services-apartment-hunting.pdf"
+  ]
+ },
+ {
+  "id": "max-planck-str-27",
+  "name": "Wohnheim Max-Planck-Straße 27",
+  "short": "Max-Planck-Str. 27",
+  "op": "Studierendenwerk Heidelberg",
+  "street": "Max-Planck-Straße 27, 74081 Heilbronn",
+  "url": "https://www.stw.uni-heidelberg.de/en/student-living/dorms/max-planck-str-27/",
+  "lng": 9.2045603,
+  "lat": 49.121955,
+  "area": "city",
+  "ch": "queue",
+  "ch_why": "Waiting list at Studierendenwerk Heidelberg; places offered in turn.",
+  "chips": [
+   [
+    "ok",
+    "Yes, TUM Campus Heilbronn students (STW Heidelberg handles social services for the campus)"
+   ],
+   [
+    "check",
+    "Long waiting list; one application per person per semester"
+   ]
+  ],
+  "how": "Apply once per semester with the online form on the Studierendenwerk Heidelberg website; places are offered in turn from the waiting list",
+  "when": "Applications are possible about 9 months ahead; allocation and tenancy agreements start 15 July (winter semester) and 15 January (summer semester)",
+  "rent": "€370–410 incl. utilities and internet · furnished room in a 2-person flat €370, single room with own bath €380 (€410 with balcony)",
+  "wait": "Waiting list; about 100-150 rooms free up per semester change across all three halls and applications are about twice that (STW info sheet, May 2026)",
+  "note": "Built 1978, 238 rooms, next to Campus Sontheim of Hochschule Heilbronn and about 26 min on foot from the Bildungscampus (TUM guide). Washing machine, dryer, communal room with table tennis, parking available. Fixed-term contract, minimum one semester.",
+  "rooms": [
+   {
+    "kind": "part",
+    "note": "59 single rooms + 6 with balcony · about 15 m² · €380 / €410",
+    "bath": "private",
+    "kitchen": "shared (number of users not published)"
+   },
+   {
+    "kind": "wg",
+    "note": "174 single rooms in 2-person flats · about 11 m² · €370",
+    "bath": "shared by 2",
+    "kitchen": "shared by 2"
+   }
+  ],
+  "places": 238,
+  "facts_other": [
+   "TUM lists €297-315 for this hall in a 2024 slide deck (TUM Service Point PDF, outdated)",
+   "DHBW International Office describes a 4-person suite option with 2 bathrooms in one STW hall (heilbronn.dhbw.de)"
+  ],
+  "sources": [
+   "https://www.stw.uni-heidelberg.de/en/student-living/online-application/",
+   "https://mgt.tum.de/campuses/heilbronn/living-in-heilbronn",
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students",
+   "https://www.stw.uni-heidelberg.de/wp-content/uploads/2025/04/wo-allg_infos.pdf",
+   "https://chn.tum.de/fileadmin/chn.tum.de/Download_Center/tum-campus-heilbronn-student-services-apartment-hunting.pdf"
+  ]
+ },
+ {
+  "id": "gustav-berger-haus",
+  "name": "Gustav-Berger-Haus",
+  "short": "Gustav-Berger-Haus",
+  "op": "Studierendenwerk Heidelberg",
+  "street": "Max-Planck-Straße 31, 74081 Heilbronn",
+  "url": "https://www.stw.uni-heidelberg.de/en/student-living/dorms/gustav-berger-haus/",
+  "lng": 9.2048977,
+  "lat": 49.1224311,
+  "area": "city",
+  "ch": "queue",
+  "ch_why": "Waiting list at Studierendenwerk Heidelberg; places offered in turn.",
+  "chips": [
+   [
+    "ok",
+    "Yes, TUM Campus Heilbronn students (STW Heidelberg handles social services for the campus)"
+   ],
+   [
+    "check",
+    "Long waiting list; one application per person per semester"
+   ]
+  ],
+  "how": "Apply once per semester with the online form on the Studierendenwerk Heidelberg website; places are offered in turn from the waiting list",
+  "when": "Applications are possible about 9 months ahead; allocation and tenancy agreements start 15 July (winter semester) and 15 January (summer semester)",
+  "rent": "€296–375 incl. utilities and internet · room in a 2-4 person flat €296–310, single apartment €360–375",
+  "wait": "Waiting list; about 100-150 rooms free up per semester change across all three halls and applications are about twice that (STW info sheet, May 2026)",
+  "note": "Built 1992, 134 places, several study rooms, washing machine and dryer, parking and bicycle parking; no wheelchair-suitable rooms. Cheapest of the STW halls but about 26 min on foot from the Bildungscampus (TUM guide, for Max-Planck-Str.). The Heilbronn STW office is in this building.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "124 rooms in flats for 2-4 people · about 10–25 m² · €296–310",
+    "bath": "shared (flat of 2-4)",
+    "kitchen": "shared (flat of 2-4)"
+   },
+   {
+    "kind": "studio",
+    "note": "10 single apartments · about 17–20 m² · €360–375",
+    "bath": "private",
+    "kitchen": "private"
+   }
+  ],
+  "places": 134,
+  "facts_other": [
+   "TUM lists €231-253 in a 2024 slide deck (TUM Service Point PDF, outdated)"
+  ],
+  "sources": [
+   "https://www.stw.uni-heidelberg.de/en/student-living/online-application/",
+   "https://mgt.tum.de/campuses/heilbronn/living-in-heilbronn",
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students",
+   "https://www.stw.uni-heidelberg.de/wp-content/uploads/2025/04/wo-allg_infos.pdf",
+   "https://chn.tum.de/fileadmin/chn.tum.de/Download_Center/tum-campus-heilbronn-student-services-apartment-hunting.pdf"
+  ]
+ },
+ {
+  "id": "w27",
+  "name": "W|27 (Wohnheim W27)",
+  "short": "W|27",
+  "op": "Private (apartments-hn.de)",
+  "street": "Wilhelmstraße 27, 74072 Heilbronn",
+  "url": "https://www.apartments-hn.de/en/",
+  "lng": 9.2191238,
+  "lat": 49.1351035,
+  "area": "center",
+  "ch": "market",
+  "ch_why": "Private residence; you choose an apartment and apply online.",
+  "chips": [
+   [
+    "ok",
+    "Yes, open to students of all Heilbronn institutions"
+   ]
+  ],
+  "how": "Pick an apartment on apartments-hn.de and send the online application",
+  "when": "Not published on the website",
+  "rent": "€475.50–520.50 incl. utilities, internet and phone · furnished single apartment (partner apartment €755.50); figures from the TUM 2024 slide deck",
+  "wait": "Not published on the website",
+  "note": "212 furnished apartments (3 barrier-free); the site says the minimum rental period is short and the rent fixed. Washers/dryers via WeWash, 94 car spaces, free bicycle cellar. 16-22 min on foot to the Bildungscampus (TUM guide). The public broadcasting fee is extra.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "Single apartments about 20–27 m² · €475.50–520.50 (2024)",
+    "bath": "private",
+    "kitchen": "private"
+   },
+   {
+    "kind": "wg",
+    "note": "7 double apartments for 2 people · about 42–47 m² · €755.50 per apartment (2024)",
+    "bath": "private (per apartment)",
+    "kitchen": "private (per apartment)"
+   }
+  ],
+  "places": 212,
+  "facts_other": [
+   "TUM lists 205 single apartments and 7 double apartments (TUM Campus Heilbronn page)"
+  ],
+  "sources": [
+   "https://www.apartments-hn.de/en/",
+   "https://mgt.tum.de/campuses/heilbronn/living-in-heilbronn",
+   "https://chn.tum.de/fileadmin/chn.tum.de/Download_Center/tum-campus-heilbronn-student-services-apartment-hunting.pdf",
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students"
+  ]
+ },
+ {
+  "id": "urban-living",
+  "name": "i Live Urban Living Heilbronn",
+  "short": "Urban Living",
+  "op": "i Live",
+  "street": "Schmollerstraße 55/57, 74074 Heilbronn",
+  "url": "https://www.urban-living-heilbronn.de/",
+  "lng": 9.2222808,
+  "lat": 49.1312022,
+  "area": "center",
+  "ch": "market",
+  "ch_why": "Private; register online and choose an apartment.",
+  "chips": [
+   [
+    "ok",
+    "Yes, students"
+   ],
+   [
+    "check",
+    "Website says all apartments are rented (Dec 2026); waiting for March 2027"
+   ]
+  ],
+  "how": "Register on the website and pick an apartment; currently you can only send an interest message",
+  "when": "Website notice: all apartments rented, interest from March 2027",
+  "rent": "Not published on the website (all-in rent incl. utilities; furnished apartment 23–66 m²)",
+  "wait": "All apartments rented at the time of checking",
+  "note": "239 apartments from 23 to 66 m², all-in rent, furnished. Operated by i Live in Aalen. Close to Südbahnhof.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "239 furnished apartments · 23–66 m²",
+    "bath": "private",
+    "kitchen": "private"
+   }
+  ],
+  "places": 239,
+  "facts_other": [
+   "A resident sublet advert showed €717 warm for one apartment, deposit €1,539 (listing found via search, unverified)"
+  ],
+  "sources": [
+   "https://www.urban-living-heilbronn.de/",
+   "https://mgt.tum.de/campuses/heilbronn/living-in-heilbronn",
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students"
+  ]
+ },
+ {
+  "id": "campus-living-paulinenstrasse",
+  "name": "i Live Campus Living Heilbronn",
+  "short": "Campus Living",
+  "op": "i Live",
+  "street": "Paulinenstraße 23-25, 74076 Heilbronn",
+  "url": "https://www.campus-living-heilbronn.de/",
+  "lng": 9.2207368,
+  "lat": 49.1477424,
+  "area": "center",
+  "ch": "market",
+  "ch_why": "Private; register online and choose an apartment.",
+  "chips": [
+   [
+    "ok",
+    "Yes, students"
+   ],
+   [
+    "check",
+    "Website says all apartments are rented (Dec 2026); waiting for March 2027"
+   ]
+  ],
+  "how": "Register on the website and pick an apartment; currently you can only send an interest message",
+  "when": "Website notice: all apartments rented, interest from March 2027",
+  "rent": "Not published on the website (all-in rent incl. utilities; furnished apartment 21–56 m²)",
+  "wait": "All apartments rented at the time of checking",
+  "note": "160 comfort apartments (21–41 m²) and 20 penthouse apartments (28–56 m²), furnished, all-in rent. About 5 min on foot from the Bildungscampus.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "160 comfort apartments 21–41 m² + 20 penthouses 28–56 m²",
+    "bath": "private",
+    "kitchen": "private"
+   }
+  ],
+  "places": 180,
+  "facts_other": [],
+  "sources": [
+   "https://www.campus-living-heilbronn.de/",
+   "https://mgt.tum.de/campuses/heilbronn/living-in-heilbronn",
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students"
+  ]
+ },
+ {
+  "id": "i-live-suedbahnhof",
+  "name": "i Live Campus Südbahnhof",
+  "short": "Campus Südbahnhof",
+  "op": "i Live",
+  "street": "Happelstraße 84, 74074 Heilbronn",
+  "url": "https://www.i-live-hn.de/",
+  "lng": 9.2263692,
+  "lat": 49.1318497,
+  "area": "center",
+  "ch": "market",
+  "ch_why": "Private; register online and choose an apartment.",
+  "chips": [
+   [
+    "ok",
+    "Yes, students"
+   ],
+   [
+    "check",
+    "Availability not published"
+   ]
+  ],
+  "how": "Register on the website and select an apartment",
+  "when": "Not published on the website",
+  "rent": "Not published on the website (all-in rent incl. utilities; furnished apartment 19–55 m²)",
+  "wait": "Not published on the website",
+  "note": "59 apartments (8 barrier-free) of 19–55 m², furnished with own kitchen and bath, lift, community room, welcome party.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "59 furnished apartments · 19–55 m²",
+    "bath": "private",
+    "kitchen": "private"
+   }
+  ],
+  "places": 59,
+  "facts_other": [],
+  "sources": [
+   "https://www.i-live-hn.de/",
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students"
+  ]
+ },
+ {
+  "id": "paula",
+  "name": "PaulA",
+  "short": "PaulA",
+  "op": "Böhringer Creativbau",
+  "street": "Paulinenstraße 14/1, 74076 Heilbronn",
+  "url": "https://www.boehringer.net/studentenapartments/paula/",
+  "lng": 9.22182,
+  "lat": 49.147705,
+  "area": "center",
+  "ch": "market",
+  "ch_why": "Private; request a free apartment via form or phone.",
+  "chips": [
+   [
+    "ok",
+    "Yes, open to students of all Heilbronn institutions"
+   ]
+  ],
+  "how": "Send the request form on boehringer.net or call 07131/74570-11 for a specific free apartment",
+  "when": "Apartments show their occupied-until date; free or soon-free ones can be requested",
+  "rent": "€439–666 incl. utilities · furnished single apartment 18–35 m²",
+  "wait": "Many apartments are occupied until 2027-2028; ask for the next free one",
+  "note": "106 apartments, minimum rental period 6 months, shared kitchen, three study rooms, bicycle and laundry rooms, car parking €64/month. Five minutes on foot from the Bildungscampus.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "Single apartments 18–35 m² · €439–666 warm (own bath; own kitchenette not confirmed, a communal kitchen exists)",
+    "bath": "private",
+    "kitchen": null
+   }
+  ],
+  "places": 106,
+  "facts_other": [],
+  "sources": [
+   "https://www.boehringer.net/studentenapartments/paula/",
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students"
+  ]
+ },
+ {
+  "id": "roberta",
+  "name": "RobertA",
+  "short": "RobertA",
+  "op": "Böhringer Creativbau",
+  "street": "Robert-Bosch-Straße 34, 74081 Heilbronn",
+  "url": "https://www.boehringer.net/studentenapartments/roberta/",
+  "lng": 9.2062891,
+  "lat": 49.1222143,
+  "area": "city",
+  "ch": "market",
+  "ch_why": "Private; request a free apartment via form or phone.",
+  "chips": [
+   [
+    "ok",
+    "Yes, students"
+   ],
+   [
+    "check",
+    "Next to Campus Sontheim, far from the Bildungscampus"
+   ]
+  ],
+  "how": "Send the request form on boehringer.net for a specific free apartment",
+  "when": "Apartments show their occupied-until date; free or soon-free ones can be requested",
+  "rent": "€410–637 incl. utilities and internet · furnished single apartment 18–32 m²",
+  "wait": "Many apartments occupied until 2027-2028",
+  "note": "80 places, basic furniture (bed, desk, chair, wardrobe), bicycle and laundry rooms, car parking €60 (underground) or €35 (outdoor) per month.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "Single apartments 18–32 m² · €410–637 warm",
+    "bath": "private",
+    "kitchen": null
+   }
+  ],
+  "places": 80,
+  "facts_other": [],
+  "sources": [
+   "https://www.boehringer.net/studentenapartments/roberta/",
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students"
+  ]
+ },
+ {
+  "id": "puropartment",
+  "name": "PUROpartment",
+  "short": "PUROpartment",
+  "op": "PUROpartment (private)",
+  "street": "Weststraße 26, 74072 Heilbronn",
+  "url": "https://puropartment.de/",
+  "lng": 9.2086243,
+  "lat": 49.1396156,
+  "area": "center",
+  "ch": "market",
+  "ch_why": "Private; register and sign the rental contract online.",
+  "chips": [
+   [
+    "ok",
+    "Yes, open to students of all Heilbronn institutions"
+   ]
+  ],
+  "how": "Register on puropartment.de, choose an apartment and return the signed contract",
+  "when": "Not published on the website",
+  "rent": "From €425 base rent + €140 service flat rate (water, heating, power, internet, TV) · comfort apartment about 24 m² with balcony",
+  "wait": "Not published on the website",
+  "note": "89 apartments: 80 comfort apartments (about 24 m²) and 9 penthouse apartments (about 40 m², from €900 + €250 service). Furnished with fitted kitchen, lounge bar, learning lounges, fitness room, laundry.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "80 comfort apartments about 24 m² · from €565 all-in",
+    "bath": "private",
+    "kitchen": "private"
+   },
+   {
+    "kind": "studio",
+    "note": "9 penthouse apartments about 40 m² · from €1,150 all-in",
+    "bath": "private",
+    "kitchen": "private"
+   }
+  ],
+  "places": 89,
+  "facts_other": [],
+  "sources": [
+   "https://puropartment.de/",
+   "https://mgt.tum.de/campuses/heilbronn/living-in-heilbronn",
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students"
+  ]
+ },
+ {
+  "id": "the-plaze",
+  "name": "THE PLAZE",
+  "short": "THE PLAZE",
+  "op": "Private (theplaze.de)",
+  "street": "Karlstraße 31, 74072 Heilbronn",
+  "url": "https://www.theplaze.de/static-page/#/home",
+  "lng": 9.2239806,
+  "lat": 49.14343,
+  "area": "center",
+  "ch": "market",
+  "ch_why": "Private single apartments rented first come, first served.",
+  "chips": [
+   [
+    "ok",
+    "Yes, open to students of all Heilbronn institutions"
+   ]
+  ],
+  "how": "Apply via theplaze.de",
+  "when": "Not published on the website",
+  "rent": "Not published on the website",
+  "wait": "Not published on the website",
+  "note": "124 single apartments of 16–46 m² (TUM Heilbronn list). The website is a script-only page and showed no text.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "124 single apartments · 16–46 m²",
+    "bath": "private",
+    "kitchen": null
+   }
+  ],
+  "places": 124,
+  "facts_other": [],
+  "sources": [
+   "https://www.theplaze.de/static-page/#/home",
+   "https://mgt.tum.de/campuses/heilbronn/living-in-heilbronn",
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students"
+  ]
+ },
+ {
+  "id": "lohtor",
+  "name": "Studentenwohnheim Lohtor",
+  "short": "Lohtor",
+  "op": "GfWB (Student Apartments Lohtor)",
+  "street": "Lohtorstraße 7, 74072 Heilbronn",
+  "url": "http://www.studentinheilbronn.de/",
+  "lng": 9.2173382,
+  "lat": 49.1436606,
+  "area": "center",
+  "ch": "market",
+  "ch_why": "Private; send the application form by e-mail.",
+  "chips": [
+   [
+    "ok",
+    "Yes, open to students of all Heilbronn institutions"
+   ]
+  ],
+  "how": "Send the filled-in application form; the contract is e-mailed, signed and posted back with the enrolment certificate and ID copy",
+  "when": "Contracts run by semester: winter 1 Sep–28 Feb, summer 1 Mar–31 Aug",
+  "rent": "Not published on the website (apartment, comfort and double categories)",
+  "wait": "Not published on the website",
+  "note": "Former hotel converted in 2015, 114 apartments of 15–40 m², furnished, own bath, many with a mini kitchen; some WGs for 2-4 people; deposit due before key handover; internet 10 Mbit per room. 100 m from the market square and about 400 m from the Bildungscampus.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "Apartment Comfort: own kitchenette and bath",
+    "bath": "private",
+    "kitchen": "private"
+   },
+   {
+    "kind": "part",
+    "note": "Apartment with own bath, shared kitchen on the floor",
+    "bath": "private",
+    "kitchen": "shared (floor)"
+   },
+   {
+    "kind": "wg",
+    "note": "A few apartments for 2-4 people",
+    "bath": null,
+    "kitchen": null
+   }
+  ],
+  "places": 114,
+  "facts_other": [],
+  "sources": [
+   "http://www.studentinheilbronn.de/",
+   "http://www.studentinheilbronn.de/faq.html",
+   "https://mgt.tum.de/campuses/heilbronn/living-in-heilbronn",
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students"
+  ]
+ },
+ {
+  "id": "e1-josef-schwarz-schule",
+  "name": "E|1 Student Residence (Josef-Schwarz-Schule)",
+  "short": "E|1",
+  "op": "Private (studyliving.hn)",
+  "street": "Erich-Mendelsohn-Straße 30, 74076 Heilbronn (Neckarbogen)",
+  "url": "https://studyliving.hn/en",
+  "lng": 9.2100764,
+  "lat": 49.1454069,
+  "area": "center",
+  "ch": "market",
+  "ch_why": "Private; apply for a room on the website.",
+  "chips": [
+   [
+    "ok",
+    "Yes, open to students of all Heilbronn institutions"
+   ]
+  ],
+  "how": "Apply for a room on studyliving.hn",
+  "when": "Not published on the website",
+  "rent": "Not published on the website (flat rate incl. all utilities and WiFi)",
+  "wait": "Not published on the website",
+  "note": "36 places in 20 rooms inside the Josef-Schwarz-Schule building on the Neckar, about 700 m from the Bildungscampus; big shared kitchen, common rooms and study areas, WeWash laundry. Street address is from the map position of the school; the website gives no address.",
+  "rooms": [
+   {
+    "kind": "part",
+    "note": "4 single rooms · bathroom shared with the neighbouring room",
+    "bath": "shared by 2",
+    "kitchen": "shared (large kitchen)"
+   },
+   {
+    "kind": "unk",
+    "note": "16 double rooms with own bathroom for the occupants",
+    "bath": "private to the room",
+    "kitchen": "shared (large kitchen)"
+   }
+  ],
+  "places": 36,
+  "facts_other": [],
+  "sources": [
+   "https://studyliving.hn/en",
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students"
+  ]
+ },
+ {
+  "id": "wh1-wollhaus-living",
+  "name": "WH|1 Wollhaus Living",
+  "short": "WH|1",
+  "op": "Private (wollhaus-living.de)",
+  "street": "Near Am Wollhaus, 74072 Heilbronn (exact address not published)",
+  "url": "https://www.wollhaus-living.de/en",
+  "lng": 9.2200355,
+  "lat": 49.1384603,
+  "area": "center",
+  "ch": "market",
+  "ch_why": "Private; book a bed in a shared room.",
+  "chips": [
+   [
+    "ok",
+    "Yes, any Heilbronn institution"
+   ],
+   [
+    "check",
+    "Shared bedrooms for 2-8 people"
+   ]
+  ],
+  "how": "Apply on wollhaus-living.de",
+  "when": "Terms of 1 or 6 months, flexible stay",
+  "rent": "€190–250 flat rate incl. all ancillary costs and WiFi · bed in a shared room",
+  "wait": "Not published on the website",
+  "note": "Fully furnished, shared bedrooms, bathrooms and kitchens; rooms for 2 to 8 people, some separated by gender. About 2.4 km from the Bildungscampus, central.",
+  "rooms": [
+   {
+    "kind": "room",
+    "note": "Shared rooms for 2–8 people · €190–250",
+    "bath": "shared",
+    "kitchen": "shared"
+   }
+  ],
+  "places": null,
+  "facts_other": [],
+  "sources": [
+   "https://www.wollhaus-living.de/en",
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students"
+  ]
+ },
+ {
+  "id": "app-one",
+  "name": "Apartmenthaus I (APP one)",
+  "short": "APP one",
+  "op": "GEWO Heilbronn",
+  "street": "Sontheimer Landwehr 1, 74074 Heilbronn",
+  "url": "https://studenten.hn/app-one",
+  "lng": 9.2044543,
+  "lat": 49.1265986,
+  "area": "city",
+  "ch": "market",
+  "ch_why": "Cooperative landlord (GEWO); rented like an apartment.",
+  "chips": [
+   [
+    "ok",
+    "Yes, open to students of all Heilbronn institutions"
+   ]
+  ],
+  "how": "Enquire through studenten.hn / GEWO",
+  "when": "Not published on the website",
+  "rent": "About €400 incl. utilities and internet · furnished single apartment about 22 m² (TUM 2024 figure)",
+  "wait": "Not published on the website",
+  "note": "53 one-room apartments of 21–26 m² with own shower bath and kitchenette, furnished except dishes, bedding and mattress; 3 wheelchair apartments; coin laundry.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "53 one-room apartments · about 21–26 m²",
+    "bath": "private",
+    "kitchen": "private (kitchenette)"
+   }
+  ],
+  "places": 53,
+  "facts_other": [],
+  "sources": [
+   "https://studenten.hn/app-one",
+   "https://mgt.tum.de/campuses/heilbronn/living-in-heilbronn",
+   "https://chn.tum.de/fileadmin/chn.tum.de/Download_Center/tum-campus-heilbronn-student-services-apartment-hunting.pdf"
+  ]
+ },
+ {
+  "id": "app-two",
+  "name": "Apartmenthaus II (APP two)",
+  "short": "APP two",
+  "op": "GEWO Heilbronn",
+  "street": "Robert-Bosch-Straße 45, 74081 Heilbronn",
+  "url": "https://studenten.hn/app-two",
+  "lng": 9.2069216,
+  "lat": 49.1207405,
+  "area": "city",
+  "ch": "market",
+  "ch_why": "Cooperative landlord (GEWO); rented like an apartment.",
+  "chips": [
+   [
+    "ok",
+    "Yes, open to students of all Heilbronn institutions"
+   ]
+  ],
+  "how": "Enquire through studenten.hn / GEWO",
+  "when": "Not published on the website",
+  "rent": "About €400 incl. utilities and internet · furnished single apartment (TUM 2024 figure)",
+  "wait": "Not published on the website",
+  "note": "47 one-room apartments (2 wheelchair) and one 3-room flat for a WG, all furnished with shower bath, kitchenette and balcony or loggia; lift, community room.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "47 one-room apartments",
+    "bath": "private",
+    "kitchen": "private (kitchenette)"
+   },
+   {
+    "kind": "wg",
+    "note": "1 three-room flat for a WG",
+    "bath": null,
+    "kitchen": null
+   }
+  ],
+  "places": 48,
+  "facts_other": [],
+  "sources": [
+   "https://studenten.hn/app-two",
+   "https://mgt.tum.de/campuses/heilbronn/living-in-heilbronn",
+   "https://chn.tum.de/fileadmin/chn.tum.de/Download_Center/tum-campus-heilbronn-student-services-apartment-hunting.pdf"
+  ]
+ },
+ {
+  "id": "albrecht",
+  "name": "Apartments Albrecht",
+  "short": "Albrecht",
+  "op": "Albrecht & Kießling",
+  "street": "Sichererstraße 18, 74076 Heilbronn",
+  "url": "mailto:appartements@albrecht-kiessling.de",
+  "lng": 9.2198495,
+  "lat": 49.1482978,
+  "area": "center",
+  "ch": "market",
+  "ch_why": "Private landlord; enquire by e-mail.",
+  "chips": [
+   [
+    "ok",
+    "Yes, open to students of all Heilbronn institutions"
+   ]
+  ],
+  "how": "E-mail appartements@albrecht-kiessling.de",
+  "when": "Not published on the website",
+  "rent": "Not published on the website",
+  "wait": "Not published on the website",
+  "note": "24 apartments, listed in the TUM Heilbronn dorm list with e-mail contact only.",
+  "rooms": [
+   {
+    "kind": "unk",
+    "note": "24 apartments, type not confirmed",
+    "bath": null,
+    "kitchen": null
+   }
+  ],
+  "places": 24,
+  "facts_other": [],
+  "sources": [
+   "https://mgt.tum.de/campuses/heilbronn/living-in-heilbronn"
+  ]
+ },
+ {
+  "id": "stay4job",
+  "name": "Stay4Job",
+  "short": "Stay4Job",
+  "op": "Stay4Job (private)",
+  "street": "Schäfergasse 3, 74072 Heilbronn",
+  "url": "http://www.stay4job.de/",
+  "lng": 9.2202824,
+  "lat": 49.1451936,
+  "area": "center",
+  "ch": "market",
+  "ch_why": "Private apartments rented first come, first served.",
+  "chips": [
+   [
+    "ok",
+    "Yes, open to students of all Heilbronn institutions"
+   ]
+  ],
+  "how": "Contact via stay4job.de",
+  "when": "Not published on the website",
+  "rent": "Not published on the website",
+  "wait": "Not published on the website",
+  "note": "15 single apartments of 18.5–39.7 m², about 500 m from the Bildungscampus (TUM list). Website did not load text.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "15 single apartments · 18.5–39.7 m²",
+    "bath": null,
+    "kitchen": null
+   }
+  ],
+  "places": 15,
+  "facts_other": [],
+  "sources": [
+   "http://www.stay4job.de/",
+   "https://mgt.tum.de/campuses/heilbronn/living-in-heilbronn"
+  ]
+ },
+ {
+  "id": "meine-studibude",
+  "name": "Meine Studibude",
+  "short": "Studibude",
+  "op": "Wohntraum Immobilien GmbH",
+  "street": "Ludwigsburger Straße 4, 74080 Heilbronn",
+  "url": "https://meine-studibude.de/",
+  "lng": 9.1911008,
+  "lat": 49.1397183,
+  "area": "city",
+  "ch": "market",
+  "ch_why": "Private; rent an apartment online.",
+  "chips": [
+   [
+    "ok",
+    "Yes, students"
+   ],
+   [
+    "check",
+    "About 4 km from the Bildungscampus, in Böckingen"
+   ]
+  ],
+  "how": "Choose an apartment on meine-studibude.de",
+  "when": "Not published on the website",
+  "rent": "Not published on the website",
+  "wait": "Not published on the website",
+  "note": "12 single apartments of 18.3–27 m² (2 barrier-free); tram/bus stop 1 min away; about 4 km to the city centre and Bildungscampus.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "12 single apartments · 18.3–27 m²",
+    "bath": null,
+    "kitchen": null
+   }
+  ],
+  "places": 12,
+  "facts_other": [],
+  "sources": [
+   "https://meine-studibude.de/de/lage/",
+   "https://mgt.tum.de/campuses/heilbronn/living-in-heilbronn",
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students"
+  ]
+ },
+ {
+  "id": "wohnraum-heilbronn",
+  "name": "Wohnraum Heilbronn (WG rooms)",
+  "short": "Wohnraum HN",
+  "op": "Wohnraum Heilbronn GbR",
+  "street": "Various addresses in Heilbronn (not published)",
+  "url": "http://www.wohnraum-heilbronn.de/",
+  "lng": 9.2200355,
+  "lat": 49.1384603,
+  "area": "city",
+  "ch": "select",
+  "ch_why": "Two private landlords rent WG rooms and want the right fit; you send a request.",
+  "chips": [
+   [
+    "ok",
+    "Yes, students"
+   ],
+   [
+    "check",
+    "Flatmates are chosen via request"
+   ]
+  ],
+  "how": "Send an enquiry for a specific WG room on wohnraum-heilbronn.de",
+  "when": "Not published on the website",
+  "rent": "About €350 base rent + about €100–115 flat-rate utilities, internet and TV · WG room",
+  "wait": "Not published on the website",
+  "note": "70–74 rooms in about 17 shared flats in renovated old buildings in the city centre and nearby; the point is the shared living rooms. The map position is a placeholder at the Wollhaus; individual houses are not listed.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "WG rooms · about €350 + €100–115",
+    "bath": null,
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "places": 74,
+  "facts_other": [],
+  "sources": [
+   "http://www.wohnraum-heilbronn.de/",
+   "https://mgt.tum.de/campuses/heilbronn/living-in-heilbronn",
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students"
+  ]
+ },
+ {
+  "id": "stadtsiedlung-mikroapartments",
+  "name": "Mikro-Apartments Stadtsiedlung",
+  "short": "Stadtsiedlung",
+  "op": "Stadtsiedlung Heilbronn",
+  "street": "Next to SLK-Kliniken, Neckargartach, Heilbronn (street not published)",
+  "url": "https://www.wohnheim-stadtsiedlung.de/",
+  "lng": 9.1924276,
+  "lat": 49.1548208,
+  "area": "city",
+  "ch": "market",
+  "ch_why": "Municipal housing company; send a rental enquiry.",
+  "chips": [
+   [
+    "ok",
+    "Yes, students"
+   ],
+   [
+    "check",
+    "Far from the Bildungscampus, in Neckargartach"
+   ]
+  ],
+  "how": "Use the rental enquiry form on the website or e-mail wohnheim@stadtsiedlung.de",
+  "when": "Not published on the website",
+  "rent": "€460 warm · 1-room apartment about 20 m²",
+  "wait": "Not published on the website",
+  "note": "150 furnished micro-apartments (HHN list); 1-room, 2-room and penthouse types; 2/3-person WGs only for SLK nurse trainees. Coordinates are approximate.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "1-room apartments about 20 m² · €460 warm",
+    "bath": "private",
+    "kitchen": null
+   }
+  ],
+  "places": 150,
+  "facts_other": [],
+  "sources": [
+   "https://www.wohnheim-stadtsiedlung.de/",
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students"
+  ]
+ },
+ {
+  "id": "rosenberg-quartier",
+  "name": "Rosenberg Quartier (Cäcilienstraße 10)",
+  "short": "Rosenberg Q.",
+  "op": "Schwarz Group (Rosenberg Quartier)",
+  "street": "Cäcilienstraße 10, 74072 Heilbronn",
+  "url": "https://gruppe.schwarz/en/press/archive/2022/rosenberg-quartier",
+  "lng": 9.2181424,
+  "lat": 49.137407,
+  "area": "center",
+  "ch": "market",
+  "ch_why": "Private residential quarter; rented as apartments.",
+  "chips": [
+   [
+    "ok",
+    "Yes in 2024 slide deck"
+   ],
+   [
+    "check",
+    "Student status not confirmed on an official page"
+   ]
+  ],
+  "how": "Via the Rosenberg Quartier rental page (link not verified)",
+  "when": "Not published",
+  "rent": "€545 single room; €595 or €1,025 shared apartments, incl. utilities, furnished (TUM 2024 figures)",
+  "wait": "Not published",
+  "note": "Listed as a private dorm in the 2024 TUM slide deck; I could not find a current official page, so check it is still available to students.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "Shared apartments €595 or €1,025 (2024)",
+    "bath": null,
+    "kitchen": null
+   },
+   {
+    "kind": "unk",
+    "note": "Single room €545 (2024)",
+    "bath": null,
+    "kitchen": null
+   }
+  ],
+  "places": null,
+  "facts_other": [],
+  "sources": [
+   "https://chn.tum.de/fileadmin/chn.tum.de/Download_Center/tum-campus-heilbronn-student-services-apartment-hunting.pdf",
+   "https://gruppe.schwarz/en/press/archive/2022/rosenberg-quartier"
+  ]
+ },
+ {
+  "id": "kaethchenhof",
+  "name": "Appartmenthaus am Käthchenhof",
+  "short": "Käthchenhof",
+  "op": "Immobilia Heilbronn",
+  "street": "Near Marktplatz, 74072 Heilbronn (exact address not published)",
+  "url": "https://www.immobilia-hn.de/",
+  "lng": 9.2175839,
+  "lat": 49.1425163,
+  "area": "center",
+  "ch": "market",
+  "ch_why": "Private landlord; enquire directly.",
+  "chips": [
+   [
+    "ok",
+    "Yes, open to students of all Heilbronn institutions"
+   ]
+  ],
+  "how": "Contact Immobilia GmbH (Bismarckstraße 50, tel. 07131 7849-10)",
+  "when": "Not published on the website",
+  "rent": "Not published on the website",
+  "wait": "Not published on the website",
+  "note": "18 apartments (HHN list). The site shows only the company imprint. Coordinates approximate.",
+  "rooms": [
+   {
+    "kind": "unk",
+    "note": "18 apartments",
+    "bath": null,
+    "kitchen": null
+   }
+  ],
+  "places": 18,
+  "facts_other": [],
+  "sources": [
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students",
+   "https://www.immobilia-hn.de/"
+  ]
+ },
+ {
+  "id": "rheno-silesia",
+  "name": "Landsmannschaft Rheno-Silesia (Verbindungshaus)",
+  "short": "Rheno-Silesia",
+  "op": "Landsmannschaft Rheno-Silesia e.V.",
+  "street": "Auf dem Bau 6, 74081 Heilbronn",
+  "url": "https://rheno-silesia.de/wohnen/",
+  "lng": 9.1900108,
+  "lat": 49.1190196,
+  "area": "city",
+  "ch": "select",
+  "ch_why": "Fraternity house; members and house choose.",
+  "chips": [
+   [
+    "no",
+    "Men only; fraternity membership expected"
+   ]
+  ],
+  "how": "Contact the fraternity through the website",
+  "when": "Not published",
+  "rent": "Not published on the website",
+  "wait": "Not published on the website",
+  "note": "Student fraternity (Landsmannschaft) that rents rooms in its house; the website says its introductory events are for men.",
+  "rooms": [
+   {
+    "kind": "unk",
+    "note": "Rooms in the fraternity house",
+    "bath": null,
+    "kitchen": null
+   }
+  ],
+  "places": null,
+  "facts_other": [],
+  "sources": [
+   "https://rheno-silesia.de/wohnen/",
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students"
+  ]
+ },
+ {
+  "id": "pension-heilbronn",
+  "name": "Pension Heilbronn",
+  "short": "Pension",
+  "op": "Pension Heilbronn",
+  "street": "Hans-Reuter-Weg 14, 74080 Heilbronn",
+  "url": "https://www.pension-heilbronn.de/",
+  "lng": 9.1803101,
+  "lat": 49.1518021,
+  "area": "city",
+  "ch": "market",
+  "ch_why": "Guesthouse; book like a hotel.",
+  "chips": [
+   [
+    "check",
+    "Guesthouse, not a dorm; only for short stays"
+   ]
+  ],
+  "how": "Book on pension-heilbronn.de",
+  "when": "Anytime",
+  "rent": "Not published on the website",
+  "wait": "Not published on the website",
+  "note": "Listed on the TUM page among private dorms but it is a guesthouse in Böckingen; useful only as a temporary base.",
+  "rooms": [
+   {
+    "kind": "unk",
+    "note": "Guesthouse rooms",
+    "bath": null,
+    "kitchen": null
+   }
+  ],
+  "places": null,
+  "facts_other": [],
+  "sources": [
+   "https://mgt.tum.de/campuses/heilbronn/living-in-heilbronn"
+  ]
+ },
+ {
+  "id": "tum-living",
+  "offmap": true,
+  "name": "TUM Living (living.tum.de)",
+  "url": "https://www.living.tum.de/",
+  "note": "Housing platform for TUM students with Heilbronn listings; questions to tumliving@tum.de."
+ },
+ {
+  "id": "wg-portals",
+  "offmap": true,
+  "name": "WG-Gesucht, ImmoScout24 and Facebook groups",
+  "url": "https://www.wg-gesucht.de/wohnungen-in-Heilbronn.60.2.1.0.html",
+  "note": "TUM Heilbronn advises WG-Gesucht, ImmoScout24, Immo-Stimme and Facebook groups such as WG & Wohnung Heilbronn gesucht. Typical rents: WG room €350–500, studio €450–800 (HHN guide)."
+ },
+ {
+  "id": "asta-room-db",
+  "offmap": true,
+  "name": "AStA Hochschule Heilbronn room database",
+  "url": "https://asta.hs-heilbronn.de/kleinanzeigen/",
+  "note": "Commission-free private offers for Heilbronn and surroundings; login with a Hochschule Heilbronn account needed, so probably not open to TUM students."
+ },
+ {
+  "id": "stw-private-rooms",
+  "offmap": true,
+  "name": "Studierendenwerk Heidelberg private rooms",
+  "url": "https://www.stw.uni-heidelberg.de/en/student-living/online-private-rooms/",
+  "note": "Online private-room listings run by the Studierendenwerk; mainly Heidelberg, Heilbronn coverage not confirmed."
+ },
+ {
+  "id": "wohnen-fuer-hilfe",
+  "offmap": true,
+  "name": "Wohnen für Hilfe Heilbronn",
+  "url": "https://www.studierendenwerke.de/themen/wohnen/tipps-zur-wohnungssuche/wohnen-fuer-hilfe",
+  "note": "No Heilbronn-specific programme found in searches; Studierendenwerk Heidelberg only mentions it via its private-room service. Check with the STW office in Heilbronn (Max-Planck-Str. 31)."
+ },
+ {
+  "id": "inclusive-shared-flats",
+  "offmap": true,
+  "name": "Gemeinsam Leben am Südbahnhof / Am Neckarbogen",
+  "url": "https://www.hs-heilbronn.de/en/accommodation-for-international-students",
+  "note": "Inclusive shared flats where students live with people with disabilities and pay reduced rent in return for support services; run with Offene Hilfen. No contact details found on the HHN page."
+ },
+ {
+  "id": "jugendherberge",
+  "offmap": true,
+  "name": "Jugendherberge Heilbronn",
+  "url": "https://www.jugendherberge.de/jugendherbergen/heilbronn-769/portraet/",
+  "note": "Temporary option at Paula-Fuchs-Allee 3, 6 min on foot to the campus; bed and breakfast from €34.70/day for TUM students (booking keyword TUM, 2024 figure)."
+ },
+ {
+  "id": "planned-kaiser-friedrich-platz",
+  "offmap": true,
+  "name": "Planned dorm at Kaiser-Friedrich-Platz (not open)",
+  "url": "https://www.echo24.de/heilbronn/heilbronn-neues-wohnheim-am-hauptbahnhof-studenten-fachkraefte-plan-kaiser-friedrich-platz-94319401.html",
+  "note": "City council approved in May 2026 a private building with about 230 furnished apartments for students, trainees and professionals near the main station; not built yet."
+ },
+ {
+  "id": "_general",
+  "operator": "Studierendenwerk Heidelberg (Heilbronn halls)",
+  "name": "Studierendenwerk Heidelberg",
+  "url": "https://www.stw.uni-heidelberg.de/en/student-living/",
+  "eligibility": "Students and future students of affiliated institutions; TUM Campus Heilbronn is listed as affiliated (STW Heidelberg takes over social services there). Applying before admission is possible; send the admission letter or certificate of enrolment later (wohnen.hn@stw.uni-heidelberg.de). Proof of matriculation is due within 4 weeks of moving in.",
+  "how": "Online application form, then confirm the e-mail link within 5 days. One application per person per semester; it restarts each semester. A reminder with a confirmation link arrives every 30 days and you must click it to stay on the waiting list.",
+  "when": "No fixed deadline, but apply by 15 July for the winter semester and 15 January for the summer semester, when allocation and tenancy agreements start; applying up to 9 months ahead is possible. Confirmation can come up to 10 days before the move-in date.",
+  "deposit": "€650 (TUM 2024 slide deck); non-interest-bearing, normally returned within 3 months after the end of the contract.",
+  "max_stay": "Fixed-term contracts; minimum one semester; normal period 6 semesters, extension to 12 only in special cases.",
+  "demand": "454 rooms in three halls in Heilbronn, about 5% of all Heilbronn students; 100-150 rooms free up per semester change and applications are about twice as many (May 2026). Cäcilienstraße 39 near the Bildungscampus is especially scarce.",
+  "other": "Rents include heating, water, electricity and internet; only the public broadcasting fee (€18.36 a month) is extra. Subletting is allowed for at most one semester or 6 months with written permission.",
+  "sources": [
+   "https://www.stw.uni-heidelberg.de/en/student-living/online-application/",
+   "https://mgt.tum.de/campuses/heilbronn/living-in-heilbronn",
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students",
+   "https://www.stw.uni-heidelberg.de/wp-content/uploads/2025/04/wo-allg_infos.pdf"
+  ]
+ }
+]
