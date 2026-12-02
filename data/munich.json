@@ -223,7 +223,8 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "Room in a shared flat · 106 places"
+          "note": "Room in a shared flat · 106 places",
+          "kitchen": "shared by the flat"
         }
       ],
       "walk": {
@@ -350,7 +351,9 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "95 apartments, 20–39 m²"
+          "note": "95 apartments, 20–39 m²",
+          "bath": "own",
+          "kitchen": "own kitchenette"
         }
       ],
       "conn": {
@@ -426,7 +429,9 @@
         },
         {
           "kind": "wg",
-          "note": "13 two-room flats for 2: shared kitchen-living room and bath"
+          "note": "13 two-room flats for 2: shared kitchen-living room and bath",
+          "bath": "shared by the flat (2)",
+          "kitchen": "shared by the flat (2)"
         }
       ],
       "walk": {
@@ -475,7 +480,9 @@
         },
         {
           "kind": "wg",
-          "note": "\"Two-Party\" flat ≈ 48 m² at SLC 1: 2 lockable rooms, shared bath, kitchen and balcony"
+          "note": "\"Two-Party\" flat ≈ 48 m² at SLC 1: 2 lockable rooms, shared bath, kitchen and balcony",
+          "bath": "shared by the flat (2)",
+          "kitchen": "shared by the flat (2)"
         }
       ],
       "conn": {
@@ -554,7 +561,8 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "with balcony; shared kitchens with billiards as extra"
+          "note": "with balcony; shared kitchens with billiards as extra",
+          "kitchen": "shared kitchens"
         }
       ],
       "walk": {
@@ -603,11 +611,15 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "17.5 m²"
+          "note": "17.5 m²",
+          "bath": "own",
+          "kitchen": "own kitchenette"
         },
         {
           "kind": "wg",
-          "note": "Maisonette flats for 4, 7 or 8; each room has its own WC and shower, kitchen shared"
+          "note": "Maisonette flats for 4, 7 or 8; each room has its own WC and shower, kitchen shared",
+          "bath": "own (each room)",
+          "kitchen": "shared by the flat (4–8)"
         }
       ],
       "walk": {
@@ -730,7 +742,9 @@
       "rooms": [
         {
           "kind": "part",
-          "note": "127 single rooms ≈ 15 m² with own shower and WC; 12 shared kitchens"
+          "note": "127 single rooms ≈ 15 m² with own shower and WC; 12 shared kitchens",
+          "bath": "own",
+          "kitchen": "shared (12 kitchens for 127 rooms)"
         }
       ],
       "walk": {
@@ -833,7 +847,8 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "23 m², terrace"
+          "note": "23 m², terrace",
+          "bath": "own"
         }
       ],
       "conn": {
@@ -901,7 +916,9 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "19–45 m², most with balcony or roof deck"
+          "note": "19–45 m², most with balcony or roof deck",
+          "bath": "own",
+          "kitchen": "own kitchenette"
         }
       ],
       "conn": {
@@ -979,7 +996,9 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "117 apartments, 20–21 m²; plus one shared kitchen per floor"
+          "note": "117 apartments, 20–21 m²; plus one shared kitchen per floor",
+          "bath": "own",
+          "kitchen": "own; plus one shared kitchen per floor"
         }
       ],
       "conn": {
@@ -1037,11 +1056,13 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "46 single rooms of 11–18 m² in flats for 5–8; one floor for women only"
+          "note": "46 single rooms of 11–18 m² in flats for 5–8; one floor for women only",
+          "kitchen": "shared by the flat (5–8)"
         },
         {
           "kind": "wg",
-          "note": "3 double rooms from 20 m²"
+          "note": "3 double rooms from 20 m²",
+          "kitchen": "shared by the flat (5–8)"
         }
       ],
       "conn": {
@@ -1099,7 +1120,9 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "≈ 20 m², fitted kitchen, shower and WC"
+          "note": "≈ 20 m², fitted kitchen, shower and WC",
+          "bath": "own",
+          "kitchen": "own fitted kitchen"
         },
         {
           "kind": "wg",
@@ -1152,7 +1175,9 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "≈ 18–45 m², own kitchen and shower bath (per letting ads)"
+          "note": "≈ 18–45 m², own kitchen and shower bath (per letting ads)",
+          "bath": "own",
+          "kitchen": "own kitchen"
         }
       ],
       "walk": {
@@ -1361,7 +1386,9 @@
         },
         {
           "kind": "wg",
-          "note": "Room in a flat for 3 or 6 · 36 places"
+          "note": "Room in a flat for 3 or 6 · 36 places",
+          "bath": "shared by the flat (3 or 6)",
+          "kitchen": "shared by the flat (3 or 6)"
         }
       ],
       "conn": {
@@ -1420,11 +1447,13 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "127 rooms with washbasin; shower and WC on the corridor · €339"
+          "note": "127 rooms with washbasin; shower and WC on the corridor · €339",
+          "bath": "shared on the corridor"
         },
         {
           "kind": "part",
-          "note": "38 rooms with own shower and WC · €426"
+          "note": "38 rooms with own shower and WC · €426",
+          "bath": "own"
         }
       ],
       "walk": {
@@ -1519,7 +1548,9 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "84 rooms of 10–20 m² with washbasin; showers, WCs and kitchen on each floor"
+          "note": "84 rooms of 10–20 m² with washbasin; showers, WCs and kitchen on each floor",
+          "bath": "shared on the floor",
+          "kitchen": "one per floor"
         }
       ],
       "walk": {
@@ -1565,7 +1596,9 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "120 places; rooms 8.5–12 m² with washbasin; men's and women's showers, WCs and kitchens on each floor"
+          "note": "120 places; rooms 8.5–12 m² with washbasin; men's and women's showers, WCs and kitchens on each floor",
+          "bath": "shared on the floor (men's and women's)",
+          "kitchen": "one per floor"
         }
       ],
       "walk": {
@@ -1608,11 +1641,14 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "Room in a flat for 3–5 · 198 places"
+          "note": "Room in a flat for 3–5 · 198 places",
+          "kitchen": "shared by the flat (3–5)"
         },
         {
           "kind": "wg",
-          "note": "Room in a flat for 3–10, bath shared by two · 112 places"
+          "note": "Room in a flat for 3–10, bath shared by two · 112 places",
+          "bath": "shared by 2",
+          "kitchen": "shared by the flat (3–10)"
         },
         {
           "kind": "part",
@@ -1692,7 +1728,9 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "7 types, 21–43 m²: fitted kitchen with oven, own bath"
+          "note": "7 types, 21–43 m²: fitted kitchen with oven, own bath",
+          "bath": "own",
+          "kitchen": "own fitted kitchen"
         }
       ],
       "conn": {
@@ -1758,7 +1796,9 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "20–32 m², fitted kitchen and own bath"
+          "note": "20–32 m², fitted kitchen and own bath",
+          "bath": "own",
+          "kitchen": "own fitted kitchen"
         }
       ],
       "conn": {
@@ -1816,11 +1856,14 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "bungalows and high-rise; every type has its own kitchenette and bath"
+          "note": "bungalows and high-rise; every type has its own kitchenette and bath",
+          "bath": "own",
+          "kitchen": "own kitchenette"
         },
         {
           "kind": "wg",
-          "note": "Room in a 2-person flat · 80 places"
+          "note": "Room in a 2-person flat · 80 places",
+          "kitchen": "shared by the flat (2)"
         }
       ],
       "conn": {
@@ -1898,7 +1941,9 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "84 hexagonal rooms of 20 m² with own bath and kitchenette; shared kitchen too"
+          "note": "84 hexagonal rooms of 20 m² with own bath and kitchenette; shared kitchen too",
+          "bath": "own",
+          "kitchen": "own kitchenette; plus shared kitchen"
         }
       ],
       "conn": {
@@ -1957,7 +2002,9 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "≈ 20 m² (Apian 1) or ≈ 24 m² (Apian 2): kitchenette with ceramic hob and fridge, own shower bath"
+          "note": "≈ 20 m² (Apian 1) or ≈ 24 m² (Apian 2): kitchenette with ceramic hob and fridge, own shower bath",
+          "bath": "own",
+          "kitchen": "own kitchenette"
         }
       ],
       "conn": {
@@ -2033,11 +2080,14 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "Room in a flat for 3–4 · 41 places"
+          "note": "Room in a flat for 3–4 · 41 places",
+          "kitchen": "shared by the flat (3–4)"
         },
         {
           "kind": "wg",
-          "note": "Room in a flat for 4–12, bath shared by two · 122 places"
+          "note": "Room in a flat for 4–12, bath shared by two · 122 places",
+          "bath": "shared by 2",
+          "kitchen": "shared by the flat (4–12)"
         },
         {
           "kind": "part",
@@ -2104,7 +2154,9 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "18–35 m², fully furnished: kitchenette with ceramic hob, combi microwave and fridge; shower and WC"
+          "note": "18–35 m², fully furnished: kitchenette with ceramic hob, combi microwave and fridge; shower and WC",
+          "bath": "own",
+          "kitchen": "own kitchenette"
         }
       ],
       "conn": {

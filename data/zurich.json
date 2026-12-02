@@ -203,7 +203,8 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "28 furnished single rooms; shared showers/WC per floor; chapel, library, study rooms, bike parking in the garage"
+          "note": "28 furnished single rooms; shared showers/WC per floor; chapel, library, study rooms, bike parking in the garage",
+          "bath": "shared on the floor"
         }
       ],
       "other": [
@@ -280,7 +281,9 @@
       "rooms": [
         {
           "kind": "part",
-          "note": "21 single rooms with own shower/WC; meals cooked by staff, tea kitchen"
+          "note": "21 single rooms with own shower/WC; meals cooked by staff, tea kitchen",
+          "bath": "own",
+          "kitchen": "tea kitchen; meals cooked by staff"
         }
       ],
       "other": [],
@@ -344,7 +347,8 @@
       "rooms": [
         {
           "kind": "unk",
-          "note": "25 furnished single rooms with kitchenette; bathroom arrangement not published"
+          "note": "25 furnished single rooms with kitchenette; bathroom arrangement not published",
+          "kitchen": "own kitchenette; plus communal kitchen"
         }
       ],
       "other": [
@@ -508,7 +512,9 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "73 furnished rooms with own bathroom and kitchenette: 63 standard (3 smaller), 6 attic, 3 accessible doubles, 1 attic double"
+          "note": "73 furnished rooms with own bathroom and kitchenette: 63 standard (3 smaller), 6 attic, 3 accessible doubles, 1 attic double",
+          "bath": "own",
+          "kitchen": "own kitchenette"
         }
       ],
       "other": [
@@ -687,7 +693,10 @@
           "kitchen": "shared in the flat"
         }
       ],
-      "other": ["JUWO-owned since 1999 (juwo.ch)"],
+      "other": [
+        "JUWO-owned since 1999 (juwo.ch)",
+        "Students' tip (VSUZH, 2025): JUWO and WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal, not only on their own sites; write a personal message, not a copy-paste."
+      ],
       "area": "zentrum",
       "lng": 8.537757,
       "lat": 47.389272,
@@ -766,7 +775,10 @@
           "kitchen": "shared in the flat"
         }
       ],
-      "other": ["JUWO-owned since 2008 (juwo.ch)"],
+      "other": [
+        "JUWO-owned since 2008 (juwo.ch)",
+        "Students' tip (VSUZH, 2025): JUWO and WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal, not only on their own sites; write a personal message, not a copy-paste."
+      ],
       "area": "north",
       "lng": 8.534614,
       "lat": 47.393067,
@@ -845,7 +857,10 @@
           "kitchen": "shared in the flat"
         }
       ],
-      "other": ["JUWO-owned since 1998 (juwo.ch)"],
+      "other": [
+        "JUWO-owned since 1998 (juwo.ch)",
+        "Students' tip (VSUZH, 2025): JUWO and WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal, not only on their own sites; write a personal message, not a copy-paste."
+      ],
       "area": "north",
       "lng": 8.545874,
       "lat": 47.404501,
@@ -917,7 +932,10 @@
           "kitchen": "shared in the flat"
         }
       ],
-      "other": ["JUWO-owned since 2008 (juwo.ch)"],
+      "other": [
+        "JUWO-owned since 2008 (juwo.ch)",
+        "Students' tip (VSUZH, 2025): JUWO and WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal, not only on their own sites; write a personal message, not a copy-paste."
+      ],
       "area": "zentrum",
       "lng": 8.534609,
       "lat": 47.392955,
@@ -996,7 +1014,10 @@
           "kitchen": "shared in the flat"
         }
       ],
-      "other": ["JUWO-owned since 2025 (juwo.ch)"],
+      "other": [
+        "JUWO-owned since 2025 (juwo.ch)",
+        "Students' tip (VSUZH, 2025): JUWO and WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal, not only on their own sites; write a personal message, not a copy-paste."
+      ],
       "area": "zentrum",
       "lng": 8.545499,
       "lat": 47.40452,
@@ -1068,7 +1089,10 @@
           "kitchen": "shared in the flat"
         }
       ],
-      "other": ["JUWO-owned since 2011 (juwo.ch)"],
+      "other": [
+        "JUWO-owned since 2011 (juwo.ch)",
+        "Students' tip (VSUZH, 2025): JUWO and WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal, not only on their own sites; write a personal message, not a copy-paste."
+      ],
       "area": "west",
       "lng": 8.528715,
       "lat": 47.37591,
@@ -1140,7 +1164,10 @@
           "kitchen": "shared in the flat"
         }
       ],
-      "other": ["JUWO-owned since 1995 (juwo.ch)"],
+      "other": [
+        "JUWO-owned since 1995 (juwo.ch)",
+        "Students' tip (VSUZH, 2025): JUWO and WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal, not only on their own sites; write a personal message, not a copy-paste."
+      ],
       "area": "south",
       "lng": 8.530436,
       "lat": 47.365713,
@@ -1219,7 +1246,10 @@
           "kitchen": "shared in the flat"
         }
       ],
-      "other": ["JUWO-owned since 1988 (juwo.ch)"],
+      "other": [
+        "JUWO-owned since 1988 (juwo.ch)",
+        "Students' tip (VSUZH, 2025): JUWO and WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal, not only on their own sites; write a personal message, not a copy-paste."
+      ],
       "area": "zentrum",
       "lng": 8.531001,
       "lat": 47.369711,
@@ -1298,7 +1328,10 @@
           "kitchen": "shared in the flat"
         }
       ],
-      "other": ["JUWO-owned since 1998 (juwo.ch)"],
+      "other": [
+        "JUWO-owned since 1998 (juwo.ch)",
+        "Students' tip (VSUZH, 2025): JUWO and WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal, not only on their own sites; write a personal message, not a copy-paste."
+      ],
       "area": "west",
       "lng": 8.525692,
       "lat": 47.380255,
@@ -1377,7 +1410,10 @@
           "kitchen": "shared in the flat"
         }
       ],
-      "other": ["JUWO-owned since 1986 (juwo.ch)"],
+      "other": [
+        "JUWO-owned since 1986 (juwo.ch)",
+        "Students' tip (VSUZH, 2025): JUWO and WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal, not only on their own sites; write a personal message, not a copy-paste."
+      ],
       "area": "north",
       "lng": 8.522407,
       "lat": 47.39273,
@@ -1456,7 +1492,10 @@
           "kitchen": "shared in the flat"
         }
       ],
-      "other": ["JUWO-owned since 2006 (juwo.ch)"],
+      "other": [
+        "JUWO-owned since 2006 (juwo.ch)",
+        "Students' tip (VSUZH, 2025): JUWO and WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal, not only on their own sites; write a personal message, not a copy-paste."
+      ],
       "area": "north",
       "lng": 8.546067,
       "lat": 47.415838,
@@ -1528,7 +1567,9 @@
           "kitchen": "shared in the flat (3–6)"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): JUWO and WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal, not only on their own sites; write a personal message, not a copy-paste."
+      ],
       "area": "west",
       "lng": 8.506106,
       "lat": 47.382987,
@@ -1607,7 +1648,10 @@
           "kitchen": "shared in the flat"
         }
       ],
-      "other": ["JUWO-owned since 2026 (juwo.ch)"],
+      "other": [
+        "JUWO-owned since 2026 (juwo.ch)",
+        "Students' tip (VSUZH, 2025): JUWO and WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal, not only on their own sites; write a personal message, not a copy-paste."
+      ],
       "area": "west",
       "lng": 8.482876,
       "lat": 47.381869,
@@ -1703,7 +1747,10 @@
           "kitchen": "shared in the flat"
         }
       ],
-      "other": ["JUWO-owned since 2015 (juwo.ch)"],
+      "other": [
+        "JUWO-owned since 2015 (juwo.ch)",
+        "Students' tip (VSUZH, 2025): JUWO and WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal, not only on their own sites; write a personal message, not a copy-paste."
+      ],
       "area": "west",
       "lng": 8.498618,
       "lat": 47.382959,
@@ -1782,7 +1829,10 @@
           "kitchen": "shared in the flat"
         }
       ],
-      "other": ["JUWO-owned since 2025 (juwo.ch)"],
+      "other": [
+        "JUWO-owned since 2025 (juwo.ch)",
+        "Students' tip (VSUZH, 2025): JUWO and WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal, not only on their own sites; write a personal message, not a copy-paste."
+      ],
       "area": "zentrum",
       "lng": 8.486881,
       "lat": 47.371875,
@@ -1861,7 +1911,9 @@
           "kitchen": "shared in the flat"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): JUWO and WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal, not only on their own sites; write a personal message, not a copy-paste."
+      ],
       "area": "towns",
       "lng": 8.402024,
       "lat": 47.407357,
@@ -1945,7 +1997,10 @@
           "kitchen": "shared in the flat"
         }
       ],
-      "other": ["JUWO-owned since 2022 (juwo.ch)"],
+      "other": [
+        "JUWO-owned since 2022 (juwo.ch)",
+        "Students' tip (VSUZH, 2025): JUWO and WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal, not only on their own sites; write a personal message, not a copy-paste."
+      ],
       "area": "towns",
       "lng": 8.402366,
       "lat": 47.407246,
@@ -2035,7 +2090,9 @@
           "kitchen": "own"
         }
       ],
-      "other": [],
+      "other": [
+        "Reddit r/ethz (Dec 2024): some students prefer not to live on Hönggerberg because you stay in a student bubble; others like being next to the labs."
+      ],
       "area": "hongg",
       "lng": 8.505767,
       "lat": 47.407255,
@@ -2113,7 +2170,9 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "105 rooms; shower/WC shared by 2 rooms, kitchens shared"
+          "note": "105 rooms; shower/WC shared by 2 rooms, kitchens shared",
+          "bath": "shared by 2",
+          "kitchen": "shared kitchens"
         }
       ],
       "other": [
@@ -2221,7 +2280,9 @@
           "kitchen": "shared by 2 or 6"
         }
       ],
-      "other": [],
+      "other": [
+        "Reddit r/ethz (Dec 2024): some students prefer not to live on Hönggerberg because you stay in a student bubble; others like being next to the labs."
+      ],
       "area": "hongg",
       "lng": 8.504882,
       "lat": 47.407275,
@@ -2394,7 +2455,8 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "22–23 furnished rooms with washbasin, some with balcony; shared kitchen, dining and TV room"
+          "note": "22–23 furnished rooms with washbasin, some with balcony; shared kitchen, dining and TV room",
+          "kitchen": "shared"
         }
       ],
       "other": [
@@ -2460,11 +2522,14 @@
         },
         {
           "kind": "room",
-          "note": "Max 13 (32) and Max 19 (28): single rooms, kitchen on each floor"
+          "note": "Max 13 (32) and Max 19 (28): single rooms, kitchen on each floor",
+          "kitchen": "one per floor"
         },
         {
           "kind": "wg",
-          "note": "Max 11: 4 single rooms sharing kitchen and bathroom"
+          "note": "Max 11: 4 single rooms sharing kitchen and bathroom",
+          "bath": "shared by the flat (4)",
+          "kitchen": "shared by the flat (4)"
         }
       ],
       "parts": [
@@ -2560,7 +2625,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "Single rooms in flats for 3 or 6"
+          "note": "Single rooms in flats for 3 or 6",
+          "bath": "shared by the flat (3 or 6)",
+          "kitchen": "shared by the flat (3 or 6)"
         }
       ],
       "parts": [
@@ -2674,7 +2741,8 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "Small 10 m² (no fridge), Standard 12 m², Big 14 m², View 12 m² with balcony; shared floor bathrooms"
+          "note": "Small 10 m² (no fridge), Standard 12 m², Big 14 m², View 12 m² with balcony; shared floor bathrooms",
+          "bath": "shared on the floor"
         },
         {
           "kind": "room",
@@ -2682,7 +2750,8 @@
         },
         {
           "kind": "part",
-          "note": "8 rooms with private bathroom (11–20 m²), priced for PhD students"
+          "note": "8 rooms with private bathroom (11–20 m²), priced for PhD students",
+          "bath": "own"
         }
       ],
       "other": [
@@ -2766,7 +2835,9 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "6 twin rooms and 7 single rooms, furnished; bathrooms and toilets on the corridors, central kitchen"
+          "note": "6 twin rooms and 7 single rooms, furnished; bathrooms and toilets on the corridors, central kitchen",
+          "bath": "shared on the corridor",
+          "kitchen": "one central kitchen for the house"
         }
       ],
       "other": [
@@ -2845,7 +2916,9 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "16 places in single and double rooms; shared bath, showers and kitchen"
+          "note": "16 places in single and double rooms; shared bath, showers and kitchen",
+          "bath": "shared",
+          "kitchen": "shared"
         }
       ],
       "other": [],
@@ -2915,7 +2988,8 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "14 student rooms; shared kitchen, garden with terrace, several common rooms"
+          "note": "14 student rooms; shared kitchen, garden with terrace, several common rooms",
+          "kitchen": "shared by the house"
         }
       ],
       "other": [
@@ -2989,7 +3063,9 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "23 furnished single rooms with washbasin; shared kitchen, showers, dining room, roof terrace, garden"
+          "note": "23 furnished single rooms with washbasin; shared kitchen, showers, dining room, roof terrace, garden",
+          "bath": "shared",
+          "kitchen": "shared by the house"
         }
       ],
       "other": [
@@ -3076,7 +3152,9 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "26 single and 2 double rooms, furnished, with washbasin; kitchen and bathrooms per floor"
+          "note": "26 single and 2 double rooms, furnished, with washbasin; kitchen and bathrooms per floor",
+          "bath": "shared on the floor",
+          "kitchen": "one per floor"
         }
       ],
       "other": [
@@ -3156,7 +3234,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "16 furnished single rooms with washbasin in 2 groups of 8"
+          "note": "16 furnished single rooms with washbasin in 2 groups of 8",
+          "bath": "shared by the flat (8)",
+          "kitchen": "shared by the flat (8)"
         }
       ],
       "other": ["ZHdK guide 2016: CHF 410–460/month (ZHdK, 2016)"],
@@ -3234,7 +3314,9 @@
       "rooms": [
         {
           "kind": "part",
-          "note": "19 furnished rooms with own shower/WC and fridge (1 wheelchair-accessible); shared kitchen, lounge, 2 terraces"
+          "note": "19 furnished rooms with own shower/WC and fridge (1 wheelchair-accessible); shared kitchen, lounge, 2 terraces",
+          "bath": "own",
+          "kitchen": "one for the house (19 rooms)"
         }
       ],
       "other": [
@@ -3327,7 +3409,9 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "17 furnished rooms; 4 showers and 4 WCs shared; common kitchen, bar, lounge, large terrace"
+          "note": "17 furnished rooms; 4 showers and 4 WCs shared; common kitchen, bar, lounge, large terrace",
+          "bath": "shared (4 showers, 4 WCs for 17)",
+          "kitchen": "one for the house (17)"
         }
       ],
       "other": [
@@ -3424,7 +3508,9 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "Furnished rooms with washbasin; 42 rooms when it opened in 1963, current count not published"
+          "note": "Furnished rooms with washbasin; 42 rooms when it opened in 1963, current count not published",
+          "bath": "shared",
+          "kitchen": "two for the house"
         }
       ],
       "other": [
@@ -3765,7 +3851,9 @@
           "kitchen": "shared by 6"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "zentrum",
       "lng": 8.546969,
       "lat": 47.378974,
@@ -3825,7 +3913,9 @@
           "kitchen": "shared by 5"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "zentrum",
       "lng": 8.546669,
       "lat": 47.379371,
@@ -3885,7 +3975,9 @@
           "kitchen": "shared by 4"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "zentrum",
       "lng": 8.546554,
       "lat": 47.379554,
@@ -3947,7 +4039,8 @@
         }
       ],
       "other": [
-        "Built 1907, fully renovated 2011; roof terrace with a view over the city (sswz.ch)"
+        "Built 1907, fully renovated 2011; roof terrace with a view over the city (sswz.ch)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
       ],
       "area": "zentrum",
       "lng": 8.547612,
@@ -4008,7 +4101,9 @@
           "kitchen": "shared by 4"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "zentrum",
       "lng": 8.546444,
       "lat": 47.38208,
@@ -4068,7 +4163,9 @@
           "kitchen": "shared by 3"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "zentrum",
       "lng": 8.549601,
       "lat": 47.383991,
@@ -4140,7 +4237,9 @@
           "kitchen": "shared by 5"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "zentrum",
       "lng": 8.552272,
       "lat": 47.373833,
@@ -4216,7 +4315,9 @@
           "note": "4 one-room apartments"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "zentrum",
       "lng": 8.553366,
       "lat": 47.373424,
@@ -4294,7 +4395,9 @@
           "kitchen": "shared by 8"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "zentrum",
       "lng": 8.553847,
       "lat": 47.374111,
@@ -4366,7 +4469,9 @@
           "kitchen": "shared by 4"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "zentrum",
       "lng": 8.554023,
       "lat": 47.373837,
@@ -4438,7 +4543,9 @@
           "kitchen": "shared by 8"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "zentrum",
       "lng": 8.546555,
       "lat": 47.373421,
@@ -4517,7 +4624,9 @@
           "kitchen": "shared by 12"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "zentrum",
       "lng": 8.54559,
       "lat": 47.3703,
@@ -4589,7 +4698,9 @@
           "kitchen": "two for 37"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "zentrum",
       "lng": 8.545443,
       "lat": 47.377023,
@@ -4667,7 +4778,9 @@
           "kitchen": "one simple kitchen per floor"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "zentrum",
       "lng": 8.543745,
       "lat": 47.371691,
@@ -4746,7 +4859,9 @@
           "kitchen": "shared by 4"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "zentrum",
       "lng": 8.543953,
       "lat": 47.384729,
@@ -4842,7 +4957,9 @@
           "name": "Stolzestrasse 19"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "zentrum",
       "lng": 8.54234,
       "lat": 47.388944,
@@ -4923,7 +5040,8 @@
         }
       ],
       "other": [
-        "Built 1998 for students by Gret Loewensberg Architekten, with balconies all round (sswz.ch)"
+        "Built 1998 for students by Gret Loewensberg Architekten, with balconies all round (sswz.ch)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
       ],
       "area": "zentrum",
       "lng": 8.557606,
@@ -5000,7 +5118,8 @@
         }
       ],
       "other": [
-        "Built 1928 by architect Lux Guyer as a home for women students and teachers; house and garden are protected (sswz.ch)"
+        "Built 1928 by architect Lux Guyer as a home for women students and teachers; house and garden are protected (sswz.ch)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
       ],
       "area": "zentrum",
       "lng": 8.557212,
@@ -5061,7 +5180,9 @@
           "kitchen": "shared by 3"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "north",
       "lng": 8.539931,
       "lat": 47.393848,
@@ -5141,7 +5262,8 @@
         }
       ],
       "other": [
-        "Built 1914, listed building at the forest edge by Rigiblick with a lake view; described as very popular with students (sswz.ch)"
+        "Built 1914, listed building at the forest edge by Rigiblick with a lake view; described as very popular with students (sswz.ch)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
       ],
       "area": "zentrum",
       "lng": 8.553761,
@@ -5220,7 +5342,9 @@
           "kitchen": "shared by the flat (3–7)"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "west",
       "lng": 8.53634,
       "lat": 47.380184,
@@ -5292,7 +5416,9 @@
           "kitchen": "one for 15"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "north",
       "lng": 8.546767,
       "lat": 47.404285,
@@ -5376,7 +5502,10 @@
           "name": "Kapfsteig 3"
         }
       ],
-      "other": ["Built 1947; SSWZ's newest property; SSWZ counts 16 flats and 32 rooms (sswz.ch)"],
+      "other": [
+        "Built 1947; SSWZ's newest property; SSWZ counts 16 flats and 32 rooms (sswz.ch)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "zentrum",
       "lng": 8.568593,
       "lat": 47.360308,
@@ -5455,7 +5584,9 @@
           "kitchen": "2 per floor (18)"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "zentrum",
       "lng": 8.560004,
       "lat": 47.371027,
@@ -5540,7 +5671,8 @@
         }
       ],
       "other": [
-        "Built 2003 after an architecture competition, as one ensemble with the Bülachstrasse estate; flats off open access galleries (sswz.ch, which counts 222 rooms)"
+        "Built 2003 after an architecture competition, as one ensemble with the Bülachstrasse estate; flats off open access galleries (sswz.ch, which counts 222 rooms)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
       ],
       "area": "north",
       "lng": 8.547645,
@@ -5618,7 +5750,8 @@
         }
       ],
       "other": [
-        "Built 1994; SSWZ's second-largest house; the bar is run by students; also hosts shops and a daycare (sswz.ch, which counts 266 rooms at Bülachstrasse 1–13)"
+        "Built 1994; SSWZ's second-largest house; the bar is run by students; also hosts shops and a daycare (sswz.ch, which counts 266 rooms at Bülachstrasse 1–13)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
       ],
       "area": "north",
       "lng": 8.548155,
@@ -5691,7 +5824,9 @@
           "kitchen": "shared by 3"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "west",
       "lng": 8.527233,
       "lat": 47.387243,
@@ -5779,7 +5914,8 @@
         }
       ],
       "other": [
-        "Built 2020 for the SSWZ foundation: a 100 m+ clinker building along the Bucheggstrasse, called the busiest road in Switzerland, acting as a noise barrier; two maisonette flats share a loggia (sswz.ch)"
+        "Built 2020 for the SSWZ foundation: a 100 m+ clinker building along the Bucheggstrasse, called the busiest road in Switzerland, acting as a noise barrier; two maisonette flats share a loggia (sswz.ch)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
       ],
       "area": "north",
       "lng": 8.527823,
@@ -5859,7 +5995,9 @@
           "kitchen": "one for the house (18)"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "west",
       "lng": 8.523537,
       "lat": 47.379517,
@@ -5939,7 +6077,10 @@
           "kitchen": "shared by 3–4"
         }
       ],
-      "other": ["Built 1899, converted for students in 2005 (sswz.ch)"],
+      "other": [
+        "Built 1899, converted for students in 2005 (sswz.ch)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "north",
       "lng": 8.542626,
       "lat": 47.409037,
@@ -6011,7 +6152,10 @@
           "kitchen": "shared by 2–3"
         }
       ],
-      "other": ["Built 1899 (sswz.ch)"],
+      "other": [
+        "Built 1899 (sswz.ch)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "north",
       "lng": 8.5425,
       "lat": 47.409069,
@@ -6091,7 +6235,9 @@
           "name": "Immenweg 41"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "north",
       "lng": 8.529574,
       "lat": 47.409544,
@@ -6192,7 +6338,9 @@
           "name": "Stettbachstrasse 38"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "north",
       "lng": 8.57233,
       "lat": 47.402741,
@@ -6268,7 +6416,9 @@
           "note": "4 studios"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "zentrum",
       "lng": 8.576033,
       "lat": 47.352218,
@@ -6352,7 +6502,8 @@
         }
       ],
       "other": [
-        "Built 1918, 9 flats; one of the first houses of the SSWZ foundation, with herringbone parquet and a covered balcony to the courtyard (sswz.ch)"
+        "Built 1918, 9 flats; one of the first houses of the SSWZ foundation, with herringbone parquet and a covered balcony to the courtyard (sswz.ch)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
       ],
       "area": "west",
       "lng": 8.514314,
@@ -6432,7 +6583,9 @@
           "kitchen": "shared by 3"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "west",
       "lng": 8.518662,
       "lat": 47.379156,
@@ -6511,7 +6664,10 @@
           "kitchen": "one per two floors"
         }
       ],
-      "other": ["Built 1923, converted to student housing in 2002 (sswz.ch)"],
+      "other": [
+        "Built 1923, converted to student housing in 2002 (sswz.ch)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "west",
       "lng": 8.514409,
       "lat": 47.376821,
@@ -6588,7 +6744,9 @@
           "note": "8 rooms: two flats for 4"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "zentrum",
       "lng": 8.578396,
       "lat": 47.351205,
@@ -6668,7 +6826,8 @@
         }
       ],
       "other": [
-        "Built 1956 as the city's first housing estate for the elderly, bought by SSWZ in 2003; the units are larger than usual student rooms, so tenants are more often lecturers (sswz.ch)"
+        "Built 1956 as the city's first housing estate for the elderly, bought by SSWZ in 2003; the units are larger than usual student rooms, so tenants are more often lecturers (sswz.ch)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
       ],
       "area": "hongg",
       "lng": 8.500371,
@@ -6748,7 +6907,9 @@
           "kitchen": "2 kitchens per flat of 6"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "north",
       "lng": 8.509418,
       "lat": 47.413241,
@@ -6827,7 +6988,9 @@
           "kitchen": "shared by the flat (4–5)"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "north",
       "lng": 8.539739,
       "lat": 47.41437,
@@ -6899,7 +7062,8 @@
         }
       ],
       "other": [
-        "SSWZ lists Hirzenbachstrasse 2 (built 1958, 12 flats) in its portfolio since 2025; not confirmed to be this building (sswz.ch)"
+        "SSWZ lists Hirzenbachstrasse 2 (built 1958, 12 flats) in its portfolio since 2025; not confirmed to be this building (sswz.ch)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
       ],
       "area": "north",
       "lng": 8.588973,
@@ -6983,7 +7147,9 @@
           "note": "5 studios"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "towns",
       "lng": 8.575184,
       "lat": 47.337113,
@@ -7063,7 +7229,9 @@
           "kitchen": "shared by the flat (4–7)"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "north",
       "lng": 8.545938,
       "lat": 47.418924,
@@ -7150,7 +7318,8 @@
         }
       ],
       "other": [
-        "The Hunziker site was built by the cooperative 'mehr als wohnen' with 13 buildings (zuerich.com)"
+        "The Hunziker site was built by the cooperative 'mehr als wohnen' with 13 buildings (zuerich.com)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
       ],
       "area": "north",
       "lng": 8.560294,
@@ -7230,7 +7399,9 @@
           "kitchen": "shared by 6"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "west",
       "lng": 8.492172,
       "lat": 47.367247,
@@ -7302,7 +7473,9 @@
           "kitchen": "2 kitchens per flat of 6"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "north",
       "lng": 8.508015,
       "lat": 47.413956,
@@ -7381,7 +7554,9 @@
           "kitchen": "shared by 10"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "west",
       "lng": 8.48425,
       "lat": 47.375536,
@@ -7465,7 +7640,8 @@
       ],
       "other": [
         "Built by the pension fund Stiftung Abendrot on canton land; around 400 USZ staff and students live there since summer 2018 (halter.ch, arbonia.com, immobilienbusiness.ch, via search summaries)",
-        "A resident offered a one-month studio sublet from 10 Dec 2026 for CHF 1,180 (woko.ch available units, Dec 2026)"
+        "A resident offered a one-month studio sublet from 10 Dec 2026 for CHF 1,180 (woko.ch available units, Dec 2026)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
       ],
       "area": "south",
       "lng": 8.518409,
@@ -7558,7 +7734,9 @@
       ],
       "other": [
         "Built 2011 by the Werner H. Spross foundation; SSWZ's house with the most rooms per flat; the 10-person flats largely run themselves and exchange students have been placed in them from time to time (sswz.ch)",
-        "Past resident ads offered 14–15 m² rooms in flats of 10–11 for about CHF 520–680 (expired woko.ch ads, via web search)"
+        "Past resident ads offered 14–15 m² rooms in flats of 10–11 for about CHF 520–680 (expired woko.ch ads, via web search)",
+        "A Reddit r/ethz commenter (2025) found Bächlerstrasse too far out on the edge of Zurich, and chose Freilagerstrasse instead.",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
       ],
       "area": "north",
       "lng": 8.502582,
@@ -7647,7 +7825,8 @@
       ],
       "other": [
         "Built 2014; SSWZ's largest house, 140 m long over 7 floors, with art textile blinds by Shirana Shahbazi; residents from many countries (sswz.ch)",
-        "Residents advertised 15 m² furnished rooms for CHF 541–564 as sublets (woko.ch ads, Dec 2026)"
+        "Residents advertised 15 m² furnished rooms for CHF 541–564 as sublets (woko.ch ads, Dec 2026)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
       ],
       "area": "north",
       "lng": 8.497794,
@@ -7756,7 +7935,9 @@
           "kitchen": "one per floor (about 12)"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "west",
       "lng": 8.485433,
       "lat": 47.385247,
@@ -7858,7 +8039,9 @@
           "kitchen": "shared by 10"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "towns",
       "lng": 8.406285,
       "lat": 47.408259,
@@ -7941,7 +8124,9 @@
           "kitchen": "two for 8"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "hongg",
       "lng": 8.476805,
       "lat": 47.413967,
@@ -8026,7 +8211,8 @@
       ],
       "other": [
         "WOKO's 2012 annual report announced 56 student rooms on the Zwicky site, with the Adimora real-estate fund as partner (WOKO annual report 2012, via web search)",
-        "A past resident ad offered a 12 m² room in a 3-person flat for CHF 694 (expired woko.ch ad, via web search)"
+        "A past resident ad offered a 12 m² room in a 3-person flat for CHF 694 (expired woko.ch ad, via web search)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
       ],
       "area": "towns",
       "lng": 8.604086,
@@ -8101,10 +8287,14 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "6 rooms over 3 floors"
+          "note": "6 rooms over 3 floors",
+          "bath": "shared by the flat (6)",
+          "kitchen": "shared by the flat (6)"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "north",
       "lng": 8.505776,
       "lat": 47.426332,
@@ -8187,7 +8377,9 @@
           "note": "2 one-room apartments"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "towns",
       "lng": 8.406867,
       "lat": 47.411007,
@@ -8291,7 +8483,9 @@
           "name": "Ankenweid 55"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "south",
       "lng": 8.51535,
       "lat": 47.32876,
@@ -8379,7 +8573,9 @@
       ],
       "other": [
         "196 students moved into the new Freilager Zürich district in spring 2016; Zürcher Freilager AG paid for the fit-out, about CHF 2 million (WOKO annual report 2016, via web search)",
-        "A past ad offered a 13 m² room for CHF 636 (expired woko.ch ad, via web search)"
+        "A past ad offered a 13 m² room for CHF 636 (expired woko.ch ad, via web search)",
+        "A resident on Reddit r/ethz (May 2025): close to nature, modern and very calm; the laundry machines break quite often. Another commenter living nearby: good connection to Hönggerberg, but up to 50 min to ETH Zentrum.",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
       ],
       "area": "west",
       "lng": 8.488481,
@@ -8455,7 +8651,8 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "54 rooms in flats for 2 (×4), 3 (×2) and 4 (×10)"
+          "note": "54 rooms in flats for 2 (×4), 3 (×2) and 4 (×10)",
+          "kitchen": "shared by the flat (2–4)"
         },
         {
           "kind": "studio",
@@ -8464,7 +8661,8 @@
       ],
       "other": [
         "ZHAW keeps a contingent of furnished rooms at Meierhofstrasse 1/3 for incoming students, let for 6 or 12 months by the ZHAW Registrar's Office (zhaw.ch)",
-        "ZHAW lists the Wädenswil rooms together with the SWOWI/WOKO offer for ZHAW students (zhaw.ch)"
+        "ZHAW lists the Wädenswil rooms together with the SWOWI/WOKO offer for ZHAW students (zhaw.ch)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
       ],
       "area": "lake",
       "lng": 8.678379,
@@ -8556,7 +8754,9 @@
           "note": "1 studio"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "winterthur",
       "lng": 8.71556,
       "lat": 47.497827,
@@ -8656,10 +8856,13 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "27 rooms: 3 flats for 8, 1 flat for 3"
+          "note": "27 rooms: 3 flats for 8, 1 flat for 3",
+          "kitchen": "shared by the flat (3 or 8)"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "winterthur",
       "lng": 8.731863,
       "lat": 47.50015,
@@ -8756,7 +8959,9 @@
           "kitchen": "shared by 3"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "winterthur",
       "lng": 8.715719,
       "lat": 47.494348,
@@ -8848,10 +9053,13 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "15 places per the text; the facts table lists flats for 4, 5, 6 and 7"
+          "note": "15 places per the text; the facts table lists flats for 4, 5, 6 and 7",
+          "kitchen": "shared by the flat"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "lake",
       "lng": 8.671952,
       "lat": 47.2247,
@@ -8968,7 +9176,8 @@
       ],
       "other": [
         "ZHAW lists Bürglistrasse 21/23 (77 units) as WOKO's own student houses in Winterthur, beside the ~280 rooms of the SWOWI foundation (zhaw.ch)",
-        "A resident ad offers a 17 m² room in a 2-person flat for CHF 627 from 1 Feb 2027 (woko.ch, Dec 2026)"
+        "A resident ad offers a 17 m² room in a 2-person flat for CHF 627 from 1 Feb 2027 (woko.ch, Dec 2026)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
       ],
       "area": "winterthur",
       "lng": 8.715299,
@@ -9066,7 +9275,9 @@
           "kitchen": "own"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "winterthur",
       "lng": 8.723973,
       "lat": 47.507947,
@@ -9163,7 +9374,8 @@
         }
       ],
       "other": [
-        "Some furnished rooms here are kept for ZHAW incoming exchange students, let for 6 or 12 months by the ZHAW Registrar's Office (zhaw.ch)"
+        "Some furnished rooms here are kept for ZHAW incoming exchange students, let for 6 or 12 months by the ZHAW Registrar's Office (zhaw.ch)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
       ],
       "area": "winterthur",
       "lng": 8.736968,
@@ -9259,10 +9471,13 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "One flat for 9"
+          "note": "One flat for 9",
+          "kitchen": "shared by the flat (9)"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "winterthur",
       "lng": 8.741632,
       "lat": 47.49538,
@@ -9354,14 +9569,17 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "24 rooms in 6 flats for 4"
+          "note": "24 rooms in 6 flats for 4",
+          "kitchen": "shared by the flat (4)"
         },
         {
           "kind": "studio",
           "note": "1 one-room apartment"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "winterthur",
       "lng": 8.720631,
       "lat": 47.514614,
@@ -9462,7 +9680,9 @@
           "kitchen": "one communal kitchen (about 17)"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "winterthur",
       "lng": 8.731179,
       "lat": 47.496149,
@@ -9559,7 +9779,9 @@
           "kitchen": "shared by 8"
         }
       ],
-      "other": [],
+      "other": [
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+      ],
       "area": "winterthur",
       "lng": 8.701443,
       "lat": 47.510708,
@@ -9658,7 +9880,8 @@
       ],
       "other": [
         "City press release (Sept 2026): renovation cost rose to CHF 15.9 million; one extra 4-room flat, 90 rooms in total; occupancy by WOKO planned for mid-December 2026 (stadt-zuerich.ch)",
-        "City press release (Apr 2024): building work from Feb 2025 required students to move out temporarily (stadt-zuerich.ch)"
+        "City press release (Apr 2024): building work from Feb 2025 required students to move out temporarily (stadt-zuerich.ch)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
       ],
       "area": "south",
       "lng": 8.527226,
@@ -9747,7 +9970,8 @@
         }
       ],
       "other": [
-        "Built 1992 as the City of Zurich's first estate planned specifically for students; many bathrooms per flat give a lot of privacy (sswz.ch)"
+        "Built 1992 as the City of Zurich's first estate planned specifically for students; many bathrooms per flat give a lot of privacy (sswz.ch)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
       ],
       "area": "north",
       "lng": 8.517406,
@@ -9844,7 +10068,8 @@
       ],
       "other": [
         "Designed by Novaron Architekten, built by Halter AG in 2009; residents cook together in a large industrial kitchen (sswz.ch)",
-        "Two residents advertised sublets on WOKO for Dec 2026 at CHF 650 and 750 (woko.ch available units, Dec 2026)"
+        "Two residents advertised sublets on WOKO for Dec 2026 at CHF 650 and 750 (woko.ch available units, Dec 2026)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
       ],
       "area": "west",
       "lng": 8.490504,
@@ -9930,7 +10155,8 @@
         }
       ],
       "other": [
-        "SSWZ bought the house in 2025 and renovated it; the first 8 students moved in in October 2025 (sswz.ch)"
+        "SSWZ bought the house in 2025 and renovated it; the first 8 students moved in in October 2025 (sswz.ch)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
       ],
       "area": "west",
       "lng": 8.490301,
@@ -10019,7 +10245,8 @@
         "ZHAW: the Türmlihuus is part of WOKO but recruits its tenants itself (zhaw.ch)",
         "Built 1726 around a tower of the medieval town wall; city bought it in 1959, turned into a student residence in the 1970s; WOKO manages it since 2016; volunteer-run Türmli-Bar in the cellar and tower (winterthur-glossar.ch)",
         "A resident ad offered a partly furnished 4th-floor room with washbasin for CHF 551 incl. utilities; two WCs and two showers shared by 7 on the floor (flatfox.ch, via search summary, date not shown)",
-        "Another ad: about 17 m², CHF 583, unfurnished except wardrobe and washbasin, min. 6 months (weegee.ch, via search summary, date not shown)"
+        "Another ad: about 17 m², CHF 583, unfurnished except wardrobe and washbasin, min. 6 months (weegee.ch, via search summary, date not shown)",
+        "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
       ],
       "area": "winterthur",
       "lng": 8.728895,
@@ -10103,11 +10330,15 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "102 single rooms 12–14 m² and 21 double rooms 14–20 m², shared WC/shower per floor"
+          "note": "102 single rooms 12–14 m² and 21 double rooms 14–20 m², shared WC/shower per floor",
+          "bath": "shared on the floor",
+          "kitchen": "one large kitchen for the house"
         },
         {
           "kind": "part",
-          "note": "2 single rooms (16 m²) and 4 double rooms (17–26 m²) with own WC/shower"
+          "note": "2 single rooms (16 m²) and 4 double rooms (17–26 m²) with own WC/shower",
+          "bath": "own",
+          "kitchen": "one large kitchen for the house"
         }
       ],
       "parts": [
@@ -10196,7 +10427,9 @@
       "rooms": [
         {
           "kind": "part",
-          "note": "6 rooms, 15.5–20 m², own shower/WC, shared kitchen and living room"
+          "note": "6 rooms, 15.5–20 m², own shower/WC, shared kitchen and living room",
+          "bath": "own",
+          "kitchen": "shared by the flat (6)"
         }
       ],
       "other": [],
@@ -10286,7 +10519,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "17 rooms in 3 houses (website also says 16): 8–17 m², CHF 680–890; shared kitchen, showers, common room, garden"
+          "note": "17 rooms in 3 houses (website also says 16): 8–17 m², CHF 680–890; shared kitchen, showers, common room, garden",
+          "bath": "shared",
+          "kitchen": "shared"
         }
       ],
       "parts": [
@@ -10497,11 +10732,15 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "54 single rooms 12–13 m² and 3 double rooms 22–25 m², shared WC/shower"
+          "note": "54 single rooms 12–13 m² and 3 double rooms 22–25 m², shared WC/shower",
+          "bath": "shared",
+          "kitchen": "two shared kitchens per floor"
         },
         {
           "kind": "unk",
-          "note": "6 double rooms 22 m² with kitchenette; site lists them with shared WC/shower but prices them as 'with WC/shower'"
+          "note": "6 double rooms 22 m² with kitchenette; site lists them with shared WC/shower but prices them as 'with WC/shower'",
+          "bath": "shared",
+          "kitchen": "own kitchenette"
         }
       ],
       "other": [],
@@ -10578,15 +10817,20 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "2 single rooms 12 m², 13 double rooms 19–25 m², shared WC/shower"
+          "note": "2 single rooms 12 m², 13 double rooms 19–25 m², shared WC/shower",
+          "bath": "shared",
+          "kitchen": "one large shared kitchen"
         },
         {
           "kind": "part",
-          "note": "7 double rooms 22 m² with own WC/shower"
+          "note": "7 double rooms 22 m² with own WC/shower",
+          "bath": "own",
+          "kitchen": "one large shared kitchen"
         },
         {
           "kind": "studio",
-          "note": "1 flat of 1.5 rooms, 40 m², with kitchen and winter terrace"
+          "note": "1 flat of 1.5 rooms, 40 m², with kitchen and winter terrace",
+          "kitchen": "own kitchen"
         }
       ],
       "other": [
@@ -10762,7 +11006,9 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "Pop S Compact 16 m² (CHF 475/week) to XL Deluxe 30 m² (CHF 590/week); 'Easy' variants slightly cheaper"
+          "note": "Pop S Compact 16 m² (CHF 475/week) to XL Deluxe 30 m² (CHF 590/week); 'Easy' variants slightly cheaper",
+          "bath": "own",
+          "kitchen": "own kitchenette"
         }
       ],
       "other": ["A 2025 portal ad gave 'from CHF 460/week' (homegate.ch)"],
@@ -10845,7 +11091,9 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "Pop S Compact to 2.5 rooms: 19–43 m², CHF 525–700/week"
+          "note": "Pop S Compact to 2.5 rooms: 19–43 m², CHF 525–700/week",
+          "bath": "own",
+          "kitchen": "own kitchenette"
         }
       ],
       "other": [
@@ -10926,7 +11174,9 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "Pop S 22 m² CHF 460–500/week; 2.5 rooms 35 m² CHF 600/week"
+          "note": "Pop S 22 m² CHF 460–500/week; 2.5 rooms 35 m² CHF 600/week",
+          "bath": "own",
+          "kitchen": "own kitchenette"
         }
       ],
       "other": [
@@ -10999,7 +11249,9 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "Pop M 23–24 m² from CHF 505/week to 2.5 rooms 49 m² CHF 690/week; most with balcony"
+          "note": "Pop M 23–24 m² from CHF 505/week to 2.5 rooms 49 m² CHF 690/week; most with balcony",
+          "bath": "own",
+          "kitchen": "own kitchenette"
         }
       ],
       "other": [],
@@ -11082,7 +11334,9 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "Pop S Compact 24 m² CHF 520/week to 2.5 rooms 54 m² CHF 720/week"
+          "note": "Pop S Compact 24 m² CHF 520/week to 2.5 rooms 54 m² CHF 720/week",
+          "bath": "own",
+          "kitchen": "own kitchenette"
         }
       ],
       "other": [],
@@ -11157,7 +11411,9 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "Pop S–XL 23–35 m², CHF 520–560/week; 2.5-room 50 m² CHF 750/week"
+          "note": "Pop S–XL 23–35 m², CHF 520–560/week; 2.5-room 50 m² CHF 750/week",
+          "bath": "own",
+          "kitchen": "own kitchenette"
         }
       ],
       "other": [
@@ -11250,7 +11506,9 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "Pop S 22 m² CHF 365/week to Pop XL 33 m² CHF 445/week"
+          "note": "Pop S 22 m² CHF 365/week to Pop XL 33 m² CHF 445/week",
+          "bath": "own",
+          "kitchen": "own kitchenette"
         }
       ],
       "other": [],
@@ -11337,7 +11595,9 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "Hotel rooms and lofts 18–30+ m², own bath, no kitchen"
+          "note": "Hotel rooms and lofts 18–30+ m², own bath, no kitchen",
+          "bath": "own",
+          "kitchen": "no kitchen"
         }
       ],
       "other": [
@@ -11422,7 +11682,9 @@
       "rooms": [
         {
           "kind": "part",
-          "note": "62 suites (Alpeggio, Primavera, Estate Double, Piz Beverin), e.g. 28 m² with private bath; 4 shared kitchens"
+          "note": "62 suites (Alpeggio, Primavera, Estate Double, Piz Beverin), e.g. 28 m² with private bath; 4 shared kitchens",
+          "bath": "own",
+          "kitchen": "shared (4 kitchens for 66 residents)"
         }
       ],
       "other": [

@@ -1,0 +1,271 @@
+{
+ "_about": "Per-room bathroom/kitchen sharing by dorm name, from each house's own description (Dec 2026). Applied by build_zurich.py where a room has no value yet.",
+ "Studentenhaus Allenmoos": [
+  [
+   "shared on the floor",
+   null
+  ]
+ ],
+ "Studentinnenhaus Sonnegg": [
+  [
+   "own",
+   "tea kitchen; meals cooked by staff"
+  ]
+ ],
+ "Hillel-Haus Zürich": [
+  [
+   null,
+   "own kitchenette; plus communal kitchen"
+  ]
+ ],
+ "Studentenhaus ALV": [
+  [
+   "own",
+   "own kitchenette"
+  ]
+ ],
+ "Studentenwohnen Winterthur (Livit)": [
+  [
+   "shared by 2",
+   "shared kitchens"
+  ]
+ ],
+ "Pension Villa Laetitia": [
+  [
+   null,
+   "shared"
+  ]
+ ],
+ "Maximilianeum": [
+  [
+   null,
+   null
+  ],
+  [
+   null,
+   "one per floor"
+  ],
+  [
+   "shared by the flat (4)",
+   "shared by the flat (4)"
+  ]
+ ],
+ "OST Student Dorm Rapperswil": [
+  [
+   "shared by the flat (3 or 6)",
+   "shared by the flat (3 or 6)"
+  ]
+ ],
+ "Haus Justinus (Foyer St-Justin Zürich)": [
+  [
+   "shared on the floor",
+   null
+  ],
+  [
+   null,
+   null
+  ],
+  [
+   "own",
+   null
+  ]
+ ],
+ "Reformiertes Studierendenhaus Moussonstrasse": [
+  [
+   "shared on the corridor",
+   "one central kitchen for the house"
+  ]
+ ],
+ "Reformiertes StudentInnenhaus Steinwiesstrasse": [
+  [
+   "shared",
+   "shared"
+  ]
+ ],
+ "Reformiertes Studentinnenhaus Freudenbergstrasse": [
+  [
+   null,
+   "shared by the house"
+  ]
+ ],
+ "Reformiertes Studentenhaus Rötelstrasse 100": [
+  [
+   "shared",
+   "shared by the house"
+  ]
+ ],
+ "Wohnhaus PRO FILIA": [
+  [
+   "shared on the floor",
+   "one per floor"
+  ]
+ ],
+ "Wohngruppe Arche (PRO FILIA)": [
+  [
+   "shared by the flat (8)",
+   "shared by the flat (8)"
+  ]
+ ],
+ "Loge21": [
+  [
+   "own",
+   "one for the house (19 rooms)"
+  ]
+ ],
+ "Loge71": [
+  [
+   "shared (4 showers, 4 WCs for 17)",
+   "one for the house (17)"
+  ]
+ ],
+ "Studenten- und Lehrlingshaus des Rotary Club Zürich": [
+  [
+   "shared",
+   "two for the house"
+  ]
+ ],
+ "WOKO Blumenfeldstrasse 104": [
+  [
+   "shared by the flat (6)",
+   "shared by the flat (6)"
+  ]
+ ],
+ "WOKO Meierhofstrasse 1 & 3": [
+  [
+   null,
+   "shared by the flat (2–4)"
+  ],
+  [
+   null,
+   null
+  ]
+ ],
+ "WOKO Obertor 32": [
+  [
+   null,
+   "shared by the flat (3 or 8)"
+  ]
+ ],
+ "WOKO Fuhrstrasse 2": [
+  [
+   null,
+   "shared by the flat"
+  ]
+ ],
+ "WOKO Pflanzschulstrasse 6a": [
+  [
+   null,
+   "shared by the flat (9)"
+  ]
+ ],
+ "WOKO Schaffhauserstrasse 133": [
+  [
+   null,
+   "shared by the flat (4)"
+  ],
+  [
+   null,
+   null
+  ]
+ ],
+ "Studentenhaus Vinzenz": [
+  [
+   "shared on the floor",
+   "one large kitchen for the house"
+  ],
+  [
+   "own",
+   "one large kitchen for the house"
+  ]
+ ],
+ "SWG Tössblick": [
+  [
+   "own",
+   "shared by the flat (6)"
+  ]
+ ],
+ "Studenten Dahei": [
+  [
+   "shared",
+   "shared"
+  ]
+ ],
+ "Studentenhaus Flühgasse": [
+  [
+   "shared",
+   "two shared kitchens per floor"
+  ],
+  [
+   "shared",
+   "own kitchenette"
+  ]
+ ],
+ "Studentenhaus Anna-Stockar": [
+  [
+   "shared",
+   "one large shared kitchen"
+  ],
+  [
+   "own",
+   "one large shared kitchen"
+  ],
+  [
+   null,
+   "own kitchen"
+  ]
+ ],
+ "City Pop Zurich Urban": [
+  [
+   "own",
+   "own kitchenette"
+  ]
+ ],
+ "City Pop Zurich City (incl. City Pop 2NIGHT)": [
+  [
+   "own",
+   "own kitchenette"
+  ]
+ ],
+ "City Pop Oerlikon Viktoria": [
+  [
+   "own",
+   "own kitchenette"
+  ]
+ ],
+ "City Pop Zurich Oerlikon Central": [
+  [
+   "own",
+   "own kitchenette"
+  ]
+ ],
+ "City Pop Oerlikon Towers": [
+  [
+   "own",
+   "own kitchenette"
+  ]
+ ],
+ "City Pop Altstetten": [
+  [
+   "own",
+   "own kitchenette"
+  ]
+ ],
+ "City Pop Baden Konnex": [
+  [
+   "own",
+   "own kitchenette"
+  ]
+ ],
+ "THE FLAG Zürich": [
+  [
+   "own",
+   "no kitchen"
+  ]
+ ],
+ "TomoDomo Tenna": [
+  [
+   "own",
+   "shared (4 kitchens for 66 residents)"
+  ]
+ ]
+}

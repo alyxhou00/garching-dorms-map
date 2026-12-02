@@ -1,0 +1,35 @@
+{
+ "_about": "Student comments from outside Google Maps, added to a dorm's 'other' list by build_zurich.py. Each item: [field, start of value, text]. Field is name, op or street.",
+ "items": [
+  [
+   "street",
+   "Freilagerstrasse 90",
+   "A resident on Reddit r/ethz (May 2025): close to nature, modern and very calm; the laundry machines break quite often. Another commenter living nearby: good connection to Hönggerberg, but up to 50 min to ETH Zentrum."
+  ],
+  [
+   "street",
+   "Bächlerstrasse 44",
+   "A Reddit r/ethz commenter (2025) found Bächlerstrasse too far out on the edge of Zurich, and chose Freilagerstrasse instead."
+  ],
+  [
+   "name",
+   "Student Village",
+   "Reddit r/ethz (Dec 2024): some students prefer not to live on Hönggerberg because you stay in a student bubble; others like being next to the labs."
+  ],
+  [
+   "name",
+   "livingscience",
+   "Reddit r/ethz (Dec 2024): some students prefer not to live on Hönggerberg because you stay in a student bubble; others like being next to the labs."
+  ],
+  [
+   "op",
+   "JUWO",
+   "Students' tip (VSUZH, 2025): JUWO and WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal, not only on their own sites; write a personal message, not a copy-paste."
+  ],
+  [
+   "op",
+   "WOKO",
+   "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+  ]
+ ]
+}

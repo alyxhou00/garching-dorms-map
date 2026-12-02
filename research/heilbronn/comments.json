@@ -1,0 +1,10 @@
+{
+ "_about": "Student comments from outside Google Maps, added to a dorm's 'other' list by build_heilbronn.py. Each item: [field, start of value, text].",
+ "items": [
+  [
+   "op",
+   "Studierendenwerk Heidelberg",
+   "The TUM Heilbronn student council's first-semester guide warns that living in the public dorms is often not a good experience (loud neighbours, sanitary problems)."
+  ]
+ ]
+}

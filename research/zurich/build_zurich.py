@@ -122,6 +122,13 @@ def apply_of(d):
             return {"date": date, "text": text}
     return {"date": "2027-12-31", "text": "No estimate yet"}
 
+COMMENTS = L("comments.json") or {}
+for field, val, text in COMMENTS.get("items", []):
+    for d in dorms:
+        if d.get(field, "").startswith(val) and text not in d["other"]:
+            d["other"].append(text)
+
+ROOM_SHARING = {k: v for k, v in (L("sharing_rooms.json") or {}).items() if not k.startswith("_")}
 SHARING = {k: v for k, v in L("sharing.json").items() if not k.startswith("_")}
 for d in dorms:
     d["apply"] = apply_of(d)
@@ -132,6 +139,9 @@ for d in dorms:
         for key, val in zip(("bath", "kitchen"), share):
             if val and not r.get(key):
                 r[key] = val
+    for r, (b, k) in zip(d["rooms"], ROOM_SHARING.get(d["name"], [])):
+        if b and not r.get("bath"): r["bath"] = b
+        if k and not r.get("kitchen"): r["kitchen"] = k
     for r in d["rooms"]:  # drop empty values left by the detail files
         for key in ("bath", "kitchen"):
             if not r.get(key):

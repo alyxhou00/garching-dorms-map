@@ -46,6 +46,11 @@ for e in details:
         x["also"] = t.get("also", [])
     dorms.append(x)
 
+for field, val, text in (L("comments.json") or {}).get("items", []):
+    for d in dorms:
+        if d.get(field, "").startswith(val) and text not in d["other"]:
+            d["other"].append(text)
+
 dorms.sort(key=lambda d: ([a["id"] for a in AREAS].index(d["area"]), d.get("campus", 999)))
 
 offmap = [{"name": o["name"], "url": o["url"], "note": re.sub(r"\s+", " ", o.get("note", ""))[:160]} for o in details if o.get("offmap")]
