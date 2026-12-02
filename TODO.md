@@ -20,12 +20,6 @@ Open items first, roughly in the order worth doing. Finished work is listed unde
 2. [ ] **Bathroom and kitchen sharing, rest:** done for Zurich 131/137, Munich 25/31, Heilbronn 18/24. Missing: Munich Studentenstadt Freimann, Garching II, Heidemannstraße, Josef-Wirth-Weg, Studentenwohnheim Schwabing, Biedersteiner Wohnheim (STWM house pages, "Ausstattung"); Zurich SSWZ Schaffhauserstrasse, Titania, Enzenbühlstrasse, Binz 111, Schützenstrasse 56, Empa.
 3. [ ] **Student comments, second pass:** Reddit can only be reached through web-search snippets (direct and mirror access is blocked), so few first-hand accounts were found. Try student newspapers (ZS, Polykum), the ETH/UZH Housing Office pages, exchange reports (e.g. FU Berlin, WU Wien Erasmus reports on Zurich) and, for Heilbronn, the TUM student council pages.
 4. [ ] **Zurich: Google Maps for the small houses.** 63 small WOKO/JUWO houses (under 30 places) are still "not checked"; most probably have no own listing; also the three Zug houses. Low priority.
-5. [ ] **Last: when to start searching and applying.** Once the Zurich data is complete, answer in both Traditional Chinese and Thai (Thai marks it as important): given ETH's admission dates and what we know about every dorm, when is the best time to start searching for a room and to apply? ETH dates for the MSc start in autumn 2027:
-   - online application (MSc, ESOP, direct doctorate): 1–30 Nov 2026 (deadline 30 Nov, 11:59 CET)
-   - admission decision: by the end of March 2027; ESOP decision (about 60 scholarships) also at the end of March
-   - confirmation of registration, for the visa: from May 2027
-   - semester start: Monday, 20 September 2027
-   The per-dorm estimates are already on the map (`apply`, see `APPLY` in `research/zurich/build_zurich.py`).
 
 ## Heilbronn, open
 
@@ -50,5 +44,6 @@ Open items first, roughly in the order worth doing. Finished work is listed unde
 - **Bathroom and kitchen sharing** (Dec 2026): WOKO houses from the woko.ch house descriptions (`research/zurich/sharing.json`); the other Zurich houses and Munich from each house's own description (`research/zurich/sharing_rooms.json`, `data/munich.json`).
 - **Student comments, first pass** (Dec 2026): Reddit r/ethz remarks on Freilagerstrasse, Bächlerstrasse and living on Hönggerberg; the VSUZH tip on where WOKO/JUWO flats post free rooms; the TUM Heilbronn student council's warning about the public dorms (`research/*/comments.json`).
 - **Second pass on WOKO details** (Dec 2026): dropped 8 notes that quoted one-off resident sublet ads (they go stale within weeks); corrected Binz 111 (417 units, about 237 for students, moved in Sept 2018); kept annual-report facts.
+- **When to search and apply** (Dec 2026): answered in Traditional Chinese and Thai in `research/zurich/apply-timing.md`.
 - **Heilbronn**: third city with 24 residences (`research/heilbronn/details.json`), travel times to TUM Campus Heilbronn from EFA-BW (`tools/transit_heilbronn.py`), Google Maps for all 24 (21 with a listing).
 - **Code**: refactor (CSS by component, colours as variables, one render function per panel section, data checks in `tools/check_data.py`, U6 names dropped, mobile layout); legend rows hide and show their dorms; search box; editable dorm number.
