@@ -87,6 +87,7 @@ APPLY = [
     # (match on name, match on operator, date, text)
     ("Allenmoos", None, "2027-02-15", "From 15 Feb 2027, when applications for Sept 2027 open"),
     (None, "Opus Dei", "2027-03-01", "Estimate: spring 2027, as early as possible (semester starts 1 Sep)"),
+    (None, "HSLU", "2027-12-31", "Not for ETH students: HSLU books these rooms for its own students"),
     (None, "JUWO", "2027-03-31", "Register right after admission (end of March); offers come from June for 1 Sep"),
     (None, "ALV", "2027-03-31", "Join the waiting list right after admission (end of March)"),
     (None, "Luzerner Pensionskasse", "2027-03-31", "Right after admission (end of March), if the waiting list has reopened"),
@@ -95,7 +96,6 @@ APPLY = [
     ("Hillel", None, "2027-03-31", "Ask right after admission; usually full"),
     (None, "Alumni-Stiftung", "2027-03-31", "Window opens in March; deadline 15 May 2027"),
     (None, "PH Zug", "2027-03-31", "Right after admission (end of March): rooms go in order of binding registration; PH Zug students first"),
-    (None, "HSLU", "2027-12-31", "Not for ETH students: HSLU books these rooms for its own students"),
     (None, "OST", "2027-04-01", "With the OST exchange application (OST students only)"),
     (None, "Josefverein", "2027-04-01", "April 2027 (registration for the autumn semester)"),
     (None, "St-Justin", "2027-04-15", "15 Apr – 15 May 2027"),

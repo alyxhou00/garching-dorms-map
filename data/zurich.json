@@ -576,101 +576,6 @@
       }
     },
     {
-      "name": "HSLU Student Accommodation Suurstoffi 12 + 18",
-      "short": "Suurstoffi Rotkreuz",
-      "op": "HSLU (run with JUWO, Zug Estates)",
-      "street": "Suurstoffi 12 + 18, 6343 Rotkreuz",
-      "url": "https://www.hslu.ch/en/lucerne-university-of-applied-sciences-and-arts/campus/living-in-lucerne/wohnen/property",
-      "ch": "queue",
-      "chips": [
-        ["no", "Booked through HSLU for HSLU students (send HSLU enrolment)"],
-        ["ok", "Furnished, bedding and towels"]
-      ],
-      "how": "E-mail HSLU housing with your HSLU enrolment confirmation during the booking period",
-      "when": "Booking periods per semester; for spring 2027 from about mid-November 2026",
-      "rent": "CHF 640–820 incl. utilities, Wi-Fi, bedding and towels · deposit CHF 1,100",
-      "wait": "Autumn 2026 fully booked; waiting list for cancellations in June–August",
-      "note": "74 furnished rooms of 13–18 m² in flats for 4, 8, 10 or 11 people on the Suurstoffi campus, next to Rotkreuz station (about 20 min to Lucerne, 35–45 min to Zürich HB). Fixed 24-week contracts per semester (Aug–Jan, Feb–Jul). CHF 700 of the deposit is refunded if the room is left in perfect condition. Large common room, terrace, laundry. Built with Zug Estates and run with JUWO under a 2016 agreement.",
-      "rooms": [
-        {
-          "kind": "wg",
-          "note": "74 rooms, 13–18 m², in flats for 4–11 · CHF 640–820",
-          "kitchen": "shared by the flat (4–11)"
-        }
-      ],
-      "other": [],
-      "area": "zug",
-      "lng": 8.43684,
-      "lat": 47.14421,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      },
-      "conn": {
-        "station": "ETH Zentrum",
-        "door": 70,
-        "steps": [
-          {
-            "kind": "walk",
-            "text": "to the stop Rotkreuz, Birkenstrasse",
-            "time": "5 min"
-          },
-          {
-            "kind": "bus",
-            "line": "651",
-            "text": "Rotkreuz, Birkenstrasse → Rotkreuz, Bahnhof Nord",
-            "time": "3 min"
-          },
-          {
-            "kind": "walk",
-            "text": "to the stop Rotkreuz",
-            "time": "3 min"
-          },
-          {
-            "kind": "train",
-            "line": "IR 75",
-            "text": "Rotkreuz → Zürich HB",
-            "time": "37 min",
-            "color": "#f00"
-          },
-          {
-            "kind": "walk",
-            "text": "to the stop Bahnhofplatz/HB",
-            "time": "7 min"
-          },
-          {
-            "kind": "tram",
-            "line": "6",
-            "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
-            "time": "6 min",
-            "color": "#ca7d3c"
-          },
-          {
-            "kind": "walk",
-            "text": "to CAB",
-            "time": "3 min"
-          }
-        ]
-      },
-      "campus": 70,
-      "also": [
-        {
-          "to": "ETH Hönggerberg",
-          "min": 77
-        },
-        {
-          "to": "UZH Informatik (Oerlikon)",
-          "min": 69
-        }
-      ],
-      "apply": {
-        "date": "2027-03-31",
-        "text": "Register right after admission (end of March); offers come from June for 1 Sep"
-      }
-    },
-    {
       "name": "JUWO Pfirsichstrasse 5",
       "short": "Pfirsichstr. 5",
       "op": "JUWO",
@@ -11925,6 +11830,101 @@
         {
           "to": "UZH Informatik (Oerlikon)",
           "min": 62
+        }
+      ],
+      "apply": {
+        "date": "2027-12-31",
+        "text": "Not for ETH students: HSLU books these rooms for its own students"
+      }
+    },
+    {
+      "name": "HSLU Student Accommodation Suurstoffi 12 + 18",
+      "short": "Suurstoffi Rotkreuz",
+      "op": "HSLU (run with JUWO, Zug Estates)",
+      "street": "Suurstoffi 12 + 18, 6343 Rotkreuz",
+      "url": "https://www.hslu.ch/en/lucerne-university-of-applied-sciences-and-arts/campus/living-in-lucerne/wohnen/property",
+      "ch": "queue",
+      "chips": [
+        ["no", "Booked through HSLU for HSLU students (send HSLU enrolment)"],
+        ["ok", "Furnished, bedding and towels"]
+      ],
+      "how": "E-mail HSLU housing with your HSLU enrolment confirmation during the booking period",
+      "when": "Booking periods per semester; for spring 2027 from about mid-November 2026",
+      "rent": "CHF 640–820 incl. utilities, Wi-Fi, bedding and towels · deposit CHF 1,100",
+      "wait": "Autumn 2026 fully booked; waiting list for cancellations in June–August",
+      "note": "74 furnished rooms of 13–18 m² in flats for 4, 8, 10 or 11 people on the Suurstoffi campus, next to Rotkreuz station (about 20 min to Lucerne, 35–45 min to Zürich HB). Fixed 24-week contracts per semester (Aug–Jan, Feb–Jul). CHF 700 of the deposit is refunded if the room is left in perfect condition. Large common room, terrace, laundry. Built with Zug Estates and run with JUWO under a 2016 agreement.",
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "74 rooms, 13–18 m², in flats for 4–11 · CHF 640–820",
+          "kitchen": "shared by the flat (4–11)"
+        }
+      ],
+      "other": [],
+      "area": "zug",
+      "lng": 8.43684,
+      "lat": 47.14421,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 70,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Rotkreuz, Birkenstrasse",
+            "time": "5 min"
+          },
+          {
+            "kind": "bus",
+            "line": "651",
+            "text": "Rotkreuz, Birkenstrasse → Rotkreuz, Bahnhof Nord",
+            "time": "3 min"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Rotkreuz",
+            "time": "3 min"
+          },
+          {
+            "kind": "train",
+            "line": "IR 75",
+            "text": "Rotkreuz → Zürich HB",
+            "time": "37 min",
+            "color": "#f00"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Bahnhofplatz/HB",
+            "time": "7 min"
+          },
+          {
+            "kind": "tram",
+            "line": "6",
+            "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
+            "time": "6 min",
+            "color": "#ca7d3c"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 70,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 77
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 69
         }
       ],
       "apply": {
