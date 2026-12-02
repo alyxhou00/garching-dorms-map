@@ -21,6 +21,7 @@ Open research items. Each one is a job for one subagent at most.
   - OpenStreetMap hits not in our list: Oase Studentenheim (Freiestrasse 38), Foyer St. Anton, Rötelstrasse 98, Leimbachstrasse 160, Forchstrasse 91, Wädenswil Rötibodenstrasse 2/4 and Fuhrstrasse 42, Winterthur St. Gallerstrasse 30, Klosterstrasse 14, Grüzefeldstrasse 27/29, Bleichestrasse 9 and Eichgutstrasse 15
   - leads from Google Maps: Genossenschaft Helveterhaus Zürich, "Moussonstrasse 16" (next to the Reformed house at no. 17?), OST Studentenwohnheim I/II at Oberseestrasse 99/101 in Rapperswil
   - names to verify: Foyer Hottingen, Kolpinghaus, CVJM/YMCA, student fraternity houses, "Wohnen für Hilfe", city-owned student flats, new projects for 2026–2027
+- [ ] **Zug.** Find dorms in Zug: student houses, foundations, private and co-living. Zug is about 25–30 min by train to Zürich HB. Add them as their own area, with the same details, reviews and transit as the rest.
 - [ ] **University recommendation lists.** Compare our list with:
   - the ETH Housing Office (wohnen.ethz.ch, including "further search alternatives", which needs an ETH login)
   - the UZH/ETH partner residences
