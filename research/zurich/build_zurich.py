@@ -122,8 +122,20 @@ def apply_of(d):
             return {"date": date, "text": text}
     return {"date": "2027-12-31", "text": "No estimate yet"}
 
+SHARING = {k: v for k, v in L("sharing.json").items() if not k.startswith("_")}
 for d in dorms:
     d["apply"] = apply_of(d)
+    share = next((v for k, v in SHARING.items() if d["street"].startswith(k)), None)
+    for r in d["rooms"] if share else []:
+        if r.get("kind") == "studio" and "own" not in share:
+            continue
+        for key, val in zip(("bath", "kitchen"), share):
+            if val and not r.get(key):
+                r[key] = val
+    for r in d["rooms"]:  # drop empty values left by the detail files
+        for key in ("bath", "kitchen"):
+            if not r.get(key):
+                r.pop(key, None)
 
 # order: earliest application window first, then provider, then travel time (sets the pager)
 dorms.sort(key=lambda d: (d["apply"]["date"], d["op"], d.get("campus", 999)))

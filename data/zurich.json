@@ -425,7 +425,9 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "16 furnished rooms (4 of them doubles, shared by two) · shared showers/WCs per floor · 2 kitchens and lounges for the house · law library"
+          "note": "16 furnished rooms (4 of them doubles, shared by two) · shared showers/WCs per floor · 2 kitchens and lounges for the house · law library",
+          "bath": "shared on the floor",
+          "kitchen": "two for 20"
         }
       ],
       "other": [
@@ -682,7 +684,6 @@
         {
           "kind": "wg",
           "note": "9 places in unfurnished flats",
-          "bath": null,
           "kitchen": "shared in the flat"
         }
       ],
@@ -762,7 +763,6 @@
         {
           "kind": "wg",
           "note": "11 places in unfurnished flats",
-          "bath": null,
           "kitchen": "shared in the flat"
         }
       ],
@@ -842,7 +842,6 @@
         {
           "kind": "wg",
           "note": "34 places in unfurnished flats",
-          "bath": null,
           "kitchen": "shared in the flat"
         }
       ],
@@ -915,7 +914,6 @@
         {
           "kind": "wg",
           "note": "14 places in unfurnished flats",
-          "bath": null,
           "kitchen": "shared in the flat"
         }
       ],
@@ -995,7 +993,6 @@
         {
           "kind": "wg",
           "note": "12 places in unfurnished flats",
-          "bath": null,
           "kitchen": "shared in the flat"
         }
       ],
@@ -1068,7 +1065,6 @@
         {
           "kind": "wg",
           "note": "40 places in unfurnished flats",
-          "bath": null,
           "kitchen": "shared in the flat"
         }
       ],
@@ -1141,7 +1137,6 @@
         {
           "kind": "wg",
           "note": "10 places in unfurnished flats",
-          "bath": null,
           "kitchen": "shared in the flat"
         }
       ],
@@ -1221,7 +1216,6 @@
         {
           "kind": "wg",
           "note": "16 places in unfurnished flats",
-          "bath": null,
           "kitchen": "shared in the flat"
         }
       ],
@@ -1301,7 +1295,6 @@
         {
           "kind": "wg",
           "note": "8 places in unfurnished flats",
-          "bath": null,
           "kitchen": "shared in the flat"
         }
       ],
@@ -1381,7 +1374,6 @@
         {
           "kind": "wg",
           "note": "14 places in unfurnished flats",
-          "bath": null,
           "kitchen": "shared in the flat"
         }
       ],
@@ -1461,7 +1453,6 @@
         {
           "kind": "wg",
           "note": "27 places in unfurnished flats",
-          "bath": null,
           "kitchen": "shared in the flat"
         }
       ],
@@ -1534,7 +1525,6 @@
         {
           "kind": "wg",
           "note": "95 unfurnished rooms in 23 flats: 10 × 3-person, 8 × 4-person, 4 × 6-person WGs and more",
-          "bath": null,
           "kitchen": "shared in the flat (3–6)"
         }
       ],
@@ -1614,7 +1604,6 @@
         {
           "kind": "wg",
           "note": "15 places in unfurnished flats",
-          "bath": null,
           "kitchen": "shared in the flat"
         }
       ],
@@ -1711,7 +1700,6 @@
         {
           "kind": "wg",
           "note": "8 places in unfurnished flats",
-          "bath": null,
           "kitchen": "shared in the flat"
         }
       ],
@@ -1791,7 +1779,6 @@
         {
           "kind": "wg",
           "note": "12 places in unfurnished flats",
-          "bath": null,
           "kitchen": "shared in the flat"
         }
       ],
@@ -1871,7 +1858,6 @@
         {
           "kind": "wg",
           "note": "6 places in unfurnished flats",
-          "bath": null,
           "kitchen": "shared in the flat"
         }
       ],
@@ -1956,7 +1942,6 @@
         {
           "kind": "wg",
           "note": "9 places in unfurnished flats",
-          "bath": null,
           "kitchen": "shared in the flat"
         }
       ],
@@ -2041,7 +2026,6 @@
         {
           "kind": "wg",
           "note": "Rooms 12–19 m² with a shared kitchen",
-          "bath": null,
           "kitchen": "shared"
         },
         {
@@ -3776,7 +3760,9 @@
       "rooms": [
         {
           "kind": "part",
-          "note": "24 rooms with own shower/WC in 4 flats for 6 · shared kitchen"
+          "note": "24 rooms with own shower/WC in 4 flats for 6 · shared kitchen",
+          "bath": "own",
+          "kitchen": "shared by 6"
         }
       ],
       "other": [],
@@ -3834,7 +3820,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "10 rooms in 2 flats for 5"
+          "note": "10 rooms in 2 flats for 5",
+          "bath": "shared by 5",
+          "kitchen": "shared by 5"
         }
       ],
       "other": [],
@@ -3892,7 +3880,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "15 rooms in 4 flats (3 for 4, 1 for 3)"
+          "note": "15 rooms in 4 flats (3 for 4, 1 for 3)",
+          "bath": "shared by 4",
+          "kitchen": "shared by 4"
         }
       ],
       "other": [],
@@ -3951,7 +3941,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "60 rooms: four flats for 7 and four for 8; one kitchen for the whole house"
+          "note": "60 rooms: four flats for 7 and four for 8; one kitchen for the whole house",
+          "bath": "shared by the flat (7–8)",
+          "kitchen": "one large kitchen for the house (60)"
         }
       ],
       "other": [
@@ -4011,7 +4003,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "16 rooms in 4 flats for 4 (one per floor)"
+          "note": "16 rooms in 4 flats for 4 (one per floor)",
+          "bath": "shared by 4",
+          "kitchen": "shared by 4"
         }
       ],
       "other": [],
@@ -4069,7 +4063,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "One flat for 3"
+          "note": "One flat for 3",
+          "bath": "shared by 3",
+          "kitchen": "shared by 3"
         }
       ],
       "other": [],
@@ -4139,7 +4135,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "10 rooms in 2 flats for 5"
+          "note": "10 rooms in 2 flats for 5",
+          "bath": "shared by 5",
+          "kitchen": "shared by 5"
         }
       ],
       "other": [],
@@ -4209,7 +4207,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "Flats for 5 and 6 (×2), plus one for 3 next door"
+          "note": "Flats for 5 and 6 (×2), plus one for 3 next door",
+          "bath": "shared by the flat (5–6)",
+          "kitchen": "shared by the flat (5–6)"
         },
         {
           "kind": "studio",
@@ -4283,11 +4283,15 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "8 rooms over 4 floors sharing one kitchen"
+          "note": "8 rooms over 4 floors sharing one kitchen",
+          "bath": "shared by 8",
+          "kitchen": "shared by 8"
         },
         {
           "kind": "unk",
-          "note": "1 room in a separate garden house (WOKO lists it as a one-room apartment)"
+          "note": "1 room in a separate garden house (WOKO lists it as a one-room apartment)",
+          "bath": "shared by 8",
+          "kitchen": "shared by 8"
         }
       ],
       "other": [],
@@ -4357,7 +4361,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "One flat for 4"
+          "note": "One flat for 4",
+          "bath": "shared by 4",
+          "kitchen": "shared by 4"
         }
       ],
       "other": [],
@@ -4427,7 +4433,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "8 rooms over 4 floors"
+          "note": "8 rooms over 4 floors",
+          "bath": "one per floor (8 people)",
+          "kitchen": "shared by 8"
         }
       ],
       "other": [],
@@ -4504,7 +4512,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "12 rooms in one flat over 4 floors"
+          "note": "12 rooms in one flat over 4 floors",
+          "bath": "shared by 12",
+          "kitchen": "shared by 12"
         }
       ],
       "other": [],
@@ -4574,7 +4584,9 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "37 rooms over 5 floors in 3 large groups (9, 10+, 10+) · own washbasin · 2 eat-in kitchens"
+          "note": "37 rooms over 5 floors in 3 large groups (9, 10+, 10+) · own washbasin · 2 eat-in kitchens",
+          "bath": "shared (own washbasin)",
+          "kitchen": "two for 37"
         }
       ],
       "other": [],
@@ -4644,11 +4656,15 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "13 rooms over 4 floors · kitchen per floor · 1 shower, 2 WCs for the house"
+          "note": "13 rooms over 4 floors · kitchen per floor · 1 shower, 2 WCs for the house",
+          "bath": "1 shower, 2 WCs for 13",
+          "kitchen": "one simple kitchen per floor"
         },
         {
           "kind": "wg",
-          "note": "Separate flat for 2"
+          "note": "Separate flat for 2",
+          "bath": "1 shower, 2 WCs for 13",
+          "kitchen": "one simple kitchen per floor"
         }
       ],
       "other": [],
@@ -4725,7 +4741,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "20 rooms in 5 flats for 4"
+          "note": "20 rooms in 5 flats for 4",
+          "bath": "shared by 4",
+          "kitchen": "shared by 4"
         }
       ],
       "other": [],
@@ -4802,7 +4820,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "28 rooms in 9 flats (8 for 3, 1 for 4)"
+          "note": "28 rooms in 9 flats (8 for 3, 1 for 4)",
+          "bath": "shared by 3–4",
+          "kitchen": "shared by 3–4"
         }
       ],
       "parts": [
@@ -4897,7 +4917,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "25 rooms: one flat for 4, three for 7"
+          "note": "25 rooms: one flat for 4, three for 7",
+          "bath": "shared by the flat (4–7)",
+          "kitchen": "shared by the flat (4–7)"
         }
       ],
       "other": [
@@ -4969,7 +4991,8 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "41 rooms in groups of 6–8 on 3 floors; one kitchen for the whole house"
+          "note": "41 rooms in groups of 6–8 on 3 floors; one kitchen for the whole house",
+          "kitchen": "one for the house (42)"
         },
         {
           "kind": "studio",
@@ -5033,7 +5056,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "3 rooms in one flat"
+          "note": "3 rooms in one flat",
+          "bath": "shared by 3",
+          "kitchen": "shared by 3"
         }
       ],
       "other": [],
@@ -5110,7 +5135,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "28 rooms over 5 floors: one flat for 3, one for 4, three for 7"
+          "note": "28 rooms over 5 floors: one flat for 3, one for 4, three for 7",
+          "bath": "shared by the flat (3–7)",
+          "kitchen": "shared by the flat (3–7)"
         }
       ],
       "other": [
@@ -5188,7 +5215,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "22 rooms in 4 flats: one for 3, one for 5, two for 7"
+          "note": "22 rooms in 4 flats: one for 3, one for 5, two for 7",
+          "bath": "shared by the flat (3–7)",
+          "kitchen": "shared by the flat (3–7)"
         }
       ],
       "other": [],
@@ -5258,7 +5287,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "15 rooms over 4 floors, one shared household"
+          "note": "15 rooms over 4 floors, one shared household",
+          "bath": "several for 15",
+          "kitchen": "one for 15"
         }
       ],
       "other": [],
@@ -5328,7 +5359,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "33 rooms: three flats for 2, nine for 3"
+          "note": "33 rooms: three flats for 2, nine for 3",
+          "bath": "shared by the flat",
+          "kitchen": "shared by the flat"
         },
         {
           "kind": "studio",
@@ -5417,7 +5450,9 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "54 rooms, 18 per floor on 3 floors, with washbasin"
+          "note": "54 rooms, 18 per floor on 3 floors, with washbasin",
+          "bath": "3 showers, 4 WCs per floor (18)",
+          "kitchen": "2 per floor (18)"
         }
       ],
       "other": [],
@@ -5495,7 +5530,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "216 rooms: 28 flats for 2 and 40 flats for 4"
+          "note": "216 rooms: 28 flats for 2 and 40 flats for 4",
+          "bath": "shared by the flat (2 or 4)",
+          "kitchen": "shared by the flat (2 or 4)"
         },
         {
           "kind": "studio",
@@ -5572,7 +5609,8 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "256 rooms in 43 flats: seven for 2, eleven for 5, seven for 6, five for 7, seven for 8, six for 9"
+          "note": "256 rooms in 43 flats: seven for 2, eleven for 5, seven for 6, five for 7, seven for 8, six for 9",
+          "kitchen": "shared by the flat (2–9)"
         },
         {
           "kind": "studio",
@@ -5648,7 +5686,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "One flat for 3"
+          "note": "One flat for 3",
+          "bath": "shared by 3",
+          "kitchen": "shared by 3"
         }
       ],
       "other": [],
@@ -5733,7 +5773,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "130 rooms in 18 maisonette flats: two for 3, seven for 7, seven for 8, one for 9, one for 10"
+          "note": "130 rooms in 18 maisonette flats: two for 3, seven for 7, seven for 8, one for 9, one for 10",
+          "bath": "shared by the flat (3–10)",
+          "kitchen": "shared by the flat (3–10)"
         }
       ],
       "other": [
@@ -5812,7 +5854,9 @@
       "rooms": [
         {
           "kind": "part",
-          "note": "18 rooms: four 4-room flats and one 2-room flat, each room with own shower/WC"
+          "note": "18 rooms: four 4-room flats and one 2-room flat, each room with own shower/WC",
+          "bath": "own",
+          "kitchen": "one for the house (18)"
         }
       ],
       "other": [],
@@ -5890,7 +5934,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "16 rooms: four flats for 3, one for 4"
+          "note": "16 rooms: four flats for 3, one for 4",
+          "bath": "shared by 3–4",
+          "kitchen": "shared by 3–4"
         }
       ],
       "other": ["Built 1899, converted for students in 2005 (sswz.ch)"],
@@ -5960,7 +6006,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "11 rooms: four flats for 2, one for 3"
+          "note": "11 rooms: four flats for 2, one for 3",
+          "bath": "shared by 2–3",
+          "kitchen": "shared by 2–3"
         }
       ],
       "other": ["Built 1899 (sswz.ch)"],
@@ -6030,7 +6078,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "18 rooms in six 3-person flats"
+          "note": "18 rooms in six 3-person flats",
+          "bath": "shared by 3",
+          "kitchen": "shared by 3"
         }
       ],
       "parts": [
@@ -6129,7 +6179,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "6 rooms in 3 flats for 2"
+          "note": "6 rooms in 3 flats for 2",
+          "bath": "shared by 2",
+          "kitchen": "shared by 2"
         }
       ],
       "parts": [
@@ -6207,7 +6259,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "96 rooms: one flat for 4, three for 9, five for 13"
+          "note": "96 rooms: one flat for 4, three for 9, five for 13",
+          "bath": "shared by the flat (4–13)",
+          "kitchen": "shared by the flat (4–13)"
         },
         {
           "kind": "studio",
@@ -6288,7 +6342,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "30 rooms: one 2-person, four 3-person and four 4-person flats"
+          "note": "30 rooms: one 2-person, four 3-person and four 4-person flats",
+          "bath": "shared by the flat (2–4)",
+          "kitchen": "shared by the flat (2–4)"
         },
         {
           "kind": "studio",
@@ -6371,7 +6427,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "3 rooms in one flat"
+          "note": "3 rooms in one flat",
+          "bath": "shared by 3",
+          "kitchen": "shared by 3"
         }
       ],
       "other": [],
@@ -6448,7 +6506,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "21 rooms over 5 floors: three groups of 3 and three of 4"
+          "note": "21 rooms over 5 floors: three groups of 3 and three of 4",
+          "bath": "one per floor",
+          "kitchen": "one per two floors"
         }
       ],
       "other": ["Built 1923, converted to student housing in 2002 (sswz.ch)"],
@@ -6603,7 +6663,8 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "31 one-room flats over 4 floors"
+          "note": "31 one-room flats over 4 floors",
+          "kitchen": "own"
         }
       ],
       "other": [
@@ -6682,7 +6743,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "96 rooms in 16 flats for 6 (one per floor, 4 houses) · 2 kitchens, 2 dining rooms, 2 balconies per flat"
+          "note": "96 rooms in 16 flats for 6 (one per floor, 4 houses) · 2 kitchens, 2 dining rooms, 2 balconies per flat",
+          "bath": "shared by 6",
+          "kitchen": "2 kitchens per flat of 6"
         }
       ],
       "other": [],
@@ -6759,7 +6822,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "116 rooms in 24 flats (4 for 4, 20 for 5)"
+          "note": "116 rooms in 24 flats (4 for 4, 20 for 5)",
+          "bath": "shared by the flat (4–5)",
+          "kitchen": "shared by the flat (4–5)"
         }
       ],
       "other": [],
@@ -6829,7 +6894,8 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "32 rooms in 8 four-room flats"
+          "note": "32 rooms in 8 four-room flats",
+          "kitchen": "shared by 4"
         }
       ],
       "other": [
@@ -6908,7 +6974,9 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "52 rooms over 3 floors; most with own WC and washbasin; shared showers per floor and one big kitchen"
+          "note": "52 rooms over 3 floors; most with own WC and washbasin; shared showers per floor and one big kitchen",
+          "bath": "own WC in most rooms; showers shared on the floor",
+          "kitchen": "one for the house (57)"
         },
         {
           "kind": "studio",
@@ -6990,7 +7058,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "103 rooms in 18 flats: five for 4, one for 5, six for 6, six for 7"
+          "note": "103 rooms in 18 flats: five for 4, one for 5, six for 6, six for 7",
+          "bath": "shared by the flat (4–7)",
+          "kitchen": "shared by the flat (4–7)"
         }
       ],
       "other": [],
@@ -7067,7 +7137,8 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "62 rooms in 11 flats: four for 4, four for 5, two for 8, one for 10"
+          "note": "62 rooms in 11 flats: four for 4, four for 5, two for 8, one for 10",
+          "kitchen": "shared by the flat (4–10)"
         }
       ],
       "parts": [
@@ -7154,7 +7225,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "One flat for 6"
+          "note": "One flat for 6",
+          "bath": "shared by 6",
+          "kitchen": "shared by 6"
         }
       ],
       "other": [],
@@ -7224,7 +7297,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "96 rooms in 16 flats for 6 (4 houses × 4 floors) · 2 kitchens, 2 dining rooms, 2 balconies per flat"
+          "note": "96 rooms in 16 flats for 6 (4 houses × 4 floors) · 2 kitchens, 2 dining rooms, 2 balconies per flat",
+          "bath": "shared by 6",
+          "kitchen": "2 kitchens per flat of 6"
         }
       ],
       "other": [],
@@ -7301,7 +7376,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "10 rooms over 4 floors, one shared household"
+          "note": "10 rooms over 4 floors, one shared household",
+          "bath": "5 showers, 6 WCs for 10",
+          "kitchen": "shared by 10"
         }
       ],
       "other": [],
@@ -7464,7 +7541,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "179 rooms in 18 flats (2 houses × 9): two for 8, six for 9, ten for 10–11"
+          "note": "179 rooms in 18 flats (2 houses × 9): two for 8, six for 9, ten for 10–11",
+          "bath": "shared by the flat (8–11)",
+          "kitchen": "shared by the flat (8–11)"
         }
       ],
       "parts": [
@@ -7555,11 +7634,15 @@
       "rooms": [
         {
           "kind": "part",
-          "note": "Most rooms have a small own bathroom; kitchen shared in the flat"
+          "note": "Most rooms have a small own bathroom; kitchen shared in the flat",
+          "bath": "small own bathroom in most rooms",
+          "kitchen": "shared by the flat (2–15)"
         },
         {
           "kind": "wg",
-          "note": "332 rooms in 41 flats: four for 2, one for 3, nine for 7, fifteen for 8, six for 9, six for 13–15"
+          "note": "332 rooms in 41 flats: four for 2, one for 3, nine for 7, fifteen for 8, six for 9, six for 13–15",
+          "bath": "small own bathroom in most rooms",
+          "kitchen": "shared by the flat (2–15)"
         }
       ],
       "other": [
@@ -7662,11 +7745,15 @@
       "rooms": [
         {
           "kind": "part",
-          "note": "36 rooms over 3 floors with own shower/WC; eat-in kitchen shared per floor (about 12 per floor)"
+          "note": "36 rooms over 3 floors with own shower/WC; eat-in kitchen shared per floor (about 12 per floor)",
+          "bath": "own",
+          "kitchen": "one per floor (about 12)"
         },
         {
           "kind": "studio",
-          "note": "3 studios, one per floor, own kitchen and balcony"
+          "note": "3 studios, one per floor, own kitchen and balcony",
+          "bath": "own",
+          "kitchen": "one per floor (about 12)"
         }
       ],
       "other": [],
@@ -7760,11 +7847,15 @@
       "rooms": [
         {
           "kind": "part",
-          "note": "30 rooms with own shower/WC · 3 floors · kitchen shared by 10"
+          "note": "30 rooms with own shower/WC · 3 floors · kitchen shared by 10",
+          "bath": "own",
+          "kitchen": "shared by 10"
         },
         {
           "kind": "studio",
-          "note": "3 one-room apartments with kitchen and balcony"
+          "note": "3 one-room apartments with kitchen and balcony",
+          "bath": "own",
+          "kitchen": "shared by 10"
         }
       ],
       "other": [],
@@ -7846,7 +7937,8 @@
       "rooms": [
         {
           "kind": "part",
-          "note": "8 rooms with own shower/WC in one flat · 2 shared eat-in kitchens"
+          "note": "8 rooms with own shower/WC in one flat · 2 shared eat-in kitchens",
+          "kitchen": "two for 8"
         }
       ],
       "other": [],
@@ -7923,7 +8015,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "52 rooms: ten 4-person and four 3-person flats over 2 floors"
+          "note": "52 rooms: ten 4-person and four 3-person flats over 2 floors",
+          "bath": "shared by the flat (3–4)",
+          "kitchen": "shared by the flat (3–4)"
         },
         {
           "kind": "studio",
@@ -8084,7 +8178,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "24 rooms in 4 flats for 7, 7, 6 and 4 · shared kitchen-living room, 1–3 bathrooms, terrace"
+          "note": "24 rooms in 4 flats for 7, 7, 6 and 4 · shared kitchen-living room, 1–3 bathrooms, terrace",
+          "bath": "1–3 bathrooms per flat of 4–7",
+          "kitchen": "shared by the flat (4–7)"
         },
         {
           "kind": "studio",
@@ -8182,7 +8278,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "5 rooms: one house for 2, one for 3"
+          "note": "5 rooms: one house for 2, one for 3",
+          "bath": "shared by 2–3",
+          "kitchen": "shared by 2–3"
         }
       ],
       "parts": [
@@ -8275,7 +8373,8 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "196 rooms in 33 flats over 6 floors: eleven for 4, one for 5, twenty-one for 7"
+          "note": "196 rooms in 33 flats over 6 floors: eleven for 4, one for 5, twenty-one for 7",
+          "kitchen": "shared by the flat (4–7)"
         }
       ],
       "other": [
@@ -8449,7 +8548,8 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "63 rooms with washbasin; kitchen and lounge shared per floor (groups of 7 to 10+)"
+          "note": "63 rooms with washbasin; kitchen and lounge shared per floor (groups of 7 to 10+)",
+          "kitchen": "one large kitchen per floor"
         },
         {
           "kind": "studio",
@@ -8651,7 +8751,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "35 rooms: eleven houses for 3, one for 2"
+          "note": "35 rooms: eleven houses for 3, one for 2",
+          "bath": "shared by 3",
+          "kitchen": "shared by 3"
         }
       ],
       "other": [],
@@ -8841,11 +8943,15 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "63 rooms in 12 flats: six for 4, three for 6, three for 7"
+          "note": "63 rooms in 12 flats: six for 4, three for 6, three for 7",
+          "bath": "shared by the flat (4–7)",
+          "kitchen": "shared by the flat (4–7)"
         },
         {
           "kind": "part",
-          "note": "8 studios that share a kitchen"
+          "note": "8 studios that share a kitchen",
+          "bath": "shared by the flat (4–7)",
+          "kitchen": "shared by the flat (4–7)"
         },
         {
           "kind": "studio",
@@ -8955,7 +9061,9 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "12 one-room flats with own kitchen and bathroom"
+          "note": "12 one-room flats with own kitchen and bathroom",
+          "bath": "own",
+          "kitchen": "own"
         }
       ],
       "other": [],
@@ -9050,7 +9158,8 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "93 rooms with washbasin; two kitchens per floor (7 groups of 10+)"
+          "note": "93 rooms with washbasin; two kitchens per floor (7 groups of 10+)",
+          "kitchen": "two per floor"
         }
       ],
       "other": [
@@ -9344,11 +9453,13 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "17 single rooms over 3 floors · shared kitchen on the ground floor"
+          "note": "17 single rooms over 3 floors · shared kitchen on the ground floor",
+          "kitchen": "one communal kitchen (about 17)"
         },
         {
           "kind": "wg",
-          "note": "One flat for 4"
+          "note": "One flat for 4",
+          "kitchen": "one communal kitchen (about 17)"
         }
       ],
       "other": [],
@@ -9443,7 +9554,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "8 rooms in one house over 2 floors"
+          "note": "8 rooms in one house over 2 floors",
+          "bath": "2 bathrooms + 2 WCs for 8",
+          "kitchen": "shared by 8"
         }
       ],
       "other": [],
@@ -9538,7 +9651,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "87 rooms in 8 flats (6 for 10+, 1 for 5, 1 for 4) · own washbasin · after renovation 90 rooms"
+          "note": "87 rooms in 8 flats (6 for 10+, 1 for 5, 1 for 4) · own washbasin · after renovation 90 rooms",
+          "bath": "shared by the flat (about 11)",
+          "kitchen": "shared by the flat (about 11)"
         }
       ],
       "other": [
@@ -9626,7 +9741,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "65 rooms in 10 flats: 4 for 5, 1 for 6, 3 for 7, 1 for 8, 1 for 10+"
+          "note": "65 rooms in 10 flats: 4 for 5, 1 for 6, 3 for 7, 1 for 8, 1 for 10+",
+          "bath": "shared by the flat (about 7)",
+          "kitchen": "shared by the flat (about 7)"
         }
       ],
       "other": [
@@ -9720,7 +9837,9 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "169 rooms over 4 floors · own washbasin · shared bathrooms on each floor · one big shared kitchen"
+          "note": "169 rooms over 4 floors · own washbasin · shared bathrooms on each floor · one big shared kitchen",
+          "bath": "shared on the floor (own washbasin)",
+          "kitchen": "one large kitchen for the house (169)"
         }
       ],
       "other": [
@@ -9805,7 +9924,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "8 rooms: flats for 2 and 3 (×2), one per floor"
+          "note": "8 rooms: flats for 2 and 3 (×2), one per floor",
+          "bath": "one per floor (about 3)",
+          "kitchen": "one per floor (about 3)"
         }
       ],
       "other": [
@@ -9890,7 +10011,8 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "32 rooms over 4 floors in groups of 4–8 · some with washbasin · 2 eat-in kitchens + small kitchen"
+          "note": "32 rooms over 4 floors in groups of 4–8 · some with washbasin · 2 eat-in kitchens + small kitchen",
+          "kitchen": "3 kitchens for 32"
         }
       ],
       "other": [
@@ -10551,9 +10673,7 @@
       "rooms": [
         {
           "kind": "unk",
-          "note": "Furnished rooms and 1.5-room apartments, 116 places",
-          "bath": null,
-          "kitchen": null
+          "note": "Furnished rooms and 1.5-room apartments, 116 places"
         }
       ],
       "other": [],
