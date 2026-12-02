@@ -1,0 +1,61 @@
+# Research to do
+
+Open research items. Each one is a job for one subagent at most.
+
+**Token budget (learned Dec 2026):** the first Zurich run used about 10 research subagents in parallel. Each inherited Opus and used 150–300k tokens, and the run hit the usage limit. Next time:
+
+- Pass `model: "sonnet"`, or `"haiku"` for plain page reading and Google Maps.
+- Run at most 2–3 agents at once.
+- Ask for compact JSON.
+- Use scripts (curl, Overpass, search.ch, Nominatim) wherever they can do the job.
+- Avoid subagents that browse pages one by one. Fetch pages with `curl` in a script and extract only the needed fields, or use APIs and the search tool's snippets. Use the browser only for Google Maps, where nothing else works.
+
+## Zurich
+
+- [ ] **Details still missing.** This agent was stopped before it saved anything:
+  - the 17 JUWO houses (juwo.ch: age, income limit, registration)
+  - Student Village HWO and livingscience HWW on Hönggerberg (rent tables, whether the waiting list is open)
+  - betahouse Co-Living
+  - the Empa/Eawag guesthouse in Dübendorf
+- [ ] **Gap check.** Stopped before it saved anything. Still to check:
+  - OpenStreetMap hits not in our list: Oase Studentenheim (Freiestrasse 38), Foyer St. Anton, Rötelstrasse 98, Leimbachstrasse 160, Forchstrasse 91, Wädenswil Rötibodenstrasse 2/4 and Fuhrstrasse 42, Winterthur St. Gallerstrasse 30, Klosterstrasse 14, Grüzefeldstrasse 27/29, Bleichestrasse 9 and Eichgutstrasse 15
+  - leads from Google Maps: Genossenschaft Helveterhaus Zürich, "Moussonstrasse 16" (next to the Reformed house at no. 17?), OST Studentenwohnheim I/II at Oberseestrasse 99/101 in Rapperswil
+  - names to verify: Foyer Hottingen, Kolpinghaus, CVJM/YMCA, student fraternity houses, "Wohnen für Hilfe", city-owned student flats, new projects for 2026–2027
+- [ ] **University recommendation lists.** Compare our list with:
+  - the ETH Housing Office (wohnen.ethz.ch, including "further search alternatives", which needs an ETH login)
+  - the UZH/ETH partner residences
+  - VSETH, VSUZH, ZHAW, the ZHdK guide (PDF, Oct 2023), PHZH and OST
+- [ ] **Google Maps reviews still missing:**
+  - batch 3 stopped after 21 of 52 houses; the remaining JUWO, church, Winterthur and co-living houses are still to do
+  - houses under 30 places were skipped on purpose
+- [ ] **Student comments outside Google Maps** (not started): Reddit (r/ETHZ, r/zurich, r/UZH), students.ch, Polykum and ZS, NZZ and Tages-Anzeiger, resident ads on wgzimmer.ch and flatfox. These go into each dorm's `other` field.
+- [ ] **Second pass on details.** Re-check WOKO batch B's `facts_other`, which partly rests on search summaries.
+- [ ] **Open questions:**
+  - WOKO deposit amount
+  - Hillel-Haus street address
+  - Rebhüsliweg: 65 or 67 rooms
+  - Türmlihuus: how to apply
+  - SSWZ Schaffhauserstrasse 560–562: opening date
+  - Am Wasser 6/15: 1 or 4 studios
+  - Studenten Dahei: which street number belongs to which house
+
+- [ ] **Transit times for the rest.** `tools/transit_zurich.py` was rate-limited by search.ch (HTTP 429). Rerun it slowly for dorms without `conn`, and for Allenmoos, Haus Justinus and Livit Winterthur, whose coordinates were corrected after their first run.
+- [ ] **Placeholders.** Dorms whose details are still missing say so on the map. Fill them in once the details round is done.
+
+## Code
+
+- [ ] **Refactor for maintainability** (asked for after Zurich; not started). Ideas:
+  - one render function per panel section, driven by the data
+  - CSS grouped by component, with the per-city colours as variables
+  - a schema for the city files, with `tools/check_data.py` checking it
+  - drop leftover U6-specific names (`p-u6`, `.u6row`)
+  - make it look good on mobile (README TODO)
+
+## Heilbronn
+
+- [ ] Add Heilbronn as a third city in the dropdown (`data/cities.json`, `data/heilbronn.json`).
+- [ ] Find every dorm open to students: Studierendenwerk Heidelberg (runs the Heilbronn houses), Bildungscampus / Dieter Schwarz Stiftung, church and foundation houses, and private ones. Then run the same rounds as Zurich at a smaller scale, with the budget rules above:
+  - official details: rent, room types, how and when to apply, waiting time
+  - Google Maps rating and all reviews first, then comments elsewhere on the internet
+  - transit to where computer science students have lectures (TUM Campus Heilbronn at the Bildungscampus), using a local transport API (e.g. EFA-BW or bahn.de)
+- [ ] Commit and push when finished.
