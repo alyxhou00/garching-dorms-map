@@ -12,14 +12,11 @@ Open items first, roughly in the order worth doing. Finished work is listed unde
 
 ## Next
 
-1. [ ] **Zurich: open questions.**
-   - WOKO deposit amount
-   - Turicerhaus: whether AV Turicia membership is expected; read its 10 Google reviews
-   - Hillel-Haus street address (Google shows a bare entry at Guggachstrasse 25)
-   - Türmlihuus: how to apply
-   - SSWZ Schaffhauserstrasse 560–562: opening date
+1. [ ] **Zurich: open questions left** (minor; most need an e-mail to the provider):
+   - WOKO deposit amount: not published; WOKO says a deposit is paid "if relevant" after the room is confirmed and is refunded within about 12 weeks
+   - livingscience rent and Empa guesthouse price: not published (Empa: ETH students pay the all-inclusive external price)
    - Studenten Dahei: which street number belongs to which house
-   - rents at Student Village and livingscience (not on their sites); Empa's price (site behind a bot check)
+   - Turicerhaus: read its 10 Google reviews (with the small-house Google pass, item 5)
 2. [ ] **Zug.** Find dorms in Zug: student houses, foundations, private and co-living. Zug is about 25–30 min by train to Zürich HB. Add them as their own area, with the same details, reviews and transit as the rest.
 3. [ ] **Bathroom and kitchen sharing** for every room type: how many people share one bathroom and one kitchen (`bath` / `kitchen` on a room; the page already shows them). Heilbronn has it for all houses; Zurich only for the 21 houses from `make_b3.py`; Munich not at all.
 4. [ ] **Student comments outside Google Maps** (not started), into each dorm's `other` field:
@@ -52,6 +49,6 @@ Open items first, roughly in the order worth doing. Finished work is listed unde
   - Google Maps for 71 of 134 houses (batches 1–4). Batch 4 read only 3–10 written reviews per listing; unsure matches: City Pop 2Night (hotel listing), Haus Justinus (listed as a hotel), Empa guesthouse.
   - Gap check, first pass (web search and OpenStreetMap): added OST Studentenwohnheim II (Oberseestrasse 101) as a second building of the OST dorm. Not student housing: Leimbachstrasse 160 (refugees). Nothing public found, so not added: Oase Studentenheim (Freiestrasse 38), Foyer St. Anton (a church building in OSM), Helveterhaus / Moussonstrasse 16, a Kolpinghaus, Fuhrstrasse 42 and Rötibodenstrasse 2/4 in Wädenswil. Context: the city may fund new student flats with CHF 40 million until 2033; no opening dates yet.
   - Compared with WOKO's full property list (78 properties, `research/zurich/woko_properties.json`, read in the browser, Dec 2026): every one is on the map. Settled from it: Rebhüsliweg has 65 rooms; Am Wasser has 4 studios (56 rooms in all). Google Maps "student dormitory" searches for Zurich and Winterthur found one house we lacked, **Turicerhaus** (Nordstrasse 22, AV Turicia, 20 rooms, CHF 300–600), now added. The unnamed "dormitory" buildings in OpenStreetMap (Winterthur St. Gallerstrasse 30, Klosterstrasse 14, Grüzefeldstrasse 27/29, Bleichestrasse 9, Eichgutstrasse 15; Zurich Rötelstrasse 98, Forchstrasse 91) are not WOKO houses and have no student listing on Google, so they were left out.
-  - University lists (Dec 2026): the ZHdK guide (Oct 2023) names 11 providers, all already on the map; VSUZH, UZH and ETH pages point only to WOKO, JUWO, the Housing Office and portals; the Housing Office's "further search alternatives" needs an ETH login. Not found as student housing: Foyer Hottingen, CVJM/YMCA. Fraternity houses: only Turicerhaus. The Ius Alumni House is WOKO Sophienstrasse 1 (law students, apply by 15 May). Added off the map: Wohnen für Hilfe (Pro Senectute) and student flats in the city's care centres.
+  - University lists (Dec 2026): the ZHdK guide (Oct 2023) names 11 providers, all already on the map; VSUZH, UZH and ETH pages point only to WOKO, JUWO, the Housing Office and portals; the Housing Office's "further search alternatives" needs an ETH login. Not found as student housing: Foyer Hottingen, CVJM/YMCA. Fraternity houses: only Turicerhaus. The Ius Alumni House is WOKO Sophienstrasse 1 (law students, apply by 15 May). Open questions settled: Hillel-Haus is at Guggachstrasse 25 (Google entry matches the AKL description); Turicerhaus is for AV Turicia members; Türmlihuus applies through room ads; SSWZ Schaffhauserstrasse plans completion in 2027; Student Village rents from room ads (about CHF 775–985). Added off the map: Wohnen für Hilfe (Pro Senectute) and student flats in the city's care centres.
 - **Heilbronn**: third city with 24 residences (`research/heilbronn/details.json`), travel times to TUM Campus Heilbronn from EFA-BW (`tools/transit_heilbronn.py`), Google Maps for all 24 (21 with a listing).
 - **Code**: refactor (CSS by component, colours as variables, one render function per panel section, data checks in `tools/check_data.py`, U6 names dropped, mobile layout); legend rows hide and show their dorms; search box; editable dorm number.

@@ -322,7 +322,7 @@
       "ch": "select",
       "chips": [
         ["check", "Jewish students only"],
-        ["check", "Address not published; marker is approximate"]
+        ["check", "Age 18–28 (ZHdK)"]
       ],
       "how": "Contact the Hauseigentümerverband Zürich (hev@hev-zuerich.ch, +41 44 487 17 00), which lets the rooms",
       "when": "Not published on the website; usually fully let, so ask early",
@@ -341,8 +341,8 @@
         "Eligibility: Jewish adults aged 18–28 (ZHdK guide, Sept 2026)"
       ],
       "area": "north",
-      "lng": 8.5435,
-      "lat": 47.4035,
+      "lng": 8.53724,
+      "lat": 47.39671,
       "rating": "No Google listing",
       "rev": {
         "good": [],
@@ -351,36 +351,43 @@
       },
       "conn": {
         "station": "ETH Zentrum",
-        "door": 20,
+        "door": 17,
         "steps": [
           {
             "kind": "walk",
-            "text": "to the stop Hirschwiesenstrasse",
-            "time": "7 min"
+            "text": "to the stop Guggachstrasse",
+            "time": "5 min"
           },
           {
             "kind": "tram",
-            "line": "10",
-            "text": "Hirschwiesenstrasse → Haldenbach",
-            "time": "9 min",
-            "color": "#e12472"
+            "line": "7",
+            "text": "Guggachstrasse → Haldenegg",
+            "time": "6 min",
+            "color": "#000000"
+          },
+          {
+            "kind": "tram",
+            "line": "6",
+            "text": "Haldenegg → ETH/Universitätsspital",
+            "time": "2 min",
+            "color": "#ca7d3c"
           },
           {
             "kind": "walk",
             "text": "to CAB",
-            "time": "4 min"
+            "time": "3 min"
           }
         ]
       },
-      "campus": 20,
+      "campus": 17,
       "also": [
         {
           "to": "ETH Hönggerberg",
-          "min": 25
+          "min": 18
         },
         {
           "to": "UZH Informatik (Oerlikon)",
-          "min": 15
+          "min": 17
         }
       ],
       "apply": {
@@ -1920,7 +1927,7 @@
       ],
       "how": "Apply online on studentvillage.ch when rooms are listed as free",
       "when": "Not published; notice is 2 months to any month end, so rooms free up all year",
-      "rent": "Not published on the website · furnished rooms and studios 12–19 m²",
+      "rent": "Not published by Livit; room ads (2025) show about CHF 775–985 incl. utilities (e.g. 17 m² room CHF 870 + 115) · furnished rooms and studios 12–19 m²",
       "wait": "Website says all rooms are let (Dec 2026); no waiting list shown",
       "note": "On the ETH Hönggerberg campus: three timber buildings, 497 rooms, 2 guest rooms, music rooms and a common room. Notice 2 months to the end of any month.",
       "rooms": [
@@ -2106,7 +2113,7 @@
       ],
       "how": "Online form on livingscience.ch, shown only while the waiting list is open",
       "when": "Waiting list full; the form reopens without a fixed date",
-      "rent": "Not published on the website · furnished rooms, each with own bathroom",
+      "rent": "Not published (Dec 2026; not in room ads either) · furnished rooms, each with own bathroom",
       "wait": "Waiting lists full, no new applications (website, Dec 2026)",
       "note": "On the ETH Hönggerberg campus. 404 furnished rooms as one-room studios and rooms in 2- and 6-room WGs; every room has its own shower/WC.",
       "rooms": [
@@ -3298,13 +3305,13 @@
       "ch": "select",
       "chips": [
         ["ok", "Yes, students"],
-        ["check", "House of a student association (AV Turicia)"]
+        ["check", "For members of AV Turicia (student society)"]
       ],
-      "how": "Contact the house head (Hauschef) through the Turicia website",
+      "how": "Contact the house head (Hauschef) through the Turicia website; living here means joining the society",
       "when": "Not published; ask when a room comes free",
       "rent": "CHF 300–600 depending on room size",
       "wait": "Not published",
-      "note": "20 rooms of different sizes, partly furnished, with WLAN and a washbasin; showers and WCs on each floor; one shared kitchen on the 2nd floor; a party cellar used by the association. Founded 1963 to give students at Zurich universities cheap rooms near the universities. Whether membership of AV Turicia is expected is not stated.",
+      "note": "20 rooms of different sizes, partly furnished, with WLAN and a washbasin; showers and WCs on each floor; one shared kitchen on the 2nd floor; a party cellar used by the association. Founded 1963 to give students at Zurich universities cheap rooms near the universities. The association says the house is open to every member who is still studying, so expect to join AV Turicia (a colour-bearing student society founded 1860, weekly evening meetings, commitment expected).",
       "rooms": [
         {
           "kind": "room",
@@ -10333,7 +10340,7 @@
       ],
       "how": "Booking request through Empa's guesthouse page, with proof of study",
       "when": "Any time, if rooms are free",
-      "rent": "Not published here (ETH students pay the external price) · furnished rooms and 1.5-room flats",
+      "rent": "Not published online; ask gaestehaus@empa.ch. ETH students pay the external price, which includes all utilities, linen, cleaning of common rooms · furnished rooms and 1.5-room flats",
       "wait": "Depends on Empa/Eawag demand",
       "note": "Priority for Empa/Eawag trainees, interns, PhDs and guests; ETH students pay the external price; stay at most 1 year. Minergie building next to the Empa/Eawag campus.",
       "rooms": [

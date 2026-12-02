@@ -4558,40 +4558,6 @@
    }
   ]
  },
- "other-hillel-haus-z-rich": {
-  "conn": {
-   "door": 20,
-   "steps": [
-    {
-     "kind": "walk",
-     "text": "to the stop Hirschwiesenstrasse",
-     "time": "7 min"
-    },
-    {
-     "kind": "tram",
-     "line": "10",
-     "text": "Hirschwiesenstrasse → Haldenbach",
-     "time": "9 min",
-     "color": "#e12472"
-    },
-    {
-     "kind": "walk",
-     "text": "to CAB",
-     "time": "4 min"
-    }
-   ]
-  },
-  "also": [
-   {
-    "to": "ETH Hönggerberg",
-    "min": 25
-   },
-   {
-    "to": "UZH Informatik (Oerlikon)",
-    "min": 15
-   }
-  ]
- },
  "other-wohnhaus-pro-filia": {
   "conn": {
    "door": 18,
@@ -5690,6 +5656,47 @@
    {
     "to": "UZH Informatik (Oerlikon)",
     "min": 21
+   }
+  ]
+ },
+ "other-hillel-haus-z-rich": {
+  "conn": {
+   "door": 17,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Guggachstrasse",
+     "time": "5 min"
+    },
+    {
+     "kind": "tram",
+     "line": "7",
+     "text": "Guggachstrasse → Haldenegg",
+     "time": "6 min",
+     "color": "#000000"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Haldenegg → ETH/Universitätsspital",
+     "time": "2 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 18
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 17
    }
   ]
  }

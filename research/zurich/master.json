@@ -2094,21 +2094,21 @@
  {
   "name": "Hillel-Haus Zürich",
   "operator": "Augustin Keller Loge (B'nai B'rith); letting via HEV Zürich",
-  "address": "Zürich-Oerlikon (street not published; ask HEV Zürich, Albisstrasse 28)",
+  "address": "Guggachstrasse 25, 8057 Zürich",
   "url": "https://www.akl.ch/projekte/hillel-haus-zuerich",
   "places": 25,
   "eligibility": "Jewish young people in education (ZHdK guide: age 18-28).",
   "special": "25 furnished single rooms with kitchenette, kosher communal kitchen, library; close to UZH Irchel.",
   "rent_hint": null,
-  "lat": 47.4035,
-  "lng": 8.5435,
+  "lat": 47.39671,
+  "lng": 8.53724,
   "group": "other",
   "status": "open",
   "sources": [
    "https://www.akl.ch/projekte/hillel-haus-zuerich",
-   "https://zhdk.ch/file/live/7e/7ec341e3d8192cd26fd46273c296132b3aaff0a2/20231023_wohnen_in_zuerich_und_winterthur_pub.pdf"
+   "https://zhdk.ch/file/live/7e/7ec341e3d8192cd26fd46273c296132b3aaff0a2/20231023_wohnen_in_zuerich_und_winterthur_pub.pdf",
+   "Google Maps entry \"Hillel-Haus\" at Guggachstrasse 25; AKL: quiet residential street near UZH Irchel"
   ],
-  "approx": true,
   "id": "other-hillel-haus-z-rich"
  },
  {
