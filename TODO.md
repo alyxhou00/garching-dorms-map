@@ -42,6 +42,15 @@ Open research items. Each one is a job for one subagent at most.
 
 - [x] **Transit times.** All 133 dorms have connections (search.ch, Dec 2026).
 - [ ] **Placeholders.** Dorms whose details are still missing say so on the map. Fill them in once the details round is done.
+- [ ] **Last: when to start searching and applying.** Once the Zurich data is complete, answer in both Traditional Chinese and Thai (Thai marks it as important): given ETH's admission dates and what we know about every dorm, when is the best time to start searching for a room and to apply? ETH dates for the MSc start in autumn 2027:
+  - online application (MSc, ESOP, direct doctorate): 1–30 Nov 2026 (deadline 30 Nov, 11:59 CET)
+  - admission decision: by the end of March 2027; ESOP decision (about 60 scholarships) also at the end of March
+  - confirmation of registration, for the visa: from May 2027
+  - semester start: Monday, 20 September 2027
+
+## All cities
+
+- [ ] **How many people share a bathroom and a kitchen.** For every room type, record how many people share one bathroom and how many share one kitchen. Add it to the data and show it in the room-type list. Do this for Zurich, retroactively for Munich, and for Heilbronn as it is added.
 
 ## Code
 
