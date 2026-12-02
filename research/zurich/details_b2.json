@@ -24,7 +24,8 @@
    "https://www.woko.ch/unser-angebot/wer-ist-mietberechtigt",
    "https://sswz.ch/liegenschaften/",
    "https://www.zhaw.ch/en/study/before-your-studies/student-accommodation"
-  ]
+  ],
+  "facts_other": []
  },
  {
   "id": "woko-karl-heid-strasse-6-8",
@@ -339,8 +340,7 @@
   ],
   "places": 169,
   "facts_other": [
-   "Designed by Novaron Architekten, built by Halter AG in 2009; residents cook together in a large industrial kitchen (sswz.ch)",
-   "Two residents advertised sublets on WOKO for Dec 2026 at CHF 650 and 750 (woko.ch available units, Dec 2026)"
+   "Designed by Novaron Architekten, built by Halter AG in 2009; residents cook together in a large industrial kitchen (sswz.ch)"
   ],
   "sources": [
    "https://www.woko.ch/en/our-service/properties/zuerich/meierwiesenstrasse-62",
@@ -1128,7 +1128,6 @@
   "facts_other": [
    "ZHAW: the Türmlihuus is part of WOKO but recruits its tenants itself (zhaw.ch)",
    "Built 1726 around a tower of the medieval town wall; city bought it in 1959, turned into a student residence in the 1970s; WOKO manages it since 2016; volunteer-run Türmli-Bar in the cellar and tower (winterthur-glossar.ch)",
-   "A resident ad offered a partly furnished 4th-floor room with washbasin for CHF 551 incl. utilities; two WCs and two showers shared by 7 on the floor (flatfox.ch, via search summary, date not shown)",
    "Another ad: about 17 m², CHF 583, unfurnished except wardrobe and washbasin, min. 6 months (weegee.ch, via search summary, date not shown)"
   ],
   "sources": [
@@ -1247,8 +1246,7 @@
   ],
   "places": 234,
   "facts_other": [
-   "Built by the pension fund Stiftung Abendrot on canton land; around 400 USZ staff and students live there since summer 2018 (halter.ch, arbonia.com, immobilienbusiness.ch, via search summaries)",
-   "A resident offered a one-month studio sublet from 10 Dec 2026 for CHF 1,180 (woko.ch available units, Dec 2026)"
+   "Built by the pension fund Stiftung Abendrot (Binz 111): 417 units, 180 studios for USZ staff and about 237 rooms and studios for students let by WOKO; students moved in in September 2018 (WOKO annual report 2018, Halter AG)"
   ],
   "sources": [
    "https://www.woko.ch/en/our-service/properties/zuerich/uetlibergstrasse-111",
