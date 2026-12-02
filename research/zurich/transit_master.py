@@ -1,5 +1,7 @@
 import json, os, sys, time
-sys.path.insert(0, r"D:\Code\garching-dorms-map\tools")
+HERE = os.path.dirname(os.path.abspath(__file__))
+os.chdir(HERE)
+sys.path.insert(0, os.path.join(HERE, "..", "..", "tools"))
 import transit_zurich as tz
 import urllib.error
 _q = tz.query
