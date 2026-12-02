@@ -265,11 +265,16 @@
       "area": "zentrum",
       "lng": 8.544761,
       "lat": 47.384396,
-      "rating": "Not looked up yet",
+      "rating": "3.8 ★ (16)",
       "rev": {
-        "good": [],
+        "good": [
+          "Friendly, family-like atmosphere",
+          "Cultural evenings and community",
+          "Feels like home",
+          "Nice view"
+        ],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "10 written reviews read (of 16 ratings), newest 6 months ago; mostly 5 stars."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -328,11 +333,11 @@
       "area": "north",
       "lng": 8.5435,
       "lat": 47.4035,
-      "rating": "Not looked up yet",
+      "rating": "No Google listing",
       "rev": {
         "good": [],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "only a bare address entry for Guggachstrasse 25 with no reviews, so no listing for the house itself."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -481,11 +486,11 @@
       "area": "north",
       "lng": 8.537952,
       "lat": 47.399497,
-      "rating": "Not looked up yet",
+      "rating": "4.6 ★ (9)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": ["Central but quiet location", "Uni and ETH within 15 min", "Renovated rooms, own bathroom each"],
+        "bad": ["Little socializing (older review)", "Management called unprofessional (6 years ago)"],
+        "basis": "all 3 written reviews (of 9 ratings), newest a year ago."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -2009,11 +2014,11 @@
       "area": "winterthur",
       "lng": 8.712903,
       "lat": 47.492198,
-      "rating": "Not looked up yet",
+      "rating": "4.3 ★ (10)",
       "rev": {
-        "good": [],
+        "good": ["Excellent rooms", "Recommended to students"],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "3 written reviews read (of 10 ratings), newest 6 months ago; two 5-star, one 3-star."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -2193,11 +2198,11 @@
       "area": "zentrum",
       "lng": 8.545633,
       "lat": 47.380148,
-      "rating": "Not looked up yet",
+      "rating": "4.6 ★ (5)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": ["Short walk to ETH", "Bright common areas with amenities", "Good boarding house"],
+        "bad": ["Kitchen could be cleaner"],
+        "basis": "3 ratings read, 2 with text (7 and 4 years old); newest a year ago, star-only."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -2281,11 +2286,16 @@
       "area": "zentrum",
       "lng": 8.545325,
       "lat": 47.378571,
-      "rating": "Not looked up yet",
+      "rating": "3.9 ★ (43)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": [
+          "Central, walking distance to ETH and UZH",
+          "Affordable",
+          "Spacious, comfortable rooms",
+          "Friendly residents"
+        ],
+        "bad": ["Outdated rooms, hard to darken, insects (1-star, a year ago)"],
+        "basis": "10 written reviews read (of 43 ratings), default sort, not newest; newest 2 months ago."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -2365,11 +2375,16 @@
       "area": "lake",
       "lng": 8.8356,
       "lat": 47.224647,
-      "rating": "Not looked up yet",
+      "rating": "4.4 ★ (28)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": [
+          "Lake and mountain view",
+          "Spacious living room",
+          "Good neighbours and parties",
+          "Helps focus on studies"
+        ],
+        "bad": ["Bike obligation mentioned", "One 2-star review, left without regret (7 years ago)"],
+        "basis": "3 written reviews read (of 28 ratings), newest 2 years ago."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -2470,11 +2485,16 @@
       "area": "zentrum",
       "lng": 8.553951,
       "lat": 47.387194,
-      "rating": "Not looked up yet",
+      "rating": "4.1 ★ (35)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": ["Friendly students and atmosphere", "Good for longer stays", "Central location"],
+        "bad": [
+          "Old rooms",
+          "Shared kitchen used by 60+ people",
+          "Management sometimes hard to deal with",
+          "Single rooms small"
+        ],
+        "basis": "10 written reviews read (of 35 ratings), newest about a year ago, most 2-5 years old. Listed as a hotel, so reviews mix guests and residents."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -2860,11 +2880,11 @@
       "area": "zentrum",
       "lng": 8.55408,
       "lat": 47.361549,
-      "rating": "Not looked up yet",
+      "rating": "5.0 ★ (3)",
       "rev": {
-        "good": [],
+        "good": ["Very social concept", "Nice residents"],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "all 3 ratings read; only 1 has text (4 years ago), the other 2 are star-only (7 and 8 years ago)."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -2937,11 +2957,11 @@
       "area": "north",
       "lng": 8.533534,
       "lat": 47.393494,
-      "rating": "Not looked up yet",
+      "rating": "No rating (0 reviews)",
       "rev": {
         "good": [],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "listing exists at the address but shows no rating and no written reviews."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -3018,11 +3038,11 @@
       "area": "winterthur",
       "lng": 8.752771,
       "lat": 47.508013,
-      "rating": "Not looked up yet",
+      "rating": "No rating (0 reviews)",
       "rev": {
         "good": [],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "shared listing shows no rating and no written reviews."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -3111,11 +3131,11 @@
       "area": "winterthur",
       "lng": 8.751699,
       "lat": 47.502939,
-      "rating": "Not looked up yet",
+      "rating": "No rating (0 reviews)",
       "rev": {
         "good": [],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "shared listing shows no rating and no written reviews."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -3207,11 +3227,11 @@
       "area": "zentrum",
       "lng": 8.564506,
       "lat": 47.367187,
-      "rating": "Not looked up yet",
+      "rating": "4.4 ★ (10)",
       "rev": {
-        "good": [],
+        "good": ["Good place for students", "Cozy accommodation", "Nice residence"],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "3 written reviews read (of 10 ratings), newest 11 months ago; the other ratings have no text."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -3367,11 +3387,11 @@
       "area": "lake",
       "lng": 8.66964,
       "lat": 47.231415,
-      "rating": "Not looked up yet",
+      "rating": "No Google listing",
       "rev": {
         "good": [],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "the only match is a listing categorised as a store (2 star-only ratings, 7 years old), probably not the house, so no reviews."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -9682,11 +9702,11 @@
       "area": "south",
       "lng": 8.593101,
       "lat": 47.363867,
-      "rating": "Not looked up yet",
+      "rating": "4.1 ★ (36)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": ["Cheap for Zurich", "International, friendly crowd", "Renovated, clean", "Friendly, helpful staff"],
+        "bad": ["Old rooms in parts", "Shared washroom and kitchen"],
+        "basis": "10 written reviews read (of 36 ratings), in default order (not sorted by newest); newest 4 weeks ago, most 3-9 years old. The listing is Studentenhaus Danho at Loorenstrasse 74, i.e. this house."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -9759,11 +9779,11 @@
       "area": "winterthur",
       "lng": 8.770903,
       "lat": 47.457645,
-      "rating": "Not looked up yet",
+      "rating": "No Google listing",
       "rev": {
         "good": [],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "no listing found for SWG Tössblick in Kollbrunn after two searches; results showed only other Winterthur listings."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -9863,11 +9883,16 @@
       "area": "winterthur",
       "lng": 8.718299,
       "lat": 47.490048,
-      "rating": "Not looked up yet",
+      "rating": "5.0 ★ (9)",
       "rev": {
-        "good": [],
+        "good": [
+          "Warm, friendly atmosphere",
+          "Helpful owner who cares",
+          "Good train connection",
+          "Utilities included in rent, good for studying"
+        ],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "3 written reviews read (of 9 ratings), newest 3 months ago; all 5 stars."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -9961,11 +9986,11 @@
       "area": "winterthur",
       "lng": 8.71996,
       "lat": 47.504773,
-      "rating": "Not looked up yet",
+      "rating": "No Google listing",
       "rev": {
         "good": [],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "no listing for Schützenstrasse 56; the search only showed Studentenwohnen Winterthur (Livit) and Türmlihuus."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -10059,11 +10084,11 @@
       "area": "zentrum",
       "lng": 8.566701,
       "lat": 47.348487,
-      "rating": "Not looked up yet",
+      "rating": "No rating (0 reviews)",
       "rev": {
         "good": [],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "listing exists at the address but shows no rating and no written reviews."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -10146,11 +10171,11 @@
       "area": "towns",
       "lng": 8.570049,
       "lat": 47.346907,
-      "rating": "Not looked up yet",
+      "rating": "No Google listing",
       "rev": {
         "good": [],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "no listing for the house itself, so no reviews. Searches for the address and the operator name returned only the Danho listing at Loorenstrasse 74 or a bare address."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -10233,11 +10258,15 @@
       "area": "towns",
       "lng": 8.606688,
       "lat": 47.404891,
-      "rating": "Not looked up yet",
+      "rating": "4.0 ★ (25)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": ["Spacious, well-equipped apartments"],
+        "bad": [
+          "Mice in kitchen and broken appliances (2 years ago)",
+          "Train noise and night track work",
+          "One reviewer alleges missing kitchen utensils"
+        ],
+        "basis": "3 written reviews read (of 25 ratings), newest 2 years ago."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -10318,11 +10347,16 @@
       "area": "zentrum",
       "lng": 8.537653,
       "lat": 47.390825,
-      "rating": "Not looked up yet",
+      "rating": "3.6 ★ (7)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": ["Fully furnished studio, flexible stay", "A bit pricey but saves hassle"],
+        "bad": [
+          "Repairs not done (leaking showers, broken towel dryer)",
+          "Trash not collected for a month",
+          "Very expensive for the service",
+          "Booking dispute in one review"
+        ],
+        "basis": "3 written reviews read (of 7 ratings), newest 3 months ago; two of three are 1-star."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -10399,11 +10433,11 @@
       "area": "west",
       "lng": 8.528829,
       "lat": 47.379298,
-      "rating": "Not looked up yet",
+      "rating": "3.7 ★ (254)",
       "rev": {
         "good": [],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "254 ratings, but the reviews list would not open on this hotel-type listing (only Overview, Prices, About), so no written reviews read. Unsure whether it is the same product as City Pop Zurich City."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -10479,11 +10513,11 @@
       "area": "north",
       "lng": 8.550452,
       "lat": 47.404078,
-      "rating": "Not looked up yet",
+      "rating": "3.9 ★ (15)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": ["Clean, fully equipped and fresh apartment", "Good concept and location"],
+        "bad": ["Weak support", "Hard bed, photos not like reality", "Missing towels, blanket and soap holder"],
+        "basis": "3 written reviews read (of 15 ratings), newest 5 months ago."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -10550,11 +10584,16 @@
       "area": "north",
       "lng": 8.554769,
       "lat": 47.412426,
-      "rating": "Not looked up yet",
+      "rating": "3.9 ★ (50)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": [
+          "Good location, about 10 min from Oerlikon station",
+          "Well equipped rooms",
+          "Good for newcomers (confirmation of stay)",
+          "Good value for money (one review)"
+        ],
+        "bad": ["High price", "Air conditioning does not work in heat", "Support response unhelpful"],
+        "basis": "3 written reviews read (of 50 ratings), newest a month ago; default sort, not newest."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -10628,11 +10667,15 @@
       "area": "north",
       "lng": 8.555342,
       "lat": 47.414606,
-      "rating": "Not looked up yet",
+      "rating": "3.7 ★ (12)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": ["Modern concept and good equipment", "Helpful staff (some reviews)"],
+        "bad": [
+          "Bathroom drain blocked, repeated fix claims",
+          "Ventilation not adjustable, flat very hot",
+          "Support issues"
+        ],
+        "basis": "3 written reviews read (of 12 ratings), newest 8 months ago; two of three are 2-star."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -10701,11 +10744,19 @@
       "area": "west",
       "lng": 8.486584,
       "lat": 47.39431,
-      "rating": "Not looked up yet",
+      "rating": "4.1 ★ (61)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": [
+          "Good location",
+          "Furniture and electrics fine for one long stay",
+          "Housekeeping sent after a complaint"
+        ],
+        "bad": [
+          "Overheating, no cooling in summer",
+          "Some rooms not clean at check-in",
+          "Strongly negative on support and value (1-star)"
+        ],
+        "basis": "3 written reviews read (of 61 ratings), newest 2 months ago; 2 of the 3 are 1-star. Default sort, not newest."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -10784,11 +10835,15 @@
       "area": "baden",
       "lng": 8.304587,
       "lat": 47.48027,
-      "rating": "Not looked up yet",
+      "rating": "2.7 ★ (32)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": [
+          "Well equipped kitchen, sheets provided",
+          "Clean on check-in",
+          "App booking with cleaning and extra towels"
+        ],
+        "bad": ["Little privacy, not like home", "Construction noise on site", "Irregular billing (one review)"],
+        "basis": "3 written reviews read (of 32 ratings), all about 10 months old; mixed (5, 1, 5 stars)."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -10955,11 +11010,16 @@
       "area": "towns",
       "lng": 8.584837,
       "lat": 47.448587,
-      "rating": "Not looked up yet",
+      "rating": "4.7 ★ (16)",
       "rev": {
-        "good": [],
+        "good": [
+          "Friendly community",
+          "Modern, spacious rooms",
+          "Gym, coworking and yoga in the building",
+          "Kind staff"
+        ],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "3 written reviews read (of 16 ratings), newest 5 months ago; all 5 stars."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -11052,11 +11112,11 @@
       "area": "zentrum",
       "lng": 8.562956,
       "lat": 47.373268,
-      "rating": "Not looked up yet",
+      "rating": "No rating (0 reviews)",
       "rev": {
         "good": [],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "listing exists for the houses but has no rating and no written reviews."
       },
       "conn": {
         "station": "ETH Zentrum",

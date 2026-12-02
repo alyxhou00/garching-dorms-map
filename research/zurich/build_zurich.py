@@ -66,6 +66,7 @@ for e in master:
         x["rating"] = "Not looked up yet"
         x["rev"] = {"good": [], "bad": [], "basis": "not looked up yet (see TODO.md)."}
     x["rev"].setdefault("good", []); x["rev"].setdefault("bad", []); x["rev"].setdefault("basis", "")
+    x["rev"] = {**x["rev"], "good": [t[:1].upper() + t[1:] for t in x["rev"]["good"]], "bad": [t[:1].upper() + t[1:] for t in x["rev"]["bad"]]}
     # transit
     if t and t.get("conn"):
         steps = [dict(s, time=s["time"].replace("0 min", "1 min") if s["time"] == "0 min" else s["time"]) for s in t["conn"]["steps"]]

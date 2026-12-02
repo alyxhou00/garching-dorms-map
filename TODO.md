@@ -25,9 +25,8 @@ Open research items. Each one is a job for one subagent at most.
   - the ETH Housing Office (wohnen.ethz.ch, including "further search alternatives", which needs an ETH login)
   - the UZH/ETH partner residences
   - VSETH, VSUZH, ZHAW, the ZHdK guide (PDF, Oct 2023), PHZH and OST
-- [ ] **Google Maps reviews still missing:**
-  - batch 3 stopped after 21 of 52 houses; the remaining JUWO, church, Winterthur and co-living houses are still to do
-  - houses under 30 places were skipped on purpose
+- [x] **Google Maps reviews, batch 4** (Haiku agent, Dec 2026, `research/zurich/google_g4.json`): the 30 named houses, City Pop and TomoDomo. Most listings had only 3–10 written reviews read, in Google's default order. Unsure: City Pop 2Night (hotel listing, reviews would not open), Haus Justinus (listed as a hotel), Empa guesthouse.
+- [ ] **Google Maps reviews, small houses:** 63 small WOKO/JUWO houses (under 30 places) are still "not checked"; most have no own listing. Leads from Google: Genossenschaft Turicerhaus (5.0 ★, 10; not in our list), and Türmlihuus Winterthur has a listing (5.0 ★, 8) that is not attached yet.
 - [ ] **Student comments outside Google Maps** (not started): Reddit (r/ETHZ, r/zurich, r/UZH), students.ch, Polykum and ZS, NZZ and Tages-Anzeiger, resident ads on wgzimmer.ch and flatfox. These go into each dorm's `other` field.
 - [ ] **Second pass on details.** Re-check WOKO batch B's `facts_other`, which partly rests on search summaries.
 - [ ] **Open questions:**
