@@ -73,7 +73,7 @@ Open research items. Each one is a job for one subagent at most.
 ## Heilbronn
 
 - [x] Added as a third city (Dec 2026): 24 residences from one Sonnet research pass (`research/heilbronn/details.json`), travel times from EFA-BW (`tools/transit_heilbronn.py`), built with `research/heilbronn/build_heilbronn.py`.
-- [ ] **Google Maps rating and reviews** for the 24 houses (browser recipe in `research/zurich/recipe_gmaps.md`); results go to `research/heilbronn/google.json` as `[{id, rating, rev}]`, which the build script already reads.
+- [x] **Google Maps rating and reviews** (Haiku agent, Dec 2026, `research/heilbronn/google.json`): 21 of 24 have a listing. Unsure: whether "Wohnheim Stadtsiedlung" (Am Gesundbrunnen 34) is the Neckargartach micro-apartments; Rosenberg Quartier's listing is the hotel, so it has no rating.
 - [ ] **Comments outside Google Maps** (Reddit r/Heilbronn, TUM Heilbronn student groups, WG-Gesucht ads).
 - [ ] **Rents not published**: THE PLAZE, Stay4Job, Albrecht, Studibude, Lohtor, Käthchenhof, E|1 and the three i Live houses. W|27 and GEWO rents are TUM 2024 figures.
 - [ ] **Unconfirmed**: whether Rosenberg Quartier still takes students; approximate markers for Käthchenhof, Wohnraum Heilbronn, Stadtsiedlung, WH|1, E|1.

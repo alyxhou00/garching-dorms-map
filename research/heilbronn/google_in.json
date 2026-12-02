@@ -1,0 +1,122 @@
+[
+ {
+  "id": "caecilienstrasse-39",
+  "name": "Wohnheim Cäcilienstraße 39",
+  "street": "Cäcilienstraße 39, 74072 Heilbronn"
+ },
+ {
+  "id": "max-planck-str-27",
+  "name": "Wohnheim Max-Planck-Straße 27",
+  "street": "Max-Planck-Straße 27, 74081 Heilbronn"
+ },
+ {
+  "id": "gustav-berger-haus",
+  "name": "Gustav-Berger-Haus",
+  "street": "Max-Planck-Straße 31, 74081 Heilbronn"
+ },
+ {
+  "id": "w27",
+  "name": "W|27 (Wohnheim W27)",
+  "street": "Wilhelmstraße 27, 74072 Heilbronn"
+ },
+ {
+  "id": "urban-living",
+  "name": "i Live Urban Living Heilbronn",
+  "street": "Schmollerstraße 55/57, 74074 Heilbronn"
+ },
+ {
+  "id": "campus-living-paulinenstrasse",
+  "name": "i Live Campus Living Heilbronn",
+  "street": "Paulinenstraße 23-25, 74076 Heilbronn"
+ },
+ {
+  "id": "i-live-suedbahnhof",
+  "name": "i Live Campus Südbahnhof",
+  "street": "Happelstraße 84, 74074 Heilbronn"
+ },
+ {
+  "id": "paula",
+  "name": "PaulA",
+  "street": "Paulinenstraße 14/1, 74076 Heilbronn"
+ },
+ {
+  "id": "roberta",
+  "name": "RobertA",
+  "street": "Robert-Bosch-Straße 34, 74081 Heilbronn"
+ },
+ {
+  "id": "puropartment",
+  "name": "PUROpartment",
+  "street": "Weststraße 26, 74072 Heilbronn"
+ },
+ {
+  "id": "the-plaze",
+  "name": "THE PLAZE",
+  "street": "Karlstraße 31, 74072 Heilbronn"
+ },
+ {
+  "id": "lohtor",
+  "name": "Studentenwohnheim Lohtor",
+  "street": "Lohtorstraße 7, 74072 Heilbronn"
+ },
+ {
+  "id": "e1-josef-schwarz-schule",
+  "name": "E|1 Student Residence (Josef-Schwarz-Schule)",
+  "street": "Erich-Mendelsohn-Straße 30, 74076 Heilbronn (Neckarbogen)"
+ },
+ {
+  "id": "wh1-wollhaus-living",
+  "name": "WH|1 Wollhaus Living",
+  "street": "Near Am Wollhaus, 74072 Heilbronn (exact address not published)"
+ },
+ {
+  "id": "app-one",
+  "name": "Apartmenthaus I (APP one)",
+  "street": "Sontheimer Landwehr 1, 74074 Heilbronn"
+ },
+ {
+  "id": "app-two",
+  "name": "Apartmenthaus II (APP two)",
+  "street": "Robert-Bosch-Straße 45, 74081 Heilbronn"
+ },
+ {
+  "id": "albrecht",
+  "name": "Apartments Albrecht",
+  "street": "Sichererstraße 18, 74076 Heilbronn"
+ },
+ {
+  "id": "stay4job",
+  "name": "Stay4Job",
+  "street": "Schäfergasse 3, 74072 Heilbronn"
+ },
+ {
+  "id": "meine-studibude",
+  "name": "Meine Studibude",
+  "street": "Ludwigsburger Straße 4, 74080 Heilbronn"
+ },
+ {
+  "id": "wohnraum-heilbronn",
+  "name": "Wohnraum Heilbronn (WG rooms)",
+  "street": "Various addresses in Heilbronn (not published)"
+ },
+ {
+  "id": "stadtsiedlung-mikroapartments",
+  "name": "Mikro-Apartments Stadtsiedlung",
+  "street": "Next to SLK-Kliniken, Neckargartach, Heilbronn (street not published)"
+ },
+ {
+  "id": "rosenberg-quartier",
+  "name": "Rosenberg Quartier (Cäcilienstraße 10)",
+  "street": "Cäcilienstraße 10, 74072 Heilbronn"
+ },
+ {
+  "id": "kaethchenhof",
+  "name": "Appartmenthaus am Käthchenhof",
+  "street": "Near Marktplatz, 74072 Heilbronn (exact address not published)"
+ },
+ {
+  "id": "rheno-silesia",
+  "name": "Landsmannschaft Rheno-Silesia (Verbindungshaus)",
+  "street": "Auf dem Bau 6, 74081 Heilbronn"
+ }
+]

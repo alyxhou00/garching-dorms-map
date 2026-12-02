@@ -35,6 +35,8 @@ for e in details:
     g = google.get(e["id"])
     if g and g.get("rating"):
         x["rating"], x["rev"] = g["rating"], g.get("rev") or {"good": [], "bad": [], "basis": "no written reviews."}
+        cap = lambda t: t[:1].upper() + t[1:]
+        x["rev"] = {**x["rev"], "good": [cap(t) for t in x["rev"].get("good", [])], "bad": [cap(t) for t in x["rev"].get("bad", [])]}
     else:
         x["rating"], x["rev"] = "Not looked up yet", {"good": [], "bad": [], "basis": "not looked up yet (see TODO.md)."}
     t = transit.get(e["id"])

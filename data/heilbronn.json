@@ -117,11 +117,11 @@
         }
       ],
       "other": [],
-      "rating": "Not looked up yet",
+      "rating": "No Google listing",
       "rev": {
         "good": [],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "no listing for Apartments Albrecht after two searches (address search showed other places only)."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
@@ -170,11 +170,11 @@
         }
       ],
       "other": [],
-      "rating": "Not looked up yet",
+      "rating": "3.5 ★ (18)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": ["Friendly staff who solve problems quickly", "Close to the university", "New and clean facility"],
+        "bad": ["Some staff office largely unused (minor remark)"],
+        "basis": "no full review list reachable; only 3 review highlights shown (of 18 ratings), dates not visible."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
@@ -221,11 +221,18 @@
         }
       ],
       "other": [],
-      "rating": "Not looked up yet",
+      "rating": "4.0 ★ (37)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": ["Central location", "Kitchenette and elevator", "Management friendly in the past"],
+        "bad": [
+          "Very thin walls, noise from neighbours",
+          "Heating outages",
+          "Very slow internet (10 Mbit)",
+          "Cheap furnishings, lights and noisy fridge",
+          "Elevator often out for weeks",
+          "Slow or poor management"
+        ],
+        "basis": "3 written reviews read (of 37 ratings), newest 5 months ago; 2 are 1-2 years old."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
@@ -271,11 +278,11 @@
         }
       ],
       "other": [],
-      "rating": "Not looked up yet",
+      "rating": "5.0 ★ (1)",
       "rev": {
         "good": [],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "1 rating, 11 months old, no text. Listed as a condominium/furnished rental, not clearly a student residence."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
@@ -333,11 +340,15 @@
         }
       ],
       "other": [],
-      "rating": "Not looked up yet",
+      "rating": "2.5 ★ (17)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": ["None found in the 3 reviews read"],
+        "bad": [
+          "Deposit (800 EUR) not returned for months or years",
+          "No reply to emails or WhatsApp",
+          "Described as scam by a former tenant"
+        ],
+        "basis": "3 written reviews read (of 17 ratings), 2-6 years old; the deposit complaint is in all of them."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
@@ -384,11 +395,16 @@
         }
       ],
       "other": [],
-      "rating": "Not looked up yet",
+      "rating": "2.7 ★ (12)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": ["Few positives in the text read; internet and apartment mentioned as tags"],
+        "bad": [
+          "Deposit not returned (1500 EUR+ claim)",
+          "Cleaning fee charged after clean move-out",
+          "Unfriendly, unresponsive staff",
+          "Poor value for rent"
+        ],
+        "basis": "3 written reviews read (of 12 ratings), newest about a year ago; 3-year-old and 2-month-old reviews also seen."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
@@ -445,11 +461,11 @@
         }
       ],
       "other": [],
-      "rating": "Not looked up yet",
+      "rating": "No Google listing",
       "rev": {
         "good": [],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "no listing for Appartmenthaus am Käthchenhof after one search; results were holiday and serviced apartments."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
@@ -503,11 +519,11 @@
         }
       ],
       "other": [],
-      "rating": "Not looked up yet",
+      "rating": "5.0 ★ (2)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": ["Good and friendly place for students"],
+        "bad": ["None in the reviews read"],
+        "basis": "1 written review read (of 2 ratings), about a month old; the listing is at Erich-Mendelsohn-Straße 1, probably the same building."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
@@ -567,11 +583,11 @@
         }
       ],
       "other": [],
-      "rating": "Not looked up yet",
+      "rating": "No reviews",
       "rev": {
         "good": [],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "own listing exists but has no reviews."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
@@ -634,11 +650,11 @@
         "TUM Heilbronn lists the walk to campus as 14 min and the rent as €319.50 in a 2024 slide deck (TUM Service Point PDF, outdated)",
         "The STW page says about 2 km to the Bildungscampus, with good bus connections (stw.uni-heidelberg.de)"
       ],
-      "rating": "Not looked up yet",
+      "rating": "4.3 ★ (3)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": ["Only 5-star ratings without much text", "One reviewer says 'All right'"],
+        "bad": ["Hot water not always available"],
+        "basis": "all 3 ratings read (3 written texts, 1 without text), newest about 2 years ago."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
@@ -703,11 +719,17 @@
         }
       ],
       "other": [],
-      "rating": "Not looked up yet",
+      "rating": "4.3 ★ (26)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": [
+          "Modern design, everything needed",
+          "Community atmosphere",
+          "Friendly, quick management",
+          "Small gym and lounges",
+          "Central location"
+        ],
+        "bad": ["One 1-star review about property management (3 months ago)"],
+        "basis": "3 written reviews read (of 26 ratings), newest 3 months ago."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
@@ -769,11 +791,11 @@
         }
       ],
       "other": [],
-      "rating": "Not looked up yet",
+      "rating": "No own listing",
       "rev": {
         "good": [],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "the only Google listing is the Rosenberg Quartier hotel at Cäcilienstraße 10 (4.3 ★, 111 ratings), not the student rooms, so no reviews."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
@@ -840,11 +862,15 @@
       "other": [
         "TUM lists 205 single apartments and 7 double apartments (TUM Campus Heilbronn page)"
       ],
-      "rating": "Not looked up yet",
+      "rating": "3.9 ★ (46)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": ["Well furnished flats", "Quick help with problems", "Security surveillance"],
+        "bad": [
+          "Construction noise",
+          "Poor build quality, items often need replacing",
+          "Key card only, no spare key if locked out"
+        ],
+        "basis": "3 written reviews read (of 46 ratings), newest 2 years ago; the rest are 5 years old."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
@@ -906,11 +932,16 @@
       "other": [
         "A resident sublet advert showed €717 warm for one apartment, deposit €1,539 (listing found via search, unverified)"
       ],
-      "rating": "Not looked up yet",
+      "rating": "4.5 ★ (37)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": [
+          "Quiet",
+          "Well equipped and comfortable apartments",
+          "Supportive, responsive staff",
+          "Good location near supermarkets"
+        ],
+        "bad": ["One complaint about keys and money first"],
+        "basis": "4 written reviews read (of 37 ratings), newest about a year ago."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
@@ -976,11 +1007,17 @@
         }
       ],
       "other": [],
-      "rating": "Not looked up yet",
+      "rating": "2.5 ★ (6)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": ["One 5-star rating without text"],
+        "bad": [
+          "Rent too high",
+          "Poor administration and rental contracts",
+          "Weak internet",
+          "Bad smell in corridors",
+          "Short notice periods"
+        ],
+        "basis": "3 written reviews read (of 6 ratings), newest about a year ago; owner replies to each."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
@@ -1045,11 +1082,11 @@
         }
       ],
       "other": [],
-      "rating": "Not looked up yet",
+      "rating": "3.0 ★ (2)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": ["Tidy apartment"],
+        "bad": ["Deposit (734 EUR) not returned, emails unanswered"],
+        "basis": "2 written reviews read (of 2 ratings), newest about a year ago; 1 has no text."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
@@ -1108,11 +1145,11 @@
         }
       ],
       "other": [],
-      "rating": "Not looked up yet",
+      "rating": "No Google listing",
       "rev": {
         "good": [],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "no own listing for this scattered WG offer; search only showed general WG and hotel listings."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
@@ -1170,11 +1207,16 @@
         }
       ],
       "other": [],
-      "rating": "Not looked up yet",
+      "rating": "4.4 ★ (7)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": [
+          "Quiet and central location",
+          "Good public transport, 1 min to Stadtbahn",
+          "Good internet and quality apartments",
+          "Supermarket nearby"
+        ],
+        "bad": ["Unprofessional, unresponsive contact (cancelled viewings, no reply)"],
+        "basis": "3 written reviews read (of 7 ratings), newest 8 months ago; 2 are 2 years old."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
@@ -1233,11 +1275,11 @@
         }
       ],
       "other": [],
-      "rating": "Not looked up yet",
+      "rating": "2.8 ★ (4)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": ["Good location near Lidl, DM and Edeka", "Quiet, good for studying", "Clean and nice"],
+        "bad": ["100 EUR processing fee seen as a rip-off"],
+        "basis": "3 written reviews read (of 4 ratings), newest about a year ago; 2 are about 6 years old."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
@@ -1300,11 +1342,11 @@
         }
       ],
       "other": [],
-      "rating": "Not looked up yet",
+      "rating": "2.0 ★ (1)",
       "rev": {
         "good": [],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "no written reviews, only one rating (1 review by Tim, a year ago, no text)."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
@@ -1369,11 +1411,20 @@
         }
       ],
       "other": [],
-      "rating": "Not looked up yet",
+      "rating": "4.2 ★ (16)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": [
+          "Clean and tidy compared to nearby public dorm",
+          "Own kitchen and bath in each room",
+          "Flat sizes suit students",
+          "Feels like home"
+        ],
+        "bad": [
+          "Hot in summer",
+          "Administration and laundry complaints",
+          "One reviewer says good ratings are not deserved (3 years old)"
+        ],
+        "basis": "3 written reviews read (of 16 ratings), newest about a year ago."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
@@ -1436,11 +1487,11 @@
         }
       ],
       "other": [],
-      "rating": "Not looked up yet",
+      "rating": "5.0 ★ (10)",
       "rev": {
-        "good": [],
+        "good": ["Weekly open Wednesday Stammtisch", "Friendly people, nice conversations"],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "3 written reviews read (of 10 ratings), newest 2 months ago; this is a fraternity house (Verbindungshaus), not a standard dorm."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
@@ -1509,11 +1560,16 @@
         "TUM lists €297-315 for this hall in a 2024 slide deck (TUM Service Point PDF, outdated)",
         "DHBW International Office describes a 4-person suite option with 2 bathrooms in one STW hall (heilbronn.dhbw.de)"
       ],
-      "rating": "Not looked up yet",
+      "rating": "3.6 ★ (33)",
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": ["Very cheap rent", "Kitchen and rooms provided", "Shops within walking distance"],
+        "bad": [
+          "Building 31 described as worse than 27",
+          "Internet outage for 1.5 weeks",
+          "Rooms seen as poorly designed",
+          "Owner replies but no fixes mentioned"
+        ],
+        "basis": "4 written reviews read (of 33 ratings), newest 4 months ago; 2 of them 3-4 years old."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
@@ -1585,11 +1641,11 @@
         }
       ],
       "other": ["TUM lists €231-253 in a 2024 slide deck (TUM Service Point PDF, outdated)"],
-      "rating": "Not looked up yet",
+      "rating": "No reviews",
       "rev": {
         "good": [],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "own listing exists but has no reviews."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",

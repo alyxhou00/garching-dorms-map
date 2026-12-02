@@ -1,0 +1,745 @@
+[
+ {
+  "id": "caecilienstrasse-39",
+  "listing": "Wohnheim Studierendenwerk Heidelberg (Indoor lodging)",
+  "maps_url": "https://www.google.com/maps/place/Wohnheim+Studierendenwerk+Heidelberg/@49.137535,9.2185477,17z",
+  "rating": "4.3 ★ (3)",
+  "rev": {
+   "good": [
+    "only 5-star ratings without much text",
+    "one reviewer says 'All right'"
+   ],
+   "bad": [
+    "hot water not always available"
+   ],
+   "basis": "all 3 ratings read (3 written texts, 1 without text), newest about 2 years ago."
+  },
+  "raw": [
+   {
+    "stars": 3,
+    "age": "2 years ago",
+    "text": "Es gibt nicht immer warmes Wasser"
+   },
+   {
+    "stars": 5,
+    "age": "3 years ago",
+    "text": "All right"
+   },
+   {
+    "stars": 5,
+    "age": "6 years ago",
+    "text": ""
+   }
+  ],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "max-planck-str-27",
+  "listing": "Studentenwerk Heidelberg (Student dormitory)",
+  "maps_url": "https://www.google.com/maps/place/Studentenwerk+Heidelberg/@49.1219513,9.2045578,17z",
+  "rating": "3.6 ★ (33)",
+  "rev": {
+   "good": [
+    "very cheap rent",
+    "kitchen and rooms provided",
+    "shops within walking distance"
+   ],
+   "bad": [
+    "building 31 described as worse than 27",
+    "internet outage for 1.5 weeks",
+    "rooms seen as poorly designed",
+    "owner replies but no fixes mentioned"
+   ],
+   "basis": "4 written reviews read (of 33 ratings), newest 4 months ago; 2 of them 3-4 years old."
+  },
+  "raw": [
+   {
+    "stars": null,
+    "age": "4 months ago",
+    "text": "Lived here 6 semesters in the 1990s; lively student scene (text in German)."
+   },
+   {
+    "stars": null,
+    "age": "3 years ago",
+    "text": "Worst dorm experience; building 27 renovated, building 31 worse; 1.5 weeks without internet over Christmas."
+   },
+   {
+    "stars": null,
+    "age": "4 years ago",
+    "text": "Price okay, groceries within walking distance, not much else."
+   },
+   {
+    "stars": null,
+    "age": "overview",
+    "text": "Very cheap and rooms provided most of the time; kitchen room in use."
+   }
+  ],
+  "shared_listing": null,
+  "other_residences_seen": [
+   "Deine Studibude (4.4 ★ 7)"
+  ]
+ },
+ {
+  "id": "gustav-berger-haus",
+  "listing": "Gustav-Berger-Haus (Student dormitory)",
+  "maps_url": null,
+  "rating": "No reviews",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "own listing exists but has no reviews."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "w27",
+  "listing": "Studentisches Wohnen W27 (Student dormitory, Wilhelmstraße 27)",
+  "maps_url": "https://www.google.com/maps/place/Studentisches+Wohnen+W27/@49.1347725,9.2189564,17z",
+  "rating": "3.9 ★ (46)",
+  "rev": {
+   "good": [
+    "well furnished flats",
+    "quick help with problems",
+    "security surveillance"
+   ],
+   "bad": [
+    "construction noise",
+    "poor build quality, items often need replacing",
+    "key card only, no spare key if locked out"
+   ],
+   "basis": "3 written reviews read (of 46 ratings), newest 2 years ago; the rest are 5 years old."
+  },
+  "raw": [
+   {
+    "stars": null,
+    "age": "2 years ago",
+    "text": "Key card access; no spare key if you lock yourself out."
+   },
+   {
+    "stars": null,
+    "age": "5 years ago",
+    "text": "Flats well furnished, quick help; construction work causes noise."
+   },
+   {
+    "stars": null,
+    "age": "5 years ago",
+    "text": "Security surveillance; poor construction, parts often need replacing."
+   }
+  ],
+  "shared_listing": null,
+  "other_residences_seen": [
+   "shareside Studentenwohnheim WG One / WG Two (3.7 ★ 11)"
+  ]
+ },
+ {
+  "id": "urban-living",
+  "listing": "i Live - Urban Living Heilbronn (Student dormitory)",
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=i+Live+Urban+Living+Heilbronn",
+  "rating": "4.5 ★ (37)",
+  "rev": {
+   "good": [
+    "quiet",
+    "well equipped and comfortable apartments",
+    "supportive, responsive staff",
+    "good location near supermarkets"
+   ],
+   "bad": [
+    "one complaint about keys and money first"
+   ],
+   "basis": "4 written reviews read (of 37 ratings), newest about a year ago."
+  },
+  "raw": [
+   {
+    "stars": null,
+    "age": "a year ago",
+    "text": "Good experience over two years; comfortable, well maintained apartments, staff responsive."
+   },
+   {
+    "stars": null,
+    "age": "a year ago",
+    "text": "Quiet, well equipped, convenient location with supermarkets nearby; staff quick to handle issues."
+   },
+   {
+    "stars": null,
+    "age": "a year ago",
+    "text": "Positive stay; quiet and well equipped, staff helpful."
+   },
+   {
+    "stars": null,
+    "age": "unknown",
+    "text": "Complaint: money before keys (short text)."
+   }
+  ],
+  "shared_listing": null,
+  "other_residences_seen": [
+   "Student Dorm Lohtor (2.5 ★ 17)"
+  ]
+ },
+ {
+  "id": "campus-living-paulinenstrasse",
+  "listing": "i Live - Campus Living Heilbronn (Student dormitory)",
+  "maps_url": "https://www.google.com/maps/place/i+Live+-+Campus+Living+Heilbronn/@49.1477516,9.2209341,17z",
+  "rating": "3.5 ★ (18)",
+  "rev": {
+   "good": [
+    "friendly staff who solve problems quickly",
+    "close to the university",
+    "new and clean facility"
+   ],
+   "bad": [
+    "some staff office largely unused (minor remark)"
+   ],
+   "basis": "no full review list reachable; only 3 review highlights shown (of 18 ratings), dates not visible."
+  },
+  "raw": [
+   {
+    "stars": null,
+    "age": "highlight",
+    "text": "Staff friendly and gave good advice on solving problems quickly."
+   },
+   {
+    "stars": null,
+    "age": "highlight",
+    "text": "Staff office largely unused."
+   },
+   {
+    "stars": null,
+    "age": "highlight",
+    "text": "Close to the university, new and clean facility."
+   }
+  ],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "i-live-suedbahnhof",
+  "listing": "i Live - Campus Südbahnhof Heilbronn (Student dormitory)",
+  "maps_url": "https://www.google.com/maps/place/i+Live+-+Campus+S%C3%BCdbahnhof+Heilbronn/@49.1319474,9.2265059,17z",
+  "rating": "2.5 ★ (6)",
+  "rev": {
+   "good": [
+    "one 5-star rating without text"
+   ],
+   "bad": [
+    "rent too high",
+    "poor administration and rental contracts",
+    "weak internet",
+    "bad smell in corridors",
+    "short notice periods"
+   ],
+   "basis": "3 written reviews read (of 6 ratings), newest about a year ago; owner replies to each."
+  },
+  "raw": [
+   {
+    "stars": null,
+    "age": "a year ago",
+    "text": "Rent far too high, notice periods bad, internet not good, corridors smell."
+   },
+   {
+    "stars": null,
+    "age": "a year ago",
+    "text": "Bad administration, rooms clearly too expensive, poor rental contracts."
+   },
+   {
+    "stars": 5,
+    "age": "6 months ago",
+    "text": "No text; owner thanks for 5-star rating."
+   }
+  ],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "paula",
+  "listing": "PaulA (Student dormitory)",
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=PaulA+Paulinenstra%C3%9Fe+14+Heilbronn",
+  "rating": "4.0 ★ (37)",
+  "rev": {
+   "good": [
+    "central location",
+    "kitchenette and elevator",
+    "management friendly in the past"
+   ],
+   "bad": [
+    "very thin walls, noise from neighbours",
+    "heating outages",
+    "very slow internet (10 Mbit)",
+    "cheap furnishings, lights and noisy fridge",
+    "elevator often out for weeks",
+    "slow or poor management"
+   ],
+   "basis": "3 written reviews read (of 37 ratings), newest 5 months ago; 2 are 1-2 years old."
+  },
+  "raw": [
+   {
+    "stars": null,
+    "age": "5 months ago",
+    "text": "Worst student housing rented in Heilbronn: paper-thin walls; administration indifferent."
+   },
+   {
+    "stars": null,
+    "age": "a year ago",
+    "text": "Another bad experience with management; PaulA management was friendly in the past."
+   },
+   {
+    "stars": null,
+    "age": "2 years ago",
+    "text": "Cheap fittings, noisy fridge, 10 Mbit internet, heating often fails, lift out for weeks."
+   }
+  ],
+  "shared_listing": null,
+  "other_residences_seen": [
+   "Studentisches Wohnen E1 (5.0 ★ 2)"
+  ]
+ },
+ {
+  "id": "roberta",
+  "listing": "RobertA (Student dormitory)",
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=RobertA+Robert-Bosch-Stra%C3%9Fe+34+Heilbronn",
+  "rating": "4.2 ★ (16)",
+  "rev": {
+   "good": [
+    "clean and tidy compared to nearby public dorm",
+    "own kitchen and bath in each room",
+    "flat sizes suit students",
+    "feels like home"
+   ],
+   "bad": [
+    "hot in summer",
+    "administration and laundry complaints",
+    "one reviewer says good ratings are not deserved (3 years old)"
+   ],
+   "basis": "3 written reviews read (of 16 ratings), newest about a year ago."
+  },
+  "raw": [
+   {
+    "stars": null,
+    "age": "a year ago",
+    "text": "Private dorm, fine; cleaner than public dorm next door; own kitchen and bath; warm in summer."
+   },
+   {
+    "stars": null,
+    "age": "7 months ago",
+    "text": "Good idea, poor execution; rooms look good and feel like home."
+   },
+   {
+    "stars": 2.5,
+    "age": "3 years ago",
+    "text": "Edit to 2.5 stars; says good reviews are not justified."
+   }
+  ],
+  "shared_listing": null,
+  "other_residences_seen": [
+   "Deine Studibude (4.4 ★ 7)"
+  ]
+ },
+ {
+  "id": "puropartment",
+  "listing": "PUROpartment (Student dormitory)",
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=PUROpartment+Weststra%C3%9Fe+26+Heilbronn",
+  "rating": "4.3 ★ (26)",
+  "rev": {
+   "good": [
+    "modern design, everything needed",
+    "community atmosphere",
+    "friendly, quick management",
+    "small gym and lounges",
+    "central location"
+   ],
+   "bad": [
+    "one 1-star review about property management (3 months ago)"
+   ],
+   "basis": "3 written reviews read (of 26 ratings), newest 3 months ago."
+  },
+  "raw": [
+   {
+    "stars": 1,
+    "age": "3 months ago",
+    "text": "One of the worst experiences with a property management."
+   },
+   {
+    "stars": null,
+    "age": "3 years ago",
+    "text": "Modern apartments, everything needed, great community, management friendly and helpful."
+   },
+   {
+    "stars": null,
+    "age": "a year ago",
+    "text": "Modern, smart layout; small gym and lounges; management friendly, replies fast."
+   }
+  ],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "the-plaze",
+  "listing": "The Plaze Heilbronn (Housing complex)",
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=THE+PLAZE+Karlstra%C3%9Fe+31+Heilbronn",
+  "rating": "2.7 ★ (12)",
+  "rev": {
+   "good": [
+    "few positives in the text read; internet and apartment mentioned as tags"
+   ],
+   "bad": [
+    "deposit not returned (1500 EUR+ claim)",
+    "cleaning fee charged after clean move-out",
+    "unfriendly, unresponsive staff",
+    "poor value for rent"
+   ],
+   "basis": "3 written reviews read (of 12 ratings), newest about a year ago; 3-year-old and 2-month-old reviews also seen."
+  },
+  "raw": [
+   {
+    "stars": null,
+    "age": "2 months ago",
+    "text": "Very disappointing; contact person poor; general email gives no answer."
+   },
+   {
+    "stars": null,
+    "age": "a year ago",
+    "text": "Charged 3 hours of cleaning despite clean flat; a sweater was kept; cites unfair charges."
+   },
+   {
+    "stars": null,
+    "age": "3 years ago",
+    "text": "Terrible value; unfriendly staff; deposit not returned."
+   }
+  ],
+  "shared_listing": null,
+  "other_residences_seen": [
+   "shpija (no reviews)",
+   "Lohtorstr.41 HN Hinter Haus (no reviews)"
+  ]
+ },
+ {
+  "id": "lohtor",
+  "listing": "Student Dorm Lohtor / Studentenwohnheim Lohtor (Student housing center)",
+  "maps_url": "https://www.google.com/maps/place/Student+Dorm+Lohtor",
+  "rating": "2.5 ★ (17)",
+  "rev": {
+   "good": [
+    "none found in the 3 reviews read"
+   ],
+   "bad": [
+    "deposit (800 EUR) not returned for months or years",
+    "no reply to emails or WhatsApp",
+    "described as scam by a former tenant"
+   ],
+   "basis": "3 written reviews read (of 17 ratings), 2-6 years old; the deposit complaint is in all of them."
+  },
+  "raw": [
+   {
+    "stars": null,
+    "age": "6 years ago",
+    "text": "Deposit of 800 EUR still not returned after 9 months; no answer to emails or WhatsApp."
+   },
+   {
+    "stars": null,
+    "age": "2 years ago",
+    "text": "Deposit not returned after moving out in 2018; called and emailed many times."
+   },
+   {
+    "stars": null,
+    "age": "5 years ago",
+    "text": "Lived 6 months; deposit of 800 EUR still not returned after 8 months."
+   }
+  ],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "e1-josef-schwarz-schule",
+  "listing": "Studentisches Wohnen E1 (Student dormitory, listed at Erich-Mendelsohn-Straße 1)",
+  "maps_url": "https://www.google.com/maps/place/Studentisches+Wohnen+E1/@49.1454064,9.2099135,17z",
+  "rating": "5.0 ★ (2)",
+  "rev": {
+   "good": [
+    "good and friendly place for students"
+   ],
+   "bad": [
+    "none in the reviews read"
+   ],
+   "basis": "1 written review read (of 2 ratings), about a month old; the listing is at Erich-Mendelsohn-Straße 1, probably the same building."
+  },
+  "raw": [
+   {
+    "stars": null,
+    "age": "a month ago",
+    "text": "Good and friendly place for students."
+   },
+   {
+    "stars": null,
+    "age": "a month ago",
+    "text": "No text."
+   }
+  ],
+  "shared_listing": null,
+  "other_residences_seen": [
+   "Deine Studibude (4.4 ★ 7)"
+  ]
+ },
+ {
+  "id": "wh1-wollhaus-living",
+  "listing": "Studentisches Wohnen WH1 (Apartment building, Am Wollhaus 1)",
+  "maps_url": "https://www.google.com/maps/place/Studentisches+Wohnen+WH1/@49.1394995,9.2198949,17z",
+  "rating": "No reviews",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "own listing exists but has no reviews."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": [
+   "House Germany (no reviews)"
+  ]
+ },
+ {
+  "id": "app-one",
+  "listing": "GEWO AppOne (Student dormitory)",
+  "maps_url": "https://www.google.com/maps/place/GEWO+AppOne/@49.1266093,9.2044856,17z",
+  "rating": "2.8 ★ (4)",
+  "rev": {
+   "good": [
+    "good location near Lidl, DM and Edeka",
+    "quiet, good for studying",
+    "clean and nice"
+   ],
+   "bad": [
+    "100 EUR processing fee seen as a rip-off"
+   ],
+   "basis": "3 written reviews read (of 4 ratings), newest about a year ago; 2 are about 6 years old."
+  },
+  "raw": [
+   {
+    "stars": 5,
+    "age": "6 years ago",
+    "text": "Nice dorm, close to shops, 5 min walk to HHN, bike to campus; good for quiet study."
+   },
+   {
+    "stars": null,
+    "age": "a year ago",
+    "text": "Nice, clean, good location."
+   },
+   {
+    "stars": 1,
+    "age": "6 years ago",
+    "text": "Rip-off: 100 EUR processing fee lost."
+   }
+  ],
+  "shared_listing": null,
+  "other_residences_seen": [
+   "GEWO Wohnungsbaugenossenschaft Heilbronn eG (3.5 ★ 48, housing authority, not a residence)"
+  ]
+ },
+ {
+  "id": "app-two",
+  "listing": "GEWO AppTwo (Student dormitory)",
+  "maps_url": "https://www.google.com/maps/place/GEWO+AppTwo/@49.1208816,9.206832,17z",
+  "rating": "2.0 ★ (1)",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "no written reviews, only one rating (1 review by Tim, a year ago, no text)."
+  },
+  "raw": [
+   {
+    "stars": null,
+    "age": "a year ago",
+    "text": "No text."
+   }
+  ],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "albrecht",
+  "listing": null,
+  "maps_url": null,
+  "rating": "No Google listing",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "no listing for Apartments Albrecht after two searches (address search showed other places only)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": [
+   "shareside Studentenwohnheim WG One / WG Two (3.7 ★ 11, Paulinenstraße 43)"
+  ]
+ },
+ {
+  "id": "stay4job",
+  "listing": "stay4job (Condominium complex, Schäfergasse 3)",
+  "maps_url": "https://www.google.com/maps/place/stay4job/@49.1452137,9.220211,17z",
+  "rating": "5.0 ★ (1)",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "1 rating, 11 months old, no text. Listed as a condominium/furnished rental, not clearly a student residence."
+  },
+  "raw": [
+   {
+    "stars": 5,
+    "age": "11 months ago",
+    "text": "No text."
+   }
+  ],
+  "shared_listing": null,
+  "other_residences_seen": [
+   "Businessapartments Heilbronn (2.4 ★ 7)"
+  ]
+ },
+ {
+  "id": "meine-studibude",
+  "listing": "Deine Studibude (Student dormitory, Ludwigsburger Str. 4/4; address matches)",
+  "maps_url": "https://www.google.com/maps/place/Deine+Studibude/@49.139882,9.1904601,17z",
+  "rating": "4.4 ★ (7)",
+  "rev": {
+   "good": [
+    "quiet and central location",
+    "good public transport, 1 min to Stadtbahn",
+    "good internet and quality apartments",
+    "supermarket nearby"
+   ],
+   "bad": [
+    "unprofessional, unresponsive contact (cancelled viewings, no reply)"
+   ],
+   "basis": "3 written reviews read (of 7 ratings), newest 8 months ago; 2 are 2 years old."
+  },
+  "raw": [
+   {
+    "stars": null,
+    "age": "8 months ago",
+    "text": "Almost like a hotel; good internet, nice housemates, 1 minute to Stadtbahn."
+   },
+   {
+    "stars": null,
+    "age": "2 years ago",
+    "text": "Perfect location: quiet yet central, supermarket close, transport good."
+   },
+   {
+    "stars": 1,
+    "age": "2 years ago",
+    "text": "Viewings cancelled, no reply to calls or emails; unprofessional."
+   }
+  ],
+  "shared_listing": null,
+  "other_residences_seen": [
+   "WG-Zimmer Heilbronn (5.0 ★ 1, Wilhelmstraße 66)"
+  ]
+ },
+ {
+  "id": "wohnraum-heilbronn",
+  "listing": null,
+  "maps_url": null,
+  "rating": "No Google listing",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "no own listing for this scattered WG offer; search only showed general WG and hotel listings."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": [
+   "WG-Zimmer Heilbronn (5.0 ★ 1, Wilhelmstraße 66)"
+  ]
+ },
+ {
+  "id": "stadtsiedlung-mikroapartments",
+  "listing": "Wohnheim Stadtsiedlung (Apartment building, Am Gesundbrunnen 34)",
+  "maps_url": "https://www.google.com/maps/place/Wohnheim+Stadtsiedlung",
+  "rating": "3.0 ★ (2)",
+  "rev": {
+   "good": [
+    "tidy apartment"
+   ],
+   "bad": [
+    "deposit (734 EUR) not returned, emails unanswered"
+   ],
+   "basis": "2 written reviews read (of 2 ratings), newest about a year ago; 1 has no text."
+  },
+  "raw": [
+   {
+    "stars": null,
+    "age": "2 years ago",
+    "text": "Tidy apartment, but the agreed 734 EUR deposit was not returned; several emails unanswered."
+   },
+   {
+    "stars": null,
+    "age": "a year ago",
+    "text": "No text."
+   }
+  ],
+  "shared_listing": null,
+  "other_residences_seen": [
+   "Stadtsiedlung Heilbronn GmbH (3.7 ★ 178, housing society, not a residence)"
+  ]
+ },
+ {
+  "id": "rosenberg-quartier",
+  "listing": "Rosenberg Quartier (Hotel, Cäcilienstraße 10)",
+  "maps_url": "https://www.google.com/maps/place/Rosenberg+Quartier",
+  "rating": "No own listing",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "the only Google listing is the Rosenberg Quartier hotel at Cäcilienstraße 10 (4.3 ★, 111 ratings), not the student rooms, so no reviews."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "kaethchenhof",
+  "listing": null,
+  "maps_url": null,
+  "rating": "No Google listing",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "no listing for Appartmenthaus am Käthchenhof after one search; results were holiday and serviced apartments."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "rheno-silesia",
+  "listing": "Landsmannschaft Rheno-Silesia Wismar zu Heilbronn (Student union, Auf dem Bau 6)",
+  "maps_url": "https://www.google.com/maps/place/Landsmannschaft+Rheno-Silesia+Wismar+zu+Heilbronn/@49.11912,9.19009,17z",
+  "rating": "5.0 ★ (10)",
+  "rev": {
+   "good": [
+    "weekly open Wednesday Stammtisch",
+    "friendly people, nice conversations"
+   ],
+   "bad": [],
+   "basis": "3 written reviews read (of 10 ratings), newest 2 months ago; this is a fraternity house (Verbindungshaus), not a standard dorm."
+  },
+  "raw": [
+   {
+    "stars": null,
+    "age": "2 months ago",
+    "text": "Open Stammtisch every Wednesday; great people and conversations."
+   },
+   {
+    "stars": null,
+    "age": "3 years ago",
+    "text": "Wednesday Stammtisch from 20:00, always great people."
+   },
+   {
+    "stars": null,
+    "age": "7 years ago",
+    "text": "Open to students, usually Wednesdays from 19:00."
+   }
+  ],
+  "shared_listing": null,
+  "other_residences_seen": [
+   "Landsmannschaft Rhenania Karlsruhe (4.5 ★ 24, student union, not Heilbronn)"
+  ]
+ }
+]
