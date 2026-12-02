@@ -21,6 +21,10 @@ Then run `python tools/check_data.py --fix`: it checks the fields and ids and ke
 
 Add it to `data/cities.json` and create `data/<id>.json` with a `city` block (title, opening `view`, `campus`, `hub` labels, optional `lines` and `stops` to draw) plus `areas`, `channels`, `templates` and `dorms`. See the two existing files.
 
+### How to publish
+
+The live page is built from the `gh-pages` branch. Run `python tools/bump_version.py` so visitors don't get a mix of old cached scripts and the new page, commit, then push `main` and `git push origin main:gh-pages`.
+
 Code: `index.html` (layout), `css/style.css`, `js/` (`main.js` city picker and legend, `map.js` map and markers, `panel.js` detail panel, `data.js` loading). The old single-file version is on the `single-file-v1` branch.
 
 ---

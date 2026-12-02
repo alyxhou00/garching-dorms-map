@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
-<link href="css/style.css" rel="stylesheet">
+<link href="css/style.css?v=202612021239" rel="stylesheet">
 </head>
 <body>
 <div id="map" aria-label="Map of student dorms"></div>
@@ -85,6 +85,16 @@
 </section>
 
 <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
-<script type="module" src="js/main.js"></script>
+<!-- ?v= makes browsers fetch fresh files after a deploy. Bump it with: python tools/bump_version.py -->
+<script type="importmap">
+{ "imports": {
+  "./js/main.js": "./js/main.js?v=202612021239",
+  "./js/data.js": "./js/data.js?v=202612021239",
+  "./js/map.js": "./js/map.js?v=202612021239",
+  "./js/panel.js": "./js/panel.js?v=202612021239",
+  "./js/util.js": "./js/util.js?v=202612021239"
+} }
+</script>
+<script type="module">import "./js/main.js";</script>
 </body>
 </html>

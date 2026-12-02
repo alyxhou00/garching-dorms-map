@@ -2,7 +2,7 @@
 import { metres } from "./util.js";
 
 async function getJSON(url) {
-  const res = await fetch(url);
+  const res = await fetch(url, { cache: "no-cache" }); // always check for a newer data file
   if (!res.ok) throw new Error(`Could not load ${url}: ${res.status}`);
   return res.json();
 }
