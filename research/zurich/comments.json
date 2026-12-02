@@ -1,5 +1,5 @@
 {
- "_about": "Student comments from outside Google Maps, added to a dorm's 'other' list by build_zurich.py. Each item: [field, start of value, text]. Field is name, op or street. Sources: Reddit r/ethz, VSUZH, and exchange-student reports (University of Tokyo ETH/UZH reports 2017–2025, Tokyo Tech, PH Ludwigsburg, TU Dortmund, BOKU Wien, FU Berlin, Uni Stuttgart, TUM, Karolinska, ANU, MIT and student blogs). Exchange students get WOKO rooms through their university, so rents quoted are what they paid then.",
+ "_about": "Student comments from outside Google Maps, added to a dorm's 'other' list by build_zurich.py. Each item: [field, start of value, text]. Field is name, op or street. Sources: Reddit r/ethz, VSUZH, and exchange-student reports (University of Tokyo ETH/UZH reports 2017–2025, Tokyo Tech, PH Ludwigsburg, TU Dortmund, BOKU Wien, FU Berlin, Uni Stuttgart, TUM, Karolinska, ANU, MIT and student blogs), and Chinese-language sources (Dec 2026): Taiwanese blogs on Medium and elsewhere, PTT, National Taiwan University exchange reports, the Chinese Students' Association in Switzerland (ACSSZ) guide and forum, Douban, dayday.plus. Exchange students get WOKO rooms through their university, so rents quoted are what they paid then.",
  "items": [
   [
    "street",
@@ -75,6 +75,56 @@
    "op",
    "WOKO",
    "Deposit: WOKO does not publish the amount. Exchange students paid the first month's rent plus about CHF 1,000 (University of Tokyo, 2021/22) or about CHF 1,400 (BOKU Wien, 2019/20) before arrival, by international bank transfer (SWIFT/IBAN; Wise did not work for one student)."
+  ],
+  [
+   "street",
+   "Meierwiesenstrasse 62",
+   "A Taiwanese ETH Master's student (Medium blog 'BOBO', in Traditional Chinese, spring 2016) paid CHF 545, found the one hotel-style kitchen for the whole building cramped and dirty and the fridge without a freezer, and moved to Student Village after one semester. A Chinese resident's sublet ad (ACSSZ forum, in Simplified Chinese, 2022) still asked CHF 545: washbasin in the room, separate shower and WC cubicles on each floor, own fridge compartment and food basket in the kitchen, laundry room; tram stop 1 min, about 30 min to ETH/UZH, 10 min to ZHdK."
+  ],
+  [
+   "street",
+   "Caesar-Ritz-Strasse",
+   "An exchange student's blog (UZH, spring 2021): wanted Culmannstrasse but was assigned Caesar-Ritz-Strasse 1 and called it the best outcome: about 13 people per flat with one kitchen, which stays cleaner than the 60-person kitchens at Culmannstrasse 26 and Meierwiesenstrasse 62; barbecues and swimming at Katzensee next door. Houses 1 and 3 (mostly exchange students) do not allow sofas, TVs or decorations in the corridors, unlike the other houses. A 2022 sublet ad (ACSSZ forum, in Simplified Chinese) asked CHF 650 at No. 7, with washer, dryer and a board-game room in the building."
+  ],
+  [
+   "street",
+   "Bächlerstrasse 44",
+   "Taiwanese exchange students (National Taiwan University study-abroad expo reports, in Traditional Chinese, about 2022–2025): Taiwanese students are usually placed here in Affoltern, about CHF 570–650 a month (one paid 590, another 650). Flats of 9–11, mixed gender, sharing kitchen, living room, balcony, 3 WCs and 3 showers. Spacious and bright, six supermarkets and a train station nearby; 'apart from the distance to the university, no drawbacks', and one student called the flat the warmest memory of the year. Central heating is mild: one bought an extra heater. A 2022 sublet ad (ACSSZ forum, in Simplified Chinese, No. 46): room about 12 m², CHF 558 all-in; bus 10 min to Hönggerberg, 10 min to Oerlikon, about 30 min to ETH Zentrum."
+  ],
+  [
+   "street",
+   "Alte Landstrasse 98",
+   "A Taiwanese ETH exchange student (Jayinnn's blog, in Traditional Chinese, autumn 2024): the Zollikon house ('Beugi', a former old people's home) cost CHF 3,640 for Sept–Jan including a CHF 220 cleaning fee (about CHF 690 a month), deposit CHF 500. Large rooms, very warm floor heating (about 25 °C, other WOKO houses about 20 °C), a big kitchen with four stove-and-oven sets, mostly exchange students, so easy to make friends; Coop and Migros within 5 min, safe area. WOKO fines the house when the kitchen is left dirty, so residents form a cleaning team. About 40 min to ETH Zentrum by bus and tram; ZVV pass needs 3 zones. On arrival take the train to Tiefenbrunnen, then bus 912/916 to Beugi, not the train to Zollikon (steep uphill walk)."
+  ],
+  [
+   "street",
+   "Freilagerstrasse 90",
+   "Chinese residents' sublet ads (ACSSZ forum, in Simplified Chinese, 2022): CHF 620–625; duplex flats for 7 with a huge shared kitchen and 3 bathrooms, some rooms with a private balcony; music room and bike room in the building. Bus 83/89 3 min away: about 25 min to ETH Zentrum and Oerlikon, 20 min to Hönggerberg and Irchel."
+  ],
+  [
+   "street",
+   "Sonneggstrasse 17",
+   "A resident's sublet ad (ACSSZ forum, in Simplified Chinese, 2024): the building was a hotel; rooms of about 20 m² keep the hotel fittings and have their own shower and WC; 4 min on foot to the ETH main building."
+  ],
+  [
+   "name",
+   "Student Village",
+   "A Taiwanese ETH Master's student (Medium blog 'BOBO', in Traditional Chinese, 2016–2018) moved here from WOKO, paid CHF 683 in a 6-person flat, found the flatmates clean and quiet and stayed for the whole degree. A Chinese student (blog dayday.plus, in Simplified Chinese, 2021) lived in a 10-person flat and moved out: small rooms, shared bathrooms and kitchen, only the ETH shuttle goes direct to Zentrum (otherwise a change), and taking over the lease raised the rent by CHF 50; a 2-person private flat was CHF 100 cheaper. Rents in residents' sublet ads (ACSSZ forum, in Simplified Chinese): CHF 735 (2022, 6-person flat, 3 bathrooms), about 690 (2023, 7-person), 815–825 (2025–2026, 8–9-person), 770 (2026, 7-person); laundry free, ETH Link shuttle 10–15 min to Zentrum. New rooms are taken over from leaving tenants, and the flatmates choose who moves in (PTT, in Traditional Chinese, 2022); watch the house's Facebook groups."
+  ],
+  [
+   "name",
+   "livingscience",
+   "A Taiwanese ETH graduate (Medium blog 'BOBO', in Traditional Chinese, 2018) rated it as good as Student Village and cheaper, and recommended applying or taking over a room. A Taiwanese ETH CS Master's student (PTT, in Traditional Chinese, 2022): you register online when a place opens, but someone's auto-registration script snaps up openings, so the house became 'Living Computer Science'. A 2026 studio sublet ad (ACSSZ forum, in Simplified Chinese): CHF 854 a month."
+  ],
+  [
+   "op",
+   "WOKO",
+   "Pattern across blogs (a Taiwanese Medium diary in Traditional Chinese 2020–21; English blogs: UBC 2018, UZH 2021): residents of small flats (4–13 people) mostly rate their WOKO house well; houses where a whole floor or building shares one kitchen (Meierwiesenstrasse 62, Culmannstrasse 26) get the worst reviews: messy kitchens, cookware broken within months. The same diary found WOKO's Zurich office slow to answer; asking the Winterthur office to chase it got a reply the same day."
+  ],
+  [
+   "op",
+   "JUWO",
+   "How JUWO works (Chinese Students' Association guide, Apr 2026, and Douban, 2022, both in Simplified Chinese): JUWO lists no rooms online. After you register and upload proof of enrolment (invitations start only within 3 months of the start date), it e-mails viewing invitations, first come first served; viewings are mostly online on Teams and in German. Reply deadlines are very short. Clicking 'interested' after a viewing is binding: turning down the offer later costs CHF 200. JUWO flats come unfurnished. Rents seen in residents' ads 2023–2026 (ACSSZ forum, in Simplified Chinese): CHF 390–620 for a room in a shared flat, CHF 790–1,150 for a whole studio or small flat."
   ]
  ]
 }

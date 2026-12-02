@@ -12,6 +12,16 @@ Open items first, roughly in the order worth doing. Finished work is listed unde
 
 ## Next
 
+0. [ ] **Blog pass for Munich** (Zurich done Dec 2026, see Done; Heilbronn after Munich, same steps). Goal: first-hand ratings and rents paid for the 31 Munich houses, added to each dorm's `other` list in `data/munich.json`, each with source, year and language ("in Traditional Chinese", "in Simplified Chinese"). Skip houses you can't live in (men-only, religious-only); check each house's chips first.
+   1. **NTU exchange reports, in Traditional Chinese** (plain HTML, curl): TUM `https://studyabroadexpo.ntu.edu.tw/school/EU-54/notes`, LMU `.../EU-55/notes`; open every `/notes/<n>` and keep only lines near 宿舍|住宿|房租|室友|廚房|Studentenstadt|Garching|Olympi|Straße|strasse|€|歐元. Taiwanese students at TUM/LMU are usually placed in STWM houses (Studentenstadt Freimann, Olympisches Dorf, Garching), so expect most hits there.
+   2. **Taiwanese blogs, in Traditional Chinese**: the search tool with `allowed_domains` ["medium.com","vocus.cc","pixnet.net","blogspot.com"], then ["ptt.cc","dcard.tw"]. Queries: 慕尼黑 宿舍 心得; 慕尼黑工業大學 交換 宿舍; TUM 宿舍 Garching 心得; Studentenstadt 宿舍; Olympiadorf 宿舍; 慕尼黑 學生宿舍 STWM 抽籤. Also each Medium author's other posts (Zurich: BOBO's series). Read with curl + the text extractor (skip script/style; print only lines near the keywords).
+   3. **Simplified Chinese**: search with `allowed_domains` ["zhihu.com","douban.com","1point3acres.com","sohu.com"]; queries 慕尼黑 宿舍 体验; 慕尼黑工大 宿舍 Garching; Studentenstadt 宿舍 测评; 慕尼黑 学生公寓 Domino OR "The Fizz" OR "Unity". Look for the Chinese students' association in Munich (CSSA München / 慕尼黑学联): a guide or forum with an API (Zurich's ACSSZ had Docmost `POST /api/shares/page-info` and Flarum `/api/discussions?filter[q]=`). Zhihu answers 403 to curl: use snippets only. Forum sublet ads: only dated rents and layouts.
+   4. **English and German last**: blogs and Reddit r/munich, r/TUM (search tool, Reddit is blocked for fetching); "Erfahrungsbericht München Wohnheim", "Studentenstadt Freimann Erfahrung", "Olympiadorf Bungalow Erfahrung", "Garching Wohnheim Erfahrung"; TUM/LMU blogs. Skip sources already read in the exchange-report pass (see Done).
+   5. Private houses (DOMINO, SLC, GLC, Unity, NP3, My Room Active, Uni Apart, Apian) rarely appear in blogs; Google reviews are already on the map, so only add a blog item when it says something new.
+   - Cost: do it in the main thread, or at most 2 Sonnet agents with domain-filtered searches (the plain search tool returned nothing for Simplified Chinese in Zurich). DuckDuckGo/Bing HTML give a bot check after a few curl queries: don't retry.
+
+0b. [ ] **Reddit through Claude in Chrome:** read r/ethz, r/zurich, r/munich and r/heilbronn threads about specific dorms in the user's own Chrome (read only: no sign-in, posting or voting). Until then, the user searches with Gemini for this.
+
 Everything below needs an e-mail to the provider or a visit; web sources are used up (rechecked Dec 2026).
 
 1. [ ] **Zurich, ask the providers:**
@@ -19,6 +29,11 @@ Everything below needs an e-mail to the provider or a visit; web sources are use
    - Studenten Dahei: which street number belongs to which house (ZHAW only says 10 rooms in two houses)
    - WOKO deposit: still not published; exchange students paid about CHF 1,000–1,400 (2019–2022), now shown on the map
 2. [ ] **Bathroom and kitchen sharing, last gaps:** Munich 31/31, Zurich 135/137, Heilbronn 19/24. Not published: Zurich SSWZ Schaffhauserstrasse (layout not out yet) and the Empa guesthouse; Heilbronn Albrecht, Stay4Job (site loads no text), Rosenberg Quartier (Schwarz Group says only "apartments and studios, fully furnished"), Käthchenhof, Rheno-Silesia.
+
+## Zurich, open
+
+- [ ] **JUWO flats not on the map**: residents' ads name JUWO houses at Regensbergstrasse 164 (8050), Wiesendangerstrasse (8003), Hardturmstrasse 8 (8005) and Am Stadtrand 31 (8600 Dübendorf). JUWO publishes no house list; check whether they are whole JUWO houses worth a marker.
+- [ ] **KTH exchange reports**: the PDF links found by search (`kth.se/polopoly_fs/...ETH...pdf`) return an HTML page to curl; try once in the browser.
 
 ## Heilbronn, open
 
@@ -29,6 +44,8 @@ Everything below needs an e-mail to the provider or a visit; web sources are use
   - approximate markers for Käthchenhof, Wohnraum Heilbronn (scattered flats) and WH|1
 
 ## Done
+
+- **Zurich blogs, Chinese first** (Dec 2026): Taiwanese Medium blogs (BOBO's ETH series, 麻糬的異鄉日記), Jayinnn's ETH exchange blog, PTT, National Taiwan University UZH reports (7), dayday.plus, Douban, and the Chinese Students' Association in Switzerland (ACSSZ): its guide (Docmost; read through `POST /api/shares/page-info`) and forum (Flarum; `/api/discussions?filter[q]=`). English: UZH 2021 and UBC 2018 exchange blogs. Added to `research/zurich/comments.json`: Meierwiesenstrasse 62, Caesar-Ritz-Strasse, Bächlerstrasse 44, Alte Landstrasse 98 ("Beugi"), Freilagerstrasse 90, Sonneggstrasse 17, Student Village, livingscience, a WOKO pattern note (small flats rated well, building-wide kitchens worst) and how JUWO viewings work. Searches by house name in Simplified Chinese found mostly sublet ads, used only for dated rents. Nothing first-hand found for the non-WOKO houses (Justinus, Rötelstrasse 100, Mousson, Rotary-Haus, Danho, Vinzenz, ALV, Maximilianeum).
 
 - **Exchange-student reports, full pass** (Dec 2026): about 45 Zurich and 20 Munich reports read (all University of Tokyo ETH/UZH/LMU report collections 2017–2025, Tokyo Tech, Hokkaido, German Erasmus reports from FU Berlin, Stuttgart, Hamburg, Charité, Frankfurt, TUM, plus Karolinska, ANU, UQ, MIT, LMU and student blogs). Zurich comments with rents paid added for Bülachhof, Caesar-Ritz-Strasse, Meierwiesenstrasse 62, Culmannstrasse 26, Sonneggstrasse, Ueberlandstrasse 17, Bächlerstrasse 44, Alte Landstrasse 98 and the WOKO deposit; Munich for Olympisches Dorf and Studentenstadt (`data/munich.json`). No missing dorm found: exchange students are placed in WOKO (Zurich) or Studierendenwerk (Munich) houses already on the maps. HU Berlin reports (bot check) and KTH reports (login) could not be read.
 
