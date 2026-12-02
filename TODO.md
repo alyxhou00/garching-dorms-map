@@ -17,7 +17,7 @@ Everything below needs an e-mail to the provider or a visit; web sources are use
 1. [ ] **Zurich, ask the providers:**
    - livingscience rent and Empa guesthouse price (Empa: ETH students pay the all-inclusive external price)
    - Studenten Dahei: which street number belongs to which house (ZHAW only says 10 rooms in two houses)
-   - WOKO deposit: still not published; one exchange report (2019/20) mentions about CHF 1,400, now shown on the map
+   - WOKO deposit: still not published; exchange students paid about CHF 1,000–1,400 (2019–2022), now shown on the map
 2. [ ] **Bathroom and kitchen sharing, last gaps:** Munich 31/31, Zurich 135/137, Heilbronn 19/24. Not published: Zurich SSWZ Schaffhauserstrasse (layout not out yet) and the Empa guesthouse; Heilbronn Albrecht, Stay4Job (site loads no text), Rosenberg Quartier (Schwarz Group says only "apartments and studios, fully furnished"), Käthchenhof, Rheno-Silesia.
 
 ## Heilbronn, open
@@ -29,6 +29,8 @@ Everything below needs an e-mail to the provider or a visit; web sources are use
   - approximate markers for Käthchenhof, Wohnraum Heilbronn (scattered flats) and WH|1
 
 ## Done
+
+- **Exchange-student reports, full pass** (Dec 2026): about 45 Zurich and 20 Munich reports read (all University of Tokyo ETH/UZH/LMU report collections 2017–2025, Tokyo Tech, Hokkaido, German Erasmus reports from FU Berlin, Stuttgart, Hamburg, Charité, Frankfurt, TUM, plus Karolinska, ANU, UQ, MIT, LMU and student blogs). Zurich comments with rents paid added for Bülachhof, Caesar-Ritz-Strasse, Meierwiesenstrasse 62, Culmannstrasse 26, Sonneggstrasse, Ueberlandstrasse 17, Bächlerstrasse 44, Alte Landstrasse 98 and the WOKO deposit; Munich for Olympisches Dorf and Studentenstadt (`data/munich.json`). No missing dorm found: exchange students are placed in WOKO (Zurich) or Studierendenwerk (Munich) houses already on the maps. HU Berlin reports (bot check) and KTH reports (login) could not be read.
 
 - **Student comments, second pass** (Dec 2026): exchange-student reports (PH Ludwigsburg 2024/25, University of Tokyo about 2024, TU Dortmund 2019, BOKU Wien 2019/20) added for Cäsar-Ritz-Strasse, Bülachhof, Alte Landstrasse 98 and the WOKO deposit (`research/zurich/comments.json`). HU Berlin reports sit behind a bot check and KTH reports behind a login, so they were skipped. ZS, Polykum and the Housing Office pages had no first-hand dorm accounts. Heilbronn: no student reviews beyond the student council's warning; TUM's own guides add only general advice.
 - **Heilbronn** (Dec 2026): best time to apply for moving in on 1 Oct 2027, shown in an "Apply" row; the map list is now sorted by it, as for Zurich. Stadtsiedlung micro-apartments confirmed at Am Gesundbrunnen 34 (the site names the pool and SLK clinic next door), marker fixed, full rent table (€460–1,349) and own kitchen and bath added. E|1 marker is exact (geocoded school address).

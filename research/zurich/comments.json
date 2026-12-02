@@ -1,5 +1,5 @@
 {
- "_about": "Student comments from outside Google Maps, added to a dorm's 'other' list by build_zurich.py. Each item: [field, start of value, text]. Field is name, op or street. Second pass (Dec 2026): exchange-student reports from PH Ludwigsburg, TU Dortmund and the University of Tokyo.",
+ "_about": "Student comments from outside Google Maps, added to a dorm's 'other' list by build_zurich.py. Each item: [field, start of value, text]. Field is name, op or street. Sources: Reddit r/ethz, VSUZH, and exchange-student reports (University of Tokyo ETH/UZH reports 2017–2025, Tokyo Tech, PH Ludwigsburg, TU Dortmund, BOKU Wien, FU Berlin, Uni Stuttgart, TUM, Karolinska, ANU, MIT and student blogs). Exchange students get WOKO rooms through their university, so rents quoted are what they paid then.",
  "items": [
   [
    "street",
@@ -33,23 +33,48 @@
   ],
   [
    "street",
-   "Caesar-Ritz-Strasse",
-   "An exchange student (PH Ludwigsburg report, 2024/25) recommends it: 13 international students per floor sharing one large, well-equipped kitchen and five bathrooms; a cleaner does kitchen and bathrooms once a week; WOKO provided dishes and bedding."
-  ],
-  [
-   "street",
-   "Bülachhof",
-   "An exchange student (University of Tokyo report, 2024) calls it the best-rated WOKO house among exchange students: the 4-person flats are fairly spacious and good for having people over."
-  ],
-  [
-   "street",
    "Alte Landstrasse 98",
    "Exchange students (University of Tokyo reports, about 2024; TU Dortmund report, 2019): about 50–60 residents, quiet and green; rooms are large, with own WC and washbasin, some with a balcony. The one kitchen is cleaned weekly but gets dirty fast. Zollikon is outside the city zone, so the ZVV pass costs about CHF 850 instead of about CHF 600; about 25 min by tram or 20 min by bike to ETH Zentrum. Rent about CHF 750 (2024)."
   ],
   [
+   "street",
+   "Bülachhof",
+   "Exchange students' favourite WOKO house (University of Tokyo reports 2019–2025, ANU 2019, Uni Stuttgart): flats for 4 with kitchen and living room shared by 4 and a bathroom per 2; new, spacious, quiet and well soundproofed; kitchen fully equipped. Rent paid: CHF 495 (2019–2022). Between Zentrum and Hönggerberg, near UZH Irchel, about 15 min by tram. Laundry costs extra. One 2024/25 resident had a kitchen fire go unnoticed because the flat had no smoke detector, and bought one."
+  ],
+  [
+   "street",
+   "Caesar-Ritz-Strasse",
+   "Exchange students 2021–2025 (University of Tokyo, Karolinska, PH Ludwigsburg, blogs): flats of 13–15 sharing one kitchen and about 4–5 showers, about 200 residents; rooms have no washbasin. Rent paid CHF 550–563 (2021–2023). Fairly new and clean, dishes and bedding provided; fields, a pond and farms across the road. Known as the 'party house': lively and social, noise depends on your floor. Close to Hönggerberg; about 45 min to Zentrum by bus and tram, or 20 min by bike (flat route)."
+  ],
+  [
+   "street",
+   "Meierwiesenstrasse 62",
+   "Exchange students 2017–2024 (University of Tokyo, Tokyo Tech, FU Berlin, FAU): about 160–170 residents share one big kitchen and common room, which makes friends easy but the kitchen gets dirty. Own room of about 12 m² with washbasin; showers and WCs shared. Each person gets only a drawer-sized fridge compartment and no freezer. Weekly Saturday parties are loud; poor ventilation. Tram stop at the door, train station 5 min. Rent paid CHF 545–550 (2020–2022)."
+  ],
+  [
+   "street",
+   "Culmannstrasse 26",
+   "Exchange students (MIT about 2017, UZH 2021 blog, University of Tokyo 2021/22): a few blocks from ETH Zentrum, walking distance; rooftop with a great view; the kitchen is shared by 60 or more. Rent paid CHF 500–600."
+  ],
+  [
+   "street",
+   "Sonneggstrasse",
+   "A University of Tokyo exchange student (2021/22) on a WOKO Sonneggstrasse house (number not given): 4 people share kitchen and WC; calm; so close to Zentrum and the main station that some residents skip the transit pass."
+  ],
+  [
+   "street",
+   "Ueberlandstrasse 17",
+   "University of Tokyo exchange students (2021/22): the only WOKO exchange house where rooms have their own WC and shower, but about 15 min by train from the main station."
+  ],
+  [
+   "street",
+   "Bächlerstrasse 44",
+   "University of Tokyo exchange students (2021/22): clean building, but about 30 min from campus; about 10 people share a kitchen."
+  ],
+  [
    "op",
    "WOKO",
-   "Deposit: WOKO does not publish the amount. An ETH exchange student (BOKU Wien report, 2019/20) paid about CHF 1,400, due a few weeks before arrival, for a CHF 625 room."
+   "Deposit: WOKO does not publish the amount. Exchange students paid the first month's rent plus about CHF 1,000 (University of Tokyo, 2021/22) or about CHF 1,400 (BOKU Wien, 2019/20) before arrival, by international bank transfer (SWIFT/IBAN; Wise did not work for one student)."
   ]
  ]
 }
