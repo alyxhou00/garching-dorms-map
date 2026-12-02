@@ -1,0 +1,889 @@
+[
+ {
+  "id": "juwo-algierstrasse-6",
+  "name": "JUWO Algierstrasse 6",
+  "short": "Algierstr. 6",
+  "op": "JUWO",
+  "street": "Algierstrasse 6, 8048 Zürich",
+  "url": "https://www.juwo.ch/de/wohnangebot/",
+  "ch": "queue",
+  "ch_why": "Register in the JUWO portal; JUWO sends flat offers to your account in turn.",
+  "chips": [
+   [
+    "check",
+    "Age 16–28, income under CHF 30,000/yr"
+   ],
+   [
+    "check",
+    "Mostly whole flats: apply as a group"
+   ]
+  ],
+  "how": "Create an account in the JUWO portal and upload ID or permit, proof of enrolment and a co-financing form; JUWO then emails flat offers with an online viewing (Teams)",
+  "when": "Register any time; offers come only from 3 months before the wanted move-in date",
+  "rent": "≈ CHF 600 per person incl. utilities (JUWO average) · unfurnished flats and WGs",
+  "wait": "Several months until an offer (JUWO FAQ); free flats are not advertised publicly",
+  "note": "No deposit (a co-financing confirmation instead). Flats are unfurnished. JUWO rarely lets single WG rooms, so the best chance is to register as a \"new WG\" with friends. You cannot pick the house: an offer can be any JUWO flat.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "15 places in unfurnished flats",
+    "bath": null,
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "places": 15,
+  "facts_other": [
+   "JUWO-owned since 2026 (juwo.ch)"
+  ],
+  "sources": [
+   "https://www.juwo.ch/de/wohnangebot/",
+   "https://www.juwo.ch/de/faq/faq-portal.php",
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ]
+ },
+ {
+  "id": "juwo-asternweg-4",
+  "name": "JUWO Asternweg 4",
+  "short": "Asternweg 4",
+  "op": "JUWO",
+  "street": "Asternweg 4, Zürich",
+  "url": "https://www.juwo.ch/de/wohnangebot/",
+  "ch": "queue",
+  "ch_why": "Register in the JUWO portal; JUWO sends flat offers to your account in turn.",
+  "chips": [
+   [
+    "check",
+    "Age 16–28, income under CHF 30,000/yr"
+   ],
+   [
+    "check",
+    "Mostly whole flats: apply as a group"
+   ]
+  ],
+  "how": "Create an account in the JUWO portal and upload ID or permit, proof of enrolment and a co-financing form; JUWO then emails flat offers with an online viewing (Teams)",
+  "when": "Register any time; offers come only from 3 months before the wanted move-in date",
+  "rent": "≈ CHF 600 per person incl. utilities (JUWO average) · unfurnished flats and WGs",
+  "wait": "Several months until an offer (JUWO FAQ); free flats are not advertised publicly",
+  "note": "No deposit (a co-financing confirmation instead). Flats are unfurnished. JUWO rarely lets single WG rooms, so the best chance is to register as a \"new WG\" with friends. You cannot pick the house: an offer can be any JUWO flat.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "12 places in unfurnished flats",
+    "bath": null,
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "places": 12,
+  "facts_other": [
+   "JUWO-owned since 2025 (juwo.ch)"
+  ],
+  "sources": [
+   "https://www.juwo.ch/de/wohnangebot/",
+   "https://www.juwo.ch/de/faq/faq-portal.php",
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ]
+ },
+ {
+  "id": "juwo-breitensteinstrasse-7",
+  "name": "JUWO Breitensteinstrasse 7",
+  "short": "Breitensteinstr. 7",
+  "op": "JUWO",
+  "street": "Breitensteinstrasse 7, 8037 Zürich",
+  "url": "https://www.juwo.ch/de/wohnangebot/",
+  "ch": "queue",
+  "ch_why": "Register in the JUWO portal; JUWO sends flat offers to your account in turn.",
+  "chips": [
+   [
+    "check",
+    "Age 16–28, income under CHF 30,000/yr"
+   ],
+   [
+    "check",
+    "Mostly whole flats: apply as a group"
+   ]
+  ],
+  "how": "Create an account in the JUWO portal and upload ID or permit, proof of enrolment and a co-financing form; JUWO then emails flat offers with an online viewing (Teams)",
+  "when": "Register any time; offers come only from 3 months before the wanted move-in date",
+  "rent": "≈ CHF 600 per person incl. utilities (JUWO average) · unfurnished flats and WGs",
+  "wait": "Several months until an offer (JUWO FAQ); free flats are not advertised publicly",
+  "note": "No deposit (a co-financing confirmation instead). Flats are unfurnished. JUWO rarely lets single WG rooms, so the best chance is to register as a \"new WG\" with friends. You cannot pick the house: an offer can be any JUWO flat.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "14 places in unfurnished flats",
+    "bath": null,
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "places": 14,
+  "facts_other": [
+   "JUWO-owned since 1986 (juwo.ch)"
+  ],
+  "sources": [
+   "https://www.juwo.ch/de/wohnangebot/",
+   "https://www.juwo.ch/de/faq/faq-portal.php",
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ]
+ },
+ {
+  "id": "juwo-enzianweg-5",
+  "name": "JUWO Enzianweg 5",
+  "short": "Enzianweg 5",
+  "op": "JUWO",
+  "street": "Enzianweg 5, 8048 Zürich",
+  "url": "https://www.juwo.ch/de/wohnangebot/",
+  "ch": "queue",
+  "ch_why": "Register in the JUWO portal; JUWO sends flat offers to your account in turn.",
+  "chips": [
+   [
+    "check",
+    "Age 16–28, income under CHF 30,000/yr"
+   ],
+   [
+    "check",
+    "Mostly whole flats: apply as a group"
+   ]
+  ],
+  "how": "Create an account in the JUWO portal and upload ID or permit, proof of enrolment and a co-financing form; JUWO then emails flat offers with an online viewing (Teams)",
+  "when": "Register any time; offers come only from 3 months before the wanted move-in date",
+  "rent": "≈ CHF 600 per person incl. utilities (JUWO average) · unfurnished flats and WGs",
+  "wait": "Several months until an offer (JUWO FAQ); free flats are not advertised publicly",
+  "note": "No deposit (a co-financing confirmation instead). Flats are unfurnished. JUWO rarely lets single WG rooms, so the best chance is to register as a \"new WG\" with friends. You cannot pick the house: an offer can be any JUWO flat.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "8 places in unfurnished flats",
+    "bath": null,
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "places": 8,
+  "facts_other": [
+   "JUWO-owned since 2015 (juwo.ch)"
+  ],
+  "sources": [
+   "https://www.juwo.ch/de/wohnangebot/",
+   "https://www.juwo.ch/de/faq/faq-portal.php",
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ]
+ },
+ {
+  "id": "juwo-friesstrasse-35",
+  "name": "JUWO Friesstrasse 35",
+  "short": "Friesstr. 35",
+  "op": "JUWO",
+  "street": "Friesstrasse 35, 8050 Zürich",
+  "url": "https://www.juwo.ch/de/wohnangebot/",
+  "ch": "queue",
+  "ch_why": "Register in the JUWO portal; JUWO sends flat offers to your account in turn.",
+  "chips": [
+   [
+    "check",
+    "Age 16–28, income under CHF 30,000/yr"
+   ],
+   [
+    "check",
+    "Mostly whole flats: apply as a group"
+   ]
+  ],
+  "how": "Create an account in the JUWO portal and upload ID or permit, proof of enrolment and a co-financing form; JUWO then emails flat offers with an online viewing (Teams)",
+  "when": "Register any time; offers come only from 3 months before the wanted move-in date",
+  "rent": "≈ CHF 600 per person incl. utilities (JUWO average) · unfurnished flats and WGs",
+  "wait": "Several months until an offer (JUWO FAQ); free flats are not advertised publicly",
+  "note": "No deposit (a co-financing confirmation instead). Flats are unfurnished. JUWO rarely lets single WG rooms, so the best chance is to register as a \"new WG\" with friends. You cannot pick the house: an offer can be any JUWO flat.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "27 places in unfurnished flats",
+    "bath": null,
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "places": 27,
+  "facts_other": [
+   "JUWO-owned since 2006 (juwo.ch)"
+  ],
+  "sources": [
+   "https://www.juwo.ch/de/wohnangebot/",
+   "https://www.juwo.ch/de/faq/faq-portal.php",
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ]
+ },
+ {
+  "id": "juwo-haus-eber-herdernstrasse-56",
+  "name": "JUWO Haus Eber (Herdernstrasse 56)",
+  "short": "Haus Eber",
+  "op": "JUWO",
+  "street": "Herdernstrasse 56, 8004 Zürich",
+  "url": "https://juwo.ch/de/juwo-liegenschaften/haus-eber/index.php",
+  "ch": "queue",
+  "ch_why": "Register in the JUWO portal; JUWO sends flat offers to your account in turn.",
+  "chips": [
+   [
+    "check",
+    "Age 16–28, income under CHF 30,000/yr"
+   ],
+   [
+    "check",
+    "Mostly whole flats: apply as a group"
+   ]
+  ],
+  "how": "Create an account in the JUWO portal and upload ID or permit, proof of enrolment and a co-financing form; JUWO then emails flat offers with an online viewing (Teams)",
+  "when": "Register any time; offers come only from 3 months before the wanted move-in date",
+  "rent": "≈ CHF 750 gross per place on average · unfurnished room in a WG for 3–6",
+  "wait": "Several months until an offer (JUWO FAQ); free flats are not advertised publicly",
+  "note": "No deposit (a co-financing confirmation instead). Flats are unfurnished. JUWO rarely lets single WG rooms, so the best chance is to register as a \"new WG\" with friends. You cannot pick the house: an offer can be any JUWO flat.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "95 unfurnished rooms in 23 flats: 10 × 3-person, 8 × 4-person, 4 × 6-person WGs and more",
+    "bath": null,
+    "kitchen": "shared in the flat (3–6)"
+   }
+  ],
+  "places": 95,
+  "facts_other": [],
+  "sources": [
+   "https://www.juwo.ch/de/wohnangebot/",
+   "https://www.juwo.ch/de/faq/faq-portal.php",
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ]
+ },
+ {
+  "id": "juwo-m-llerstrasse-65-67",
+  "name": "JUWO Müllerstrasse 65/67",
+  "short": "Müllerstr. 65/67",
+  "op": "JUWO",
+  "street": "Müllerstrasse 65/67, 8004 Zürich",
+  "url": "https://www.juwo.ch/de/wohnangebot/",
+  "ch": "queue",
+  "ch_why": "Register in the JUWO portal; JUWO sends flat offers to your account in turn.",
+  "chips": [
+   [
+    "check",
+    "Age 16–28, income under CHF 30,000/yr"
+   ],
+   [
+    "check",
+    "Mostly whole flats: apply as a group"
+   ]
+  ],
+  "how": "Create an account in the JUWO portal and upload ID or permit, proof of enrolment and a co-financing form; JUWO then emails flat offers with an online viewing (Teams)",
+  "when": "Register any time; offers come only from 3 months before the wanted move-in date",
+  "rent": "≈ CHF 600 per person incl. utilities (JUWO average) · unfurnished flats and WGs",
+  "wait": "Several months until an offer (JUWO FAQ); free flats are not advertised publicly",
+  "note": "No deposit (a co-financing confirmation instead). Flats are unfurnished. JUWO rarely lets single WG rooms, so the best chance is to register as a \"new WG\" with friends. You cannot pick the house: an offer can be any JUWO flat.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "40 places in unfurnished flats",
+    "bath": null,
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "places": 40,
+  "facts_other": [
+   "JUWO-owned since 2011 (juwo.ch)"
+  ],
+  "sources": [
+   "https://www.juwo.ch/de/wohnangebot/",
+   "https://www.juwo.ch/de/faq/faq-portal.php",
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ]
+ },
+ {
+  "id": "juwo-neumattstrasse-4",
+  "name": "JUWO Neumattstrasse 4",
+  "short": "Neumattstr. 4",
+  "op": "JUWO",
+  "street": "Neumattstrasse 4, 8953 Dietikon",
+  "url": "https://www.juwo.ch/de/wohnangebot/",
+  "ch": "queue",
+  "ch_why": "Register in the JUWO portal; JUWO sends flat offers to your account in turn.",
+  "chips": [
+   [
+    "check",
+    "Age 16–28, income under CHF 30,000/yr"
+   ],
+   [
+    "check",
+    "Mostly whole flats: apply as a group"
+   ]
+  ],
+  "how": "Create an account in the JUWO portal and upload ID or permit, proof of enrolment and a co-financing form; JUWO then emails flat offers with an online viewing (Teams)",
+  "when": "Register any time; offers come only from 3 months before the wanted move-in date",
+  "rent": "≈ CHF 600 per person incl. utilities (JUWO average) · unfurnished flats and WGs",
+  "wait": "Several months until an offer (JUWO FAQ); free flats are not advertised publicly",
+  "note": "No deposit (a co-financing confirmation instead). Flats are unfurnished. JUWO rarely lets single WG rooms, so the best chance is to register as a \"new WG\" with friends. You cannot pick the house: an offer can be any JUWO flat.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "6 places in unfurnished flats",
+    "bath": null,
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "places": 6,
+  "facts_other": [],
+  "sources": [
+   "https://www.juwo.ch/de/wohnangebot/",
+   "https://www.juwo.ch/de/faq/faq-portal.php",
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ]
+ },
+ {
+  "id": "juwo-neumattstrasse-8",
+  "name": "JUWO Neumattstrasse 8",
+  "short": "Neumattstr. 8",
+  "op": "JUWO",
+  "street": "Neumattstrasse 8, 8953 Dietikon",
+  "url": "https://www.juwo.ch/de/wohnangebot/",
+  "ch": "queue",
+  "ch_why": "Register in the JUWO portal; JUWO sends flat offers to your account in turn.",
+  "chips": [
+   [
+    "check",
+    "Age 16–28, income under CHF 30,000/yr"
+   ],
+   [
+    "check",
+    "Mostly whole flats: apply as a group"
+   ]
+  ],
+  "how": "Create an account in the JUWO portal and upload ID or permit, proof of enrolment and a co-financing form; JUWO then emails flat offers with an online viewing (Teams)",
+  "when": "Register any time; offers come only from 3 months before the wanted move-in date",
+  "rent": "≈ CHF 600 per person incl. utilities (JUWO average) · unfurnished flats and WGs",
+  "wait": "Several months until an offer (JUWO FAQ); free flats are not advertised publicly",
+  "note": "No deposit (a co-financing confirmation instead). Flats are unfurnished. JUWO rarely lets single WG rooms, so the best chance is to register as a \"new WG\" with friends. You cannot pick the house: an offer can be any JUWO flat.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "9 places in unfurnished flats",
+    "bath": null,
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "places": 9,
+  "facts_other": [
+   "JUWO-owned since 2022 (juwo.ch)"
+  ],
+  "sources": [
+   "https://www.juwo.ch/de/wohnangebot/",
+   "https://www.juwo.ch/de/faq/faq-portal.php",
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ]
+ },
+ {
+  "id": "juwo-oerlikonerstrasse-75",
+  "name": "JUWO Oerlikonerstrasse 75",
+  "short": "Oerlikonerstr. 75",
+  "op": "JUWO",
+  "street": "Oerlikonerstrasse 75, 8057 Zürich",
+  "url": "https://www.juwo.ch/de/wohnangebot/",
+  "ch": "queue",
+  "ch_why": "Register in the JUWO portal; JUWO sends flat offers to your account in turn.",
+  "chips": [
+   [
+    "check",
+    "Age 16–28, income under CHF 30,000/yr"
+   ],
+   [
+    "check",
+    "Mostly whole flats: apply as a group"
+   ]
+  ],
+  "how": "Create an account in the JUWO portal and upload ID or permit, proof of enrolment and a co-financing form; JUWO then emails flat offers with an online viewing (Teams)",
+  "when": "Register any time; offers come only from 3 months before the wanted move-in date",
+  "rent": "≈ CHF 600 per person incl. utilities (JUWO average) · unfurnished flats and WGs",
+  "wait": "Several months until an offer (JUWO FAQ); free flats are not advertised publicly",
+  "note": "No deposit (a co-financing confirmation instead). Flats are unfurnished. JUWO rarely lets single WG rooms, so the best chance is to register as a \"new WG\" with friends. You cannot pick the house: an offer can be any JUWO flat.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "34 places in unfurnished flats",
+    "bath": null,
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "places": 34,
+  "facts_other": [
+   "JUWO-owned since 1998 (juwo.ch)"
+  ],
+  "sources": [
+   "https://www.juwo.ch/de/wohnangebot/",
+   "https://www.juwo.ch/de/faq/faq-portal.php",
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ]
+ },
+ {
+  "id": "juwo-parkring-27",
+  "name": "JUWO Parkring 27",
+  "short": "Parkring 27",
+  "op": "JUWO",
+  "street": "Parkring 27, 8002 Zürich",
+  "url": "https://www.juwo.ch/de/wohnangebot/",
+  "ch": "queue",
+  "ch_why": "Register in the JUWO portal; JUWO sends flat offers to your account in turn.",
+  "chips": [
+   [
+    "check",
+    "Age 16–28, income under CHF 30,000/yr"
+   ],
+   [
+    "check",
+    "Mostly whole flats: apply as a group"
+   ]
+  ],
+  "how": "Create an account in the JUWO portal and upload ID or permit, proof of enrolment and a co-financing form; JUWO then emails flat offers with an online viewing (Teams)",
+  "when": "Register any time; offers come only from 3 months before the wanted move-in date",
+  "rent": "≈ CHF 600 per person incl. utilities (JUWO average) · unfurnished flats and WGs",
+  "wait": "Several months until an offer (JUWO FAQ); free flats are not advertised publicly",
+  "note": "No deposit (a co-financing confirmation instead). Flats are unfurnished. JUWO rarely lets single WG rooms, so the best chance is to register as a \"new WG\" with friends. You cannot pick the house: an offer can be any JUWO flat.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "10 places in unfurnished flats",
+    "bath": null,
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "places": 10,
+  "facts_other": [
+   "JUWO-owned since 1995 (juwo.ch)"
+  ],
+  "sources": [
+   "https://www.juwo.ch/de/wohnangebot/",
+   "https://www.juwo.ch/de/faq/faq-portal.php",
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ]
+ },
+ {
+  "id": "juwo-pfirsichstrasse-5",
+  "name": "JUWO Pfirsichstrasse 5",
+  "short": "Pfirsichstr. 5",
+  "op": "JUWO",
+  "street": "Pfirsichstrasse 5, 8006 Zürich",
+  "url": "https://www.juwo.ch/de/wohnangebot/",
+  "ch": "queue",
+  "ch_why": "Register in the JUWO portal; JUWO sends flat offers to your account in turn.",
+  "chips": [
+   [
+    "check",
+    "Age 16–28, income under CHF 30,000/yr"
+   ],
+   [
+    "check",
+    "Mostly whole flats: apply as a group"
+   ]
+  ],
+  "how": "Create an account in the JUWO portal and upload ID or permit, proof of enrolment and a co-financing form; JUWO then emails flat offers with an online viewing (Teams)",
+  "when": "Register any time; offers come only from 3 months before the wanted move-in date",
+  "rent": "≈ CHF 600 per person incl. utilities (JUWO average) · unfurnished flats and WGs",
+  "wait": "Several months until an offer (JUWO FAQ); free flats are not advertised publicly",
+  "note": "No deposit (a co-financing confirmation instead). Flats are unfurnished. JUWO rarely lets single WG rooms, so the best chance is to register as a \"new WG\" with friends. You cannot pick the house: an offer can be any JUWO flat.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "9 places in unfurnished flats",
+    "bath": null,
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "places": 9,
+  "facts_other": [
+   "JUWO-owned since 1999 (juwo.ch)"
+  ],
+  "sources": [
+   "https://www.juwo.ch/de/wohnangebot/",
+   "https://www.juwo.ch/de/faq/faq-portal.php",
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ]
+ },
+ {
+  "id": "juwo-r-telstrasse-48",
+  "name": "JUWO Rötelstrasse 48",
+  "short": "Rötelstr. 48",
+  "op": "JUWO",
+  "street": "Rötelstrasse 48, Zürich",
+  "url": "https://www.juwo.ch/de/wohnangebot/",
+  "ch": "queue",
+  "ch_why": "Register in the JUWO portal; JUWO sends flat offers to your account in turn.",
+  "chips": [
+   [
+    "check",
+    "Age 16–28, income under CHF 30,000/yr"
+   ],
+   [
+    "check",
+    "Mostly whole flats: apply as a group"
+   ]
+  ],
+  "how": "Create an account in the JUWO portal and upload ID or permit, proof of enrolment and a co-financing form; JUWO then emails flat offers with an online viewing (Teams)",
+  "when": "Register any time; offers come only from 3 months before the wanted move-in date",
+  "rent": "≈ CHF 600 per person incl. utilities (JUWO average) · unfurnished flats and WGs",
+  "wait": "Several months until an offer (JUWO FAQ); free flats are not advertised publicly",
+  "note": "No deposit (a co-financing confirmation instead). Flats are unfurnished. JUWO rarely lets single WG rooms, so the best chance is to register as a \"new WG\" with friends. You cannot pick the house: an offer can be any JUWO flat.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "14 places in unfurnished flats",
+    "bath": null,
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "places": 14,
+  "facts_other": [
+   "JUWO-owned since 2008 (juwo.ch)"
+  ],
+  "sources": [
+   "https://www.juwo.ch/de/wohnangebot/",
+   "https://www.juwo.ch/de/faq/faq-portal.php",
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ]
+ },
+ {
+  "id": "juwo-rothstrasse-1",
+  "name": "JUWO Rothstrasse 1",
+  "short": "Rothstr. 1",
+  "op": "JUWO",
+  "street": "Rothstrasse 1, 8057 Zürich",
+  "url": "https://www.juwo.ch/de/wohnangebot/",
+  "ch": "queue",
+  "ch_why": "Register in the JUWO portal; JUWO sends flat offers to your account in turn.",
+  "chips": [
+   [
+    "check",
+    "Age 16–28, income under CHF 30,000/yr"
+   ],
+   [
+    "check",
+    "Mostly whole flats: apply as a group"
+   ]
+  ],
+  "how": "Create an account in the JUWO portal and upload ID or permit, proof of enrolment and a co-financing form; JUWO then emails flat offers with an online viewing (Teams)",
+  "when": "Register any time; offers come only from 3 months before the wanted move-in date",
+  "rent": "≈ CHF 600 per person incl. utilities (JUWO average) · unfurnished flats and WGs",
+  "wait": "Several months until an offer (JUWO FAQ); free flats are not advertised publicly",
+  "note": "No deposit (a co-financing confirmation instead). Flats are unfurnished. JUWO rarely lets single WG rooms, so the best chance is to register as a \"new WG\" with friends. You cannot pick the house: an offer can be any JUWO flat.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "11 places in unfurnished flats",
+    "bath": null,
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "places": 11,
+  "facts_other": [
+   "JUWO-owned since 2008 (juwo.ch)"
+  ],
+  "sources": [
+   "https://www.juwo.ch/de/wohnangebot/",
+   "https://www.juwo.ch/de/faq/faq-portal.php",
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ]
+ },
+ {
+  "id": "juwo-sihlamtsstrasse-15",
+  "name": "JUWO Sihlamtsstrasse 15",
+  "short": "Sihlamtsstr. 15",
+  "op": "JUWO",
+  "street": "Sihlamtsstrasse 15, 8001 Zürich",
+  "url": "https://www.juwo.ch/de/wohnangebot/",
+  "ch": "queue",
+  "ch_why": "Register in the JUWO portal; JUWO sends flat offers to your account in turn.",
+  "chips": [
+   [
+    "check",
+    "Age 16–28, income under CHF 30,000/yr"
+   ],
+   [
+    "check",
+    "Mostly whole flats: apply as a group"
+   ]
+  ],
+  "how": "Create an account in the JUWO portal and upload ID or permit, proof of enrolment and a co-financing form; JUWO then emails flat offers with an online viewing (Teams)",
+  "when": "Register any time; offers come only from 3 months before the wanted move-in date",
+  "rent": "≈ CHF 600 per person incl. utilities (JUWO average) · unfurnished flats and WGs",
+  "wait": "Several months until an offer (JUWO FAQ); free flats are not advertised publicly",
+  "note": "No deposit (a co-financing confirmation instead). Flats are unfurnished. JUWO rarely lets single WG rooms, so the best chance is to register as a \"new WG\" with friends. You cannot pick the house: an offer can be any JUWO flat.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "16 places in unfurnished flats",
+    "bath": null,
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "places": 16,
+  "facts_other": [
+   "JUWO-owned since 1988 (juwo.ch)"
+  ],
+  "sources": [
+   "https://www.juwo.ch/de/wohnangebot/",
+   "https://www.juwo.ch/de/faq/faq-portal.php",
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ]
+ },
+ {
+  "id": "juwo-sihlhallenstrasse-33",
+  "name": "JUWO Sihlhallenstrasse 33",
+  "short": "Sihlhallenstr. 33",
+  "op": "JUWO",
+  "street": "Sihlhallenstrasse 33, 8004 Zürich",
+  "url": "https://www.juwo.ch/de/wohnangebot/",
+  "ch": "queue",
+  "ch_why": "Register in the JUWO portal; JUWO sends flat offers to your account in turn.",
+  "chips": [
+   [
+    "check",
+    "Age 16–28, income under CHF 30,000/yr"
+   ],
+   [
+    "check",
+    "Mostly whole flats: apply as a group"
+   ]
+  ],
+  "how": "Create an account in the JUWO portal and upload ID or permit, proof of enrolment and a co-financing form; JUWO then emails flat offers with an online viewing (Teams)",
+  "when": "Register any time; offers come only from 3 months before the wanted move-in date",
+  "rent": "≈ CHF 600 per person incl. utilities (JUWO average) · unfurnished flats and WGs",
+  "wait": "Several months until an offer (JUWO FAQ); free flats are not advertised publicly",
+  "note": "No deposit (a co-financing confirmation instead). Flats are unfurnished. JUWO rarely lets single WG rooms, so the best chance is to register as a \"new WG\" with friends. You cannot pick the house: an offer can be any JUWO flat.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "8 places in unfurnished flats",
+    "bath": null,
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "places": 8,
+  "facts_other": [
+   "JUWO-owned since 1998 (juwo.ch)"
+  ],
+  "sources": [
+   "https://www.juwo.ch/de/wohnangebot/",
+   "https://www.juwo.ch/de/faq/faq-portal.php",
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ]
+ },
+ {
+  "id": "juwo-steinackerweg-14",
+  "name": "JUWO Steinackerweg 14",
+  "short": "Steinackerweg 14",
+  "op": "JUWO",
+  "street": "Steinackerweg 14, Zürich",
+  "url": "https://www.juwo.ch/de/wohnangebot/",
+  "ch": "queue",
+  "ch_why": "Register in the JUWO portal; JUWO sends flat offers to your account in turn.",
+  "chips": [
+   [
+    "check",
+    "Age 16–28, income under CHF 30,000/yr"
+   ],
+   [
+    "check",
+    "Mostly whole flats: apply as a group"
+   ]
+  ],
+  "how": "Create an account in the JUWO portal and upload ID or permit, proof of enrolment and a co-financing form; JUWO then emails flat offers with an online viewing (Teams)",
+  "when": "Register any time; offers come only from 3 months before the wanted move-in date",
+  "rent": "≈ CHF 600 per person incl. utilities (JUWO average) · unfurnished flats and WGs",
+  "wait": "Several months until an offer (JUWO FAQ); free flats are not advertised publicly",
+  "note": "No deposit (a co-financing confirmation instead). Flats are unfurnished. JUWO rarely lets single WG rooms, so the best chance is to register as a \"new WG\" with friends. You cannot pick the house: an offer can be any JUWO flat.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "12 places in unfurnished flats",
+    "bath": null,
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "places": 12,
+  "facts_other": [
+   "JUWO-owned since 2025 (juwo.ch)"
+  ],
+  "sources": [
+   "https://www.juwo.ch/de/wohnangebot/",
+   "https://www.juwo.ch/de/faq/faq-portal.php",
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ]
+ },
+ {
+  "id": "campus-student-village-eth-h-nggerberg-hwo",
+  "name": "Student Village ETH Hönggerberg (HWO)",
+  "short": "Student Village",
+  "op": "Livit",
+  "street": "Paul-Feyerabend-Hof 1/3/5, 8049 Zürich",
+  "url": "https://studentvillage.ch/",
+  "ch": "market",
+  "ch_why": "Rooms are let by the property manager when free; no queue is published.",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH students"
+   ],
+   [
+    "check",
+    "All rooms let (website, Dec 2026)"
+   ]
+  ],
+  "how": "Apply online on studentvillage.ch when rooms are listed as free",
+  "when": "Not published; notice is 2 months to any month end, so rooms free up all year",
+  "rent": "Not published on the website · furnished rooms and studios 12–19 m²",
+  "wait": "Website says all rooms are let (Dec 2026); no waiting list shown",
+  "note": "On the ETH Hönggerberg campus: three timber buildings, 497 rooms, 2 guest rooms, music rooms and a common room. Notice 2 months to the end of any month.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "Rooms 12–19 m² with a shared kitchen",
+    "bath": null,
+    "kitchen": "shared"
+   },
+   {
+    "kind": "studio",
+    "note": "Some studios",
+    "bath": "own",
+    "kitchen": "own"
+   }
+  ],
+  "places": 497,
+  "facts_other": [],
+  "sources": [
+   "https://studentvillage.ch/"
+  ]
+ },
+ {
+  "id": "campus-livingscience-hww-h-nggerberg",
+  "name": "livingscience (HWW Hönggerberg)",
+  "short": "livingscience",
+  "op": "Luzerner Pensionskasse",
+  "street": "Peter-Debye-Weg 13/15/17, 8093 Zürich",
+  "url": "https://livingscience.ch/",
+  "ch": "queue",
+  "ch_why": "Online application onto a waiting list.",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH students"
+   ],
+   [
+    "no",
+    "Waiting list closed (Dec 2026)"
+   ]
+  ],
+  "how": "Online form on livingscience.ch, shown only while the waiting list is open",
+  "when": "Waiting list full; the form reopens without a fixed date",
+  "rent": "Not published on the website · furnished rooms, each with own bathroom",
+  "wait": "Waiting lists full, no new applications (website, Dec 2026)",
+  "note": "On the ETH Hönggerberg campus. 404 furnished rooms as one-room studios and rooms in 2- and 6-room WGs; every room has its own shower/WC.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "One-room studios",
+    "bath": "own",
+    "kitchen": "own"
+   },
+   {
+    "kind": "part",
+    "note": "Rooms in 2- and 6-room WGs",
+    "bath": "own",
+    "kitchen": "shared by 2 or 6"
+   }
+  ],
+  "places": 404,
+  "facts_other": [],
+  "sources": [
+   "https://livingscience.ch/"
+  ]
+ },
+ {
+  "id": "other-betahouse-co-living-haus-53-haus-55-57",
+  "name": "betahouse Co-Living",
+  "short": "betahouse",
+  "op": "betahouse",
+  "street": "Bergstrasse 53–57, 8032 Zürich",
+  "url": "https://www.betahouse.ch/",
+  "ch": "market",
+  "ch_why": "Private co-living, booked like a flat.",
+  "chips": [
+   [
+    "ok",
+    "Yes, students only"
+   ],
+   [
+    "check",
+    "Interim use, until Aug 2027"
+   ]
+  ],
+  "how": "Book through the betahouse website and its marketing team",
+  "when": "Stays of one or two semesters; sold out (website, Dec 2026)",
+  "rent": "CHF 999–1,299 all-inclusive · furnished rooms 10–33 m²",
+  "wait": "Sold out (website, Dec 2026)",
+  "note": "Fixed-term contracts that end without notice. Deposit 3 months' rent, guarantor if no own income. Shared kitchens, living rooms, garden, two roof terraces. The buildings are an interim use (stays possible until Aug 2027).",
+  "rooms": [
+   {
+    "kind": "room",
+    "note": "10–12 m², shared bathroom · CHF 999",
+    "bath": "shared",
+    "kitchen": "shared"
+   },
+   {
+    "kind": "room",
+    "note": "17–19 m², shared bathroom · CHF 1,099",
+    "bath": "shared",
+    "kitchen": "shared"
+   },
+   {
+    "kind": "part",
+    "note": "16 m², en-suite bathroom · CHF 1,199",
+    "bath": "own",
+    "kitchen": "shared"
+   }
+  ],
+  "places": 138,
+  "facts_other": [],
+  "sources": [
+   "https://www.betahouse.ch/"
+  ]
+ },
+ {
+  "id": "other-empa-eawag-guesthouse-d-bendorf",
+  "name": "Empa/Eawag Guesthouse Dübendorf",
+  "short": "Empa Guesthouse",
+  "op": "Empa & Eawag",
+  "street": "Seidenstrasse 14/18/24, 8600 Dübendorf",
+  "url": "https://www.empa.ch/web/s608/guesthouses",
+  "ch": "market",
+  "ch_why": "Empa/Eawag people first, then ETH students if rooms are free.",
+  "chips": [
+   [
+    "check",
+    "ETH students only after Empa/Eawag people"
+   ],
+   [
+    "check",
+    "Max. 1 year"
+   ]
+  ],
+  "how": "Booking request through Empa's guesthouse page, with proof of study",
+  "when": "Any time, if rooms are free",
+  "rent": "Not published here (ETH students pay the external price) · furnished rooms and 1.5-room flats",
+  "wait": "Depends on Empa/Eawag demand",
+  "note": "Priority for Empa/Eawag trainees, interns, PhDs and guests; ETH students pay the external price; stay at most 1 year. Minergie building next to the Empa/Eawag campus.",
+  "rooms": [
+   {
+    "kind": "unk",
+    "note": "Furnished rooms and 1.5-room apartments, 116 places",
+    "bath": null,
+    "kitchen": null
+   }
+  ],
+  "places": 116,
+  "facts_other": [],
+  "sources": [
+   "https://www.empa.ch/web/s608/guesthouses",
+   "https://www.empa.ch/web/s608/terms-of-stay"
+  ]
+ }
+]
