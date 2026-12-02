@@ -1204,7 +1204,9 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "12 single apartments · 18.3–27 m²"
+          "note": "12 single apartments · 18.3–27 m²",
+          "bath": "own",
+          "kitchen": "own kitchenette (basement flats: shared kitchen)"
         }
       ],
       "other": [],

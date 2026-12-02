@@ -267,5 +267,33 @@
    "own",
    "shared (4 kitchens for 66 residents)"
   ]
+ ],
+ "Titania Haus Wädenswil": [
+  [
+   "own",
+   "own"
+  ]
+ ],
+ "WOKO Enzenbühlstrasse 81": [
+  [
+   "shared by 4",
+   "shared by 4"
+  ]
+ ],
+ "WOKO Uetlibergstrasse 111 (Binz 111)": [
+  [
+   "own",
+   "own"
+  ],
+  [
+   "shared by the flat (2–8)",
+   "shared by the flat (2–8)"
+  ]
+ ],
+ "Studentenwohnhaus Schützenstrasse 56": [
+  [
+   "3 showers per 7 rooms",
+   "2 kitchenettes per 7 rooms"
+  ]
  ]
 }

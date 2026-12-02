@@ -275,15 +275,21 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "32 places"
+          "note": "32 places",
+          "bath": "own",
+          "kitchen": "own kitchenette"
         },
         {
           "kind": "part",
-          "note": "64 places"
+          "note": "64 places",
+          "bath": "own",
+          "kitchen": "shared by the flat"
         },
         {
           "kind": "wg",
-          "note": "Room in a 2-person flat · 16 places"
+          "note": "Room in a 2-person flat · 16 places",
+          "bath": "shared by 2",
+          "kitchen": "shared by 2"
         }
       ],
       "conn": {
@@ -676,11 +682,15 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "227 places"
+          "note": "227 places",
+          "bath": "own",
+          "kitchen": "own kitchenette"
         },
         {
           "kind": "wg",
-          "note": "Room in a 2-person flat · 48 places"
+          "note": "Room in a 2-person flat · 48 places",
+          "bath": "shared by 2",
+          "kitchen": "shared by 2"
         }
       ],
       "conn": {
@@ -784,7 +794,9 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "188 places"
+          "note": "188 places",
+          "bath": "own",
+          "kitchen": "own kitchenette"
         }
       ],
       "conn": {
@@ -1222,7 +1234,9 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "≈ 20 m², 5 categories by balcony or terrace"
+          "note": "≈ 20 m², 5 categories by balcony or terrace",
+          "bath": "own",
+          "kitchen": "own kitchenette"
         }
       ],
       "walk": {
@@ -1288,15 +1302,21 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "462 places · 8–20 m²"
+          "note": "462 places · 8–20 m²",
+          "bath": "shared by the flat",
+          "kitchen": "shared by the flat"
         },
         {
           "kind": "part",
-          "note": "264 places"
+          "note": "264 places",
+          "bath": "own",
+          "kitchen": "shared by the flat"
         },
         {
           "kind": "studio",
-          "note": "282 places"
+          "note": "282 places",
+          "bath": "own",
+          "kitchen": "own kitchenette"
         }
       ],
       "walk": {
@@ -1492,11 +1512,15 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "137 places"
+          "note": "137 places",
+          "bath": "shared by the flat",
+          "kitchen": "shared by the flat"
         },
         {
           "kind": "studio",
-          "note": "33 places"
+          "note": "33 places",
+          "bath": "own",
+          "kitchen": "own kitchenette"
         }
       ],
       "walk": {

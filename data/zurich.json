@@ -3655,7 +3655,9 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "6 flats: Veritas, Floreat 1 room CHF 940; Crambambuli 1.5 rooms CHF 1,050; Vivat 2 rooms CHF 1,180; Gaudeamus 2 rooms CHF 1,200; Academia 2.5 rooms CHF 1,330"
+          "note": "6 flats: Veritas, Floreat 1 room CHF 940; Crambambuli 1.5 rooms CHF 1,050; Vivat 2 rooms CHF 1,180; Gaudeamus 2 rooms CHF 1,200; Academia 2.5 rooms CHF 1,330",
+          "bath": "own",
+          "kitchen": "own"
         }
       ],
       "other": [
@@ -6646,7 +6648,9 @@
       "rooms": [
         {
           "kind": "wg",
-          "note": "8 rooms: two flats for 4"
+          "note": "8 rooms: two flats for 4",
+          "bath": "shared by 4",
+          "kitchen": "shared by 4"
         }
       ],
       "other": [
@@ -7536,11 +7540,15 @@
       "rooms": [
         {
           "kind": "studio",
-          "note": "77 one-room apartments"
+          "note": "77 one-room apartments",
+          "bath": "own",
+          "kitchen": "own"
         },
         {
           "kind": "wg",
-          "note": "157 rooms in 40 flats for 2–8"
+          "note": "157 rooms in 40 flats for 2–8",
+          "bath": "shared by the flat (2–8)",
+          "kitchen": "shared by the flat (2–8)"
         }
       ],
       "other": [
@@ -10532,7 +10540,9 @@
       "rooms": [
         {
           "kind": "room",
-          "note": "14 furnished single rooms in two groups of 7"
+          "note": "14 furnished single rooms in two groups of 7",
+          "bath": "3 showers per 7 rooms",
+          "kitchen": "2 kitchenettes per 7 rooms"
         }
       ],
       "other": [
