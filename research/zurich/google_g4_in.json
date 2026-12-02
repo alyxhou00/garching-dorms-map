@@ -1,0 +1,182 @@
+[
+ {
+  "id": "other-studentinnenhaus-sonnegg",
+  "name": "Studentinnenhaus Sonnegg",
+  "operator": "Kulturgemeinschaft Arbor (spiritual care by Opus Dei)",
+  "address": "Scheuchzerstrasse 27, 8006 Zürich"
+ },
+ {
+  "id": "other-haus-justinus-foyer-st-justin-z-rich",
+  "name": "Haus Justinus (Foyer St-Justin Zürich)",
+  "operator": "Oeuvre / Fondation St-Justin (Catholic)",
+  "address": "Freudenbergstrasse 146, 8044 Zürich"
+ },
+ {
+  "id": "other-studentenhaus-vinzenz",
+  "name": "Studentenhaus Vinzenz",
+  "operator": "Vinzenzverein (Catholic charity), run as Studentenhaus Danho",
+  "address": "Loorenstrasse 74, 8053 Zürich"
+ },
+ {
+  "id": "other-studentenhaus-fl-hgasse",
+  "name": "Studentenhaus Flühgasse",
+  "operator": "Studentenhaus Danho",
+  "address": "Flühgasse 32, 8008 Zürich"
+ },
+ {
+  "id": "other-studentenhaus-anna-stockar",
+  "name": "Studentenhaus Anna-Stockar",
+  "operator": "Studentenhaus Danho",
+  "address": "Anna-Stockar-Weg 15, 8702 Zollikon"
+ },
+ {
+  "id": "other-studentenhaus-alv",
+  "name": "Studentenhaus ALV",
+  "operator": "Genossenschaft Studentenhaus ALV (founded by the Akademisch Landwirtschaftliche Verbindung)",
+  "address": "Wehntalerstrasse 41, 8057 Zürich"
+ },
+ {
+  "id": "other-studenten-und-lehrlingshaus-des-rotary-clu",
+  "name": "Studenten- und Lehrlingshaus des Rotary Club Zürich",
+  "operator": "Verein Studenten- und Lehrlingshaus des Rotary Club Zürich",
+  "address": "Bergstrasse 126/128, 8032 Zürich"
+ },
+ {
+  "id": "other-hillel-haus-z-rich",
+  "name": "Hillel-Haus Zürich",
+  "operator": "Augustin Keller Loge (B'nai B'rith); letting via HEV Zürich",
+  "address": "Guggachstrasse 25, 8057 Zürich"
+ },
+ {
+  "id": "other-wohnhaus-pro-filia",
+  "name": "Wohnhaus PRO FILIA",
+  "operator": "PRO FILIA Kantonalverein Zürich",
+  "address": "Mühlebachstrasse 88, 8008 Zürich"
+ },
+ {
+  "id": "other-wohngruppe-arche-pro-filia",
+  "name": "Wohngruppe Arche (PRO FILIA)",
+  "operator": "PRO FILIA Kantonalverein Zürich",
+  "address": "Rötelstrasse 69, 8037 Zürich"
+ },
+ {
+  "id": "other-pension-villa-laetitia",
+  "name": "Pension Villa Laetitia",
+  "operator": "Pension Villa Laetitia (private pension)",
+  "address": "Clausiusstrasse 52, 8006 Zürich"
+ },
+ {
+  "id": "other-loge21",
+  "name": "Loge21",
+  "operator": "p-vision ag (private)",
+  "address": "Bäumlistrasse 21, 8404 Winterthur"
+ },
+ {
+  "id": "other-loge71",
+  "name": "Loge71",
+  "operator": "p-vision ag (private)",
+  "address": "Frauenfelderstrasse 71, 8404 Winterthur"
+ },
+ {
+  "id": "other-studentenwohnhaus-sch-tzenstrasse",
+  "name": "Studentenwohnhaus Schützenstrasse 56",
+  "operator": "Rudolf Scherrer AG (private)",
+  "address": "Schützenstrasse 56, 8400 Winterthur"
+ },
+ {
+  "id": "other-studentenwohnen-livit-winterthur-untere-br",
+  "name": "Studentenwohnen Winterthur (Livit)",
+  "operator": "Livit AG (commercial)",
+  "address": "Untere Briggerstrasse 31, 8406 Winterthur"
+ },
+ {
+  "id": "other-studenten-dahei",
+  "name": "Studenten Dahei",
+  "operator": "Private landlords",
+  "address": "Breitestrasse 127 / 149 / 160, 8400 Winterthur"
+ },
+ {
+  "id": "other-swg-t-ssblick",
+  "name": "SWG Tössblick",
+  "operator": "Private",
+  "address": "Seemerrütiweg 2, 8483 Kollbrunn"
+ },
+ {
+  "id": "other-titania-haus-w-denswil",
+  "name": "Titania Haus Wädenswil",
+  "operator": "Cooperative of alumni of the Studentenverbindung Titania",
+  "address": "Florhofstrasse 15, 8820 Wädenswil"
+ },
+ {
+  "id": "other-maximilianeum",
+  "name": "Maximilianeum",
+  "operator": "Maximilianeum (non-profit, Catholic origin 1906)",
+  "address": "Leonhardstrasse 12, 8001 Zürich"
+ },
+ {
+  "id": "other-betahouse-co-living-haus-53-haus-55-57",
+  "name": "betahouse Co-Living",
+  "operator": "betahouse (private co-living operator)",
+  "address": "Bergstrasse 53–57, 8032 Zürich"
+ },
+ {
+  "id": "other-empa-eawag-guesthouse-d-bendorf",
+  "name": "Empa/Eawag Guesthouse Dübendorf",
+  "operator": "Empa & Eawag (property management Wincasa AG)",
+  "address": "Seidenstrasse 14/18/24, 8600 Dübendorf"
+ },
+ {
+  "id": "other-ost-campus-rapperswil-jona-student-residen",
+  "name": "OST Student Dorm Rapperswil",
+  "operator": "Unknown (shown on OST campus map)",
+  "address": "Oberseestrasse 99, 8645 Rapperswil-Jona"
+ },
+ {
+  "id": "coliving-city-pop-altstetten",
+  "name": "City Pop Altstetten",
+  "operator": "City Pop (Zurich-based micro-living operator)",
+  "address": "Bernerstrasse Süd 167–169, 8048 Zürich"
+ },
+ {
+  "id": "coliving-city-pop-zurich-city-incl-city-pop-2nig",
+  "name": "City Pop Zurich City (incl. City Pop 2NIGHT)",
+  "operator": "City Pop (Zurich-based micro-living operator)",
+  "address": "Militärstrasse 106, 8004 Zürich"
+ },
+ {
+  "id": "coliving-city-pop-zurich-urban",
+  "name": "City Pop Zurich Urban",
+  "operator": "City Pop (Zurich-based micro-living operator)",
+  "address": "Rotbuchstrasse 9, 8006 Zürich"
+ },
+ {
+  "id": "coliving-city-pop-zurich-oerlikon-central",
+  "name": "City Pop Zurich Oerlikon Central",
+  "operator": "City Pop (Zurich-based micro-living operator)",
+  "address": "Siewerdtstrasse 75, 8050 Zürich"
+ },
+ {
+  "id": "coliving-city-pop-oerlikon-towers",
+  "name": "City Pop Oerlikon Towers",
+  "operator": "City Pop (Zurich-based micro-living operator)",
+  "address": "Hagenholzstrasse 59, 8050 Zürich"
+ },
+ {
+  "id": "coliving-city-pop-zurich-oerlikon-viktoriastrass",
+  "name": "City Pop Oerlikon Viktoria",
+  "operator": "City Pop (Zurich-based micro-living operator)",
+  "address": "Viktoriastrasse 29, 8057 Zürich"
+ },
+ {
+  "id": "coliving-city-pop-baden-konnex",
+  "name": "City Pop Baden Konnex",
+  "operator": "City Pop",
+  "address": "Brown Boveri Strasse 7a, 5400 Baden"
+ },
+ {
+  "id": "coliving-tomodomo-tenna",
+  "name": "TomoDomo Tenna",
+  "operator": "TomoDomo Coliving",
+  "address": "Hamelirainstrasse 3, 8302 Kloten"
+ }
+]

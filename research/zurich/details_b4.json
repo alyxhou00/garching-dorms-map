@@ -2,16 +2,46 @@
  {
   "id": "_general",
   "operators": [
-   {"op": "Stiftung Ref. Studentenhäuser", "rules": "Foundation with 4 houses and about 80 places. Open to any nationality, religion and (except Freudenbergstrasse, women only) gender. No central application: you apply by email/form to each house and the house parents decide individually. Residents must take part in community life and share responsibility for common rooms (house dinners, cleaning duties, house meetings). Rooms furnished; rent includes utilities, internet and TV. Residents join the supporting association (CHF 20/year)."},
-   {"op": "Opus Dei (Arbor)", "rules": "Kulturgemeinschaft Arbor is a non-profit association; the Christian formation in its houses is entrusted to Opus Dei (Catholic). Allenmoos is men only, Sonnegg women only; both are open to all religions but offer Catholic formation, have a chapel and compulsory half board cooked by staff, and require good German (Allenmoos: B2), an application form and a personal meeting. Rooms let per semester or academic year; a deposit (CHF 1,500 Allenmoos; CHF 750 + CHF 200 reservation fee Sonnegg) is due on acceptance."},
-   {"op": "St-Justin", "rules": "Fondation Œuvre Saint-Justin (Catholic, Fribourg) runs foyers in several Swiss cities. Zurich: application windows 15 Nov–15 Dec (spring) and 15 Apr–15 May (autumn), not first come first served; cover letter and passport photo required; max. stay = length of degree, at most 10 semesters; CHF 150 admin fee on acceptance plus a deposit (CHF 900, large room CHF 1,800); residents do rota cleaning of kitchen and laundry."},
-   {"op": "Studentenhaus Danho", "rules": "One office (Loorenstrasse 74) lets three houses (Vinzenz, Flühgasse, Anna-Stockar) to students and doctoral students from anywhere. One online inquiry form for all houses (passport copy upload). Rent includes all utilities and Wi-Fi; no deposit. Rooms simply furnished with sink and fridge; bring towels and cookware; you clean your room, staff clean common areas. The house-rules page is only a placeholder; no age limit, max. stay or application dates published."},
-   {"op": "Genossenschaft ALV", "rules": "Cooperative, politically and religiously neutral. Only Bachelor/Master students enrolled at a Zurich university (the conditions page says UZH or ETH), max. age 28; no PhD students. You must buy 6 shares of CHF 100 (CHF 600), refundable at the earliest 3 years after moving out. Apply only via the online form; long waiting list."},
-   {"op": "Rotary Club Zürich", "rules": "Verein Studenten- und Lehrlingshaus des Rotary Club Zürich, since 1963, for students, interns and apprentices of both sexes. Email the filled rental request (DE/EN Word form); requests for the winter semester accepted from June; a request is no guarantee, rooms go by availability."},
-   {"op": "AKL (B'nai B'rith) / HEV", "rules": "Hillel-Haus is owned by the Augustin Keller Loge (B'nai B'rith); rooms are let through the Hauseigentümerverband (HEV) Zürich. Open to Jewish young people in education; kosher communal kitchen; tenants willing to host Jewish events are preferred."},
-   {"op": "PRO FILIA Zürich", "rules": "PRO FILIA Kantonalverein Zürich runs two women-only houses for women in education (Wohnhaus PRO FILIA age 16–25; Wohngruppe Arche age 18–30). Online registration form per house; private liability insurance required; residents keep their rooms and common rooms clean and follow house rules."},
-   {"op": "Josefverein", "rules": "The (St.) Josefverein of the Catholic parish Liebfrauen runs the Maximilianeum (co-ed, in education, up to 30) and the Pension Villa Laetitia (women only). Maximilianeum: online waiting-list registration twice a year (April for autumn, October for spring), residents picked for a good mix, contract for one year to 15 September, max. 5 years. Villa Laetitia: CHF 400 reservation payment credited to first rent, CHF 150 key deposit, 1 month notice."},
-   {"op": "OST", "rules": "The OST student dorm in Rapperswil-Jona is offered to incoming exchange students, who request a room in the online exchange application. No route for ETH/UZH students is published."}
+   {
+    "op": "Stiftung Ref. Studentenhäuser",
+    "rules": "Foundation with 4 houses and about 80 places. Open to any nationality, religion and (except Freudenbergstrasse, women only) gender. No central application: you apply by email/form to each house and the house parents decide individually. Residents must take part in community life and share responsibility for common rooms (house dinners, cleaning duties, house meetings). Rooms furnished; rent includes utilities, internet and TV. Residents join the supporting association (CHF 20/year)."
+   },
+   {
+    "op": "Opus Dei (Arbor)",
+    "rules": "Kulturgemeinschaft Arbor is a non-profit association; the Christian formation in its houses is entrusted to Opus Dei (Catholic). Allenmoos is men only, Sonnegg women only; both are open to all religions but offer Catholic formation, have a chapel and compulsory half board cooked by staff, and require good German (Allenmoos: B2), an application form and a personal meeting. Rooms let per semester or academic year; a deposit (CHF 1,500 Allenmoos; CHF 750 + CHF 200 reservation fee Sonnegg) is due on acceptance."
+   },
+   {
+    "op": "St-Justin",
+    "rules": "Fondation Œuvre Saint-Justin (Catholic, Fribourg) runs foyers in several Swiss cities. Zurich: application windows 15 Nov–15 Dec (spring) and 15 Apr–15 May (autumn), not first come first served; cover letter and passport photo required; max. stay = length of degree, at most 10 semesters; CHF 150 admin fee on acceptance plus a deposit (CHF 900, large room CHF 1,800); residents do rota cleaning of kitchen and laundry."
+   },
+   {
+    "op": "Studentenhaus Danho",
+    "rules": "One office (Loorenstrasse 74) lets three houses (Vinzenz, Flühgasse, Anna-Stockar) to students and doctoral students from anywhere. One online inquiry form for all houses (passport copy upload). Rent includes all utilities and Wi-Fi; no deposit. Rooms simply furnished with sink and fridge; bring towels and cookware; you clean your room, staff clean common areas. The house-rules page is only a placeholder; no age limit, max. stay or application dates published."
+   },
+   {
+    "op": "Genossenschaft ALV",
+    "rules": "Cooperative, politically and religiously neutral. Only Bachelor/Master students enrolled at a Zurich university (the conditions page says UZH or ETH), max. age 28; no PhD students. You must buy 6 shares of CHF 100 (CHF 600), refundable at the earliest 3 years after moving out. Apply only via the online form; long waiting list."
+   },
+   {
+    "op": "Rotary Club Zürich",
+    "rules": "Verein Studenten- und Lehrlingshaus des Rotary Club Zürich, since 1963, for students, interns and apprentices of both sexes. Email the filled rental request (DE/EN Word form); requests for the winter semester accepted from June; a request is no guarantee, rooms go by availability."
+   },
+   {
+    "op": "AKL (B'nai B'rith) / HEV",
+    "rules": "Hillel-Haus is owned by the Augustin Keller Loge (B'nai B'rith); rooms are let through the Hauseigentümerverband (HEV) Zürich. Open to Jewish young people in education; kosher communal kitchen; tenants willing to host Jewish events are preferred."
+   },
+   {
+    "op": "PRO FILIA Zürich",
+    "rules": "PRO FILIA Kantonalverein Zürich runs two women-only houses for women in education (Wohnhaus PRO FILIA age 16–25; Wohngruppe Arche age 18–30). Online registration form per house; private liability insurance required; residents keep their rooms and common rooms clean and follow house rules."
+   },
+   {
+    "op": "Josefverein",
+    "rules": "The (St.) Josefverein of the Catholic parish Liebfrauen runs the Maximilianeum (co-ed, in education, up to 30) and the Pension Villa Laetitia (women only). Maximilianeum: online waiting-list registration twice a year (April for autumn, October for spring), residents picked for a good mix, contract for one year to 15 September, max. 5 years. Villa Laetitia: CHF 400 reservation payment credited to first rent, CHF 150 key deposit, 1 month notice."
+   },
+   {
+    "op": "OST",
+    "rules": "The OST student dorm in Rapperswil-Jona is offered to incoming exchange students, who request a room in the online exchange application. No route for ETH/UZH students is published."
+   }
   ]
  },
  {
@@ -23,13 +53,23 @@
   "url": "https://www.studentenhaeuser.ch/haus-in-der-freudenbergstrasse/",
   "ch": "select",
   "ch_why": "Email the house; the house parents decide on each application individually.",
-  "chips": [["no", "Women only"]],
+  "chips": [
+   [
+    "no",
+    "Women only"
+   ]
+  ],
   "how": "Email freudenberg16@studentenhaeuser.ch; the house parents decide",
   "when": "No vacancies for the autumn semester 2026 (website); no application dates published",
   "rent": "Not published on the website · single room",
   "wait": "No rooms left for autumn 2026 (website, Dec 2026)",
   "note": "Women students only, any nationality or religion. The house page says 14 unfurnished rooms (the foundation homepage says its rooms are furnished). Strong community life with activities run by house parents and residents is expected.",
-  "rooms": [{"kind": "room", "note": "14 student rooms; shared kitchen, garden with terrace, several common rooms"}],
+  "rooms": [
+   {
+    "kind": "room",
+    "note": "14 student rooms; shared kitchen, garden with terrace, several common rooms"
+   }
+  ],
   "places": 14,
   "facts_other": [
    "ZHdK housing guide 2016 gave CHF 445–530/month incl. breakfast, for women students, pupils and interns (ZHdK, 2016)",
@@ -52,13 +92,27 @@
   "url": "https://www.studentenhaeuser.ch/haeuser/haus-in-der-moussonstrasse/",
   "ch": "select",
   "ch_why": "Online form, motivation letter and CV; shortlisted applicants are interviewed and chosen for a balanced mix.",
-  "chips": [["ok", "Yes, Bachelor/Master students"], ["check", "Aimed at age 18–22, new arrivals"]],
+  "chips": [
+   [
+    "ok",
+    "Yes, Bachelor/Master students"
+   ],
+   [
+    "check",
+    "Aimed at age 18–22, new arrivals"
+   ]
+  ],
   "how": "When places are posted, send the online form, a one-paragraph motivation letter and a CV with photo; shortlisted applicants are interviewed",
   "when": "Calls posted on the website: main intake September (about 2–5 places), smaller intake February (1–3); answers by mid-May / mid-December",
   "rent": "CHF 390–445 per person in a twin room, single rooms CHF 480–680 · incl. utilities, cleaning of common areas and house dinners",
   "wait": "No waiting list; all applications received by the deadline are compared",
   "note": "18 places in a 1902 villa 5–10 min walk from ETH/UZH. New residents usually start in a twin room (single-gender unless a couple) and may move to a single after about two semesters. Stay 1 semester to 2 years (rarely 3). Deposit CHF 400, association CHF 20/year. Wednesday house dinners, weekly chores and a 3-hour deep clean each semester; residents elect two house representatives.",
-  "rooms": [{"kind": "room", "note": "6 twin rooms and 7 single rooms, furnished; bathrooms and toilets on the corridors, central kitchen"}],
+  "rooms": [
+   {
+    "kind": "room",
+    "note": "6 twin rooms and 7 single rooms, furnished; bathrooms and toilets on the corridors, central kitchen"
+   }
+  ],
   "places": 18,
   "facts_other": [
    "Preference often goes to students in their first year in Zurich; good English needed (house info sheet, April 2026)",
@@ -80,13 +134,27 @@
   "url": "https://www.studentenhaeuser.ch/haeuser/haus-in-der-roetelstrasse/",
   "ch": "select",
   "ch_why": "You send a form for your dates; the house parents contact you if a room frees up.",
-  "chips": [["ok", "Yes, up to Master level"], ["check", "Weekly house dinner compulsory"]],
+  "chips": [
+   [
+    "ok",
+    "Yes, up to Master level"
+   ],
+   [
+    "check",
+    "Weekly house dinner compulsory"
+   ]
+  ],
   "how": "Fill in the registration form (PDF) and email it to roetel100@studentenhaeuser.ch; you are contacted if a room frees up in your period",
   "when": "Leases start 1 Feb, 1 Jul or 1 Sep; no vacancies for the autumn semester 2026 (website)",
   "rent": "CHF 450–660 · single room · incl. heating, hot water, electricity, Wi-Fi, cleaning of common areas and house dinners",
   "wait": "No vacancies for autumn 2026 (website, Dec 2026); a form gives no claim to a room",
   "note": "23 furnished single rooms, co-ed, students up to Master only, minimum one semester. Contract one semester at a time, renewed after a talk with the house parents; max. 2 years (3rd year on request). Deposit CHF 600. Weekly house dinner in term and 2–3 house meetings per semester are compulsory; everyone does house jobs and kitchen duty. Quiet hours 22–7, no pets, no subletting.",
-  "rooms": [{"kind": "room", "note": "23 furnished single rooms with washbasin; shared kitchen, showers, dining room, roof terrace, garden"}],
+  "rooms": [
+   {
+    "kind": "room",
+    "note": "23 furnished single rooms with washbasin; shared kitchen, showers, dining room, roof terrace, garden"
+   }
+  ],
   "places": 23,
   "facts_other": [
    "Near Bucheggplatz; bus stop Lägernstrasse in front of the house (house info sheet, April 2025)"
@@ -106,13 +174,27 @@
   "url": "https://www.studentenhaeuser.ch/haeuser/haus-in-der-steinwiesstrasse/",
   "ch": "select",
   "ch_why": "Applications in a set period go to the house parents, who choose.",
-  "chips": [["ok", "Yes"], ["check", "Basic German required"]],
+  "chips": [
+   [
+    "ok",
+    "Yes"
+   ],
+   [
+    "check",
+    "Basic German required"
+   ]
+  ],
   "how": "Email steinwies35@studentenhaeuser.ch during the application period; the house parents decide",
   "when": "Application period in May for the autumn semester (next: May 2027); no rooms free for spring 2027",
   "rent": "Not published on the website · single and double rooms",
   "wait": "No vacancies for spring 2027 (website, Dec 2026)",
   "note": "16 residents, co-ed, in the foundation's oldest house near UZH. The house language is German; basic German is required. Garden, breakfast room, common room.",
-  "rooms": [{"kind": "room", "note": "16 places in single and double rooms; shared bath, showers and kitchen"}],
+  "rooms": [
+   {
+    "kind": "room",
+    "note": "16 places in single and double rooms; shared bath, showers and kitchen"
+   }
+  ],
   "places": 16,
   "facts_other": [],
   "sources": [
@@ -129,13 +211,27 @@
   "url": "https://allenmoos.ch/",
   "ch": "select",
   "ch_why": "Application form, then the house management decides; the process takes 4–6 weeks.",
-  "chips": [["check", "Men only"], ["check", "German B2 needed"]],
+  "chips": [
+   [
+    "check",
+    "Men only"
+   ],
+   [
+    "check",
+    "German B2 needed"
+   ]
+  ],
   "how": "Online application form on allenmoos.ch; the leadership team decides (about 4–6 weeks)",
   "when": "2026/27 is full; applications for Sept 2027–Aug 2028 open on 15 Feb 2027",
   "rent": "CHF 850 room + CHF 100/week board (compulsory in term), paid as CHF 1,250/month on account · single room (PhD students: room CHF 1,250)",
   "wait": "All places taken for 2026/27 (website, Dec 2026)",
   "note": "28 furnished single rooms, showers and WCs on each floor; staff cook breakfast and dinner daily, clean common rooms and wash bed linen. Year contract 1 Sept–31 Aug (at least one semester), usually max. 3 years; deposit CHF 1,500 (lost if you withdraw). A 5-day team-building trip before the autumn semester is compulsory. Opus Dei is responsible for the Christian formation.",
-  "rooms": [{"kind": "room", "note": "28 furnished single rooms; shared showers/WC per floor; chapel, library, study rooms, bike parking in the garage"}],
+  "rooms": [
+   {
+    "kind": "room",
+    "note": "28 furnished single rooms; shared showers/WC per floor; chapel, library, study rooms, bike parking in the garage"
+   }
+  ],
   "places": 28,
   "facts_other": [
    "Residents from 9 countries at present, 21 since 2010 (allenmoos.ch)",
@@ -158,13 +254,23 @@
   "url": "https://sonnegg-zh.ch/",
   "ch": "select",
   "ch_why": "Form, then an info event and personal interview before a contract is offered.",
-  "chips": [["no", "Women only"]],
+  "chips": [
+   [
+    "no",
+    "Women only"
+   ]
+  ],
   "how": "Send the online form (asks about religion, parents and motivation); then an info session and personal meeting, on site or online",
   "when": "Not published on the website; semesters start 1 Sep and 1 Mar",
   "rent": "CHF 750 room + CHF 150/week half board and utilities · single room with own bathroom",
   "wait": "Not published on the website",
   "note": "21 single rooms with own shower and WC; women students of any religion; good German needed. Half board (daily breakfast + 9 meals a week) is compulsory Mar–May and Oct–Dec. Contract per semester, at least one semester; CHF 200 reservation fee plus CHF 750 deposit (refunded only after at least two semesters). Small duties such as breakfast service; chapel, lecture room, terrace.",
-  "rooms": [{"kind": "part", "note": "21 single rooms with own shower/WC; meals cooked by staff, tea kitchen"}],
+  "rooms": [
+   {
+    "kind": "part",
+    "note": "21 single rooms with own shower/WC; meals cooked by staff, tea kitchen"
+   }
+  ],
   "places": 21,
   "facts_other": [],
   "sources": [
@@ -184,16 +290,34 @@
   "url": "https://www.justinus.ch/en/zurich",
   "ch": "select",
   "ch_why": "Applications in a window are shortlisted and compared, not first come first served.",
-  "chips": [["ok", "Yes, any nationality or religion"], ["check", "Fixed application windows"]],
+  "chips": [
+   [
+    "ok",
+    "Yes, any nationality or religion"
+   ],
+   [
+    "check",
+    "Fixed application windows"
+   ]
+  ],
   "how": "Online form with cover letter and passport photo during the window; rooms are offered after shortlisting",
   "when": "15 Nov–15 Dec for spring, 15 Apr–15 May for autumn; open now for spring 2027 (since 15 Nov 2026)",
   "rent": "CHF 585–1,015 (autumn, Sep–Jan) / CHF 525–935 (spring, Feb–Jun) per month, all-in, excl. VAT · rooms 10–18 m²",
   "wait": "Fully booked for autumn 2026; applicants in each window are compared",
   "note": "Rent is exempt from 8.1% VAT only with a residence confirmation from the city within one month. CHF 150 admin fee; deposit CHF 900 (large room CHF 1,800). Max. stay = your degree, at most 10 semesters; 2 months' notice. Bed linen provided; no cooking or smoking in rooms; rota cleaning of kitchen and laundry at night, CHF 20 fines; semester dinner twice a year.",
   "rooms": [
-   {"kind": "room", "note": "Small 10 m² (no fridge), Standard 12 m², Big 14 m², View 12 m² with balcony; shared floor bathrooms"},
-   {"kind": "room", "note": "Large double room 18 m²"},
-   {"kind": "part", "note": "8 rooms with private bathroom (11–20 m²), priced for PhD students"}
+   {
+    "kind": "room",
+    "note": "Small 10 m² (no fridge), Standard 12 m², Big 14 m², View 12 m² with balcony; shared floor bathrooms"
+   },
+   {
+    "kind": "room",
+    "note": "Large double room 18 m²"
+   },
+   {
+    "kind": "part",
+    "note": "8 rooms with private bathroom (11–20 m²), priced for PhD students"
+   }
   ],
   "places": 65,
   "facts_other": [
@@ -217,19 +341,36 @@
   "url": "https://studentenhaus-danho.ch/",
   "ch": "market",
   "ch_why": "Send an inquiry for your arrival date; no selection process or list is described.",
-  "chips": [["ok", "Yes, students and PhDs"]],
+  "chips": [
+   [
+    "ok",
+    "Yes, students and PhDs"
+   ]
+  ],
   "how": "Inquiry form on studentenhaus-danho.ch (passport copy and arrival date), or call the office +41 44 381 26 00",
   "when": "Not published on the website; inquiries any time",
   "rent": "CHF 550–650 single, CHF 650–900 single with WC/shower, CHF 700–800 double · all-in incl. Wi-Fi",
   "wait": "Not published on the website",
   "note": "Owned by the Vinzenzverein (Catholic charity); old and new building in Witikon. No deposit. Rooms simply furnished with sink and fridge; bring towels and cookware; coin-operated washing machines. Large shared kitchen with lockable cupboards, chapel, gym, table-tennis room.",
   "rooms": [
-   {"kind": "room", "note": "102 single rooms 12–14 m² and 21 double rooms 14–20 m², shared WC/shower per floor"},
-   {"kind": "part", "note": "2 single rooms (16 m²) and 4 double rooms (17–26 m²) with own WC/shower"}
+   {
+    "kind": "room",
+    "note": "102 single rooms 12–14 m² and 21 double rooms 14–20 m², shared WC/shower per floor"
+   },
+   {
+    "kind": "part",
+    "note": "2 single rooms (16 m²) and 4 double rooms (17–26 m²) with own WC/shower"
+   }
   ],
   "parts": [
-   {"name": "Old building", "note": "53 single, 16 double, 2 single with bath"},
-   {"name": "New building", "note": "49 single, 5 double, 4 double with bath"}
+   {
+    "name": "Old building",
+    "note": "53 single, 16 double, 2 single with bath"
+   },
+   {
+    "name": "New building",
+    "note": "49 single, 5 double, 4 double with bath"
+   }
   ],
   "places": 129,
   "facts_other": [
@@ -250,19 +391,32 @@
   "url": "https://studentenhaus-danho.ch/",
   "ch": "market",
   "ch_why": "Same inquiry form as all Danho houses; no selection process described.",
-  "chips": [["ok", "Yes, students and PhDs"]],
+  "chips": [
+   [
+    "ok",
+    "Yes, students and PhDs"
+   ]
+  ],
   "how": "Inquiry form on studentenhaus-danho.ch (passport copy and arrival date)",
   "when": "Not published on the website; inquiries any time",
   "rent": "CHF 600–650 single, CHF 800–950 double (top end with bath and kitchenette) · all-in incl. Wi-Fi",
   "wait": "Not published on the website",
   "note": "Near Lake Zurich (Riesbach); some rooms with lake view; a shared balcony runs along all rooms. No deposit. Simply furnished with sink and fridge; two shared kitchens per floor; doubles can be rented by one person. The owner of this house is not stated (the Danho site only says Vinzenz belongs to the Vinzenzverein).",
   "rooms": [
-   {"kind": "room", "note": "54 single rooms 12–13 m² and 3 double rooms 22–25 m², shared WC/shower"},
-   {"kind": "unk", "note": "6 double rooms 22 m² with kitchenette; site lists them with shared WC/shower but prices them as 'with WC/shower'"}
+   {
+    "kind": "room",
+    "note": "54 single rooms 12–13 m² and 3 double rooms 22–25 m², shared WC/shower"
+   },
+   {
+    "kind": "unk",
+    "note": "6 double rooms 22 m² with kitchenette; site lists them with shared WC/shower but prices them as 'with WC/shower'"
+   }
   ],
   "places": 63,
   "facts_other": [],
-  "sources": ["https://studentenhaus-danho.ch/"]
+  "sources": [
+   "https://studentenhaus-danho.ch/"
+  ]
  },
  {
   "id": "other-studentenhaus-anna-stockar",
@@ -273,22 +427,38 @@
   "url": "https://studentenhaus-danho.ch/",
   "ch": "market",
   "ch_why": "Same inquiry form as all Danho houses; no selection process described.",
-  "chips": [["ok", "Yes, students and PhDs"]],
+  "chips": [
+   [
+    "ok",
+    "Yes, students and PhDs"
+   ]
+  ],
   "how": "Inquiry form on studentenhaus-danho.ch (passport copy and arrival date)",
   "when": "Not published on the website; inquiries any time",
   "rent": "CHF 550 single; double CHF 700 for one / CHF 850 for two; double with bath CHF 900–1,000; 1.5-room flat CHF 1,300 · all-in",
   "wait": "Not published on the website",
   "note": "In Zollikon by the lake, fare zone 110 (the Zurich city zone). No deposit. Simply furnished with sink and fridge; one large shared kitchen, garden with lake view, one washing machine and dryer. Owner not stated.",
   "rooms": [
-   {"kind": "room", "note": "2 single rooms 12 m², 13 double rooms 19–25 m², shared WC/shower"},
-   {"kind": "part", "note": "7 double rooms 22 m² with own WC/shower"},
-   {"kind": "studio", "note": "1 flat of 1.5 rooms, 40 m², with kitchen and winter terrace"}
+   {
+    "kind": "room",
+    "note": "2 single rooms 12 m², 13 double rooms 19–25 m², shared WC/shower"
+   },
+   {
+    "kind": "part",
+    "note": "7 double rooms 22 m² with own WC/shower"
+   },
+   {
+    "kind": "studio",
+    "note": "1 flat of 1.5 rooms, 40 m², with kitchen and winter terrace"
+   }
   ],
   "places": 25,
   "facts_other": [
    "The room list adds up to 23 units; the site says 25 rooms (studentenhaus-danho.ch)"
   ],
-  "sources": ["https://studentenhaus-danho.ch/"]
+  "sources": [
+   "https://studentenhaus-danho.ch/"
+  ]
  },
  {
   "id": "other-studentenhaus-alv",
@@ -299,13 +469,27 @@
   "url": "https://alvhaus.ch/",
   "ch": "queue",
   "ch_why": "Registration form onto a long waiting list; the house contacts you when a room is free.",
-  "chips": [["check", "Max. age 28; no PhD"], ["check", "Long waiting list"]],
+  "chips": [
+   [
+    "check",
+    "Max. age 28; no PhD"
+   ],
+   [
+    "check",
+    "Long waiting list"
+   ]
+  ],
   "how": "Online registration form only (no calls or emails); you are contacted when a room is offered",
   "when": "Any time; few move-outs expected in the coming months (website)",
   "rent": "CHF 600 standard room (small CHF 550, attic with balcony CHF 720, accessible CHF 900, attic double CHF 1,000) · incl. utilities, internet, laundry · own bath and kitchenette",
   "wait": "All rooms let; long waiting list, only a few applicants get a room (website, Dec 2026)",
   "note": "Every room is furnished with its own shower/WC and a kitchenette with fridge; shared kitchen, garden and roof terrace. Max. age 28, Bachelor or Master in Zurich (no PhD). You must buy 6 cooperative shares (CHF 600), refundable 3 years after moving out. Renovated and extended 2023–24 with a lift.",
-  "rooms": [{"kind": "studio", "note": "73 furnished rooms with own bathroom and kitchenette: 63 standard (3 smaller), 6 attic, 3 accessible doubles, 1 attic double"}],
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "73 furnished rooms with own bathroom and kitchenette: 63 standard (3 smaller), 6 attic, 3 accessible doubles, 1 attic double"
+   }
+  ],
   "places": 73,
   "facts_other": [
    "Run part-time by former residents; the ALV student fraternity still uses the 'Sääli' as its clubroom (alvhaus.ch)"
@@ -327,13 +511,23 @@
   "url": "https://www.rotary-zuerich.ch/willkommen/studenten-und-lehrlingshaus/",
   "ch": "select",
   "ch_why": "You email a rental request; the house manager reviews it and replies when a room fits.",
-  "chips": [["ok", "Yes, students, interns, apprentices"]],
+  "chips": [
+   [
+    "ok",
+    "Yes, students, interns, apprentices"
+   ]
+  ],
   "how": "Email the filled rental request (DE/EN Word form) to rotaryhaus@hotmail.com; the house manager replies personally",
   "when": "Requests for the winter semester accepted from June",
   "rent": "Not published on the website · furnished room with washbasin",
   "wait": "Not published on the website; rooms given by availability",
   "note": "Co-ed house in Hottingen run by Rotary since 1963; residents from 20+ nations (more men than women). Furnished rooms with washbasin; shared WCs and showers, two kitchens, two lounges, large garden, 3 washers and 3 dryers. The form asks about religion, parents, smoking and references.",
-  "rooms": [{"kind": "room", "note": "Furnished rooms with washbasin; 42 rooms when it opened in 1963, current count not published"}],
+  "rooms": [
+   {
+    "kind": "room",
+    "note": "Furnished rooms with washbasin; 42 rooms when it opened in 1963, current count not published"
+   }
+  ],
   "places": null,
   "facts_other": [
    "ZHdK guide 2016: CHF 260–500/month, CHF 150 extra for double occupancy; then only for people living outside the ZVV area (ZHdK, 2016)"
@@ -353,13 +547,27 @@
   "url": "https://www.akl.ch/projekte/hillel-haus-zuerich",
   "ch": "select",
   "ch_why": "Ask HEV Zürich; tenants willing to host Jewish events are preferred.",
-  "chips": [["check", "Jewish students only"], ["check", "Age 18–28 (ZHdK)"]],
+  "chips": [
+   [
+    "check",
+    "Jewish students only"
+   ],
+   [
+    "check",
+    "Age 18–28 (ZHdK)"
+   ]
+  ],
   "how": "Contact the Hauseigentümerverband Zürich (hev@hev-zuerich.ch, +41 44 487 17 00), which lets the rooms",
   "when": "Not published on the website; usually fully let, so ask early",
   "rent": "Not published on the website · single room with kitchenette",
   "wait": "Usually fully let (AKL website)",
   "note": "25 furnished single rooms with kitchenette, plus a common room, library and a communal kitchen that must be kept kosher. Near UZH Irchel; tram and bus stops a few minutes away. The AKL site gives no street address (see facts_other).",
-  "rooms": [{"kind": "unk", "note": "25 furnished single rooms with kitchenette; bathroom arrangement not published"}],
+  "rooms": [
+   {
+    "kind": "unk",
+    "note": "25 furnished single rooms with kitchenette; bathroom arrangement not published"
+   }
+  ],
   "places": 25,
   "facts_other": [
    "Address 'Guggach 25, 8057 Zürich', then managed by Schellenberg & Schnoz AG (ZHdK guide, 2016)",
@@ -383,13 +591,27 @@
   "url": "https://profilia-zuerich.ch/unterkunft-wohnhaus-pro-filia/",
   "ch": "select",
   "ch_why": "Registration form to the house manager, who allocates rooms (process not published).",
-  "chips": [["no", "Women only"], ["check", "Age 16–25"]],
+  "chips": [
+   [
+    "no",
+    "Women only"
+   ],
+   [
+    "check",
+    "Age 16–25"
+   ]
+  ],
   "how": "Online registration form on the house page (women only), or call Mon–Fri 9–11 / 16–17",
   "when": "Not published on the website",
   "rent": "CHF 550–630 single, CHF 380–440 per person in a double · incl. electricity, water, heating, Wi-Fi",
   "wait": "Not published on the website",
   "note": "Women in education aged 16–25. Furnished rooms with washbasin; shared bathrooms and a kitchen on each floor; garden in Seefeld near the lake. Deposit CHF 500; private liability insurance required; residents clean their rooms and common rooms.",
-  "rooms": [{"kind": "room", "note": "26 single and 2 double rooms, furnished, with washbasin; kitchen and bathrooms per floor"}],
+  "rooms": [
+   {
+    "kind": "room",
+    "note": "26 single and 2 double rooms, furnished, with washbasin; kitchen and bathrooms per floor"
+   }
+  ],
   "places": 30,
   "facts_other": [
    "PRO FILIA's homepage says the house has places for 32 women (profilia-zuerich.ch)",
@@ -410,13 +632,23 @@
   "url": "https://profilia-zuerich.ch/unterkunft-wohngruppe-arche/",
   "ch": "select",
   "ch_why": "Registration form to the house manager, who allocates rooms (process not published).",
-  "chips": [["no", "Women only"]],
+  "chips": [
+   [
+    "no",
+    "Women only"
+   ]
+  ],
   "how": "Online registration form on the house page (women only), or call Mon/Wed/Fri 17–19",
   "when": "Not published on the website",
   "rent": "CHF 450–550 · incl. electricity, heating, Wi-Fi · single room in a flat-share group",
   "wait": "Not published on the website",
   "note": "16 women in education aged 18–30, in two flat-share groups in Wipkingen. Each group has its own kitchen, living/dining room, bathroom, 2 showers and 2 WCs; residents organise the flat life themselves. Deposit one month's rent; private liability insurance required; roof terrace until 22:00.",
-  "rooms": [{"kind": "wg", "note": "16 furnished single rooms with washbasin in 2 groups of 8"}],
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "16 furnished single rooms with washbasin in 2 groups of 8"
+   }
+  ],
   "places": 16,
   "facts_other": [
    "ZHdK guide 2016: CHF 410–460/month (ZHdK, 2016)"
@@ -435,13 +667,23 @@
   "url": "https://www.villa-laetitia.ch/",
   "ch": "queue",
   "ch_why": "Waiting list; rooms are given by availability, with no choice of room.",
-  "chips": [["no", "Women only"]],
+  "chips": [
+   [
+    "no",
+    "Women only"
+   ]
+  ],
   "how": "Contact the pension (villalaetitia@bluewin.ch, +41 44 261 39 62); a CHF 400 payment secures the room",
   "when": "Waiting list for 2027 not yet open (website, Dec 2026)",
   "rent": "CHF 800–950 (homepage says up to 1,000) · incl. breakfast Mon–Fri, weekly room cleaning, bed linen, Wi-Fi · single room",
   "wait": "Waiting list for 2027 not yet open (website)",
   "note": "Women in education only; the homepage says age 18–25, the house rules 18–28. +CHF 150/month for stays under 3 months, +CHF 300 for interns earning over CHF 3,000. CHF 150 key deposit; 1 month notice (not to 31 Dec). No cooking in rooms; no male visitors on the floors; quiet 22–7; camera in the office area.",
-  "rooms": [{"kind": "room", "note": "22–23 furnished rooms with washbasin, some with balcony; shared kitchen, dining and TV room"}],
+  "rooms": [
+   {
+    "kind": "room",
+    "note": "22–23 furnished rooms with washbasin, some with balcony; shared kitchen, dining and TV room"
+   }
+  ],
   "places": 22,
   "facts_other": [
    "Rent is paid to 'St. Josefverein, Villa Laetitia'; administration at Hotel St. Josef (house rules)",
@@ -466,22 +708,52 @@
   "url": "https://www.maximilianeum.ch/unsere-hauser/",
   "ch": "select",
   "ch_why": "Waiting list per semester, but the house picks for a good mix; list position does not matter.",
-  "chips": [["ok", "Yes, up to age 30"], ["check", "Only a few % are admitted"]],
+  "chips": [
+   [
+    "ok",
+    "Yes, up to age 30"
+   ],
+   [
+    "check",
+    "Only a few % are admitted"
+   ]
+  ],
   "how": "Register online on the semester waiting list; remind them about two months before your move-in date (stays under 6 months: emailed form)",
   "when": "Registration twice a year: April for autumn, October for spring; the spring 2027 list is open",
   "rent": "Max 12: CHF 985–1,280 incl. half board Mon–Fri · Max 13/19/11: CHF 600–830 self-catering · all-in",
   "wait": "Only a small single-digit percentage of applicants get a room (website)",
   "note": "Co-ed, young people in education up to 30; about 60% of residents study at ETH, average age 22. Contract for one year to 15 September, renewable to max. 5 years. +CHF 50/month for stays under 6 months. Bring bed linen and towels. Deposit paid before the contract (amount not published). Catholic origin, open to all.",
   "rooms": [
-   {"kind": "room", "note": "Max 12: 72 single/double rooms, most with washbasin, some with own bath or balcony; half board"},
-   {"kind": "room", "note": "Max 13 (32) and Max 19 (28): single rooms, kitchen on each floor"},
-   {"kind": "wg", "note": "Max 11: 4 single rooms sharing kitchen and bathroom"}
+   {
+    "kind": "room",
+    "note": "Max 12: 72 single/double rooms, most with washbasin, some with own bath or balcony; half board"
+   },
+   {
+    "kind": "room",
+    "note": "Max 13 (32) and Max 19 (28): single rooms, kitchen on each floor"
+   },
+   {
+    "kind": "wg",
+    "note": "Max 11: 4 single rooms sharing kitchen and bathroom"
+   }
   ],
   "parts": [
-   {"name": "Max 12, Leonhardstrasse 12", "note": "72 rooms, half board, CHF 985–1,280"},
-   {"name": "Max 13, Leonhardstrasse 13", "note": "32 rooms, self-catering, CHF 600–810"},
-   {"name": "Max 19, Auf der Mauer 19", "note": "28 rooms, self-catering, CHF 660–830"},
-   {"name": "Max 11, Leonhardstrasse 11", "note": "4 rooms, flat-share, CHF 620–810"}
+   {
+    "name": "Max 12, Leonhardstrasse 12",
+    "note": "72 rooms, half board, CHF 985–1,280"
+   },
+   {
+    "name": "Max 13, Leonhardstrasse 13",
+    "note": "32 rooms, self-catering, CHF 600–810"
+   },
+   {
+    "name": "Max 19, Auf der Mauer 19",
+    "note": "28 rooms, self-catering, CHF 660–830"
+   },
+   {
+    "name": "Max 11, Leonhardstrasse 11",
+    "note": "4 rooms, flat-share, CHF 620–810"
+   }
   ],
   "places": 136,
   "facts_other": [
@@ -505,23 +777,47 @@
   "name": "OST Student Dorm Rapperswil",
   "short": "OST Dorm",
   "op": "OST",
-  "street": "Oberseestrasse 99, 8645 Rapperswil-Jona",
+  "street": "Oberseestrasse 99/101, 8645 Rapperswil-Jona",
   "url": "https://www.ost.ch/fileadmin/dateiliste/6_internationales/departemente_technik_informatik_ablr/ost_student_hall_of_residence_info_sheet.pdf",
   "ch": "queue",
   "ch_why": "OST's International Office gives rooms to exchange students who request one in their application.",
-  "chips": [["no", "OST exchange students only"]],
+  "chips": [
+   [
+    "no",
+    "OST exchange students only"
+   ]
+  ],
   "how": "Fill in the accommodation section of the OST online exchange-student application",
   "when": "With the OST exchange application",
   "rent": "CHF 680 · room in a flat for 3 or 6",
   "wait": "Not published",
-  "note": "The only published route is for incoming exchange students at OST; nothing for ETH/UZH students. Deposit CHF 300; furnished room with bedding, shared kitchen, bathrooms and common room; 5 min by bus to campus, near the lake. The campus map shows 'Student residences 1 2' next to Techpark Eichwies; Eichwiesstrasse 6/10/18b are the Techpark's addresses, not the dorm's.",
-  "rooms": [{"kind": "wg", "note": "Single rooms in flats for 3 or 6"}],
+  "note": "The only published route is for incoming exchange students at OST; nothing for ETH/UZH students. Deposit CHF 300; furnished room with bedding, shared kitchen, bathrooms and common room; 5 min by bus to campus, near the lake. Two buildings, Oberseestrasse 99 and 101 (OpenStreetMap: OST RJ Studentenwohnheim I and II).",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "Single rooms in flats for 3 or 6"
+   }
+  ],
   "places": null,
   "facts_other": [],
   "sources": [
    "https://www.ost.ch/fileadmin/dateiliste/6_internationales/departemente_technik_informatik_ablr/ost_student_hall_of_residence_info_sheet.pdf",
    "https://www.ost.ch/en/university-of-applied-sciences/services/international-relations/exchange-semester-at-ost/schools-of-technology-computer-science-and-architecture-civil-engineering-landscape-architecture-spatial-planning",
    "https://www.ost.ch/fileadmin/dateiliste/4_fachhochschule/4.6_campus_rapperswil/lageplan-rj_en_2025-11.pdf"
+  ],
+  "parts": [
+   {
+    "name": "Studentenwohnheim I, Oberseestrasse 99",
+    "lng": 8.8361446,
+    "lat": 47.2224129,
+    "note": "5 floors"
+   },
+   {
+    "name": "Studentenwohnheim II, Oberseestrasse 101",
+    "lng": 8.8368797,
+    "lat": 47.2223848,
+    "note": "3 floors"
+   }
   ]
  }
 ]

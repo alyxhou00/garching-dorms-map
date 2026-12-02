@@ -13,10 +13,13 @@ Open research items. Each one is a job for one subagent at most.
 ## Zurich
 
 - [x] **Details for JUWO, Hönggerberg, betahouse, Empa** (curl, Dec 2026: `research/zurich/make_b3.py`). Still unknown: rents at Student Village and livingscience (not on their sites), Empa's price (site behind a bot check).
-- [ ] **Gap check.** Stopped before it saved anything. Still to check:
-  - OpenStreetMap hits not in our list: Oase Studentenheim (Freiestrasse 38), Foyer St. Anton, Rötelstrasse 98, Leimbachstrasse 160, Forchstrasse 91, Wädenswil Rötibodenstrasse 2/4 and Fuhrstrasse 42, Winterthur St. Gallerstrasse 30, Klosterstrasse 14, Grüzefeldstrasse 27/29, Bleichestrasse 9 and Eichgutstrasse 15
-  - leads from Google Maps: Genossenschaft Helveterhaus Zürich, "Moussonstrasse 16" (next to the Reformed house at no. 17?), OST Studentenwohnheim I/II at Oberseestrasse 99/101 in Rapperswil
-  - names to verify: Foyer Hottingen, Kolpinghaus, CVJM/YMCA, student fraternity houses, "Wohnen für Hilfe", city-owned student flats, new projects for 2026–2027
+- [x] **Gap check, first pass** (Dec 2026, web search and OpenStreetMap; WOKO's property list loads only in a browser after cookie consent, so it was not compared house by house).
+  - Added: OST Studentenwohnheim II (Oberseestrasse 101) as the second building of the OST dorm.
+  - Not student housing: Leimbachstrasse 160 (temporary housing for refugees, OSM).
+  - Nothing public found, so not added: Oase Studentenheim (Freiestrasse 38; oase-zh.ch does not respond), Foyer St. Anton (OSM marks it as a church building), Genossenschaft Helveterhaus and Moussonstrasse 16, a Kolpinghaus in Zurich, Fuhrstrasse 42 "Wohnheim Fuhr" in Wädenswil, Rötibodenstrasse 2/4 (a new general housing estate).
+  - Unnamed "dormitory" buildings in OSM with no public source: Rötelstrasse 98, Forchstrasse 91; Winterthur St. Gallerstrasse 30, Klosterstrasse 14, Grüzefeldstrasse 27/29, Bleichestrasse 9, Eichgutstrasse 15. The Winterthur ones are probably SWOWI houses (about 280 rooms for ZHAW students, run by WOKO). WOKO lists only 10 Winterthur addresses here, so open woko.ch › Properties › Winterthur in a browser and compare.
+  - Context: the city of Zurich may fund new student flats with CHF 40 million until 2033 (vote, Südostschweiz); no opening dates yet.
+- [ ] **Gap check, still open:** compare with WOKO's full property list in a browser (all towns); Foyer Hottingen, CVJM/YMCA, student fraternity houses, "Wohnen für Hilfe" in Zurich.
 - [ ] **Zug.** Find dorms in Zug: student houses, foundations, private and co-living. Zug is about 25–30 min by train to Zürich HB. Add them as their own area, with the same details, reviews and transit as the rest.
 - [ ] **University recommendation lists.** Compare our list with:
   - the ETH Housing Office (wohnen.ethz.ch, including "further search alternatives", which needs an ETH login)

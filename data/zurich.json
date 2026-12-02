@@ -2330,7 +2330,7 @@
       "name": "OST Student Dorm Rapperswil",
       "short": "OST Dorm",
       "op": "OST",
-      "street": "Oberseestrasse 99, 8645 Rapperswil-Jona",
+      "street": "Oberseestrasse 99/101, 8645 Rapperswil-Jona",
       "url": "https://www.ost.ch/fileadmin/dateiliste/6_internationales/departemente_technik_informatik_ablr/ost_student_hall_of_residence_info_sheet.pdf",
       "ch": "queue",
       "chips": [
@@ -2340,11 +2340,25 @@
       "when": "With the OST exchange application",
       "rent": "CHF 680 · room in a flat for 3 or 6",
       "wait": "Not published",
-      "note": "The only published route is for incoming exchange students at OST; nothing for ETH/UZH students. Deposit CHF 300; furnished room with bedding, shared kitchen, bathrooms and common room; 5 min by bus to campus, near the lake. The campus map shows 'Student residences 1 2' next to Techpark Eichwies; Eichwiesstrasse 6/10/18b are the Techpark's addresses, not the dorm's.",
+      "note": "The only published route is for incoming exchange students at OST; nothing for ETH/UZH students. Deposit CHF 300; furnished room with bedding, shared kitchen, bathrooms and common room; 5 min by bus to campus, near the lake. Two buildings, Oberseestrasse 99 and 101 (OpenStreetMap: OST RJ Studentenwohnheim I and II).",
       "rooms": [
         {
           "kind": "wg",
           "note": "Single rooms in flats for 3 or 6"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Studentenwohnheim I, Oberseestrasse 99",
+          "lng": 8.8361446,
+          "lat": 47.2224129,
+          "note": "5 floors"
+        },
+        {
+          "name": "Studentenwohnheim II, Oberseestrasse 101",
+          "lng": 8.8368797,
+          "lat": 47.2223848,
+          "note": "3 floors"
         }
       ],
       "other": [],
