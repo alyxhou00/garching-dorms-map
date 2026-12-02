@@ -559,6 +559,102 @@
       ]
     },
     {
+      "name": "Maximilianeum",
+      "short": "Maximilianeum",
+      "op": "Josefverein",
+      "street": "Leonhardstrasse 12, 8001 Zürich",
+      "url": "https://www.maximilianeum.ch/unsere-hauser/",
+      "ch": "select",
+      "chips": [
+        ["ok", "Yes, up to age 30"],
+        ["check", "Only a few % are admitted"]
+      ],
+      "how": "Register online on the semester waiting list; remind them about two months before your move-in date (stays under 6 months: emailed form)",
+      "when": "Registration twice a year: April for autumn, October for spring; the spring 2027 list is open",
+      "rent": "Max 12: CHF 985–1,280 incl. half board Mon–Fri · Max 13/19/11: CHF 600–830 self-catering · all-in",
+      "wait": "Only a small single-digit percentage of applicants get a room (website)",
+      "note": "Co-ed, young people in education up to 30; about 60% of residents study at ETH, average age 22. Contract for one year to 15 September, renewable to max. 5 years. +CHF 50/month for stays under 6 months. Bring bed linen and towels. Deposit paid before the contract (amount not published). Catholic origin, open to all.",
+      "rooms": [
+        {
+          "kind": "room",
+          "note": "Max 12: 72 single/double rooms, most with washbasin, some with own bath or balcony; half board"
+        },
+        {
+          "kind": "room",
+          "note": "Max 13 (32) and Max 19 (28): single rooms, kitchen on each floor"
+        },
+        {
+          "kind": "wg",
+          "note": "Max 11: 4 single rooms sharing kitchen and bathroom"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Max 12, Leonhardstrasse 12",
+          "note": "72 rooms, half board, CHF 985–1,280"
+        },
+        {
+          "name": "Max 13, Leonhardstrasse 13",
+          "note": "32 rooms, self-catering, CHF 600–810"
+        },
+        {
+          "name": "Max 19, Auf der Mauer 19",
+          "note": "28 rooms, self-catering, CHF 660–830"
+        },
+        {
+          "name": "Max 11, Leonhardstrasse 11",
+          "note": "4 rooms, flat-share, CHF 620–810"
+        }
+      ],
+      "other": [
+        "The 'About us' page says 138 rooms with 153 residents, 45% women (maximilianeum.ch)",
+        "Run by the Josef-Verein of the Catholic parish Liebfrauen (maximilianeum.ch)"
+      ],
+      "area": "zentrum",
+      "lng": 8.545325,
+      "lat": 47.378571,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 7,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Haldenegg",
+            "time": "3 min"
+          },
+          {
+            "kind": "tram",
+            "line": "10",
+            "text": "Haldenegg → ETH/Universitätsspital",
+            "time": "1 min",
+            "color": "#e12472"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 7,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 18
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 23
+        }
+      ]
+    },
+    {
       "name": "WOKO Schönleinstrasse 14",
       "short": "Schönleinstrasse",
       "op": "WOKO",
@@ -583,6 +679,76 @@
       "area": "zentrum",
       "lng": 8.552272,
       "lat": 47.373833,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 8,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Kantonsschule",
+            "time": "4 min"
+          },
+          {
+            "kind": "tram",
+            "line": "9",
+            "text": "Kantonsschule → ETH/Universitätsspital",
+            "time": "1 min",
+            "color": "#11296f"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 8,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 24
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 27
+        }
+      ]
+    },
+    {
+      "name": "WOKO Zürichbergstrasse 24",
+      "short": "Zürichbergstr. 24",
+      "op": "WOKO",
+      "street": "Zürichbergstrasse 24, 8032 Zürich",
+      "url": "https://www.woko.ch/en/our-service/properties/zuerich/zuerichbergstrasse-2424a",
+      "ch": "select",
+      "chips": [
+        ["ok", "Yes, ETH/UZH students"]
+      ],
+      "how": "Apply for a specific free room on woko.ch or via the ad's contact; the flat proposes you, then bring the proposal and proof of enrolment to the WOKO desk",
+      "when": "Rooms are posted all year as they come free; ads stay online about 10 days; proposal due at least 6 weeks before move-in",
+      "rent": "CHF 344–761 incl. utilities · room in a WG of 3–6, unfurnished (4 studios)",
+      "wait": "No waiting list; competition per room not published",
+      "note": "University quarter, 5 min on foot to ETH/UZH Zentrum. Flats for 5–6 with kitchen-living room and shower/WC over three floors; a separate 3-person flat in the adjoining building; roof terrace.",
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "Flats for 5 and 6 (×2), plus one for 3 next door"
+        },
+        {
+          "kind": "studio",
+          "note": "4 one-room apartments"
+        }
+      ],
+      "other": [],
+      "area": "zentrum",
+      "lng": 8.553366,
+      "lat": 47.373424,
       "rating": "Not looked up yet",
       "rev": {
         "good": [],
@@ -691,6 +857,147 @@
         {
           "to": "UZH Informatik (Oerlikon)",
           "min": 27
+        }
+      ]
+    },
+    {
+      "name": "WOKO Zürichbergstrasse 27",
+      "short": "Zürichbergstr. 27",
+      "op": "WOKO",
+      "street": "Zürichbergstrasse 27, 8032 Zürich",
+      "url": "https://www.woko.ch/en/our-service/properties/zuerich/zuerichbergstrasse-27",
+      "ch": "select",
+      "chips": [
+        ["ok", "Yes, ETH/UZH students"]
+      ],
+      "how": "Apply for a specific free room on woko.ch or via the ad's contact; the flat proposes you, then bring the proposal and proof of enrolment to the WOKO desk",
+      "when": "Rooms are posted all year as they come free; ads stay online about 10 days; proposal due at least 6 weeks before move-in",
+      "rent": "CHF 570–940 incl. utilities · room in a 4-person WG, unfurnished",
+      "wait": "No waiting list; competition per room not published",
+      "note": "One 4-room flat with terrace in a quiet apartment building on the Zürichberg, about 10 min to ETH/UZH Zentrum. Rooms unfurnished, shared kitchen and bathroom furnished; tenants clean the stairwell.",
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "One flat for 4"
+        }
+      ],
+      "other": [],
+      "area": "zentrum",
+      "lng": 8.554023,
+      "lat": 47.373837,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 9,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Platte",
+            "time": "4 min"
+          },
+          {
+            "kind": "tram",
+            "line": "6",
+            "text": "Platte → ETH/Universitätsspital",
+            "time": "2 min",
+            "color": "#ca7d3c"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 9,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 24
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 27
+        }
+      ]
+    },
+    {
+      "name": "Reformiertes Studierendenhaus Moussonstrasse",
+      "short": "Mousson 17",
+      "op": "Stiftung Ref. Studentenhäuser",
+      "street": "Moussonstrasse 17, 8044 Zürich",
+      "url": "https://www.studentenhaeuser.ch/haeuser/haus-in-der-moussonstrasse/",
+      "ch": "select",
+      "chips": [
+        ["ok", "Yes, Bachelor/Master students"],
+        ["check", "Aimed at age 18–22, new arrivals"]
+      ],
+      "how": "When places are posted, send the online form, a one-paragraph motivation letter and a CV with photo; shortlisted applicants are interviewed",
+      "when": "Calls posted on the website: main intake September (about 2–5 places), smaller intake February (1–3); answers by mid-May / mid-December",
+      "rent": "CHF 390–445 per person in a twin room, single rooms CHF 480–680 · incl. utilities, cleaning of common areas and house dinners",
+      "wait": "No waiting list; all applications received by the deadline are compared",
+      "note": "18 places in a 1902 villa 5–10 min walk from ETH/UZH. New residents usually start in a twin room (single-gender unless a couple) and may move to a single after about two semesters. Stay 1 semester to 2 years (rarely 3). Deposit CHF 400, association CHF 20/year. Wednesday house dinners, weekly chores and a 3-hour deep clean each semester; residents elect two house representatives.",
+      "rooms": [
+        {
+          "kind": "room",
+          "note": "6 twin rooms and 7 single rooms, furnished; bathrooms and toilets on the corridors, central kitchen"
+        }
+      ],
+      "other": [
+        "Preference often goes to students in their first year in Zurich; good English needed (house info sheet, April 2026)",
+        "ZHdK guide 2016 listed singles CHF 380–500 and doubles CHF 300 per person, then at Moussonstrasse 14 (ZHdK, 2016)"
+      ],
+      "area": "zentrum",
+      "lng": 8.555021,
+      "lat": 47.375676,
+      "rating": "4.7 ★ (22)",
+      "rev": {
+        "good": [
+          "Welcoming international student community",
+          "Beautiful, renovated, well-kept house with spacious rooms",
+          "Very central, a few minutes' walk to ETH and UZH",
+          "Affordable for the location"
+        ],
+        "bad": ["One review calls the concierge patronising", "Living with many people brings the usual friction"],
+        "basis": "newest 20 of 22 ratings loaded, 12 with text, newest about a year ago; nearly all 5 stars."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 10,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Platte",
+            "time": "5 min"
+          },
+          {
+            "kind": "tram",
+            "line": "6",
+            "text": "Platte → ETH/Universitätsspital",
+            "time": "2 min",
+            "color": "#ca7d3c"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 10,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 26
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 28
         }
       ]
     },
@@ -977,6 +1284,133 @@
       ]
     },
     {
+      "name": "WOKO Turnerstrasse 21",
+      "short": "Turnerstrasse",
+      "op": "WOKO",
+      "street": "Turnerstrasse 21, 8006 Zürich",
+      "url": "https://www.woko.ch/en/our-service/properties/zuerich/turnerstrasse-21",
+      "ch": "select",
+      "chips": [
+        ["ok", "Yes, ETH/UZH students"]
+      ],
+      "how": "Apply for a specific free room on woko.ch or via the ad's contact; the flat proposes you, then bring the proposal and proof of enrolment to the WOKO desk",
+      "when": "Rooms are posted all year as they come free; ads stay online about 10 days; proposal due at least 6 weeks before move-in",
+      "rent": "CHF 300–400 incl. utilities · furnished room in a 4-person WG; fixed-term short contracts priced differently",
+      "wait": "No waiting list; competition per room not published",
+      "note": "Turn-of-the-century house in the university quarter, 10 min on foot to ETH/UZH Zentrum. Five 4-person flats with kitchen, bathroom and WC; wireless LAN.",
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "20 rooms in 5 flats for 4"
+        }
+      ],
+      "other": [],
+      "area": "zentrum",
+      "lng": 8.543953,
+      "lat": 47.384729,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 11,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Sonneggstrasse",
+            "time": "4 min"
+          },
+          {
+            "kind": "tram",
+            "line": "7",
+            "text": "Sonneggstrasse → Haldenegg",
+            "time": "1 min",
+            "color": "#000000"
+          },
+          {
+            "kind": "tram",
+            "line": "6",
+            "text": "Haldenegg → ETH/Universitätsspital",
+            "time": "2 min",
+            "color": "#ca7d3c"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 11,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 25
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 23
+        }
+      ]
+    },
+    {
+      "name": "Studentinnenhaus Sonnegg",
+      "short": "Sonnegg",
+      "op": "Opus Dei (Arbor)",
+      "street": "Scheuchzerstrasse 27, 8006 Zürich",
+      "url": "https://sonnegg-zh.ch/",
+      "ch": "select",
+      "chips": [
+        ["no", "Women only"]
+      ],
+      "how": "Send the online form (asks about religion, parents and motivation); then an info session and personal meeting, on site or online",
+      "when": "Not published on the website; semesters start 1 Sep and 1 Mar",
+      "rent": "CHF 750 room + CHF 150/week half board and utilities · single room with own bathroom",
+      "wait": "Not published on the website",
+      "note": "21 single rooms with own shower and WC; women students of any religion; good German needed. Half board (daily breakfast + 9 meals a week) is compulsory Mar–May and Oct–Dec. Contract per semester, at least one semester; CHF 200 reservation fee plus CHF 750 deposit (refunded only after at least two semesters). Small duties such as breakfast service; chapel, lecture room, terrace.",
+      "rooms": [
+        {
+          "kind": "part",
+          "note": "21 single rooms with own shower/WC; meals cooked by staff, tea kitchen"
+        }
+      ],
+      "other": [],
+      "area": "zentrum",
+      "lng": 8.544761,
+      "lat": 47.384396,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 11,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "11 min"
+          }
+        ]
+      },
+      "campus": 11,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 26
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 25
+        }
+      ]
+    },
+    {
       "name": "WOKO Riedtli-Siedlung",
       "short": "Riedtli",
       "op": "WOKO",
@@ -1063,6 +1497,73 @@
         {
           "to": "UZH Informatik (Oerlikon)",
           "min": 20
+        }
+      ]
+    },
+    {
+      "name": "Reformiertes StudentInnenhaus Steinwiesstrasse",
+      "short": "Steinwies 35",
+      "op": "Stiftung Ref. Studentenhäuser",
+      "street": "Steinwiesstrasse 35, 8032 Zürich",
+      "url": "https://www.studentenhaeuser.ch/haeuser/haus-in-der-steinwiesstrasse/",
+      "ch": "select",
+      "chips": [
+        ["ok", "Yes"],
+        ["check", "Basic German required"]
+      ],
+      "how": "Email steinwies35@studentenhaeuser.ch during the application period; the house parents decide",
+      "when": "Application period in May for the autumn semester (next: May 2027); no rooms free for spring 2027",
+      "rent": "Not published on the website · single and double rooms",
+      "wait": "No vacancies for spring 2027 (website, Dec 2026)",
+      "note": "16 residents, co-ed, in the foundation's oldest house near UZH. The house language is German; basic German is required. Garden, breakfast room, common room.",
+      "rooms": [
+        {
+          "kind": "room",
+          "note": "16 places in single and double rooms; shared bath, showers and kitchen"
+        }
+      ],
+      "other": [],
+      "area": "zentrum",
+      "lng": 8.553388,
+      "lat": 47.370609,
+      "rating": "no ratings yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "the foundation's listing sits at the house address but has no ratings or reviews."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 12,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Kunsthaus",
+            "time": "6 min"
+          },
+          {
+            "kind": "tram",
+            "line": "9",
+            "text": "Kunsthaus → ETH/Universitätsspital",
+            "time": "3 min",
+            "color": "#11296f"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 12,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 27
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 30
         }
       ]
     },
@@ -1192,6 +1693,149 @@
         {
           "to": "UZH Informatik (Oerlikon)",
           "min": 27
+        }
+      ]
+    },
+    {
+      "name": "Reformiertes Studentinnenhaus Freudenbergstrasse",
+      "short": "Freudenberg 16",
+      "op": "Stiftung Ref. Studentenhäuser",
+      "street": "Freudenbergstrasse 16, 8044 Zürich",
+      "url": "https://www.studentenhaeuser.ch/haus-in-der-freudenbergstrasse/",
+      "ch": "select",
+      "chips": [
+        ["no", "Women only"]
+      ],
+      "how": "Email freudenberg16@studentenhaeuser.ch; the house parents decide",
+      "when": "No vacancies for the autumn semester 2026 (website); no application dates published",
+      "rent": "Not published on the website · single room",
+      "wait": "No rooms left for autumn 2026 (website, Dec 2026)",
+      "note": "Women students only, any nationality or religion. The house page says 14 unfurnished rooms (the foundation homepage says its rooms are furnished). Strong community life with activities run by house parents and residents is expected.",
+      "rooms": [
+        {
+          "kind": "room",
+          "note": "14 student rooms; shared kitchen, garden with terrace, several common rooms"
+        }
+      ],
+      "other": [
+        "ZHdK housing guide 2016 gave CHF 445–530/month incl. breakfast, for women students, pupils and interns (ZHdK, 2016)",
+        "ZHdK housing guide lists the Reformed houses with the criterion 'contribution to the community expected' (ZHdK, Sept 2026)"
+      ],
+      "area": "zentrum",
+      "lng": 8.559648,
+      "lat": 47.380572,
+      "rating": "No Google listing",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "no listing for the house itself, so no reviews (a search for Freudenbergstrasse 16 lands on Haus Justinus at no. 146)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 13,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Toblerplatz",
+            "time": "3 min"
+          },
+          {
+            "kind": "tram",
+            "line": "6",
+            "text": "Toblerplatz → ETH/Universitätsspital",
+            "time": "7 min",
+            "color": "#ca7d3c"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 13,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 28
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 28
+        }
+      ]
+    },
+    {
+      "name": "City Pop Zurich Urban",
+      "short": "City Pop Urban",
+      "op": "City Pop",
+      "street": "Rotbuchstrasse 9, 8006 Zürich",
+      "url": "https://citypop.com/cities/zurich",
+      "ch": "market",
+      "chips": [
+        ["check", "Anyone can book; no student rate"],
+        ["check", "~CHF 2,000+/month: not a student budget"]
+      ],
+      "how": "Book online or in the City Pop app with a credit card; pay the first 8 weeks, the deposit and final cleaning up front",
+      "when": "Any time; check-in and check-out on Thursdays only; bookable up to 39 weeks ahead",
+      "rent": "CHF 475–590/week ≈ CHF 2,058–2,557/month all-incl. · studio 16–30 m²",
+      "wait": "No list: free units can be booked instantly",
+      "note": "Kreis 6 (Unterstrass). Furnished micro-apartment with kitchenette and own bath; bills and Wi-Fi included, cleaning and laundry extra via the app. Stay 4-52 weeks; same weekly rate for 4, 24 or 52 weeks (no long-stay or student discount seen, Dec 2026). Shortening a booking needs 6 weeks' notice, City Pop's approval and a fee.",
+      "rooms": [
+        {
+          "kind": "studio",
+          "note": "Pop S Compact 16 m² (CHF 475/week) to XL Deluxe 30 m² (CHF 590/week); 'Easy' variants slightly cheaper"
+        }
+      ],
+      "other": ["A 2025 portal ad gave 'from CHF 460/week' (homegate.ch)"],
+      "area": "zentrum",
+      "lng": 8.537653,
+      "lat": 47.390825,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 14,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Schaffhauserplatz",
+            "time": "4 min"
+          },
+          {
+            "kind": "tram",
+            "line": "7",
+            "text": "Schaffhauserplatz → Haldenegg",
+            "time": "4 min",
+            "color": "#000000"
+          },
+          {
+            "kind": "tram",
+            "line": "6",
+            "text": "Haldenegg → ETH/Universitätsspital",
+            "time": "2 min",
+            "color": "#ca7d3c"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 14,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 19
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 18
         }
       ]
     },
@@ -1339,6 +1983,89 @@
         {
           "to": "UZH Informatik (Oerlikon)",
           "min": 19
+        }
+      ]
+    },
+    {
+      "name": "Haus Justinus (Foyer St-Justin Zürich)",
+      "short": "Justinus",
+      "op": "St-Justin",
+      "street": "Freudenbergstrasse 146, 8044 Zürich",
+      "url": "https://www.justinus.ch/en/zurich",
+      "ch": "select",
+      "chips": [
+        ["ok", "Yes, any nationality or religion"],
+        ["check", "Fixed application windows"]
+      ],
+      "how": "Online form with cover letter and passport photo during the window; rooms are offered after shortlisting",
+      "when": "15 Nov–15 Dec for spring, 15 Apr–15 May for autumn; open now for spring 2027 (since 15 Nov 2026)",
+      "rent": "CHF 585–1,015 (autumn, Sep–Jan) / CHF 525–935 (spring, Feb–Jun) per month, all-in, excl. VAT · rooms 10–18 m²",
+      "wait": "Fully booked for autumn 2026; applicants in each window are compared",
+      "note": "Rent is exempt from 8.1% VAT only with a residence confirmation from the city within one month. CHF 150 admin fee; deposit CHF 900 (large room CHF 1,800). Max. stay = your degree, at most 10 semesters; 2 months' notice. Bed linen provided; no cooking or smoking in rooms; rota cleaning of kitchen and laundry at night, CHF 20 fines; semester dinner twice a year.",
+      "rooms": [
+        {
+          "kind": "room",
+          "note": "Small 10 m² (no fridge), Standard 12 m², Big 14 m², View 12 m² with balcony; shared floor bathrooms"
+        },
+        {
+          "kind": "room",
+          "note": "Large double room 18 m²"
+        },
+        {
+          "kind": "part",
+          "note": "8 rooms with private bathroom (11–20 m²), priced for PhD students"
+        }
+      ],
+      "other": [
+        "The price list counts 74 rooms (62 standard types, 4 View, 8 Private), while the house page says 65 (justinus.ch)"
+      ],
+      "area": "zentrum",
+      "lng": 8.553951,
+      "lat": 47.387194,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 15,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Rigiblick",
+            "time": "1 min"
+          },
+          {
+            "kind": "funi",
+            "line": "FUN23",
+            "text": "Rigiblick → Seilbahn Rigiblick",
+            "time": "5 min"
+          },
+          {
+            "kind": "tram",
+            "line": "9",
+            "text": "Seilbahn Rigiblick → ETH/Universitätsspital",
+            "time": "3 min",
+            "color": "#11296f"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 15,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 29
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 26
         }
       ]
     },
@@ -1500,6 +2227,83 @@
         {
           "to": "UZH Informatik (Oerlikon)",
           "min": 30
+        }
+      ]
+    },
+    {
+      "name": "Wohnhaus PRO FILIA",
+      "short": "PRO FILIA",
+      "op": "PRO FILIA Zürich",
+      "street": "Mühlebachstrasse 88, 8008 Zürich",
+      "url": "https://profilia-zuerich.ch/unterkunft-wohnhaus-pro-filia/",
+      "ch": "select",
+      "chips": [
+        ["no", "Women only"],
+        ["check", "Age 16–25"]
+      ],
+      "how": "Online registration form on the house page (women only), or call Mon–Fri 9–11 / 16–17",
+      "when": "Not published on the website",
+      "rent": "CHF 550–630 single, CHF 380–440 per person in a double · incl. electricity, water, heating, Wi-Fi",
+      "wait": "Not published on the website",
+      "note": "Women in education aged 16–25. Furnished rooms with washbasin; shared bathrooms and a kitchen on each floor; garden in Seefeld near the lake. Deposit CHF 500; private liability insurance required; residents clean their rooms and common rooms.",
+      "rooms": [
+        {
+          "kind": "room",
+          "note": "26 single and 2 double rooms, furnished, with washbasin; kitchen and bathrooms per floor"
+        }
+      ],
+      "other": [
+        "PRO FILIA's homepage says the house has places for 32 women (profilia-zuerich.ch)",
+        "ZHdK guide 2016: singles CHF 530–600, doubles CHF 370–430 per person (ZHdK, 2016)"
+      ],
+      "area": "zentrum",
+      "lng": 8.55408,
+      "lat": 47.361549,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 18,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Feldeggstrasse",
+            "time": "4 min"
+          },
+          {
+            "kind": "tram",
+            "line": "15",
+            "text": "Feldeggstrasse → Bellevue",
+            "time": "4 min",
+            "color": "#e20a16"
+          },
+          {
+            "kind": "tram",
+            "line": "9",
+            "text": "Bellevue → ETH/Universitätsspital",
+            "time": "5 min",
+            "color": "#11296f"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 18,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 33
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 28
         }
       ]
     },
@@ -1789,6 +2593,231 @@
       ]
     },
     {
+      "name": "Studenten- und Lehrlingshaus des Rotary Club Zürich",
+      "short": "Rotary-Haus",
+      "op": "Rotary Club Zürich",
+      "street": "Bergstrasse 126/128, 8032 Zürich",
+      "url": "https://www.rotary-zuerich.ch/willkommen/studenten-und-lehrlingshaus/",
+      "ch": "select",
+      "chips": [
+        ["ok", "Yes, students, interns, apprentices"]
+      ],
+      "how": "Email the filled rental request (DE/EN Word form) to rotaryhaus@hotmail.com; the house manager replies personally",
+      "when": "Requests for the winter semester accepted from June",
+      "rent": "Not published on the website · furnished room with washbasin",
+      "wait": "Not published on the website; rooms given by availability",
+      "note": "Co-ed house in Hottingen run by Rotary since 1963; residents from 20+ nations (more men than women). Furnished rooms with washbasin; shared WCs and showers, two kitchens, two lounges, large garden, 3 washers and 3 dryers. The form asks about religion, parents, smoking and references.",
+      "rooms": [
+        {
+          "kind": "room",
+          "note": "Furnished rooms with washbasin; 42 rooms when it opened in 1963, current count not published"
+        }
+      ],
+      "other": [
+        "ZHdK guide 2016: CHF 260–500/month, CHF 150 extra for double occupancy; then only for people living outside the ZVV area (ZHdK, 2016)"
+      ],
+      "area": "zentrum",
+      "lng": 8.564506,
+      "lat": 47.367187,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 21,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Hölderlinstrasse",
+            "time": "5 min"
+          },
+          {
+            "kind": "tram",
+            "line": "3",
+            "text": "Hölderlinstrasse → Kunsthaus",
+            "time": "4 min",
+            "color": "#00892f"
+          },
+          {
+            "kind": "tram",
+            "line": "9",
+            "text": "Kunsthaus → ETH/Universitätsspital",
+            "time": "3 min",
+            "color": "#11296f"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 21,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 31
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 28
+        }
+      ]
+    },
+    {
+      "name": "betahouse Co-Living (Haus 53 & Haus 55/57)",
+      "short": "betahouse Co-Living",
+      "op": "betahouse",
+      "street": "Bergstrasse 53-57, 8032 Zürich",
+      "url": "https://www.betahouse.ch/",
+      "ch": "market",
+      "chips": [
+        ["check", "Details not researched yet"]
+      ],
+      "how": "See the official page (details not researched yet)",
+      "when": "Not researched yet",
+      "rent": "CHF 999-1,290/month all-inclusive (rooms ~10-14 m2, shared bath/kitchen)",
+      "wait": "Not researched yet",
+      "note": "Students only; fixed-term contracts (interim use, stays possible until Aug 2027); deposit 3 months' rent, guarantor if no own income Student-only co-living in 3 houses with shared kitchens, living rooms, garden and two roof terraces with lake view; temporary use, currently sold out",
+      "rooms": [
+        {
+          "kind": "unk",
+          "note": "138 places"
+        }
+      ],
+      "other": [],
+      "area": "zentrum",
+      "lng": 8.562956,
+      "lat": 47.373268,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 22,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Hofstrasse",
+            "time": "5 min"
+          },
+          {
+            "kind": "bus",
+            "line": "33",
+            "text": "Hofstrasse → Kirche Fluntern",
+            "time": "2 min",
+            "color": "#dad69c"
+          },
+          {
+            "kind": "tram",
+            "line": "6",
+            "text": "Kirche Fluntern → ETH/Universitätsspital",
+            "time": "5 min",
+            "color": "#ca7d3c"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 22,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 32
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 28
+        }
+      ]
+    },
+    {
+      "name": "WOKO Witellikerstrasse 20",
+      "short": "Witellikerstrasse",
+      "op": "WOKO",
+      "street": "Witellikerstrasse 20, 8008 Zürich",
+      "url": "https://www.woko.ch/en/our-service/properties/zuerich/witellikerstrasse-20",
+      "ch": "select",
+      "chips": [
+        ["ok", "Yes, ETH/UZH students"]
+      ],
+      "how": "Apply for a specific free room on woko.ch or via the ad's contact; the flat proposes you, then bring the proposal and proof of enrolment to the WOKO desk",
+      "when": "Rooms are posted all year as they come free; ads stay online about 10 days; proposal due at least 6 weeks before move-in",
+      "rent": "CHF 500–790 incl. utilities · furnished room in a WG of 4–13 (4 studios)",
+      "wait": "No waiting list; competition per room not published",
+      "note": "Student house in Hirslanden, about 20 min to ETH/UZH Zentrum. Every room and studio has a balcony or seating area; large communal kitchens with dining rooms and shared bathrooms; roof terrace, fitness room, party room with pool table; Internet.",
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "96 rooms: one flat for 4, three for 9, five for 13"
+        },
+        {
+          "kind": "studio",
+          "note": "4 studios"
+        }
+      ],
+      "other": [],
+      "area": "zentrum",
+      "lng": 8.576033,
+      "lat": 47.352218,
+      "rating": "No Google listing",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "no listing for the house itself, so no reviews (searched \"student housing\" + address; no listing at this address)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 24,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Balgrist",
+            "time": "4 min"
+          },
+          {
+            "kind": "tram",
+            "line": "4",
+            "text": "Balgrist → Bellevue",
+            "time": "11 min",
+            "color": "#11296f"
+          },
+          {
+            "kind": "tram",
+            "line": "9",
+            "text": "Bellevue → ETH/Universitätsspital",
+            "time": "5 min",
+            "color": "#11296f"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 24,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 38
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 35
+        }
+      ]
+    },
+    {
       "name": "WOKO Enzenbühlstrasse 81",
       "short": "Enzenbühlstr.",
       "op": "WOKO",
@@ -1858,6 +2887,83 @@
         {
           "to": "UZH Informatik (Oerlikon)",
           "min": 38
+        }
+      ]
+    },
+    {
+      "name": "Studentenhaus Flühgasse",
+      "short": "Flühgasse",
+      "op": "Studentenhaus Danho",
+      "street": "Flühgasse 32, 8008 Zürich",
+      "url": "https://studentenhaus-danho.ch/",
+      "ch": "market",
+      "chips": [
+        ["ok", "Yes, students and PhDs"]
+      ],
+      "how": "Inquiry form on studentenhaus-danho.ch (passport copy and arrival date)",
+      "when": "Not published on the website; inquiries any time",
+      "rent": "CHF 600–650 single, CHF 800–950 double (top end with bath and kitchenette) · all-in incl. Wi-Fi",
+      "wait": "Not published on the website",
+      "note": "Near Lake Zurich (Riesbach); some rooms with lake view; a shared balcony runs along all rooms. No deposit. Simply furnished with sink and fridge; two shared kitchens per floor; doubles can be rented by one person. The owner of this house is not stated (the Danho site only says Vinzenz belongs to the Vinzenzverein).",
+      "rooms": [
+        {
+          "kind": "room",
+          "note": "54 single rooms 12–13 m² and 3 double rooms 22–25 m², shared WC/shower"
+        },
+        {
+          "kind": "unk",
+          "note": "6 double rooms 22 m² with kitchenette; site lists them with shared WC/shower but prices them as 'with WC/shower'"
+        }
+      ],
+      "other": [],
+      "area": "zentrum",
+      "lng": 8.566701,
+      "lat": 47.348487,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 27,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Zürich Tiefenbrunnen, Bahnhof",
+            "time": "9 min"
+          },
+          {
+            "kind": "tram",
+            "line": "15",
+            "text": "Zürich Tiefenbrunnen, Bahnhof → Bellevue",
+            "time": "8 min",
+            "color": "#e20a16"
+          },
+          {
+            "kind": "tram",
+            "line": "9",
+            "text": "Bellevue → ETH/Universitätsspital",
+            "time": "5 min",
+            "color": "#11296f"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 27,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 42
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 33
         }
       ]
     },
@@ -1933,559 +3039,6 @@
           "min": 33
         }
       ]
-    },
-    {
-      "name": "WOKO Turnerstrasse 21",
-      "short": "Turnerstrasse",
-      "op": "WOKO",
-      "street": "Turnerstrasse 21, 8006 Zürich",
-      "url": "https://www.woko.ch/en/our-service/properties/zuerich/turnerstrasse-21",
-      "ch": "select",
-      "chips": [
-        ["ok", "Yes, ETH/UZH students"]
-      ],
-      "how": "Apply for a specific free room on woko.ch or via the ad's contact; the flat proposes you, then bring the proposal and proof of enrolment to the WOKO desk",
-      "when": "Rooms are posted all year as they come free; ads stay online about 10 days; proposal due at least 6 weeks before move-in",
-      "rent": "CHF 300–400 incl. utilities · furnished room in a 4-person WG; fixed-term short contracts priced differently",
-      "wait": "No waiting list; competition per room not published",
-      "note": "Turn-of-the-century house in the university quarter, 10 min on foot to ETH/UZH Zentrum. Five 4-person flats with kitchen, bathroom and WC; wireless LAN.",
-      "rooms": [
-        {
-          "kind": "wg",
-          "note": "20 rooms in 5 flats for 4"
-        }
-      ],
-      "other": [],
-      "area": "zentrum",
-      "lng": 8.543953,
-      "lat": 47.384729,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
-      "name": "WOKO Witellikerstrasse 20",
-      "short": "Witellikerstrasse",
-      "op": "WOKO",
-      "street": "Witellikerstrasse 20, 8008 Zürich",
-      "url": "https://www.woko.ch/en/our-service/properties/zuerich/witellikerstrasse-20",
-      "ch": "select",
-      "chips": [
-        ["ok", "Yes, ETH/UZH students"]
-      ],
-      "how": "Apply for a specific free room on woko.ch or via the ad's contact; the flat proposes you, then bring the proposal and proof of enrolment to the WOKO desk",
-      "when": "Rooms are posted all year as they come free; ads stay online about 10 days; proposal due at least 6 weeks before move-in",
-      "rent": "CHF 500–790 incl. utilities · furnished room in a WG of 4–13 (4 studios)",
-      "wait": "No waiting list; competition per room not published",
-      "note": "Student house in Hirslanden, about 20 min to ETH/UZH Zentrum. Every room and studio has a balcony or seating area; large communal kitchens with dining rooms and shared bathrooms; roof terrace, fitness room, party room with pool table; Internet.",
-      "rooms": [
-        {
-          "kind": "wg",
-          "note": "96 rooms: one flat for 4, three for 9, five for 13"
-        },
-        {
-          "kind": "studio",
-          "note": "4 studios"
-        }
-      ],
-      "other": [],
-      "area": "zentrum",
-      "lng": 8.576033,
-      "lat": 47.352218,
-      "rating": "No Google listing",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "no listing for the house itself, so no reviews (searched \"student housing\" + address; no listing at this address)."
-      }
-    },
-    {
-      "name": "WOKO Zürichbergstrasse 27",
-      "short": "Zürichbergstr. 27",
-      "op": "WOKO",
-      "street": "Zürichbergstrasse 27, 8032 Zürich",
-      "url": "https://www.woko.ch/en/our-service/properties/zuerich/zuerichbergstrasse-27",
-      "ch": "select",
-      "chips": [
-        ["ok", "Yes, ETH/UZH students"]
-      ],
-      "how": "Apply for a specific free room on woko.ch or via the ad's contact; the flat proposes you, then bring the proposal and proof of enrolment to the WOKO desk",
-      "when": "Rooms are posted all year as they come free; ads stay online about 10 days; proposal due at least 6 weeks before move-in",
-      "rent": "CHF 570–940 incl. utilities · room in a 4-person WG, unfurnished",
-      "wait": "No waiting list; competition per room not published",
-      "note": "One 4-room flat with terrace in a quiet apartment building on the Zürichberg, about 10 min to ETH/UZH Zentrum. Rooms unfurnished, shared kitchen and bathroom furnished; tenants clean the stairwell.",
-      "rooms": [
-        {
-          "kind": "wg",
-          "note": "One flat for 4"
-        }
-      ],
-      "other": [],
-      "area": "zentrum",
-      "lng": 8.554023,
-      "lat": 47.373837,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
-      "name": "WOKO Zürichbergstrasse 24",
-      "short": "Zürichbergstr. 24",
-      "op": "WOKO",
-      "street": "Zürichbergstrasse 24, 8032 Zürich",
-      "url": "https://www.woko.ch/en/our-service/properties/zuerich/zuerichbergstrasse-2424a",
-      "ch": "select",
-      "chips": [
-        ["ok", "Yes, ETH/UZH students"]
-      ],
-      "how": "Apply for a specific free room on woko.ch or via the ad's contact; the flat proposes you, then bring the proposal and proof of enrolment to the WOKO desk",
-      "when": "Rooms are posted all year as they come free; ads stay online about 10 days; proposal due at least 6 weeks before move-in",
-      "rent": "CHF 344–761 incl. utilities · room in a WG of 3–6, unfurnished (4 studios)",
-      "wait": "No waiting list; competition per room not published",
-      "note": "University quarter, 5 min on foot to ETH/UZH Zentrum. Flats for 5–6 with kitchen-living room and shower/WC over three floors; a separate 3-person flat in the adjoining building; roof terrace.",
-      "rooms": [
-        {
-          "kind": "wg",
-          "note": "Flats for 5 and 6 (×2), plus one for 3 next door"
-        },
-        {
-          "kind": "studio",
-          "note": "4 one-room apartments"
-        }
-      ],
-      "other": [],
-      "area": "zentrum",
-      "lng": 8.553366,
-      "lat": 47.373424,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
-      "name": "Reformiertes Studentinnenhaus Freudenbergstrasse",
-      "short": "Freudenberg 16",
-      "op": "Stiftung Ref. Studentenhäuser",
-      "street": "Freudenbergstrasse 16, 8044 Zürich",
-      "url": "https://www.studentenhaeuser.ch/haus-in-der-freudenbergstrasse/",
-      "ch": "select",
-      "chips": [
-        ["no", "Women only"]
-      ],
-      "how": "Email freudenberg16@studentenhaeuser.ch; the house parents decide",
-      "when": "No vacancies for the autumn semester 2026 (website); no application dates published",
-      "rent": "Not published on the website · single room",
-      "wait": "No rooms left for autumn 2026 (website, Dec 2026)",
-      "note": "Women students only, any nationality or religion. The house page says 14 unfurnished rooms (the foundation homepage says its rooms are furnished). Strong community life with activities run by house parents and residents is expected.",
-      "rooms": [
-        {
-          "kind": "room",
-          "note": "14 student rooms; shared kitchen, garden with terrace, several common rooms"
-        }
-      ],
-      "other": [
-        "ZHdK housing guide 2016 gave CHF 445–530/month incl. breakfast, for women students, pupils and interns (ZHdK, 2016)",
-        "ZHdK housing guide lists the Reformed houses with the criterion 'contribution to the community expected' (ZHdK, Sept 2026)"
-      ],
-      "area": "zentrum",
-      "lng": 8.559648,
-      "lat": 47.380572,
-      "rating": "No Google listing",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "no listing for the house itself, so no reviews (a search for Freudenbergstrasse 16 lands on Haus Justinus at no. 146)."
-      }
-    },
-    {
-      "name": "Reformiertes Studierendenhaus Moussonstrasse",
-      "short": "Mousson 17",
-      "op": "Stiftung Ref. Studentenhäuser",
-      "street": "Moussonstrasse 17, 8044 Zürich",
-      "url": "https://www.studentenhaeuser.ch/haeuser/haus-in-der-moussonstrasse/",
-      "ch": "select",
-      "chips": [
-        ["ok", "Yes, Bachelor/Master students"],
-        ["check", "Aimed at age 18–22, new arrivals"]
-      ],
-      "how": "When places are posted, send the online form, a one-paragraph motivation letter and a CV with photo; shortlisted applicants are interviewed",
-      "when": "Calls posted on the website: main intake September (about 2–5 places), smaller intake February (1–3); answers by mid-May / mid-December",
-      "rent": "CHF 390–445 per person in a twin room, single rooms CHF 480–680 · incl. utilities, cleaning of common areas and house dinners",
-      "wait": "No waiting list; all applications received by the deadline are compared",
-      "note": "18 places in a 1902 villa 5–10 min walk from ETH/UZH. New residents usually start in a twin room (single-gender unless a couple) and may move to a single after about two semesters. Stay 1 semester to 2 years (rarely 3). Deposit CHF 400, association CHF 20/year. Wednesday house dinners, weekly chores and a 3-hour deep clean each semester; residents elect two house representatives.",
-      "rooms": [
-        {
-          "kind": "room",
-          "note": "6 twin rooms and 7 single rooms, furnished; bathrooms and toilets on the corridors, central kitchen"
-        }
-      ],
-      "other": [
-        "Preference often goes to students in their first year in Zurich; good English needed (house info sheet, April 2026)",
-        "ZHdK guide 2016 listed singles CHF 380–500 and doubles CHF 300 per person, then at Moussonstrasse 14 (ZHdK, 2016)"
-      ],
-      "area": "zentrum",
-      "lng": 8.555021,
-      "lat": 47.375676,
-      "rating": "4.7 ★ (22)",
-      "rev": {
-        "good": [
-          "Welcoming international student community",
-          "Beautiful, renovated, well-kept house with spacious rooms",
-          "Very central, a few minutes' walk to ETH and UZH",
-          "Affordable for the location"
-        ],
-        "bad": ["One review calls the concierge patronising", "Living with many people brings the usual friction"],
-        "basis": "newest 20 of 22 ratings loaded, 12 with text, newest about a year ago; nearly all 5 stars."
-      }
-    },
-    {
-      "name": "Reformiertes StudentInnenhaus Steinwiesstrasse",
-      "short": "Steinwies 35",
-      "op": "Stiftung Ref. Studentenhäuser",
-      "street": "Steinwiesstrasse 35, 8032 Zürich",
-      "url": "https://www.studentenhaeuser.ch/haeuser/haus-in-der-steinwiesstrasse/",
-      "ch": "select",
-      "chips": [
-        ["ok", "Yes"],
-        ["check", "Basic German required"]
-      ],
-      "how": "Email steinwies35@studentenhaeuser.ch during the application period; the house parents decide",
-      "when": "Application period in May for the autumn semester (next: May 2027); no rooms free for spring 2027",
-      "rent": "Not published on the website · single and double rooms",
-      "wait": "No vacancies for spring 2027 (website, Dec 2026)",
-      "note": "16 residents, co-ed, in the foundation's oldest house near UZH. The house language is German; basic German is required. Garden, breakfast room, common room.",
-      "rooms": [
-        {
-          "kind": "room",
-          "note": "16 places in single and double rooms; shared bath, showers and kitchen"
-        }
-      ],
-      "other": [],
-      "area": "zentrum",
-      "lng": 8.553388,
-      "lat": 47.370609,
-      "rating": "no ratings yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "the foundation's listing sits at the house address but has no ratings or reviews."
-      }
-    },
-    {
-      "name": "Studentinnenhaus Sonnegg",
-      "short": "Sonnegg",
-      "op": "Opus Dei (Arbor)",
-      "street": "Scheuchzerstrasse 27, 8006 Zürich",
-      "url": "https://sonnegg-zh.ch/",
-      "ch": "select",
-      "chips": [
-        ["no", "Women only"]
-      ],
-      "how": "Send the online form (asks about religion, parents and motivation); then an info session and personal meeting, on site or online",
-      "when": "Not published on the website; semesters start 1 Sep and 1 Mar",
-      "rent": "CHF 750 room + CHF 150/week half board and utilities · single room with own bathroom",
-      "wait": "Not published on the website",
-      "note": "21 single rooms with own shower and WC; women students of any religion; good German needed. Half board (daily breakfast + 9 meals a week) is compulsory Mar–May and Oct–Dec. Contract per semester, at least one semester; CHF 200 reservation fee plus CHF 750 deposit (refunded only after at least two semesters). Small duties such as breakfast service; chapel, lecture room, terrace.",
-      "rooms": [
-        {
-          "kind": "part",
-          "note": "21 single rooms with own shower/WC; meals cooked by staff, tea kitchen"
-        }
-      ],
-      "other": [],
-      "area": "zentrum",
-      "lng": 8.544761,
-      "lat": 47.384396,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
-      "name": "Haus Justinus (Foyer St-Justin Zürich)",
-      "short": "Justinus",
-      "op": "St-Justin",
-      "street": "Freudenbergstrasse 146, 8044 Zürich",
-      "url": "https://www.justinus.ch/en/zurich",
-      "ch": "select",
-      "chips": [
-        ["ok", "Yes, any nationality or religion"],
-        ["check", "Fixed application windows"]
-      ],
-      "how": "Online form with cover letter and passport photo during the window; rooms are offered after shortlisting",
-      "when": "15 Nov–15 Dec for spring, 15 Apr–15 May for autumn; open now for spring 2027 (since 15 Nov 2026)",
-      "rent": "CHF 585–1,015 (autumn, Sep–Jan) / CHF 525–935 (spring, Feb–Jun) per month, all-in, excl. VAT · rooms 10–18 m²",
-      "wait": "Fully booked for autumn 2026; applicants in each window are compared",
-      "note": "Rent is exempt from 8.1% VAT only with a residence confirmation from the city within one month. CHF 150 admin fee; deposit CHF 900 (large room CHF 1,800). Max. stay = your degree, at most 10 semesters; 2 months' notice. Bed linen provided; no cooking or smoking in rooms; rota cleaning of kitchen and laundry at night, CHF 20 fines; semester dinner twice a year.",
-      "rooms": [
-        {
-          "kind": "room",
-          "note": "Small 10 m² (no fridge), Standard 12 m², Big 14 m², View 12 m² with balcony; shared floor bathrooms"
-        },
-        {
-          "kind": "room",
-          "note": "Large double room 18 m²"
-        },
-        {
-          "kind": "part",
-          "note": "8 rooms with private bathroom (11–20 m²), priced for PhD students"
-        }
-      ],
-      "other": [
-        "The price list counts 74 rooms (62 standard types, 4 View, 8 Private), while the house page says 65 (justinus.ch)"
-      ],
-      "area": "zentrum",
-      "lng": 8.553951,
-      "lat": 47.387194,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
-      "name": "Studentenhaus Flühgasse",
-      "short": "Flühgasse",
-      "op": "Studentenhaus Danho",
-      "street": "Flühgasse 32, 8008 Zürich",
-      "url": "https://studentenhaus-danho.ch/",
-      "ch": "market",
-      "chips": [
-        ["ok", "Yes, students and PhDs"]
-      ],
-      "how": "Inquiry form on studentenhaus-danho.ch (passport copy and arrival date)",
-      "when": "Not published on the website; inquiries any time",
-      "rent": "CHF 600–650 single, CHF 800–950 double (top end with bath and kitchenette) · all-in incl. Wi-Fi",
-      "wait": "Not published on the website",
-      "note": "Near Lake Zurich (Riesbach); some rooms with lake view; a shared balcony runs along all rooms. No deposit. Simply furnished with sink and fridge; two shared kitchens per floor; doubles can be rented by one person. The owner of this house is not stated (the Danho site only says Vinzenz belongs to the Vinzenzverein).",
-      "rooms": [
-        {
-          "kind": "room",
-          "note": "54 single rooms 12–13 m² and 3 double rooms 22–25 m², shared WC/shower"
-        },
-        {
-          "kind": "unk",
-          "note": "6 double rooms 22 m² with kitchenette; site lists them with shared WC/shower but prices them as 'with WC/shower'"
-        }
-      ],
-      "other": [],
-      "area": "zentrum",
-      "lng": 8.566701,
-      "lat": 47.348487,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
-      "name": "Studenten- und Lehrlingshaus des Rotary Club Zürich",
-      "short": "Rotary-Haus",
-      "op": "Rotary Club Zürich",
-      "street": "Bergstrasse 126/128, 8032 Zürich",
-      "url": "https://www.rotary-zuerich.ch/willkommen/studenten-und-lehrlingshaus/",
-      "ch": "select",
-      "chips": [
-        ["ok", "Yes, students, interns, apprentices"]
-      ],
-      "how": "Email the filled rental request (DE/EN Word form) to rotaryhaus@hotmail.com; the house manager replies personally",
-      "when": "Requests for the winter semester accepted from June",
-      "rent": "Not published on the website · furnished room with washbasin",
-      "wait": "Not published on the website; rooms given by availability",
-      "note": "Co-ed house in Hottingen run by Rotary since 1963; residents from 20+ nations (more men than women). Furnished rooms with washbasin; shared WCs and showers, two kitchens, two lounges, large garden, 3 washers and 3 dryers. The form asks about religion, parents, smoking and references.",
-      "rooms": [
-        {
-          "kind": "room",
-          "note": "Furnished rooms with washbasin; 42 rooms when it opened in 1963, current count not published"
-        }
-      ],
-      "other": [
-        "ZHdK guide 2016: CHF 260–500/month, CHF 150 extra for double occupancy; then only for people living outside the ZVV area (ZHdK, 2016)"
-      ],
-      "area": "zentrum",
-      "lng": 8.564506,
-      "lat": 47.367187,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
-      "name": "Wohnhaus PRO FILIA",
-      "short": "PRO FILIA",
-      "op": "PRO FILIA Zürich",
-      "street": "Mühlebachstrasse 88, 8008 Zürich",
-      "url": "https://profilia-zuerich.ch/unterkunft-wohnhaus-pro-filia/",
-      "ch": "select",
-      "chips": [
-        ["no", "Women only"],
-        ["check", "Age 16–25"]
-      ],
-      "how": "Online registration form on the house page (women only), or call Mon–Fri 9–11 / 16–17",
-      "when": "Not published on the website",
-      "rent": "CHF 550–630 single, CHF 380–440 per person in a double · incl. electricity, water, heating, Wi-Fi",
-      "wait": "Not published on the website",
-      "note": "Women in education aged 16–25. Furnished rooms with washbasin; shared bathrooms and a kitchen on each floor; garden in Seefeld near the lake. Deposit CHF 500; private liability insurance required; residents clean their rooms and common rooms.",
-      "rooms": [
-        {
-          "kind": "room",
-          "note": "26 single and 2 double rooms, furnished, with washbasin; kitchen and bathrooms per floor"
-        }
-      ],
-      "other": [
-        "PRO FILIA's homepage says the house has places for 32 women (profilia-zuerich.ch)",
-        "ZHdK guide 2016: singles CHF 530–600, doubles CHF 370–430 per person (ZHdK, 2016)"
-      ],
-      "area": "zentrum",
-      "lng": 8.55408,
-      "lat": 47.361549,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
-      "name": "Maximilianeum",
-      "short": "Maximilianeum",
-      "op": "Josefverein",
-      "street": "Leonhardstrasse 12, 8001 Zürich",
-      "url": "https://www.maximilianeum.ch/unsere-hauser/",
-      "ch": "select",
-      "chips": [
-        ["ok", "Yes, up to age 30"],
-        ["check", "Only a few % are admitted"]
-      ],
-      "how": "Register online on the semester waiting list; remind them about two months before your move-in date (stays under 6 months: emailed form)",
-      "when": "Registration twice a year: April for autumn, October for spring; the spring 2027 list is open",
-      "rent": "Max 12: CHF 985–1,280 incl. half board Mon–Fri · Max 13/19/11: CHF 600–830 self-catering · all-in",
-      "wait": "Only a small single-digit percentage of applicants get a room (website)",
-      "note": "Co-ed, young people in education up to 30; about 60% of residents study at ETH, average age 22. Contract for one year to 15 September, renewable to max. 5 years. +CHF 50/month for stays under 6 months. Bring bed linen and towels. Deposit paid before the contract (amount not published). Catholic origin, open to all.",
-      "rooms": [
-        {
-          "kind": "room",
-          "note": "Max 12: 72 single/double rooms, most with washbasin, some with own bath or balcony; half board"
-        },
-        {
-          "kind": "room",
-          "note": "Max 13 (32) and Max 19 (28): single rooms, kitchen on each floor"
-        },
-        {
-          "kind": "wg",
-          "note": "Max 11: 4 single rooms sharing kitchen and bathroom"
-        }
-      ],
-      "parts": [
-        {
-          "name": "Max 12, Leonhardstrasse 12",
-          "note": "72 rooms, half board, CHF 985–1,280"
-        },
-        {
-          "name": "Max 13, Leonhardstrasse 13",
-          "note": "32 rooms, self-catering, CHF 600–810"
-        },
-        {
-          "name": "Max 19, Auf der Mauer 19",
-          "note": "28 rooms, self-catering, CHF 660–830"
-        },
-        {
-          "name": "Max 11, Leonhardstrasse 11",
-          "note": "4 rooms, flat-share, CHF 620–810"
-        }
-      ],
-      "other": [
-        "The 'About us' page says 138 rooms with 153 residents, 45% women (maximilianeum.ch)",
-        "Run by the Josef-Verein of the Catholic parish Liebfrauen (maximilianeum.ch)"
-      ],
-      "area": "zentrum",
-      "lng": 8.545325,
-      "lat": 47.378571,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
-      "name": "betahouse Co-Living (Haus 53 & Haus 55/57)",
-      "short": "betahouse Co-Living",
-      "op": "betahouse",
-      "street": "Bergstrasse 53-57, 8032 Zürich",
-      "url": "https://www.betahouse.ch/",
-      "ch": "market",
-      "chips": [
-        ["check", "Details not researched yet"]
-      ],
-      "how": "See the official page (details not researched yet)",
-      "when": "Not researched yet",
-      "rent": "CHF 999-1,290/month all-inclusive (rooms ~10-14 m2, shared bath/kitchen)",
-      "wait": "Not researched yet",
-      "note": "Students only; fixed-term contracts (interim use, stays possible until Aug 2027); deposit 3 months' rent, guarantor if no own income Student-only co-living in 3 houses with shared kitchens, living rooms, garden and two roof terraces with lake view; temporary use, currently sold out",
-      "rooms": [
-        {
-          "kind": "unk",
-          "note": "138 places"
-        }
-      ],
-      "other": [],
-      "area": "zentrum",
-      "lng": 8.562956,
-      "lat": 47.373268,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
-      "name": "City Pop Zurich Urban",
-      "short": "City Pop Urban",
-      "op": "City Pop",
-      "street": "Rotbuchstrasse 9, 8006 Zürich",
-      "url": "https://citypop.com/cities/zurich",
-      "ch": "market",
-      "chips": [
-        ["check", "Anyone can book; no student rate"],
-        ["check", "~CHF 2,000+/month: not a student budget"]
-      ],
-      "how": "Book online or in the City Pop app with a credit card; pay the first 8 weeks, the deposit and final cleaning up front",
-      "when": "Any time; check-in and check-out on Thursdays only; bookable up to 39 weeks ahead",
-      "rent": "CHF 475–590/week ≈ CHF 2,058–2,557/month all-incl. · studio 16–30 m²",
-      "wait": "No list: free units can be booked instantly",
-      "note": "Kreis 6 (Unterstrass). Furnished micro-apartment with kitchenette and own bath; bills and Wi-Fi included, cleaning and laundry extra via the app. Stay 4-52 weeks; same weekly rate for 4, 24 or 52 weeks (no long-stay or student discount seen, Dec 2026). Shortening a booking needs 6 weeks' notice, City Pop's approval and a fee.",
-      "rooms": [
-        {
-          "kind": "studio",
-          "note": "Pop S Compact 16 m² (CHF 475/week) to XL Deluxe 30 m² (CHF 590/week); 'Easy' variants slightly cheaper"
-        }
-      ],
-      "other": ["A 2025 portal ad gave 'from CHF 460/week' (homegate.ch)"],
-      "area": "zentrum",
-      "lng": 8.537653,
-      "lat": 47.390825,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
     },
     {
       "name": "WOKO Ilanzhofweg 5",
@@ -2766,6 +3319,89 @@
       ]
     },
     {
+      "name": "Reformiertes Studentenhaus Rötelstrasse 100",
+      "short": "Rötelstrasse 100",
+      "op": "Stiftung Ref. Studentenhäuser",
+      "street": "Rötelstrasse 100, 8057 Zürich",
+      "url": "https://www.studentenhaeuser.ch/haeuser/haus-in-der-roetelstrasse/",
+      "ch": "select",
+      "chips": [
+        ["ok", "Yes, up to Master level"],
+        ["check", "Weekly house dinner compulsory"]
+      ],
+      "how": "Fill in the registration form (PDF) and email it to roetel100@studentenhaeuser.ch; you are contacted if a room frees up in your period",
+      "when": "Leases start 1 Feb, 1 Jul or 1 Sep; no vacancies for the autumn semester 2026 (website)",
+      "rent": "CHF 450–660 · single room · incl. heating, hot water, electricity, Wi-Fi, cleaning of common areas and house dinners",
+      "wait": "No vacancies for autumn 2026 (website, Dec 2026); a form gives no claim to a room",
+      "note": "23 furnished single rooms, co-ed, students up to Master only, minimum one semester. Contract one semester at a time, renewed after a talk with the house parents; max. 2 years (3rd year on request). Deposit CHF 600. Weekly house dinner in term and 2–3 house meetings per semester are compulsory; everyone does house jobs and kitchen duty. Quiet hours 22–7, no pets, no subletting.",
+      "rooms": [
+        {
+          "kind": "room",
+          "note": "23 furnished single rooms with washbasin; shared kitchen, showers, dining room, roof terrace, garden"
+        }
+      ],
+      "other": [
+        "Near Bucheggplatz; bus stop Lägernstrasse in front of the house (house info sheet, April 2025)"
+      ],
+      "area": "north",
+      "lng": 8.532442,
+      "lat": 47.395952,
+      "rating": "No Google listing",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "no listing for the house itself, so no reviews (a search for Studentenhaus Rötelstrasse 100 only lists other student houses)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 19,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Bucheggplatz",
+            "time": "6 min"
+          },
+          {
+            "kind": "tram",
+            "line": "17",
+            "text": "Bucheggplatz → Schaffhauserplatz",
+            "time": "2 min",
+            "color": "#8e224d"
+          },
+          {
+            "kind": "tram",
+            "line": "7",
+            "text": "Schaffhauserplatz → Haldenegg",
+            "time": "4 min",
+            "color": "#000000"
+          },
+          {
+            "kind": "tram",
+            "line": "6",
+            "text": "Haldenegg → ETH/Universitätsspital",
+            "time": "2 min",
+            "color": "#ca7d3c"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 19,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 16
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 16
+        }
+      ]
+    },
+    {
       "name": "Wohngruppe Arche (PRO FILIA)",
       "short": "Arche",
       "op": "PRO FILIA Zürich",
@@ -2985,6 +3621,153 @@
       ]
     },
     {
+      "name": "Studentenhaus ALV",
+      "short": "ALV",
+      "op": "Genossenschaft ALV",
+      "street": "Wehntalerstrasse 41, 8057 Zürich",
+      "url": "https://alvhaus.ch/",
+      "ch": "queue",
+      "chips": [
+        ["check", "Max. age 28; no PhD"],
+        ["check", "Long waiting list"]
+      ],
+      "how": "Online registration form only (no calls or emails); you are contacted when a room is offered",
+      "when": "Any time; few move-outs expected in the coming months (website)",
+      "rent": "CHF 600 standard room (small CHF 550, attic with balcony CHF 720, accessible CHF 900, attic double CHF 1,000) · incl. utilities, internet, laundry · own bath and kitchenette",
+      "wait": "All rooms let; long waiting list, only a few applicants get a room (website, Dec 2026)",
+      "note": "Every room is furnished with its own shower/WC and a kitchenette with fridge; shared kitchen, garden and roof terrace. Max. age 28, Bachelor or Master in Zurich (no PhD). You must buy 6 cooperative shares (CHF 600), refundable 3 years after moving out. Renovated and extended 2023–24 with a lift.",
+      "rooms": [
+        {
+          "kind": "studio",
+          "note": "73 furnished rooms with own bathroom and kitchenette: 63 standard (3 smaller), 6 attic, 3 accessible doubles, 1 attic double"
+        }
+      ],
+      "other": [
+        "Run part-time by former residents; the ALV student fraternity still uses the 'Sääli' as its clubroom (alvhaus.ch)"
+      ],
+      "area": "north",
+      "lng": 8.537952,
+      "lat": 47.399497,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 20,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Guggachstrasse",
+            "time": "8 min"
+          },
+          {
+            "kind": "tram",
+            "line": "7",
+            "text": "Guggachstrasse → Haldenegg",
+            "time": "6 min",
+            "color": "#000000"
+          },
+          {
+            "kind": "tram",
+            "line": "6",
+            "text": "Haldenegg → ETH/Universitätsspital",
+            "time": "2 min",
+            "color": "#ca7d3c"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 20,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 21
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 18
+        }
+      ]
+    },
+    {
+      "name": "Hillel-Haus Zürich",
+      "short": "Hillel-Haus",
+      "op": "AKL (B'nai B'rith) / HEV",
+      "street": "Guggachstrasse 25, 8057 Zürich",
+      "url": "https://www.akl.ch/projekte/hillel-haus-zuerich",
+      "ch": "select",
+      "chips": [
+        ["check", "Jewish students only"],
+        ["check", "Address not published; marker is approximate"]
+      ],
+      "how": "Contact the Hauseigentümerverband Zürich (hev@hev-zuerich.ch, +41 44 487 17 00), which lets the rooms",
+      "when": "Not published on the website; usually fully let, so ask early",
+      "rent": "Not published on the website · single room with kitchenette",
+      "wait": "Usually fully let (AKL website)",
+      "note": "25 furnished single rooms with kitchenette, plus a common room, library and a communal kitchen that must be kept kosher. Near UZH Irchel; tram and bus stops a few minutes away. The AKL site gives no street address (see facts_other).",
+      "rooms": [
+        {
+          "kind": "unk",
+          "note": "25 furnished single rooms with kitchenette; bathroom arrangement not published"
+        }
+      ],
+      "other": [
+        "Address 'Guggach 25, 8057 Zürich', then managed by Schellenberg & Schnoz AG (ZHdK guide, 2016)",
+        "Listed as a student residence at Guggachstr. 25, 8057 Zürich (stadtbranchenbuch.ch)",
+        "Eligibility: Jewish adults aged 18–28 (ZHdK guide, Sept 2026)"
+      ],
+      "area": "north",
+      "lng": 8.5435,
+      "lat": 47.4035,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 20,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Hirschwiesenstrasse",
+            "time": "7 min"
+          },
+          {
+            "kind": "tram",
+            "line": "10",
+            "text": "Hirschwiesenstrasse → Haldenbach",
+            "time": "9 min",
+            "color": "#e12472"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "4 min"
+          }
+        ]
+      },
+      "campus": 20,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 25
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 15
+        }
+      ]
+    },
+    {
       "name": "WOKO Bucheggstrasse 4–12 (Rosengarten)",
       "short": "Rosengarten",
       "op": "WOKO",
@@ -3190,6 +3973,149 @@
         {
           "to": "UZH Informatik (Oerlikon)",
           "min": 11
+        }
+      ]
+    },
+    {
+      "name": "City Pop Oerlikon Viktoria",
+      "short": "City Pop Viktoria",
+      "op": "City Pop",
+      "street": "Viktoriastrasse 29, 8057 Zürich",
+      "url": "https://citypop.com/cities/zurich",
+      "ch": "market",
+      "chips": [
+        ["check", "Anyone can book; no student rate"],
+        ["check", "~CHF 2,000+/month: not a student budget"]
+      ],
+      "how": "Book online or in the City Pop app with a credit card; pay the first 8 weeks, the deposit and final cleaning up front",
+      "when": "Any time; check-in and check-out on Thursdays only; bookable up to 39 weeks ahead",
+      "rent": "CHF 460–600/week ≈ CHF 1,993–2,600/month all-incl. · studio 22–35 m²",
+      "wait": "No list: free units can be booked instantly",
+      "note": "Cheapest City Pop in Zurich. Furnished micro-apartment with kitchenette and own bath; bills and Wi-Fi included, cleaning and laundry extra via the app. Stay 4-52 weeks; same weekly rate for 4, 24 or 52 weeks (no long-stay or student discount seen, Dec 2026). Shortening a booking needs 6 weeks' notice, City Pop's approval and a fee.",
+      "rooms": [
+        {
+          "kind": "studio",
+          "note": "Pop S 22 m² CHF 460–500/week; 2.5 rooms 35 m² CHF 600/week"
+        }
+      ],
+      "other": [
+        "Called 'City Pop Zurich Oerlikon' on the city page and 'City Pop Oerlikon Viktoria' in the booking engine (citypop.com)"
+      ],
+      "area": "north",
+      "lng": 8.550452,
+      "lat": 47.404078,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 22,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Berninaplatz",
+            "time": "7 min"
+          },
+          {
+            "kind": "tram",
+            "line": "10",
+            "text": "Berninaplatz → ETH/Universitätsspital",
+            "time": "12 min",
+            "color": "#e12472"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 22,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 27
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 15
+        }
+      ]
+    },
+    {
+      "name": "Studentenhaus Allenmoos",
+      "short": "Allenmoos",
+      "op": "Opus Dei (Arbor)",
+      "street": "Berninastrasse 85, 8057 Zürich",
+      "url": "https://allenmoos.ch/",
+      "ch": "select",
+      "chips": [
+        ["check", "Men only"],
+        ["check", "German B2 needed"]
+      ],
+      "how": "Online application form on allenmoos.ch; the leadership team decides (about 4–6 weeks)",
+      "when": "2026/27 is full; applications for Sept 2027–Aug 2028 open on 15 Feb 2027",
+      "rent": "CHF 850 room + CHF 100/week board (compulsory in term), paid as CHF 1,250/month on account · single room (PhD students: room CHF 1,250)",
+      "wait": "All places taken for 2026/27 (website, Dec 2026)",
+      "note": "28 furnished single rooms, showers and WCs on each floor; staff cook breakfast and dinner daily, clean common rooms and wash bed linen. Year contract 1 Sept–31 Aug (at least one semester), usually max. 3 years; deposit CHF 1,500 (lost if you withdraw). A 5-day team-building trip before the autumn semester is compulsory. Opus Dei is responsible for the Christian formation.",
+      "rooms": [
+        {
+          "kind": "room",
+          "note": "28 furnished single rooms; shared showers/WC per floor; chapel, library, study rooms, bike parking in the garage"
+        }
+      ],
+      "other": [
+        "Residents from 9 countries at present, 21 since 2010 (allenmoos.ch)",
+        "Alumni and donors cover about CHF 4,000 per student per year (allenmoos.ch)"
+      ],
+      "area": "north",
+      "lng": 8.542188,
+      "lat": 47.404918,
+      "rating": "4.9 ★ (25)",
+      "rev": {
+        "good": [
+          "Well organised; called the best student house in Zurich",
+          "Lively house community and a varied programme",
+          "Good setting for focused study"
+        ],
+        "bad": ["No complaints in the reviews, but almost all are star-only or one-liners"],
+        "basis": "newest 20 of 25 ratings loaded (all 5 stars), only 6 with text, all 3-8 years old."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 23,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Berninaplatz",
+            "time": "8 min"
+          },
+          {
+            "kind": "tram",
+            "line": "10",
+            "text": "Berninaplatz → ETH/Universitätsspital",
+            "time": "12 min",
+            "color": "#e12472"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 23,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 23
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 15
         }
       ]
     },
@@ -4516,188 +5442,6 @@
       ]
     },
     {
-      "name": "Reformiertes Studentenhaus Rötelstrasse 100",
-      "short": "Rötelstrasse 100",
-      "op": "Stiftung Ref. Studentenhäuser",
-      "street": "Rötelstrasse 100, 8057 Zürich",
-      "url": "https://www.studentenhaeuser.ch/haeuser/haus-in-der-roetelstrasse/",
-      "ch": "select",
-      "chips": [
-        ["ok", "Yes, up to Master level"],
-        ["check", "Weekly house dinner compulsory"]
-      ],
-      "how": "Fill in the registration form (PDF) and email it to roetel100@studentenhaeuser.ch; you are contacted if a room frees up in your period",
-      "when": "Leases start 1 Feb, 1 Jul or 1 Sep; no vacancies for the autumn semester 2026 (website)",
-      "rent": "CHF 450–660 · single room · incl. heating, hot water, electricity, Wi-Fi, cleaning of common areas and house dinners",
-      "wait": "No vacancies for autumn 2026 (website, Dec 2026); a form gives no claim to a room",
-      "note": "23 furnished single rooms, co-ed, students up to Master only, minimum one semester. Contract one semester at a time, renewed after a talk with the house parents; max. 2 years (3rd year on request). Deposit CHF 600. Weekly house dinner in term and 2–3 house meetings per semester are compulsory; everyone does house jobs and kitchen duty. Quiet hours 22–7, no pets, no subletting.",
-      "rooms": [
-        {
-          "kind": "room",
-          "note": "23 furnished single rooms with washbasin; shared kitchen, showers, dining room, roof terrace, garden"
-        }
-      ],
-      "other": [
-        "Near Bucheggplatz; bus stop Lägernstrasse in front of the house (house info sheet, April 2025)"
-      ],
-      "area": "north",
-      "lng": 8.532442,
-      "lat": 47.395952,
-      "rating": "No Google listing",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "no listing for the house itself, so no reviews (a search for Studentenhaus Rötelstrasse 100 only lists other student houses)."
-      }
-    },
-    {
-      "name": "Studentenhaus Allenmoos",
-      "short": "Allenmoos",
-      "op": "Opus Dei (Arbor)",
-      "street": "Berninastrasse 85, 8057 Zürich",
-      "url": "https://allenmoos.ch/",
-      "ch": "select",
-      "chips": [
-        ["check", "Men only"],
-        ["check", "German B2 needed"]
-      ],
-      "how": "Online application form on allenmoos.ch; the leadership team decides (about 4–6 weeks)",
-      "when": "2026/27 is full; applications for Sept 2027–Aug 2028 open on 15 Feb 2027",
-      "rent": "CHF 850 room + CHF 100/week board (compulsory in term), paid as CHF 1,250/month on account · single room (PhD students: room CHF 1,250)",
-      "wait": "All places taken for 2026/27 (website, Dec 2026)",
-      "note": "28 furnished single rooms, showers and WCs on each floor; staff cook breakfast and dinner daily, clean common rooms and wash bed linen. Year contract 1 Sept–31 Aug (at least one semester), usually max. 3 years; deposit CHF 1,500 (lost if you withdraw). A 5-day team-building trip before the autumn semester is compulsory. Opus Dei is responsible for the Christian formation.",
-      "rooms": [
-        {
-          "kind": "room",
-          "note": "28 furnished single rooms; shared showers/WC per floor; chapel, library, study rooms, bike parking in the garage"
-        }
-      ],
-      "other": [
-        "Residents from 9 countries at present, 21 since 2010 (allenmoos.ch)",
-        "Alumni and donors cover about CHF 4,000 per student per year (allenmoos.ch)"
-      ],
-      "area": "north",
-      "lng": 8.542188,
-      "lat": 47.404918,
-      "rating": "4.9 ★ (25)",
-      "rev": {
-        "good": [
-          "Well organised; called the best student house in Zurich",
-          "Lively house community and a varied programme",
-          "Good setting for focused study"
-        ],
-        "bad": ["No complaints in the reviews, but almost all are star-only or one-liners"],
-        "basis": "newest 20 of 25 ratings loaded (all 5 stars), only 6 with text, all 3-8 years old."
-      }
-    },
-    {
-      "name": "Studentenhaus ALV",
-      "short": "ALV",
-      "op": "Genossenschaft ALV",
-      "street": "Wehntalerstrasse 41, 8057 Zürich",
-      "url": "https://alvhaus.ch/",
-      "ch": "queue",
-      "chips": [
-        ["check", "Max. age 28; no PhD"],
-        ["check", "Long waiting list"]
-      ],
-      "how": "Online registration form only (no calls or emails); you are contacted when a room is offered",
-      "when": "Any time; few move-outs expected in the coming months (website)",
-      "rent": "CHF 600 standard room (small CHF 550, attic with balcony CHF 720, accessible CHF 900, attic double CHF 1,000) · incl. utilities, internet, laundry · own bath and kitchenette",
-      "wait": "All rooms let; long waiting list, only a few applicants get a room (website, Dec 2026)",
-      "note": "Every room is furnished with its own shower/WC and a kitchenette with fridge; shared kitchen, garden and roof terrace. Max. age 28, Bachelor or Master in Zurich (no PhD). You must buy 6 cooperative shares (CHF 600), refundable 3 years after moving out. Renovated and extended 2023–24 with a lift.",
-      "rooms": [
-        {
-          "kind": "studio",
-          "note": "73 furnished rooms with own bathroom and kitchenette: 63 standard (3 smaller), 6 attic, 3 accessible doubles, 1 attic double"
-        }
-      ],
-      "other": [
-        "Run part-time by former residents; the ALV student fraternity still uses the 'Sääli' as its clubroom (alvhaus.ch)"
-      ],
-      "area": "north",
-      "lng": 8.537952,
-      "lat": 47.399497,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
-      "name": "Hillel-Haus Zürich",
-      "short": "Hillel-Haus",
-      "op": "AKL (B'nai B'rith) / HEV",
-      "street": "Guggachstrasse 25, 8057 Zürich",
-      "url": "https://www.akl.ch/projekte/hillel-haus-zuerich",
-      "ch": "select",
-      "chips": [
-        ["check", "Jewish students only"],
-        ["check", "Address not published; marker is approximate"]
-      ],
-      "how": "Contact the Hauseigentümerverband Zürich (hev@hev-zuerich.ch, +41 44 487 17 00), which lets the rooms",
-      "when": "Not published on the website; usually fully let, so ask early",
-      "rent": "Not published on the website · single room with kitchenette",
-      "wait": "Usually fully let (AKL website)",
-      "note": "25 furnished single rooms with kitchenette, plus a common room, library and a communal kitchen that must be kept kosher. Near UZH Irchel; tram and bus stops a few minutes away. The AKL site gives no street address (see facts_other).",
-      "rooms": [
-        {
-          "kind": "unk",
-          "note": "25 furnished single rooms with kitchenette; bathroom arrangement not published"
-        }
-      ],
-      "other": [
-        "Address 'Guggach 25, 8057 Zürich', then managed by Schellenberg & Schnoz AG (ZHdK guide, 2016)",
-        "Listed as a student residence at Guggachstr. 25, 8057 Zürich (stadtbranchenbuch.ch)",
-        "Eligibility: Jewish adults aged 18–28 (ZHdK guide, Sept 2026)"
-      ],
-      "area": "north",
-      "lng": 8.5435,
-      "lat": 47.4035,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
-      "name": "City Pop Oerlikon Viktoria",
-      "short": "City Pop Viktoria",
-      "op": "City Pop",
-      "street": "Viktoriastrasse 29, 8057 Zürich",
-      "url": "https://citypop.com/cities/zurich",
-      "ch": "market",
-      "chips": [
-        ["check", "Anyone can book; no student rate"],
-        ["check", "~CHF 2,000+/month: not a student budget"]
-      ],
-      "how": "Book online or in the City Pop app with a credit card; pay the first 8 weeks, the deposit and final cleaning up front",
-      "when": "Any time; check-in and check-out on Thursdays only; bookable up to 39 weeks ahead",
-      "rent": "CHF 460–600/week ≈ CHF 1,993–2,600/month all-incl. · studio 22–35 m²",
-      "wait": "No list: free units can be booked instantly",
-      "note": "Cheapest City Pop in Zurich. Furnished micro-apartment with kitchenette and own bath; bills and Wi-Fi included, cleaning and laundry extra via the app. Stay 4-52 weeks; same weekly rate for 4, 24 or 52 weeks (no long-stay or student discount seen, Dec 2026). Shortening a booking needs 6 weeks' notice, City Pop's approval and a fee.",
-      "rooms": [
-        {
-          "kind": "studio",
-          "note": "Pop S 22 m² CHF 460–500/week; 2.5 rooms 35 m² CHF 600/week"
-        }
-      ],
-      "other": [
-        "Called 'City Pop Zurich Oerlikon' on the city page and 'City Pop Oerlikon Viktoria' in the booking engine (citypop.com)"
-      ],
-      "area": "north",
-      "lng": 8.550452,
-      "lat": 47.404078,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
       "name": "Student Village ETH Hönggerberg (HWO)",
       "short": "Student Village ETH",
       "op": "Livit AG",
@@ -5209,6 +5953,83 @@
       ]
     },
     {
+      "name": "City Pop Zurich City (incl. City Pop 2NIGHT)",
+      "short": "City Pop City",
+      "op": "City Pop",
+      "street": "Militärstrasse 106, 8004 Zürich",
+      "url": "https://citypop.com/cities/zurich",
+      "ch": "market",
+      "chips": [
+        ["check", "Anyone can book; no student rate"],
+        ["check", "~CHF 2,000+/month: not a student budget"]
+      ],
+      "how": "Book online or in the City Pop app with a credit card; pay the first 8 weeks, the deposit and final cleaning up front",
+      "when": "Any time; check-in and check-out on Thursdays only; bookable up to 39 weeks ahead",
+      "rent": "CHF 525–700/week ≈ CHF 2,275–3,033/month all-incl. · studio 19–43 m²",
+      "wait": "No list: free units can be booked instantly",
+      "note": "Kreis 4, near Zürich HB. Furnished micro-apartment with kitchenette and own bath; bills and Wi-Fi included, cleaning and laundry extra via the app. Stay 4-52 weeks; same weekly rate for 4, 24 or 52 weeks (no long-stay or student discount seen, Dec 2026). Shortening a booking needs 6 weeks' notice, City Pop's approval and a fee.",
+      "rooms": [
+        {
+          "kind": "studio",
+          "note": "Pop S Compact to 2.5 rooms: 19–43 m², CHF 525–700/week"
+        }
+      ],
+      "other": [
+        "The same building has City Pop 2NIGHT: hotel-style rooms for 1–27 nights (citypop.com)",
+        "A 2025 portal ad gave 19–46 m² from CHF 525/week (homegate.ch)"
+      ],
+      "area": "west",
+      "lng": 8.528829,
+      "lat": 47.379298,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 20,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Militär-/Langstrasse",
+            "time": "2 min"
+          },
+          {
+            "kind": "bus",
+            "line": "31",
+            "text": "Militär-/Langstrasse → Kunsthaus",
+            "time": "11 min",
+            "color": "#a5a2c6"
+          },
+          {
+            "kind": "tram",
+            "line": "9",
+            "text": "Kunsthaus → ETH/Universitätsspital",
+            "time": "3 min",
+            "color": "#11296f"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 20,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 23
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 22
+        }
+      ]
+    },
+    {
       "name": "JUWO Sihlhallenstrasse 33",
       "short": "Sihlhallenstr. 33",
       "op": "JUWO",
@@ -5576,6 +6397,87 @@
         {
           "to": "UZH Informatik (Oerlikon)",
           "min": 23
+        }
+      ]
+    },
+    {
+      "name": "City Pop Altstetten",
+      "short": "City Pop Altstetten",
+      "op": "City Pop",
+      "street": "Bernerstrasse Süd 167–169, 8048 Zürich",
+      "url": "https://citypop.com/cities/zurich",
+      "ch": "market",
+      "chips": [
+        ["check", "Anyone can book; no student rate"],
+        ["check", "~CHF 2,000+/month: not a student budget"]
+      ],
+      "how": "Book online or in the City Pop app with a credit card; pay the first 8 weeks, the deposit and final cleaning up front",
+      "when": "Any time; check-in and check-out on Thursdays only; bookable up to 39 weeks ahead",
+      "rent": "CHF 520–560/week ≈ CHF 2,253–2,427/month all-incl. · studio 23–35 m² (2.5 rooms, 50 m²: CHF 750/week ≈ 3,250)",
+      "wait": "No list: free units can be booked instantly",
+      "note": "City Pop's head office building, Altstetten. Furnished micro-apartment with kitchenette and own bath; bills and Wi-Fi included, cleaning and laundry extra via the app. Stay 4-52 weeks; same weekly rate for 4, 24 or 52 weeks (no long-stay or student discount seen, Dec 2026). Shortening a booking needs 6 weeks' notice, City Pop's approval and a fee.",
+      "rooms": [
+        {
+          "kind": "studio",
+          "note": "Pop S–XL 23–35 m², CHF 520–560/week; 2.5-room 50 m² CHF 750/week"
+        }
+      ],
+      "other": [
+        "Booking search for a Feb 2027 start: same weekly rate for 4, 24 and 52 weeks (citypop.com, Dec 2026)"
+      ],
+      "area": "west",
+      "lng": 8.486584,
+      "lat": 47.39431,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 28,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Zürich Altstetten",
+            "time": "7 min"
+          },
+          {
+            "kind": "s",
+            "line": "S19",
+            "text": "Zürich Altstetten → Zürich HB",
+            "time": "5 min",
+            "color": "#039"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Bahnhofplatz/HB",
+            "time": "7 min"
+          },
+          {
+            "kind": "tram",
+            "line": "6",
+            "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
+            "time": "6 min",
+            "color": "#ca7d3c"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 28,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 23
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 24
         }
       ]
     },
@@ -5954,6 +6856,87 @@
       ]
     },
     {
+      "name": "THE FLAG Zürich",
+      "short": "THE FLAG",
+      "op": "THE FLAG (hotel)",
+      "street": "Baslerstrasse 100, 8048 Zürich",
+      "url": "https://hotel.the-flag.de/en/zurich",
+      "ch": "market",
+      "chips": [
+        ["check", "Anyone; hotel, not student housing"],
+        ["no", "~CHF 2,400+/month, no kitchen"]
+      ],
+      "how": "Book on the-flag.de (the long-stay rate appears for 30+ nights) or by e-mail; also listed on HousingAnywhere",
+      "when": "Any time; free cancellation of long stays until 14 days before arrival",
+      "rent": "Hotel from CHF 95/night; reduced long-stay rate (30+ nights) not published · HousingAnywhere: CHF 2,433–3,300 (18 m²) to CHF 5,103–5,800 (30 m²) per month",
+      "wait": "No list; hotel availability",
+      "note": "Hotel rooms 18–30 m² with own bath, no kitchen (kettle, fridge, microwave on request); breakfast, weekly cleaning and linen for 30+ nights, gym, coworking, rooftop terrace. No minimum stay. No student discount; not realistic on a student budget.",
+      "rooms": [
+        {
+          "kind": "studio",
+          "note": "Hotel rooms and lofts 18–30+ m², own bath, no kitchen"
+        }
+      ],
+      "other": [
+        "HousingAnywhere lists it as 'student accommodation' with studios CHF 2,433–5,800/month and 'no kitchen' (housinganywhere.com)"
+      ],
+      "area": "west",
+      "lng": 8.493985,
+      "lat": 47.387424,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 31,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Zürich Altstetten",
+            "time": "10 min"
+          },
+          {
+            "kind": "s",
+            "line": "S19",
+            "text": "Zürich Altstetten → Zürich HB",
+            "time": "5 min",
+            "color": "#039"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Bahnhofplatz/HB",
+            "time": "7 min"
+          },
+          {
+            "kind": "tram",
+            "line": "6",
+            "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
+            "time": "6 min",
+            "color": "#ca7d3c"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 31,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 23
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 29
+        }
+      ]
+    },
+    {
       "name": "JUWO Algierstrasse 6",
       "short": "Algierstr. 6",
       "op": "JUWO",
@@ -6289,112 +7272,6 @@
       ]
     },
     {
-      "name": "City Pop Altstetten",
-      "short": "City Pop Altstetten",
-      "op": "City Pop",
-      "street": "Bernerstrasse Süd 167–169, 8048 Zürich",
-      "url": "https://citypop.com/cities/zurich",
-      "ch": "market",
-      "chips": [
-        ["check", "Anyone can book; no student rate"],
-        ["check", "~CHF 2,000+/month: not a student budget"]
-      ],
-      "how": "Book online or in the City Pop app with a credit card; pay the first 8 weeks, the deposit and final cleaning up front",
-      "when": "Any time; check-in and check-out on Thursdays only; bookable up to 39 weeks ahead",
-      "rent": "CHF 520–560/week ≈ CHF 2,253–2,427/month all-incl. · studio 23–35 m² (2.5 rooms, 50 m²: CHF 750/week ≈ 3,250)",
-      "wait": "No list: free units can be booked instantly",
-      "note": "City Pop's head office building, Altstetten. Furnished micro-apartment with kitchenette and own bath; bills and Wi-Fi included, cleaning and laundry extra via the app. Stay 4-52 weeks; same weekly rate for 4, 24 or 52 weeks (no long-stay or student discount seen, Dec 2026). Shortening a booking needs 6 weeks' notice, City Pop's approval and a fee.",
-      "rooms": [
-        {
-          "kind": "studio",
-          "note": "Pop S–XL 23–35 m², CHF 520–560/week; 2.5-room 50 m² CHF 750/week"
-        }
-      ],
-      "other": [
-        "Booking search for a Feb 2027 start: same weekly rate for 4, 24 and 52 weeks (citypop.com, Dec 2026)"
-      ],
-      "area": "west",
-      "lng": 8.486584,
-      "lat": 47.39431,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
-      "name": "City Pop Zurich City (incl. City Pop 2NIGHT)",
-      "short": "City Pop City",
-      "op": "City Pop",
-      "street": "Militärstrasse 106, 8004 Zürich",
-      "url": "https://citypop.com/cities/zurich",
-      "ch": "market",
-      "chips": [
-        ["check", "Anyone can book; no student rate"],
-        ["check", "~CHF 2,000+/month: not a student budget"]
-      ],
-      "how": "Book online or in the City Pop app with a credit card; pay the first 8 weeks, the deposit and final cleaning up front",
-      "when": "Any time; check-in and check-out on Thursdays only; bookable up to 39 weeks ahead",
-      "rent": "CHF 525–700/week ≈ CHF 2,275–3,033/month all-incl. · studio 19–43 m²",
-      "wait": "No list: free units can be booked instantly",
-      "note": "Kreis 4, near Zürich HB. Furnished micro-apartment with kitchenette and own bath; bills and Wi-Fi included, cleaning and laundry extra via the app. Stay 4-52 weeks; same weekly rate for 4, 24 or 52 weeks (no long-stay or student discount seen, Dec 2026). Shortening a booking needs 6 weeks' notice, City Pop's approval and a fee.",
-      "rooms": [
-        {
-          "kind": "studio",
-          "note": "Pop S Compact to 2.5 rooms: 19–43 m², CHF 525–700/week"
-        }
-      ],
-      "other": [
-        "The same building has City Pop 2NIGHT: hotel-style rooms for 1–27 nights (citypop.com)",
-        "A 2025 portal ad gave 19–46 m² from CHF 525/week (homegate.ch)"
-      ],
-      "area": "west",
-      "lng": 8.528829,
-      "lat": 47.379298,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
-      "name": "THE FLAG Zürich",
-      "short": "THE FLAG",
-      "op": "THE FLAG (hotel)",
-      "street": "Baslerstrasse 100, 8048 Zürich",
-      "url": "https://hotel.the-flag.de/en/zurich",
-      "ch": "market",
-      "chips": [
-        ["check", "Anyone; hotel, not student housing"],
-        ["no", "~CHF 2,400+/month, no kitchen"]
-      ],
-      "how": "Book on the-flag.de (the long-stay rate appears for 30+ nights) or by e-mail; also listed on HousingAnywhere",
-      "when": "Any time; free cancellation of long stays until 14 days before arrival",
-      "rent": "Hotel from CHF 95/night; reduced long-stay rate (30+ nights) not published · HousingAnywhere: CHF 2,433–3,300 (18 m²) to CHF 5,103–5,800 (30 m²) per month",
-      "wait": "No list; hotel availability",
-      "note": "Hotel rooms 18–30 m² with own bath, no kitchen (kettle, fridge, microwave on request); breakfast, weekly cleaning and linen for 30+ nights, gym, coworking, rooftop terrace. No minimum stay. No student discount; not realistic on a student budget.",
-      "rooms": [
-        {
-          "kind": "studio",
-          "note": "Hotel rooms and lofts 18–30+ m², own bath, no kitchen"
-        }
-      ],
-      "other": [
-        "HousingAnywhere lists it as 'student accommodation' with studios CHF 2,433–5,800/month and 'no kitchen' (housinganywhere.com)"
-      ],
-      "area": "west",
-      "lng": 8.493985,
-      "lat": 47.387424,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
       "name": "JUWO Parkring 27",
       "short": "Parkring 27",
       "op": "JUWO",
@@ -6552,6 +7429,176 @@
       ]
     },
     {
+      "name": "WOKO Uetlibergstrasse 111 (Binz 111)",
+      "short": "Uetlibergstr. 111",
+      "op": "WOKO",
+      "street": "Uetlibergstrasse 111/111a/111b, 8045 Zürich",
+      "url": "https://www.woko.ch/en/our-service/properties/zuerich/uetlibergstrasse-111",
+      "ch": "select",
+      "chips": [
+        ["ok", "Yes, ETH/UZH students"],
+        ["check", "Shared with USZ hospital staff"]
+      ],
+      "how": "Apply for a specific free room on woko.ch or via the ad's contact; the flat proposes you, then bring the proposal and proof of enrolment to the WOKO desk",
+      "when": "Rooms are posted all year as they come free; ads stay online about 10 days; proposal due at least 6 weeks before move-in",
+      "rent": "CHF 490–1,180 incl. utilities · room in a WG of 2–8 or own studio, unfurnished",
+      "wait": "No waiting list; competition per room not published",
+      "note": "New building in the Binz quarter, Wiedikon; the complex is shared with staff of the University Hospital (USZ), who have their own 180 furnished studios let separately by WOKO to USZ staff only (CHF 1,025–1,195). Restaurant and shops on the ground floor; Binz bus stop under 5 min.",
+      "rooms": [
+        {
+          "kind": "studio",
+          "note": "77 one-room apartments"
+        },
+        {
+          "kind": "wg",
+          "note": "157 rooms in 40 flats for 2–8"
+        }
+      ],
+      "other": [
+        "Built by the pension fund Stiftung Abendrot on canton land; around 400 USZ staff and students live there since summer 2018 (halter.ch, arbonia.com, immobilienbusiness.ch, via search summaries)",
+        "A resident offered a one-month studio sublet from 10 Dec 2026 for CHF 1,180 (woko.ch available units, Dec 2026)"
+      ],
+      "area": "south",
+      "lng": 8.518409,
+      "lat": 47.36042,
+      "rating": "No Google listing",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "no listing for the house itself, so no reviews (searched address, \"Studentenhaus\"/\"student housing\" + address; Google only knows the plain address)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 31,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Binz",
+            "time": "7 min"
+          },
+          {
+            "kind": "bus",
+            "line": "76",
+            "text": "Binz → Schmiede Wiedikon",
+            "time": "4 min",
+            "color": "#ffffff"
+          },
+          {
+            "kind": "tram",
+            "line": "14",
+            "text": "Schmiede Wiedikon → ETH/Universitätsspital",
+            "time": "16 min",
+            "color": "#008dc5"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 31,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 43
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 33
+        }
+      ]
+    },
+    {
+      "name": "Studentenhaus Vinzenz",
+      "short": "Vinzenz",
+      "op": "Danho (Vinzenzverein)",
+      "street": "Loorenstrasse 74, 8053 Zürich",
+      "url": "https://studentenhaus-danho.ch/",
+      "ch": "market",
+      "chips": [
+        ["ok", "Yes, students and PhDs"]
+      ],
+      "how": "Inquiry form on studentenhaus-danho.ch (passport copy and arrival date), or call the office +41 44 381 26 00",
+      "when": "Not published on the website; inquiries any time",
+      "rent": "CHF 550–650 single, CHF 650–900 single with WC/shower, CHF 700–800 double · all-in incl. Wi-Fi",
+      "wait": "Not published on the website",
+      "note": "Owned by the Vinzenzverein (Catholic charity); old and new building in Witikon. No deposit. Rooms simply furnished with sink and fridge; bring towels and cookware; coin-operated washing machines. Large shared kitchen with lockable cupboards, chapel, gym, table-tennis room.",
+      "rooms": [
+        {
+          "kind": "room",
+          "note": "102 single rooms 12–14 m² and 21 double rooms 14–20 m², shared WC/shower per floor"
+        },
+        {
+          "kind": "part",
+          "note": "2 single rooms (16 m²) and 4 double rooms (17–26 m²) with own WC/shower"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Old building",
+          "note": "53 single, 16 double, 2 single with bath"
+        },
+        {
+          "name": "New building",
+          "note": "49 single, 5 double, 4 double with bath"
+        }
+      ],
+      "other": [
+        "ZHdK guide 2016: singles CHF 445–750, doubles CHF 700–800 incl. breakfast; then had its own site studentenhaus-vinzenz.ch, which now redirects to Danho (ZHdK, 2016)"
+      ],
+      "area": "south",
+      "lng": 8.593101,
+      "lat": 47.363867,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 32,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Loorenstrasse",
+            "time": "8 min"
+          },
+          {
+            "kind": "bus",
+            "line": "31",
+            "text": "Loorenstrasse → Kunsthaus",
+            "time": "15 min",
+            "color": "#a5a2c6"
+          },
+          {
+            "kind": "tram",
+            "line": "9",
+            "text": "Kunsthaus → ETH/Universitätsspital",
+            "time": "3 min",
+            "color": "#11296f"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 32,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 45
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 44
+        }
+      ]
+    },
+    {
       "name": "WOKO Siedlung Sonnenhalde",
       "short": "Sonnenhalde",
       "op": "WOKO",
@@ -6640,94 +7687,6 @@
       ]
     },
     {
-      "name": "WOKO Uetlibergstrasse 111 (Binz 111)",
-      "short": "Uetlibergstr. 111",
-      "op": "WOKO",
-      "street": "Uetlibergstrasse 111/111a/111b, 8045 Zürich",
-      "url": "https://www.woko.ch/en/our-service/properties/zuerich/uetlibergstrasse-111",
-      "ch": "select",
-      "chips": [
-        ["ok", "Yes, ETH/UZH students"],
-        ["check", "Shared with USZ hospital staff"]
-      ],
-      "how": "Apply for a specific free room on woko.ch or via the ad's contact; the flat proposes you, then bring the proposal and proof of enrolment to the WOKO desk",
-      "when": "Rooms are posted all year as they come free; ads stay online about 10 days; proposal due at least 6 weeks before move-in",
-      "rent": "CHF 490–1,180 incl. utilities · room in a WG of 2–8 or own studio, unfurnished",
-      "wait": "No waiting list; competition per room not published",
-      "note": "New building in the Binz quarter, Wiedikon; the complex is shared with staff of the University Hospital (USZ), who have their own 180 furnished studios let separately by WOKO to USZ staff only (CHF 1,025–1,195). Restaurant and shops on the ground floor; Binz bus stop under 5 min.",
-      "rooms": [
-        {
-          "kind": "studio",
-          "note": "77 one-room apartments"
-        },
-        {
-          "kind": "wg",
-          "note": "157 rooms in 40 flats for 2–8"
-        }
-      ],
-      "other": [
-        "Built by the pension fund Stiftung Abendrot on canton land; around 400 USZ staff and students live there since summer 2018 (halter.ch, arbonia.com, immobilienbusiness.ch, via search summaries)",
-        "A resident offered a one-month studio sublet from 10 Dec 2026 for CHF 1,180 (woko.ch available units, Dec 2026)"
-      ],
-      "area": "south",
-      "lng": 8.518409,
-      "lat": 47.36042,
-      "rating": "No Google listing",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "no listing for the house itself, so no reviews (searched address, \"Studentenhaus\"/\"student housing\" + address; Google only knows the plain address)."
-      }
-    },
-    {
-      "name": "Studentenhaus Vinzenz",
-      "short": "Vinzenz",
-      "op": "Danho (Vinzenzverein)",
-      "street": "Loorenstrasse 74, 8053 Zürich",
-      "url": "https://studentenhaus-danho.ch/",
-      "ch": "market",
-      "chips": [
-        ["ok", "Yes, students and PhDs"]
-      ],
-      "how": "Inquiry form on studentenhaus-danho.ch (passport copy and arrival date), or call the office +41 44 381 26 00",
-      "when": "Not published on the website; inquiries any time",
-      "rent": "CHF 550–650 single, CHF 650–900 single with WC/shower, CHF 700–800 double · all-in incl. Wi-Fi",
-      "wait": "Not published on the website",
-      "note": "Owned by the Vinzenzverein (Catholic charity); old and new building in Witikon. No deposit. Rooms simply furnished with sink and fridge; bring towels and cookware; coin-operated washing machines. Large shared kitchen with lockable cupboards, chapel, gym, table-tennis room.",
-      "rooms": [
-        {
-          "kind": "room",
-          "note": "102 single rooms 12–14 m² and 21 double rooms 14–20 m², shared WC/shower per floor"
-        },
-        {
-          "kind": "part",
-          "note": "2 single rooms (16 m²) and 4 double rooms (17–26 m²) with own WC/shower"
-        }
-      ],
-      "parts": [
-        {
-          "name": "Old building",
-          "note": "53 single, 16 double, 2 single with bath"
-        },
-        {
-          "name": "New building",
-          "note": "49 single, 5 double, 4 double with bath"
-        }
-      ],
-      "other": [
-        "ZHdK guide 2016: singles CHF 445–750, doubles CHF 700–800 incl. breakfast; then had its own site studentenhaus-vinzenz.ch, which now redirects to Danho (ZHdK, 2016)"
-      ],
-      "area": "south",
-      "lng": 8.593101,
-      "lat": 47.363867,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
       "name": "WOKO Alte Landstrasse 98",
       "short": "Alte Landstr. 98",
       "op": "WOKO",
@@ -6801,6 +7760,96 @@
         {
           "to": "UZH Informatik (Oerlikon)",
           "min": 36
+        }
+      ]
+    },
+    {
+      "name": "Studentenhaus Anna-Stockar",
+      "short": "Anna-Stockar",
+      "op": "Studentenhaus Danho",
+      "street": "Anna-Stockar-Weg 15, 8702 Zollikon",
+      "url": "https://studentenhaus-danho.ch/",
+      "ch": "market",
+      "chips": [
+        ["ok", "Yes, students and PhDs"]
+      ],
+      "how": "Inquiry form on studentenhaus-danho.ch (passport copy and arrival date)",
+      "when": "Not published on the website; inquiries any time",
+      "rent": "CHF 550 single; double CHF 700 for one / CHF 850 for two; double with bath CHF 900–1,000; 1.5-room flat CHF 1,300 · all-in",
+      "wait": "Not published on the website",
+      "note": "In Zollikon by the lake, fare zone 110 (the Zurich city zone). No deposit. Simply furnished with sink and fridge; one large shared kitchen, garden with lake view, one washing machine and dryer. Owner not stated.",
+      "rooms": [
+        {
+          "kind": "room",
+          "note": "2 single rooms 12 m², 13 double rooms 19–25 m², shared WC/shower"
+        },
+        {
+          "kind": "part",
+          "note": "7 double rooms 22 m² with own WC/shower"
+        },
+        {
+          "kind": "studio",
+          "note": "1 flat of 1.5 rooms, 40 m², with kitchen and winter terrace"
+        }
+      ],
+      "other": [
+        "The room list adds up to 23 units; the site says 25 rooms (studentenhaus-danho.ch)"
+      ],
+      "area": "towns",
+      "lng": 8.570049,
+      "lat": 47.346907,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 33,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop EPI-Klinik",
+            "time": "5 min"
+          },
+          {
+            "kind": "bus",
+            "line": "77",
+            "text": "EPI-Klinik → Wildbachstrasse",
+            "time": "6 min",
+            "color": "#ffffff"
+          },
+          {
+            "kind": "bus",
+            "line": "916",
+            "text": "Wildbachstrasse → Bellevue",
+            "time": "6 min",
+            "color": "#ffffff"
+          },
+          {
+            "kind": "tram",
+            "line": "9",
+            "text": "Bellevue → ETH/Universitätsspital",
+            "time": "5 min",
+            "color": "#11296f"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 33,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 52
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 40
         }
       ]
     },
@@ -6957,6 +8006,250 @@
         {
           "to": "UZH Informatik (Oerlikon)",
           "min": 33
+        }
+      ]
+    },
+    {
+      "name": "WOKO Ueberlandstrasse 17",
+      "short": "Ueberlandstrasse",
+      "op": "WOKO",
+      "street": "Ueberlandstrasse 17, 8953 Dietikon",
+      "url": "https://www.woko.ch/en/our-service/properties/zuerich/ueberlandstrasse-17",
+      "ch": "select",
+      "chips": [
+        ["ok", "Yes, ETH/UZH students"]
+      ],
+      "how": "Apply for a specific free room on woko.ch or via the ad's contact; the flat proposes you, then bring the proposal and proof of enrolment to the WOKO desk",
+      "when": "Rooms are posted all year as they come free; ads stay online about 10 days; proposal due at least 6 weeks before move-in",
+      "rent": "CHF 440–560 incl. utilities · furnished room with own shower/WC, kitchen shared by 10 (studios with own kitchen); fixed-term short contracts priced differently",
+      "wait": "No waiting list; competition per room not published",
+      "note": "Near Dietikon station, outside Zurich (about 20 min by train/tram to ETH/UZH Zentrum). Each room has its own shower and WC; ten residents share a kitchen-living room; one studio with kitchen and balcony per floor; wireless LAN.",
+      "rooms": [
+        {
+          "kind": "part",
+          "note": "30 rooms with own shower/WC · 3 floors · kitchen shared by 10"
+        },
+        {
+          "kind": "studio",
+          "note": "3 one-room apartments with kitchen and balcony"
+        }
+      ],
+      "other": [],
+      "area": "towns",
+      "lng": 8.406285,
+      "lat": 47.408259,
+      "rating": "No Google listing",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "no listing for the house itself, so no reviews (searched \"student housing\" + address; no listing at this address)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 35,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Dietikon",
+            "time": "8 min"
+          },
+          {
+            "kind": "s",
+            "line": "S19",
+            "text": "Dietikon → Zürich HB",
+            "time": "11 min",
+            "color": "#039"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Bahnhofplatz/HB",
+            "time": "7 min"
+          },
+          {
+            "kind": "tram",
+            "line": "6",
+            "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
+            "time": "6 min",
+            "color": "#ca7d3c"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 35,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 33
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 34
+        }
+      ]
+    },
+    {
+      "name": "Empa/Eawag Guesthouse Dübendorf",
+      "short": "Empa/Eawag Guesthous",
+      "op": "Empa & Eawag",
+      "street": "Seidenstrasse 14 / 18 / 24, 8600 Dübendorf",
+      "url": "https://www.empa.ch/web/s608/guesthouses",
+      "ch": "market",
+      "chips": [
+        ["check", "Details not researched yet"]
+      ],
+      "how": "See the official page (details not researched yet)",
+      "when": "Not researched yet",
+      "rent": "Not researched yet",
+      "wait": "Not researched yet",
+      "note": "Priority Empa/Eawag trainees, interns, students, PhDs, guests; then ETH Zurich students (proof of study, external price); externals if free; max 1 year Furnished rooms and 1.5-room apartments in a Minergie building next to the Empa/Eawag campus",
+      "rooms": [
+        {
+          "kind": "unk",
+          "note": "116 places"
+        }
+      ],
+      "other": [],
+      "area": "towns",
+      "lng": 8.606688,
+      "lat": 47.404891,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 36,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Wallisellen, Neugut",
+            "time": "4 min"
+          },
+          {
+            "kind": "tram",
+            "line": "12",
+            "text": "Wallisellen, Neugut → Stettbach, Bahnhof",
+            "time": "5 min",
+            "color": "#92d6e3"
+          },
+          {
+            "kind": "tram",
+            "line": "7",
+            "text": "Stettbach, Bahnhof → Haldenegg",
+            "time": "19 min",
+            "color": "#000000"
+          },
+          {
+            "kind": "tram",
+            "line": "6",
+            "text": "Haldenegg → ETH/Universitätsspital",
+            "time": "1 min",
+            "color": "#ca7d3c"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 36,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 34
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 20
+        }
+      ]
+    },
+    {
+      "name": "TomoDomo Tenna",
+      "short": "TomoDomo Tenna",
+      "op": "TomoDomo",
+      "street": "Hamelirainstrasse 3, 8302 Kloten",
+      "url": "https://www.tomodomo.ch/tenna",
+      "ch": "select",
+      "chips": [
+        ["check", "Anyone; no student rate"],
+        ["check", "~CHF 1,600+/month, in Kloten"]
+      ],
+      "how": "Choose Tenna on tomodomo.ch, send a video application or book an intro call (reply within 3 days), then pick and book a room",
+      "when": "Any time; immediate move-in often possible",
+      "rent": "from CHF 1,599/month all-incl. (Alpeggio Suite 28 m² from CHF 1,679) + about CHF 15/month shared budget · suite with own bath, shared kitchen",
+      "wait": "No list; 1 room shown available (website, Dec 2026)",
+      "note": "62 furnished suites, 66 residents, 4 shared kitchens, coworking lobby; 1 min from Kloten station, 15 min by train to Zürich HB. Minimum 2 months, 2 months' notice. Deposit CHF 600 + service fee CHF 279 + final cleaning CHF 165. Residents mostly 26–36; no student discount published. Residence registration possible.",
+      "rooms": [
+        {
+          "kind": "part",
+          "note": "62 suites (Alpeggio, Primavera, Estate Double, Piz Beverin), e.g. 28 m² with private bath; 4 shared kitchens"
+        }
+      ],
+      "other": [
+        "Address Hamelirainstrasse 3, 8302 Kloten and CHF 1,599 from a portal ad by TomoDomo GmbH (homegate.ch)",
+        "Another ad showed a Tenna room at CHF 1,495 (comparis.ch)"
+      ],
+      "area": "towns",
+      "lng": 8.584837,
+      "lat": 47.448587,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 36,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Kloten",
+            "time": "5 min"
+          },
+          {
+            "kind": "s",
+            "line": "S7",
+            "text": "Kloten → Zürich Oerlikon",
+            "time": "7 min",
+            "color": "#039"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Zürich Oerlikon, Bahnhof Ost",
+            "time": "5 min"
+          },
+          {
+            "kind": "tram",
+            "line": "10",
+            "text": "Zürich Oerlikon, Bahnhof Ost → ETH/Universitätsspital",
+            "time": "16 min",
+            "color": "#e12472"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 36,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 33
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 19
         }
       ]
     },
@@ -7135,152 +8428,6 @@
       ]
     },
     {
-      "name": "WOKO Ueberlandstrasse 17",
-      "short": "Ueberlandstrasse",
-      "op": "WOKO",
-      "street": "Ueberlandstrasse 17, 8953 Dietikon",
-      "url": "https://www.woko.ch/en/our-service/properties/zuerich/ueberlandstrasse-17",
-      "ch": "select",
-      "chips": [
-        ["ok", "Yes, ETH/UZH students"]
-      ],
-      "how": "Apply for a specific free room on woko.ch or via the ad's contact; the flat proposes you, then bring the proposal and proof of enrolment to the WOKO desk",
-      "when": "Rooms are posted all year as they come free; ads stay online about 10 days; proposal due at least 6 weeks before move-in",
-      "rent": "CHF 440–560 incl. utilities · furnished room with own shower/WC, kitchen shared by 10 (studios with own kitchen); fixed-term short contracts priced differently",
-      "wait": "No waiting list; competition per room not published",
-      "note": "Near Dietikon station, outside Zurich (about 20 min by train/tram to ETH/UZH Zentrum). Each room has its own shower and WC; ten residents share a kitchen-living room; one studio with kitchen and balcony per floor; wireless LAN.",
-      "rooms": [
-        {
-          "kind": "part",
-          "note": "30 rooms with own shower/WC · 3 floors · kitchen shared by 10"
-        },
-        {
-          "kind": "studio",
-          "note": "3 one-room apartments with kitchen and balcony"
-        }
-      ],
-      "other": [],
-      "area": "towns",
-      "lng": 8.406285,
-      "lat": 47.408259,
-      "rating": "No Google listing",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "no listing for the house itself, so no reviews (searched \"student housing\" + address; no listing at this address)."
-      }
-    },
-    {
-      "name": "Studentenhaus Anna-Stockar",
-      "short": "Anna-Stockar",
-      "op": "Studentenhaus Danho",
-      "street": "Anna-Stockar-Weg 15, 8702 Zollikon",
-      "url": "https://studentenhaus-danho.ch/",
-      "ch": "market",
-      "chips": [
-        ["ok", "Yes, students and PhDs"]
-      ],
-      "how": "Inquiry form on studentenhaus-danho.ch (passport copy and arrival date)",
-      "when": "Not published on the website; inquiries any time",
-      "rent": "CHF 550 single; double CHF 700 for one / CHF 850 for two; double with bath CHF 900–1,000; 1.5-room flat CHF 1,300 · all-in",
-      "wait": "Not published on the website",
-      "note": "In Zollikon by the lake, fare zone 110 (the Zurich city zone). No deposit. Simply furnished with sink and fridge; one large shared kitchen, garden with lake view, one washing machine and dryer. Owner not stated.",
-      "rooms": [
-        {
-          "kind": "room",
-          "note": "2 single rooms 12 m², 13 double rooms 19–25 m², shared WC/shower"
-        },
-        {
-          "kind": "part",
-          "note": "7 double rooms 22 m² with own WC/shower"
-        },
-        {
-          "kind": "studio",
-          "note": "1 flat of 1.5 rooms, 40 m², with kitchen and winter terrace"
-        }
-      ],
-      "other": [
-        "The room list adds up to 23 units; the site says 25 rooms (studentenhaus-danho.ch)"
-      ],
-      "area": "towns",
-      "lng": 8.570049,
-      "lat": 47.346907,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
-      "name": "Empa/Eawag Guesthouse Dübendorf",
-      "short": "Empa/Eawag Guesthous",
-      "op": "Empa & Eawag",
-      "street": "Seidenstrasse 14 / 18 / 24, 8600 Dübendorf",
-      "url": "https://www.empa.ch/web/s608/guesthouses",
-      "ch": "market",
-      "chips": [
-        ["check", "Details not researched yet"]
-      ],
-      "how": "See the official page (details not researched yet)",
-      "when": "Not researched yet",
-      "rent": "Not researched yet",
-      "wait": "Not researched yet",
-      "note": "Priority Empa/Eawag trainees, interns, students, PhDs, guests; then ETH Zurich students (proof of study, external price); externals if free; max 1 year Furnished rooms and 1.5-room apartments in a Minergie building next to the Empa/Eawag campus",
-      "rooms": [
-        {
-          "kind": "unk",
-          "note": "116 places"
-        }
-      ],
-      "other": [],
-      "area": "towns",
-      "lng": 8.606688,
-      "lat": 47.404891,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
-      "name": "TomoDomo Tenna",
-      "short": "TomoDomo Tenna",
-      "op": "TomoDomo",
-      "street": "Hamelirainstrasse 3, 8302 Kloten",
-      "url": "https://www.tomodomo.ch/tenna",
-      "ch": "select",
-      "chips": [
-        ["check", "Anyone; no student rate"],
-        ["check", "~CHF 1,600+/month, in Kloten"]
-      ],
-      "how": "Choose Tenna on tomodomo.ch, send a video application or book an intro call (reply within 3 days), then pick and book a room",
-      "when": "Any time; immediate move-in often possible",
-      "rent": "from CHF 1,599/month all-incl. (Alpeggio Suite 28 m² from CHF 1,679) + about CHF 15/month shared budget · suite with own bath, shared kitchen",
-      "wait": "No list; 1 room shown available (website, Dec 2026)",
-      "note": "62 furnished suites, 66 residents, 4 shared kitchens, coworking lobby; 1 min from Kloten station, 15 min by train to Zürich HB. Minimum 2 months, 2 months' notice. Deposit CHF 600 + service fee CHF 279 + final cleaning CHF 165. Residents mostly 26–36; no student discount published. Residence registration possible.",
-      "rooms": [
-        {
-          "kind": "part",
-          "note": "62 suites (Alpeggio, Primavera, Estate Double, Piz Beverin), e.g. 28 m² with private bath; 4 shared kitchens"
-        }
-      ],
-      "other": [
-        "Address Hamelirainstrasse 3, 8302 Kloten and CHF 1,599 from a portal ad by TomoDomo GmbH (homegate.ch)",
-        "Another ad showed a Tenna room at CHF 1,495 (comparis.ch)"
-      ],
-      "area": "towns",
-      "lng": 8.584837,
-      "lat": 47.448587,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
       "name": "Studentenwohnheim Türmlihuus (WOKO Technikumstrasse 36)",
       "short": "Türmlihuus",
       "op": "WOKO (self-recruiting house)",
@@ -7365,6 +8512,100 @@
         {
           "to": "UZH Informatik (Oerlikon)",
           "min": 35
+        }
+      ]
+    },
+    {
+      "name": "Studentenwohnhaus Schützenstrasse 56",
+      "short": "Schützenstrasse 56",
+      "op": "Rudolf Scherrer AG",
+      "street": "Schützenstrasse 56, 8400 Winterthur",
+      "url": "http://www.studentenwohnhaus.ch/",
+      "ch": "market",
+      "chips": [
+        ["ok", "Yes (no eligibility rule published)"],
+        ["check", "Winterthur: ~25 min train to Zurich"]
+      ],
+      "how": "Check free rooms on the floor plan at studentenwohnhaus.ch, then send the PDF application form with a debt-collection extract to rs-haus@bluewin.ch",
+      "when": "Any time a room is free; no dates published",
+      "rent": "from CHF 630 incl. utilities · room; 3 showers, 2 kitchenettes and a lounge per 7 rooms",
+      "wait": "No list; availability shown on the website",
+      "note": "Furnished single rooms with internet/Wi-Fi and mechanical ventilation. Deposit 2 months' rent; personal liability insurance required. Smoke-free; guests max 2 nights per week (CHF 30/night after). Garden, laundry, solar roof. Room sizes, minimum and maximum stay not published.",
+      "rooms": [
+        {
+          "kind": "room",
+          "note": "14 furnished single rooms in two groups of 7"
+        }
+      ],
+      "other": [
+        "ZHAW lists it as 'Studentenwohnhaus Rudolf Scherrer AG' (zhaw.ch)",
+        "The application form asks for 'Hochschule/Arbeitgeber' and 'Studium/Beruf', so non-students may not be excluded (studentenwohnhaus.ch form)"
+      ],
+      "area": "winterthur",
+      "lng": 8.71996,
+      "lat": 47.504773,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 43,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Winterthur, Tellstrasse",
+            "time": "4 min"
+          },
+          {
+            "kind": "bus",
+            "line": "674",
+            "text": "Winterthur, Tellstrasse → Winterthur, Hauptbahnhof",
+            "time": "3 min",
+            "color": "#ffffff"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Winterthur",
+            "time": "5 min"
+          },
+          {
+            "kind": "s",
+            "line": "S12",
+            "text": "Winterthur → Zürich Stadelhofen",
+            "time": "16 min",
+            "color": "#039"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Bellevue",
+            "time": "7 min"
+          },
+          {
+            "kind": "tram",
+            "line": "9",
+            "text": "Bellevue → ETH/Universitätsspital",
+            "time": "5 min",
+            "color": "#11296f"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 43,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 49
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 36
         }
       ]
     },
@@ -7650,6 +8891,99 @@
         {
           "to": "UZH Informatik (Oerlikon)",
           "min": 39
+        }
+      ]
+    },
+    {
+      "name": "Studentenwohnen Winterthur (Livit)",
+      "short": "Livit Briggerstr.",
+      "op": "Livit",
+      "street": "Untere Briggerstrasse 31, 8406 Winterthur",
+      "url": "https://www.studentenwohnen.ch/",
+      "ch": "market",
+      "chips": [
+        ["ok", "Yes, any university student"],
+        ["check", "Winterthur: ~25 min train to Zurich"]
+      ],
+      "how": "Send the signed registration form and enrolment (or admission) confirmation to service@livit.ch; viewings with the property manager on weekdays",
+      "when": "Any time a room is free; notice 2 months to any month-end except December",
+      "rent": "Not published on the website (varies by m²); incl. electricity, internet, heating, water · room with bath shared by 2",
+      "wait": "No list; availability not shown on the website",
+      "note": "105 furnished rooms (bed 90×200, desk, wardrobe, mini fridge, washbasin), about 20 per floor; two rooms share a lockable shower/WC; shared kitchens, lounge, courtyard and terrace. Deposit 3 months' rent + CHF 150 final cleaning. Open-ended while enrolled; CHF 300 moving bonus for leases of at least one year.",
+      "rooms": [
+        {
+          "kind": "room",
+          "note": "105 rooms; shower/WC shared by 2 rooms, kitchens shared"
+        }
+      ],
+      "other": [
+        "House number: the website's location page gives Untere Briggerstrasse 31; ZHAW's list says '105', which is the room count (studentenwohnen.ch, zhaw.ch)"
+      ],
+      "area": "winterthur",
+      "lng": 8.712903,
+      "lat": 47.492198,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 47,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Winterthur, Gaswerk",
+            "time": "5 min"
+          },
+          {
+            "kind": "bus",
+            "line": "7",
+            "text": "Winterthur, Gaswerk → Winterthur, Hauptbahnhof",
+            "time": "5 min",
+            "color": "#e73089"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Winterthur",
+            "time": "5 min"
+          },
+          {
+            "kind": "s",
+            "line": "S12",
+            "text": "Winterthur → Zürich Stadelhofen",
+            "time": "16 min",
+            "color": "#039"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Bellevue",
+            "time": "7 min"
+          },
+          {
+            "kind": "tram",
+            "line": "9",
+            "text": "Bellevue → ETH/Universitätsspital",
+            "time": "5 min",
+            "color": "#11296f"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 47,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 58
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 45
         }
       ]
     },
@@ -7951,6 +9285,200 @@
       ]
     },
     {
+      "name": "Studenten Dahei",
+      "short": "Studenten Dahei",
+      "op": "Private (family)",
+      "street": "Breitestrasse 127 / 149 / 160, 8400 Winterthur",
+      "url": "https://studenten-dahei.ch/",
+      "ch": "select",
+      "chips": [
+        ["ok", "Yes, ETH/UZH students"],
+        ["check", "~45 min to Zürich HB"]
+      ],
+      "how": "Contact Daniela yourself by e-mail, phone or WhatsApp (+41 79 217 79 54), say what and where you study, and arrange a viewing or video call; the room is yours once she confirms and the deposit is paid",
+      "when": "Any time a room is free; 1 month's notice to any month-end",
+      "rent": "CHF 680–890 incl. heating, electricity, Wi-Fi · room in a house-share of 5–6, 8–17 m²",
+      "wait": "No list; applications by parents or friends are not answered",
+      "note": "For students of a university, ETH or university of applied sciences in Winterthur or Zurich. Fully furnished incl. bedding. Deposit 1 month's rent; stays up to 4 months pay a CHF 200 fee. Cleaning rota, no pets, no smoking, liability insurance required.",
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "17 rooms in 3 houses (website also says 16): 8–17 m², CHF 680–890; shared kitchen, showers, common room, garden"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Breiti 1",
+          "note": "5 rooms, CHF 780–890"
+        },
+        {
+          "name": "Breiti 2",
+          "note": "6 rooms, CHF 680–890"
+        },
+        {
+          "name": "Breiti 3",
+          "note": "6 rooms, CHF 720–890"
+        }
+      ],
+      "other": ["ZHAW lists 10 furnished rooms in two houses (older count) (zhaw.ch)"],
+      "area": "winterthur",
+      "lng": 8.718299,
+      "lat": 47.490048,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 48,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Winterthur, Storchenbrücke",
+            "time": "3 min"
+          },
+          {
+            "kind": "bus",
+            "line": "660",
+            "text": "Winterthur, Storchenbrücke → Winterthur, Archstrasse/HB",
+            "time": "6 min",
+            "color": "#ffffff"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Winterthur",
+            "time": "7 min"
+          },
+          {
+            "kind": "s",
+            "line": "S12",
+            "text": "Winterthur → Zürich Stadelhofen",
+            "time": "16 min",
+            "color": "#039"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Bellevue",
+            "time": "7 min"
+          },
+          {
+            "kind": "tram",
+            "line": "9",
+            "text": "Bellevue → ETH/Universitätsspital",
+            "time": "5 min",
+            "color": "#11296f"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 48,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 58
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 45
+        }
+      ]
+    },
+    {
+      "name": "Loge21",
+      "short": "Loge21",
+      "op": "Private (Wintimmo)",
+      "street": "Bäumlistrasse 21, 8404 Winterthur",
+      "url": "https://loge21.ch/",
+      "ch": "market",
+      "chips": [
+        ["ok", "Yes, any university student"],
+        ["check", "Winterthur: ~25 min train to Zurich"]
+      ],
+      "how": "Online application via the Melon.rent form on loge21.ch/miete with enrolment confirmation, ID/permit and debt-collection extract; sign the contract in the tool",
+      "when": "Any time a room is free; contracts end only per 31 Jan or 31 Aug (3 months' notice), so most rooms free up for Feb and Sep",
+      "rent": "CHF 980 · wheelchair-accessible extra-large room CHF 1,100 · room with own shower/WC, shared kitchen; Wi-Fi included, utilities not itemised",
+      "wait": "No list; availability not shown on the website",
+      "note": "Students only (valid enrolment at any Hochschule); may stay 3 months after exmatriculation. Furnished (bed 120×200, desk, wardrobe, own fridge); bring bedding and towels. One-time final cleaning CHF 200; deposit as bank deposit or deposit insurance (amount not published). No parties, pets or subletting.",
+      "rooms": [
+        {
+          "kind": "part",
+          "note": "19 furnished rooms with own shower/WC and fridge (1 wheelchair-accessible); shared kitchen, lounge, 2 terraces"
+        }
+      ],
+      "other": [
+        "Listed by ZHAW among private student housing in Winterthur (zhaw.ch)",
+        "Sister house of Loge71; notices go to Wintimmo Treuhand und Verwaltungs AG, Winterthur (loge21.ch/miete)"
+      ],
+      "area": "winterthur",
+      "lng": 8.752771,
+      "lat": 47.508013,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 50,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Oberwinterthur",
+            "time": "11 min"
+          },
+          {
+            "kind": "s",
+            "line": "S29",
+            "text": "Oberwinterthur → Winterthur",
+            "time": "5 min",
+            "color": "#039"
+          },
+          {
+            "kind": "s",
+            "line": "S12",
+            "text": "Winterthur → Zürich Stadelhofen",
+            "time": "16 min",
+            "color": "#039"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Bellevue",
+            "time": "7 min"
+          },
+          {
+            "kind": "tram",
+            "line": "9",
+            "text": "Bellevue → ETH/Universitätsspital",
+            "time": "5 min",
+            "color": "#11296f"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 50,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 64
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 48
+        }
+      ]
+    },
+    {
       "name": "WOKO Pflanzschulstrasse 6a",
       "short": "Pflanzschulstr.",
       "op": "WOKO",
@@ -8137,6 +9665,195 @@
       ]
     },
     {
+      "name": "WOKO Wildbachstrasse 18",
+      "short": "Wildbachstrasse",
+      "op": "WOKO",
+      "street": "Wildbachstrasse 18, 8400 Winterthur",
+      "url": "https://www.woko.ch/en/our-service/properties/winterthur/wildbachstrasse-18",
+      "ch": "select",
+      "chips": [
+        ["ok", "Yes, ETH/UZH may rent"],
+        ["check", "Meant for ZHAW; outside Zurich"]
+      ],
+      "how": "Apply for a specific free room on woko.ch or via the ad's contact; the flat proposes you, then bring the proposal and proof of enrolment to the WOKO desk",
+      "when": "Rooms are posted all year as they come free; ads stay online about 10 days; proposal due at least 6 weeks before move-in",
+      "rent": "CHF 400–870 incl. utilities · single room with shared kitchen, or room in a 4-person flat, unfurnished",
+      "wait": "No waiting list; competition per room not published",
+      "note": "Winterthur, 5 min by bus to ZHAW and the station. ETH/UZH students may rent under WOKO rules, but it is aimed at ZHAW students. Some rooms have washbasin and built-in wardrobe; communal kitchen with lounge on the ground floor.",
+      "rooms": [
+        {
+          "kind": "room",
+          "note": "17 single rooms over 3 floors · shared kitchen on the ground floor"
+        },
+        {
+          "kind": "wg",
+          "note": "One flat for 4"
+        }
+      ],
+      "other": [],
+      "area": "winterthur",
+      "lng": 8.731179,
+      "lat": 47.496149,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 51,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Winterthur, Technikum",
+            "time": "12 min"
+          },
+          {
+            "kind": "bus",
+            "line": "2",
+            "text": "Winterthur, Technikum → Winterthur, Hauptbahnhof",
+            "time": "3 min",
+            "color": "#e30513"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Winterthur",
+            "time": "5 min"
+          },
+          {
+            "kind": "s",
+            "line": "S12",
+            "text": "Winterthur → Zürich Stadelhofen",
+            "time": "16 min",
+            "color": "#039"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Bellevue",
+            "time": "7 min"
+          },
+          {
+            "kind": "tram",
+            "line": "9",
+            "text": "Bellevue → ETH/Universitätsspital",
+            "time": "5 min",
+            "color": "#11296f"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 51,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 58
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 40
+        }
+      ]
+    },
+    {
+      "name": "Loge71",
+      "short": "Loge71",
+      "op": "Private (Wintimmo)",
+      "street": "Frauenfelderstrasse 71, 8404 Winterthur",
+      "url": "https://www.loge71.ch/",
+      "ch": "market",
+      "chips": [
+        ["ok", "Yes, any university student"],
+        ["check", "Winterthur: ~25 min train to Zurich"]
+      ],
+      "how": "Online application via the Melon.rent form on loge71.ch/miete with enrolment confirmation, ID/permit and debt-collection extract; sign the contract in the tool",
+      "when": "Any time a room is free; contracts end only per 31 Jan or 31 Aug (3 months' notice), so most rooms free up for Feb and Sep",
+      "rent": "CHF 800–840 all-inclusive (Wi-Fi, cleaning of common areas) · room with shared showers/WCs and kitchen",
+      "wait": "No list; availability not shown on the website",
+      "note": "Students only (valid enrolment at any Hochschule); may stay 3 months after exmatriculation. Furnished (bed 120×200, desk, shelves); bring bedding and towels. One-time final cleaning CHF 150; deposit as bank deposit or deposit insurance (amount not published). Subletting only by exception (e.g. semester abroad).",
+      "rooms": [
+        {
+          "kind": "room",
+          "note": "17 furnished rooms; 4 showers and 4 WCs shared; common kitchen, bar, lounge, large terrace"
+        }
+      ],
+      "other": [
+        "Featured in a SonntagsZeitung article, Dec 2022 (PDF linked on loge71.ch)",
+        "Listed by ZHAW among private student housing in Winterthur (zhaw.ch)"
+      ],
+      "area": "winterthur",
+      "lng": 8.751699,
+      "lat": 47.502939,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 51,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Winterthur, Talacker",
+            "time": "3 min"
+          },
+          {
+            "kind": "bus",
+            "line": "1",
+            "text": "Winterthur, Talacker → Winterthur, Hauptbahnhof",
+            "time": "10 min",
+            "color": "#8ab51f"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Winterthur",
+            "time": "5 min"
+          },
+          {
+            "kind": "s",
+            "line": "S12",
+            "text": "Winterthur → Zürich Stadelhofen",
+            "time": "16 min",
+            "color": "#039"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Bellevue",
+            "time": "7 min"
+          },
+          {
+            "kind": "tram",
+            "line": "9",
+            "text": "Bellevue → ETH/Universitätsspital",
+            "time": "5 min",
+            "color": "#11296f"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 51,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 55
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 42
+        }
+      ]
+    },
+    {
       "name": "WOKO Talhofweg 20",
       "short": "Talhofweg",
       "op": "WOKO",
@@ -8228,233 +9945,6 @@
       ]
     },
     {
-      "name": "WOKO Wildbachstrasse 18",
-      "short": "Wildbachstrasse",
-      "op": "WOKO",
-      "street": "Wildbachstrasse 18, 8400 Winterthur",
-      "url": "https://www.woko.ch/en/our-service/properties/winterthur/wildbachstrasse-18",
-      "ch": "select",
-      "chips": [
-        ["ok", "Yes, ETH/UZH may rent"],
-        ["check", "Meant for ZHAW; outside Zurich"]
-      ],
-      "how": "Apply for a specific free room on woko.ch or via the ad's contact; the flat proposes you, then bring the proposal and proof of enrolment to the WOKO desk",
-      "when": "Rooms are posted all year as they come free; ads stay online about 10 days; proposal due at least 6 weeks before move-in",
-      "rent": "CHF 400–870 incl. utilities · single room with shared kitchen, or room in a 4-person flat, unfurnished",
-      "wait": "No waiting list; competition per room not published",
-      "note": "Winterthur, 5 min by bus to ZHAW and the station. ETH/UZH students may rent under WOKO rules, but it is aimed at ZHAW students. Some rooms have washbasin and built-in wardrobe; communal kitchen with lounge on the ground floor.",
-      "rooms": [
-        {
-          "kind": "room",
-          "note": "17 single rooms over 3 floors · shared kitchen on the ground floor"
-        },
-        {
-          "kind": "wg",
-          "note": "One flat for 4"
-        }
-      ],
-      "other": [],
-      "area": "winterthur",
-      "lng": 8.731179,
-      "lat": 47.496149,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
-      "name": "Loge21",
-      "short": "Loge21",
-      "op": "Private (Wintimmo)",
-      "street": "Bäumlistrasse 21, 8404 Winterthur",
-      "url": "https://loge21.ch/",
-      "ch": "market",
-      "chips": [
-        ["ok", "Yes, any university student"],
-        ["check", "Winterthur: ~25 min train to Zurich"]
-      ],
-      "how": "Online application via the Melon.rent form on loge21.ch/miete with enrolment confirmation, ID/permit and debt-collection extract; sign the contract in the tool",
-      "when": "Any time a room is free; contracts end only per 31 Jan or 31 Aug (3 months' notice), so most rooms free up for Feb and Sep",
-      "rent": "CHF 980 · wheelchair-accessible extra-large room CHF 1,100 · room with own shower/WC, shared kitchen; Wi-Fi included, utilities not itemised",
-      "wait": "No list; availability not shown on the website",
-      "note": "Students only (valid enrolment at any Hochschule); may stay 3 months after exmatriculation. Furnished (bed 120×200, desk, wardrobe, own fridge); bring bedding and towels. One-time final cleaning CHF 200; deposit as bank deposit or deposit insurance (amount not published). No parties, pets or subletting.",
-      "rooms": [
-        {
-          "kind": "part",
-          "note": "19 furnished rooms with own shower/WC and fridge (1 wheelchair-accessible); shared kitchen, lounge, 2 terraces"
-        }
-      ],
-      "other": [
-        "Listed by ZHAW among private student housing in Winterthur (zhaw.ch)",
-        "Sister house of Loge71; notices go to Wintimmo Treuhand und Verwaltungs AG, Winterthur (loge21.ch/miete)"
-      ],
-      "area": "winterthur",
-      "lng": 8.752771,
-      "lat": 47.508013,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
-      "name": "Loge71",
-      "short": "Loge71",
-      "op": "Private (Wintimmo)",
-      "street": "Frauenfelderstrasse 71, 8404 Winterthur",
-      "url": "https://www.loge71.ch/",
-      "ch": "market",
-      "chips": [
-        ["ok", "Yes, any university student"],
-        ["check", "Winterthur: ~25 min train to Zurich"]
-      ],
-      "how": "Online application via the Melon.rent form on loge71.ch/miete with enrolment confirmation, ID/permit and debt-collection extract; sign the contract in the tool",
-      "when": "Any time a room is free; contracts end only per 31 Jan or 31 Aug (3 months' notice), so most rooms free up for Feb and Sep",
-      "rent": "CHF 800–840 all-inclusive (Wi-Fi, cleaning of common areas) · room with shared showers/WCs and kitchen",
-      "wait": "No list; availability not shown on the website",
-      "note": "Students only (valid enrolment at any Hochschule); may stay 3 months after exmatriculation. Furnished (bed 120×200, desk, shelves); bring bedding and towels. One-time final cleaning CHF 150; deposit as bank deposit or deposit insurance (amount not published). Subletting only by exception (e.g. semester abroad).",
-      "rooms": [
-        {
-          "kind": "room",
-          "note": "17 furnished rooms; 4 showers and 4 WCs shared; common kitchen, bar, lounge, large terrace"
-        }
-      ],
-      "other": [
-        "Featured in a SonntagsZeitung article, Dec 2022 (PDF linked on loge71.ch)",
-        "Listed by ZHAW among private student housing in Winterthur (zhaw.ch)"
-      ],
-      "area": "winterthur",
-      "lng": 8.751699,
-      "lat": 47.502939,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
-      "name": "Studentenwohnhaus Schützenstrasse 56",
-      "short": "Schützenstrasse 56",
-      "op": "Rudolf Scherrer AG",
-      "street": "Schützenstrasse 56, 8400 Winterthur",
-      "url": "http://www.studentenwohnhaus.ch/",
-      "ch": "market",
-      "chips": [
-        ["ok", "Yes (no eligibility rule published)"],
-        ["check", "Winterthur: ~25 min train to Zurich"]
-      ],
-      "how": "Check free rooms on the floor plan at studentenwohnhaus.ch, then send the PDF application form with a debt-collection extract to rs-haus@bluewin.ch",
-      "when": "Any time a room is free; no dates published",
-      "rent": "from CHF 630 incl. utilities · room; 3 showers, 2 kitchenettes and a lounge per 7 rooms",
-      "wait": "No list; availability shown on the website",
-      "note": "Furnished single rooms with internet/Wi-Fi and mechanical ventilation. Deposit 2 months' rent; personal liability insurance required. Smoke-free; guests max 2 nights per week (CHF 30/night after). Garden, laundry, solar roof. Room sizes, minimum and maximum stay not published.",
-      "rooms": [
-        {
-          "kind": "room",
-          "note": "14 furnished single rooms in two groups of 7"
-        }
-      ],
-      "other": [
-        "ZHAW lists it as 'Studentenwohnhaus Rudolf Scherrer AG' (zhaw.ch)",
-        "The application form asks for 'Hochschule/Arbeitgeber' and 'Studium/Beruf', so non-students may not be excluded (studentenwohnhaus.ch form)"
-      ],
-      "area": "winterthur",
-      "lng": 8.71996,
-      "lat": 47.504773,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
-      "name": "Studentenwohnen Winterthur (Livit)",
-      "short": "Livit Briggerstr.",
-      "op": "Livit",
-      "street": "Untere Briggerstrasse 31, 8406 Winterthur",
-      "url": "https://www.studentenwohnen.ch/",
-      "ch": "market",
-      "chips": [
-        ["ok", "Yes, any university student"],
-        ["check", "Winterthur: ~25 min train to Zurich"]
-      ],
-      "how": "Send the signed registration form and enrolment (or admission) confirmation to service@livit.ch; viewings with the property manager on weekdays",
-      "when": "Any time a room is free; notice 2 months to any month-end except December",
-      "rent": "Not published on the website (varies by m²); incl. electricity, internet, heating, water · room with bath shared by 2",
-      "wait": "No list; availability not shown on the website",
-      "note": "105 furnished rooms (bed 90×200, desk, wardrobe, mini fridge, washbasin), about 20 per floor; two rooms share a lockable shower/WC; shared kitchens, lounge, courtyard and terrace. Deposit 3 months' rent + CHF 150 final cleaning. Open-ended while enrolled; CHF 300 moving bonus for leases of at least one year.",
-      "rooms": [
-        {
-          "kind": "room",
-          "note": "105 rooms; shower/WC shared by 2 rooms, kitchens shared"
-        }
-      ],
-      "other": [
-        "House number: the website's location page gives Untere Briggerstrasse 31; ZHAW's list says '105', which is the room count (studentenwohnen.ch, zhaw.ch)"
-      ],
-      "area": "winterthur",
-      "lng": 8.712903,
-      "lat": 47.492198,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
-      "name": "Studenten Dahei",
-      "short": "Studenten Dahei",
-      "op": "Private (family)",
-      "street": "Breitestrasse 127 / 149 / 160, 8400 Winterthur",
-      "url": "https://studenten-dahei.ch/",
-      "ch": "select",
-      "chips": [
-        ["ok", "Yes, ETH/UZH students"],
-        ["check", "~45 min to Zürich HB"]
-      ],
-      "how": "Contact Daniela yourself by e-mail, phone or WhatsApp (+41 79 217 79 54), say what and where you study, and arrange a viewing or video call; the room is yours once she confirms and the deposit is paid",
-      "when": "Any time a room is free; 1 month's notice to any month-end",
-      "rent": "CHF 680–890 incl. heating, electricity, Wi-Fi · room in a house-share of 5–6, 8–17 m²",
-      "wait": "No list; applications by parents or friends are not answered",
-      "note": "For students of a university, ETH or university of applied sciences in Winterthur or Zurich. Fully furnished incl. bedding. Deposit 1 month's rent; stays up to 4 months pay a CHF 200 fee. Cleaning rota, no pets, no smoking, liability insurance required.",
-      "rooms": [
-        {
-          "kind": "wg",
-          "note": "17 rooms in 3 houses (website also says 16): 8–17 m², CHF 680–890; shared kitchen, showers, common room, garden"
-        }
-      ],
-      "parts": [
-        {
-          "name": "Breiti 1",
-          "note": "5 rooms, CHF 780–890"
-        },
-        {
-          "name": "Breiti 2",
-          "note": "6 rooms, CHF 680–890"
-        },
-        {
-          "name": "Breiti 3",
-          "note": "6 rooms, CHF 720–890"
-        }
-      ],
-      "other": ["ZHAW lists 10 furnished rooms in two houses (older count) (zhaw.ch)"],
-      "area": "winterthur",
-      "lng": 8.718299,
-      "lat": 47.490048,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
       "name": "SWG Tössblick",
       "short": "Tössblick",
       "op": "Private",
@@ -8484,7 +9974,60 @@
         "good": [],
         "bad": [],
         "basis": "not looked up yet (see TODO.md)."
-      }
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 58,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Kollbrunn",
+            "time": "6 min"
+          },
+          {
+            "kind": "s",
+            "line": "S26",
+            "text": "Kollbrunn → Winterthur",
+            "time": "14 min",
+            "color": "#039"
+          },
+          {
+            "kind": "s",
+            "line": "S23",
+            "text": "Winterthur → Zürich HB",
+            "time": "20 min",
+            "color": "#039"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Bahnhofstrasse/HB",
+            "time": "7 min"
+          },
+          {
+            "kind": "tram",
+            "line": "10",
+            "text": "Bahnhofstrasse/HB → ETH/Universitätsspital",
+            "time": "6 min",
+            "color": "#e12472"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 58,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 65
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 52
+        }
+      ]
     },
     {
       "name": "WOKO Meierhofstrasse 1 & 3",
@@ -8572,6 +10115,99 @@
         {
           "to": "UZH Informatik (Oerlikon)",
           "min": 45
+        }
+      ]
+    },
+    {
+      "name": "Titania Haus Wädenswil",
+      "short": "Titania Haus",
+      "op": "Titania alumni coop.",
+      "street": "Florhofstrasse 15, 8820 Wädenswil",
+      "url": "http://haus.titania.ch/",
+      "ch": "select",
+      "chips": [
+        ["ok", "Yes, students"],
+        ["check", "Fraternity membership 'welcome'"]
+      ],
+      "how": "Apply by e-mail to wegas@titania.ch (the 'Bewerben' page only gives this contact)",
+      "when": "When a flat is free; no dates published",
+      "rent": "CHF 940–1,330 incl. utilities and Wi-Fi · own 1- to 2.5-room flat",
+      "wait": "Table shows 1 flat (Floreat) free, but the page also says all flats are taken (website, Dec 2026)",
+      "note": "6 flats renovated in 2015, lake view, near Wädenswil station; single or double occupancy; common room in the basement. Membership of the Titania student fraternity is not required but wished for. Wädenswil is about 25 min by train from Zürich HB. Sizes, deposit and stay limits not published.",
+      "rooms": [
+        {
+          "kind": "studio",
+          "note": "6 flats: Veritas, Floreat 1 room CHF 940; Crambambuli 1.5 rooms CHF 1,050; Vivat 2 rooms CHF 1,180; Gaudeamus 2 rooms CHF 1,200; Academia 2.5 rooms CHF 1,330"
+        }
+      ],
+      "other": [
+        "ZHAW lists it under Wädenswil student housing; fraternity membership not required (zhaw.ch)"
+      ],
+      "area": "lake",
+      "lng": 8.66964,
+      "lat": 47.231415,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 44,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Wädenswil, Weinrebe",
+            "time": "4 min"
+          },
+          {
+            "kind": "bus",
+            "line": "121",
+            "text": "Wädenswil, Weinrebe → Wädenswil, Bahnhof",
+            "time": "2 min",
+            "color": "#ffffff"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Wädenswil",
+            "time": "3 min"
+          },
+          {
+            "kind": "s",
+            "line": "S25",
+            "text": "Wädenswil → Zürich HB",
+            "time": "17 min",
+            "color": "#039"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Bahnhofstrasse/HB",
+            "time": "7 min"
+          },
+          {
+            "kind": "tram",
+            "line": "10",
+            "text": "Bahnhofstrasse/HB → ETH/Universitätsspital",
+            "time": "6 min",
+            "color": "#e12472"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 44,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 58
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 46
         }
       ]
     },
@@ -8667,41 +10303,6 @@
       ]
     },
     {
-      "name": "Titania Haus Wädenswil",
-      "short": "Titania Haus",
-      "op": "Titania alumni coop.",
-      "street": "Florhofstrasse 15, 8820 Wädenswil",
-      "url": "http://haus.titania.ch/",
-      "ch": "select",
-      "chips": [
-        ["ok", "Yes, students"],
-        ["check", "Fraternity membership 'welcome'"]
-      ],
-      "how": "Apply by e-mail to wegas@titania.ch (the 'Bewerben' page only gives this contact)",
-      "when": "When a flat is free; no dates published",
-      "rent": "CHF 940–1,330 incl. utilities and Wi-Fi · own 1- to 2.5-room flat",
-      "wait": "Table shows 1 flat (Floreat) free, but the page also says all flats are taken (website, Dec 2026)",
-      "note": "6 flats renovated in 2015, lake view, near Wädenswil station; single or double occupancy; common room in the basement. Membership of the Titania student fraternity is not required but wished for. Wädenswil is about 25 min by train from Zürich HB. Sizes, deposit and stay limits not published.",
-      "rooms": [
-        {
-          "kind": "studio",
-          "note": "6 flats: Veritas, Floreat 1 room CHF 940; Crambambuli 1.5 rooms CHF 1,050; Vivat 2 rooms CHF 1,180; Gaudeamus 2 rooms CHF 1,200; Academia 2.5 rooms CHF 1,330"
-        }
-      ],
-      "other": [
-        "ZHAW lists it under Wädenswil student housing; fraternity membership not required (zhaw.ch)"
-      ],
-      "area": "lake",
-      "lng": 8.66964,
-      "lat": 47.231415,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
-    },
-    {
       "name": "OST Student Dorm Rapperswil",
       "short": "OST Dorm",
       "op": "OST",
@@ -8731,7 +10332,65 @@
         "good": [],
         "bad": [],
         "basis": "not looked up yet (see TODO.md)."
-      }
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 68,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Jona, Schachen",
+            "time": "9 min"
+          },
+          {
+            "kind": "bus",
+            "line": "991",
+            "text": "Jona, Schachen → Jona, Bahnhof",
+            "time": "3 min",
+            "color": "#e30052"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Jona",
+            "time": "2 min"
+          },
+          {
+            "kind": "s",
+            "line": "S15",
+            "text": "Jona → Zürich HB",
+            "time": "34 min",
+            "color": "#039"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Bahnhofplatz/HB",
+            "time": "7 min"
+          },
+          {
+            "kind": "tram",
+            "line": "6",
+            "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
+            "time": "5 min",
+            "color": "#ca7d3c"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 68,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 73
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 61
+        }
+      ]
     },
     {
       "name": "City Pop Baden Konnex",
@@ -8764,7 +10423,53 @@
         "good": [],
         "bad": [],
         "basis": "not looked up yet (see TODO.md)."
-      }
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 42,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Baden",
+            "time": "10 min"
+          },
+          {
+            "kind": "train",
+            "line": "IR 36",
+            "text": "Baden → Zürich HB",
+            "time": "16 min",
+            "color": "#f00"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Bahnhofstrasse/HB",
+            "time": "7 min"
+          },
+          {
+            "kind": "tram",
+            "line": "10",
+            "text": "Bahnhofstrasse/HB → ETH/Universitätsspital",
+            "time": "6 min",
+            "color": "#e12472"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 42,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 46
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 47
+        }
+      ]
     }
   ]
 }

@@ -39,7 +39,7 @@ Open research items. Each one is a job for one subagent at most.
   - Am Wasser 6/15: 1 or 4 studios
   - Studenten Dahei: which street number belongs to which house
 
-- [ ] **Transit times for the rest.** `tools/transit_zurich.py` was rate-limited by search.ch (HTTP 429). Rerun it slowly for dorms without `conn`, and for Allenmoos, Haus Justinus and Livit Winterthur, whose coordinates were corrected after their first run.
+- [x] **Transit times.** All 133 dorms have connections (search.ch, Dec 2026).
 - [ ] **Placeholders.** Dorms whose details are still missing say so on the map. Fill them in once the details round is done.
 
 ## Code
