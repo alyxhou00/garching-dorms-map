@@ -42,7 +42,13 @@ Open research items. Each one is a job for one subagent at most.
 
 - [x] **Transit times.** All 133 dorms have connections (search.ch, Dec 2026).
 - [ ] **Placeholders.** Dorms whose details are still missing say so on the map. Fill them in once the details round is done.
-- [ ] **Sort the Zurich dorms by application period.** Earliest window first (e.g. Allenmoos 15 Feb, Maximilianeum April, Justinus 15 Apr–15 May, Steinwies May, …, WOKO all year, co-living any time), then by provider. Today they are sorted by area, then travel time. The order sets the pager ("1 of 133") and the prev/next buttons.
+- [ ] **Sort the Zurich dorms by application period.** Earliest window first, then by provider. Use the user's timeline: ETH admission at the end of March 2027, semester start 20 Sep 2027, move-in about 1 Sep. For providers without fixed dates ("all year", "any time"), sort by an estimated best time for that move-in, not by "any time", and show the estimate. For example:
+  - Allenmoos 15 Feb; waiting lists (ALV, Hönggerberg, JUWO, Hillel) right after admission, late March
+  - Maximilianeum April; Justinus 15 Apr–15 May; Steinwies and Mousson May
+  - Loge21/71 Winterthur about June (contracts end only on 31 Aug with 3 months' notice); Rotary-Haus from June
+  - WOKO June to mid-July (rooms for 1 Sep are posted in summer, ads last about 10 days, the proposal is due 6 weeks before move-in, so by about 21 Jul)
+  - other private houses with monthly notice (Livit, Dahei, Schützenstrasse) July–August
+  - co-living (City Pop, TomoDomo, THE FLAG) last, as a fallback in August Today they are sorted by area, then travel time. The order sets the pager ("1 of 133") and the prev/next buttons.
 - [ ] **Last: when to start searching and applying.** Once the Zurich data is complete, answer in both Traditional Chinese and Thai (Thai marks it as important): given ETH's admission dates and what we know about every dorm, when is the best time to start searching for a room and to apply? ETH dates for the MSc start in autumn 2027:
   - online application (MSc, ESOP, direct doctorate): 1–30 Nov 2026 (deadline 30 Nov, 11:59 CET)
   - admission decision: by the end of March 2027; ESOP decision (about 60 scholarships) also at the end of March
