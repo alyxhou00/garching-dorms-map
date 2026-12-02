@@ -20,15 +20,32 @@ Open items first, roughly in the order worth doing. Finished work is listed unde
    5. Private houses (DOMINO, SLC, GLC, Unity, NP3, My Room Active, Uni Apart, Apian) rarely appear in blogs; Google reviews are already on the map, so only add a blog item when it says something new.
    - Cost: do it in the main thread, or at most 2 Sonnet agents with domain-filtered searches (the plain search tool returned nothing for Simplified Chinese in Zurich). DuckDuckGo/Bing HTML give a bot check after a few curl queries: don't retry.
 
-0b. [ ] **Reddit through Claude in Chrome:** read r/ethz, r/zurich, r/munich and r/heilbronn threads about specific dorms in the user's own Chrome (read only: no sign-in, posting or voting). Until then, the user searches with Gemini for this.
+0b. [ ] **You: run Gemini to close the Zurich gaps** (Claude can't reach these sources). Ask Gemini for first-hand accounts (rents paid, ratings, comments) of:
+   - the non-WOKO houses with nothing first-hand yet: Justinus, Rötelstrasse 100, Mousson 17, Steinwies 35, Rotary-Haus, Studentenhaus Danho (Flühgasse, Anna-Stockar), Vinzenz, ALV, Maximilianeum, Turicerhaus, Titania Haus;
+   - the KTH exchange reports for ETH (PDFs at `kth.se/polopoly_fs/...ETH...pdf`, e.g. `CH_ETH_TCSCM_Yang_HT19.pdf`, `Master Till Matematik_ethz_ht23...pdf`, `Master_Engineering_Physics_ETH_Parivesh_Autumn24.pdf`): curl gets an HTML page instead of the PDF;
+   - Simplified-Chinese posts the search tool hides: Xiaohongshu (小红书, e.g. @Julilune's Zurich housing guides), Zhihu answers (403 to curl), WeChat articles;
+   - the four JUWO houses named in residents' ads but not on the map (see "Zurich, open").
+   Paste the results back here; Claude adds them to `research/zurich/comments.json` with source, year and language.
 
-Everything below needs an e-mail to the provider or a visit; web sources are used up (rechecked Dec 2026).
+0c. [ ] **Reddit: real people's rents, ratings and tips.** Many gaps need human feedback rather than official pages: mainly **rent actually paid and comments/ratings**, and maybe also **when the application period really opens and tips to get a room**. Reddit is the best place for that, but Claude can't fetch it (the search tool blocks reddit.com; curl to the `.json` endpoints isn't reliable). Workarounds: Claude in Chrome (read only in the user's own Chrome: no sign-in, posting or voting) or the user asks Gemini. Subreddits: r/ethz, r/zurich, r/askswitzerland, r/TUM, r/munich, r/heilbronn. Discussions about getting around the block, not readable here, to read first:
+   - https://www.reddit.com/r/ClaudeAI/comments/1w8skpx/how_do_you_deal_with_reddit_being_off_limits/
+   - https://www.reddit.com/r/ClaudeAI/comments/1xcxqw9/is_reddit_blocking_claude_access/
+
+**We don't write e-mails to providers for now.** But we can still check whether those can be answered (through Reddit in item 0c): residents often post rents, deposits and layouts there.
 
 1. [ ] **Zurich, ask the providers:**
    - livingscience rent and Empa guesthouse price (Empa: ETH students pay the all-inclusive external price)
    - Studenten Dahei: which street number belongs to which house (ZHAW only says 10 rooms in two houses)
    - WOKO deposit: still not published; exchange students paid about CHF 1,000–1,400 (2019–2022), now shown on the map
 2. [ ] **Bathroom and kitchen sharing, last gaps:** Munich 31/31, Zurich 135/137, Heilbronn 19/24. Not published: Zurich SSWZ Schaffhauserstrasse (layout not out yet) and the Empa guesthouse; Heilbronn Albrecht, Stay4Job (site loads no text), Rosenberg Quartier (Schwarz Group says only "apartments and studios, fully furnished"), Käthchenhof, Rheno-Silesia.
+
+## Interface
+
+- [ ] **Zurich: unfinished dorms in the top-left panel.** Some Zurich entries listed in the top-left panel are unfinished; find them and fill in the missing details.
+- [ ] **Collapsible legend:** the top-left panel's legend sections pile up and block the map; make them collapsible (collapsed by default on small screens).
+- [ ] **Theme toggle:** let users choose System | Light | Dark (remember the choice in localStorage; System follows `prefers-color-scheme`).
+- [ ] **Student preset per city:** show it like an account picker where you choose a student preset per city. It's a static site with no accounts, so each city offers only one preset: TUM (Garching) Student for Munich/Garching, ETH Zurich Student for Zurich, TUM Heilbronn Student for Heilbronn.
+- [ ] **Mobile-friendly:** check the whole interface on a phone (legend, panel, pickers, map controls) and fix what breaks.
 
 ## Zurich, open
 
