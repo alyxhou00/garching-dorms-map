@@ -15,6 +15,14 @@ const BADGE_TEXT = { bus: "Bus ", tram: "Tram ", s: "", train: "", funi: "", boa
 
 const WALK_ICON = '<svg width="11" height="13" viewBox="0 0 11 13" aria-hidden="true"><circle cx="6" cy="1.8" r="1.6" fill="currentColor"/><path d="M5.2 4.2 3.4 7.6M5.2 4.2l1.1 3.6 2.4 1.4M5.8 7.8 4.6 12M6.3 7.8l1.9 4.2M5.2 4.2 7.8 5.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" fill="none"/></svg>';
 
+/** True for light background colours like "#c1d59f" or "#fff", which need dark text. */
+function isLight(hex) {
+  let h = hex.replace("#", "");
+  if (h.length === 3) h = [...h].map(c => c + c).join("");
+  const [r, g, b] = [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16));
+  return 0.299 * r + 0.587 * g + 0.114 * b > 160;
+}
+
 const fill = (tpl, station) => tpl.replace("{station}", station);
 const lineName = s => (BADGE_TEXT[s.kind] ?? "") + s.line;
 
@@ -92,7 +100,7 @@ export function setupPanel(state) {
   function badge(s) {
     if (s.kind === "walk") { const b = el("span", "bd walk"); b.setAttribute("aria-label", "Walk"); b.innerHTML = WALK_ICON; return b; }
     const b = el("span", "bd " + s.kind, lineName(s));
-    if (s.color) b.style.background = s.color;
+    if (s.color) { b.style.background = s.color; b.style.color = isLight(s.color) ? "#111" : "#fff"; }
     return b;
   }
   function step(s) {

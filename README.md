@@ -1,18 +1,27 @@
-# Garching student dorms map
+# Student dorms map
 
-Interactive map of student dorms (Studentenwohnheime) along the U6 (Garching to Münchner Freiheit) and nearby areas, with how to apply, rent, waiting times and review summaries.
+Interactive map of student dorms (Studentenwohnheime) with how to apply, rent, waiting times, room types, public transport to the campus and review summaries. Pick the city at the top of the legend:
 
-Live page: https://alyxhou00.github.io/garching-dorms-map/
+- **Munich (Garching)**: dorms along the U6 (Garching to Münchner Freiheit) and nearby areas, timed to TUM Garching-Forschungszentrum.
+- **Zurich**: dorms in and around Zurich, timed to ETH Zentrum (computer science, CAB), with times to ETH Hönggerberg and UZH Informatik as well.
 
-Basemap: OpenFreeMap, © OpenMapTiles, data © OpenStreetMap contributors. U6 track from OpenStreetMap.
+Live page: https://alyxhou00.github.io/garching-dorms-map/ (add `#zurich` to open a city directly)
+
+Basemap: OpenFreeMap, © OpenMapTiles, data © OpenStreetMap contributors. U6 track from OpenStreetMap. Zurich timetable data from search.ch.
 
 ---
 
 ### How to add a dorm
 
-Add one object to `dorms` in [`data/dorms.json`](data/dorms.json), copying an existing entry. You need at least `short` (map label), `name`, `area` (an `id` from `areas`), `ch` (`stwm`, `eswm` or `priv`), `lng`/`lat`, `chips`, `how`, `when`, `rent`, `wait`, `walk` and `rev`. STWM dorms can use `"template": "stwm"` instead of `how` and `when`. A new area only needs one entry in `areas`.
+Add one object to `dorms` in the city's file (`data/munich.json`, `data/zurich.json`), copying an existing entry. You need at least `short` (map label), `name`, `area` (an `id` from `areas`), `ch` (`queue` waiting list, `select` the house chooses, `market` first come first served), `lng`/`lat`, `chips`, `how`, `when`, `rent`, `wait`, `rooms` and `rev`. Dorms that share rules can use `"template": "<id>"` from `templates` instead of `how` and `when`. A new area only needs one entry in `areas`.
 
-Code: `index.html` (layout), `css/style.css`, `js/` (`map.js` map and markers, `panel.js` detail panel, `data.js` loading). The old single-file version is on the `single-file-v1` branch.
+Then run `python tools/check_data.py --fix`: it checks the fields and ids and keeps the file format consistent. For Zurich, `python tools/transit_zurich.py <short>` fills in the connection and travel times.
+
+### How to add a city
+
+Add it to `data/cities.json` and create `data/<id>.json` with a `city` block (title, opening `view`, `campus`, `hub` labels, optional `lines` and `stops` to draw) plus `areas`, `channels`, `templates` and `dorms`. See the two existing files.
+
+Code: `index.html` (layout), `css/style.css`, `js/` (`main.js` city picker and legend, `map.js` map and markers, `panel.js` detail panel, `data.js` loading). The old single-file version is on the `single-file-v1` branch.
 
 ---
 

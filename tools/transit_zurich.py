@@ -58,9 +58,9 @@ def steps(c, dest_label):
     out = []
     legs = [l for l in c["legs"] if "exit" in l]
     for i, l in enumerate(legs):
-        mins = round((t(l["exit"]["arrival"]) - t(l["departure"])).total_seconds() / 60)
+        mins = max(1, round((t(l["exit"]["arrival"]) - t(l["departure"])).total_seconds() / 60))
         if l["type"] == "walk":
-            if mins <= 0:
+            if l["exit"]["arrival"] == l["departure"]:
                 continue
             last = i == len(legs) - 1
             to = dest_label if last else place(l["exit"]["name"])

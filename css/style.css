@@ -50,6 +50,12 @@ body.far .stn:not(.keep) .s { display: none; }
 .sw.hubline { width: 14px; height: 4px; border-radius: 2px; background: var(--hub); }
 .legend .ux { display: inline-grid; place-items: center; min-width: 14px; height: 14px; padding: 0 2px; border-radius: 3px; background: var(--hub); color: #fff; font: 700 9px/1 var(--font); }
 .legend .city { margin: 0 0 4px; }
+.offmap { margin-top: 4px; max-width: 300px; }
+.offmap[hidden] { display: none; }
+.offmap summary { cursor: pointer; color: var(--ink); font-weight: 500; }
+.offmap ul { margin: 6px 0 0; padding: 0 0 0 14px; display: grid; gap: 4px; max-height: 40vh; overflow-y: auto; }
+.offmap a { color: var(--ink); }
+.offmap li span { display: inline; }
 
 /* legend */
 .legend {

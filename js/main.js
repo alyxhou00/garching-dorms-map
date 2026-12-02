@@ -26,6 +26,17 @@ function buildLegend(data) {
   rows.push(item(el("i", "clx", "3"), "Dorms too close together; click to zoom in"));
   $("legend-items").replaceChildren(...rows);
 
+  // providers without one address (scattered flats, room networks)
+  const off = city.offmap || [];
+  $("offmap").hidden = !off.length;
+  $("offmap-sum").textContent = `Not on the map (${off.length})`;
+  $("offmap-list").replaceChildren(...off.map(o => {
+    const li = el("li"), a = el("a", null, o.name);
+    a.href = o.url; a.target = "_blank"; a.rel = "noopener";
+    li.append(a, el("span", null, " · " + o.note));
+    return li;
+  }));
+
   const all = el("option", null, "All areas"); all.value = "all";
   $("go-area").replaceChildren(all, ...data.areas.map(a => { const o = el("option", null, a.label); o.value = a.id; return o; }));
 }
