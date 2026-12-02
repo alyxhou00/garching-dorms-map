@@ -129,6 +129,8 @@ offmap = [
     {"name": "JUWO flat network", "url": "https://www.juwo.ch", "note": "about 2,800 rooms in ordinary rented flats across the city; age 16–28, low income"},
     {"name": "wfs – Wohnräume für Studierende", "url": "https://wfss.ch", "note": "private; student houses and flat-shares in Zurich and the agglomeration"},
     {"name": "DACHLADE", "url": "https://www.dachlade.ch", "note": "youth housing association in Winterthur, flats in several places"},
+    {"name": "Wohnen für Hilfe (Pro Senectute Kanton Zürich)", "url": "https://pszh.ch", "note": "a room in an older person's home; rent paid partly in help around the house; contact wfh@pszh.ch"},
+    {"name": "Student flats in the city's care centres", "url": "https://www.stadt-zuerich.ch/gesundheitszentren/de/wohnen-im-alter.html", "note": "five Gesundheitszentren für das Alter; e.g. Rebwies: 3-person WG, CHF 700 each, paid as neighbourly help"},
     {"name": "Projekt Interim", "url": "https://www.projektinterim.ch", "note": "cheap temporary rooms in buildings awaiting renovation"},
     {"name": "Intermezzo", "url": "https://www.intermezzo.ch", "note": "furnished interim flat-shares"},
     {"name": "A/NTERIM", "url": "https://anterim.com", "note": "furnished rooms in interim-use buildings, 5+ months"},
