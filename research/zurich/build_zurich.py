@@ -21,6 +21,7 @@ AREAS = [
     ("winterthur", "Winterthur", "dotted", "Dotted · further out, by S-Bahn", "8400 8404 8406 8408 8483"),
     ("lake", "Wädenswil & Rapperswil", "dotted", "Dotted · further out, by S-Bahn", "8820 8645 8640"),
     ("baden", "Baden", "dotted", "Dotted · further out, by S-Bahn", "5400"),
+    ("zug", "Zug & Rotkreuz", "dotted", "Dotted · further out, by S-Bahn", "6300 6343 6330 6340"),
 ]
 def area_of(addr):
     for aid, *_, pcs in AREAS:
@@ -93,6 +94,8 @@ APPLY = [
     (None, "Hillel", "2027-03-31", "Ask right after admission; usually full"),
     ("Hillel", None, "2027-03-31", "Ask right after admission; usually full"),
     (None, "Alumni-Stiftung", "2027-03-31", "Window opens in March; deadline 15 May 2027"),
+    (None, "PH Zug", "2027-03-31", "Right after admission (end of March): rooms go in order of binding registration; PH Zug students first"),
+    (None, "HSLU", "2027-12-31", "Not for ETH students: HSLU books these rooms for its own students"),
     (None, "OST", "2027-04-01", "With the OST exchange application (OST students only)"),
     (None, "Josefverein", "2027-04-01", "April 2027 (registration for the autumn semester)"),
     (None, "St-Justin", "2027-04-15", "15 Apr – 15 May 2027"),
@@ -137,6 +140,7 @@ offmap = [
     {"name": "Room Estate", "url": "https://roomestate.ch", "note": "managed co-living flats in several districts"},
     {"name": "Apartment24 / WG-Zimmer in Zürich", "url": "https://www.apartment24.ch", "note": "furnished rooms in shared flats, several towns"},
     {"name": "bavivi", "url": "https://www.bavivi.com", "note": "furnishes ordinary flats as WGs; single rooms advertised on flatfox"},
+    {"name": "ariv Apartments (Cham, Zug)", "url": "https://www.ariv.ch", "note": "boutique serviced apartments with co-working and shared kitchen; nights to months; hotel prices"},
     {"name": "Blueground", "url": "https://www.theblueground.com", "note": "furnished apartments, not student-priced"},
     {"name": "VISIONAPARTMENTS", "url": "https://www.visionapartments.com", "note": "serviced apartments, not student-priced"},
     {"name": "LivingTown", "url": "https://livingtown.ch", "note": "serviced micro-lofts, about CHF 3,000+/month"},

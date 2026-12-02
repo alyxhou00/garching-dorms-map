@@ -2609,5 +2609,59 @@
    "https://turicia.ch/index.asp?inc=fuer_interessierte/wohnen_im_turicerhaus.asp"
   ],
   "id": "other-turicerhaus"
+ },
+ {
+  "name": "Studi-WG der PH Zug",
+  "operator": "PH Zug",
+  "address": "Rägetenweg 4, 6300 Zug",
+  "url": "https://www.zg.ch/behoerden/direktion-fur-bildung-und-kultur/phzg/ausbildung/studium/studi-wg",
+  "places": 17,
+  "eligibility": "",
+  "special": "",
+  "rent_hint": null,
+  "lat": 47.162111,
+  "lng": 8.521169,
+  "group": "zug",
+  "status": "open",
+  "sources": [
+   "https://www.zg.ch/behoerden/direktion-fur-bildung-und-kultur/phzg/ausbildung/studium/studi-wg"
+  ],
+  "id": "zug-phzg-studi-wg"
+ },
+ {
+  "name": "HSLU Student Accommodation Suurstoffi 12 + 18",
+  "operator": "HSLU (with JUWO)",
+  "address": "Suurstoffi 12 + 18, 6343 Rotkreuz",
+  "url": "https://www.hslu.ch/en/lucerne-university-of-applied-sciences-and-arts/campus/living-in-lucerne/wohnen/property",
+  "places": 74,
+  "eligibility": "",
+  "special": "",
+  "rent_hint": null,
+  "lat": 47.14421,
+  "lng": 8.43684,
+  "group": "zug",
+  "status": "open",
+  "sources": [
+   "https://www.hslu.ch/en/lucerne-university-of-applied-sciences-and-arts/campus/living-in-lucerne/wohnen/property"
+  ],
+  "id": "zug-hslu-suurstoffi"
+ },
+ {
+  "name": "HSLU Student Accommodation Dreilinden",
+  "operator": "HSLU",
+  "address": "Buonaserstrasse 14, 6343 Rotkreuz",
+  "url": "https://www.hslu.ch/en/lucerne-university-of-applied-sciences-and-arts/campus/living-in-lucerne/wohnen/property",
+  "places": null,
+  "eligibility": "",
+  "special": "",
+  "rent_hint": null,
+  "lat": 47.140833,
+  "lng": 8.430819,
+  "group": "zug",
+  "status": "open",
+  "sources": [
+   "https://www.hslu.ch/en/lucerne-university-of-applied-sciences-and-arts/campus/living-in-lucerne/wohnen/property"
+  ],
+  "id": "zug-hslu-dreilinden"
  }
 ]

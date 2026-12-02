@@ -78,6 +78,11 @@
         "note": "furnishes ordinary flats as WGs; single rooms advertised on flatfox"
       },
       {
+        "name": "ariv Apartments (Cham, Zug)",
+        "url": "https://www.ariv.ch",
+        "note": "boutique serviced apartments with co-working and shared kitchen; nights to months; hotel prices"
+      },
+      {
         "name": "Blueground",
         "url": "https://www.theblueground.com",
         "note": "furnished apartments, not student-priced"
@@ -154,6 +159,13 @@
     {
       "id": "baden",
       "label": "Baden",
+      "style": "dotted",
+      "legend": "Dotted · further out, by S-Bahn",
+      "town": "Zürich"
+    },
+    {
+      "id": "zug",
+      "label": "Zug & Rotkreuz",
       "style": "dotted",
       "legend": "Dotted · further out, by S-Bahn",
       "town": "Zürich"
@@ -553,6 +565,101 @@
       "apply": {
         "date": "2027-03-31",
         "text": "Join the waiting list right after admission (end of March)"
+      }
+    },
+    {
+      "name": "HSLU Student Accommodation Suurstoffi 12 + 18",
+      "short": "Suurstoffi Rotkreuz",
+      "op": "HSLU (run with JUWO, Zug Estates)",
+      "street": "Suurstoffi 12 + 18, 6343 Rotkreuz",
+      "url": "https://www.hslu.ch/en/lucerne-university-of-applied-sciences-and-arts/campus/living-in-lucerne/wohnen/property",
+      "ch": "queue",
+      "chips": [
+        ["no", "Booked through HSLU for HSLU students (send HSLU enrolment)"],
+        ["ok", "Furnished, bedding and towels"]
+      ],
+      "how": "E-mail HSLU housing with your HSLU enrolment confirmation during the booking period",
+      "when": "Booking periods per semester; for spring 2027 from about mid-November 2026",
+      "rent": "CHF 640–820 incl. utilities, Wi-Fi, bedding and towels · deposit CHF 1,100",
+      "wait": "Autumn 2026 fully booked; waiting list for cancellations in June–August",
+      "note": "74 furnished rooms of 13–18 m² in flats for 4, 8, 10 or 11 people on the Suurstoffi campus, next to Rotkreuz station (about 20 min to Lucerne, 35–45 min to Zürich HB). Fixed 24-week contracts per semester (Aug–Jan, Feb–Jul). CHF 700 of the deposit is refunded if the room is left in perfect condition. Large common room, terrace, laundry. Built with Zug Estates and run with JUWO under a 2016 agreement.",
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "74 rooms, 13–18 m², in flats for 4–11 · CHF 640–820",
+          "kitchen": "shared by the flat (4–11)"
+        }
+      ],
+      "other": [],
+      "area": "zug",
+      "lng": 8.43684,
+      "lat": 47.14421,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 70,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Rotkreuz, Birkenstrasse",
+            "time": "5 min"
+          },
+          {
+            "kind": "bus",
+            "line": "651",
+            "text": "Rotkreuz, Birkenstrasse → Rotkreuz, Bahnhof Nord",
+            "time": "3 min"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Rotkreuz",
+            "time": "3 min"
+          },
+          {
+            "kind": "train",
+            "line": "IR 75",
+            "text": "Rotkreuz → Zürich HB",
+            "time": "37 min",
+            "color": "#f00"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Bahnhofplatz/HB",
+            "time": "7 min"
+          },
+          {
+            "kind": "tram",
+            "line": "6",
+            "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
+            "time": "6 min",
+            "color": "#ca7d3c"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 70,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 77
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 69
+        }
+      ],
+      "apply": {
+        "date": "2027-03-31",
+        "text": "Register right after admission (end of March); offers come from June for 1 Sep"
       }
     },
     {
@@ -2185,6 +2292,104 @@
       "apply": {
         "date": "2027-03-31",
         "text": "Right after admission (end of March), if the waiting list has reopened"
+      }
+    },
+    {
+      "name": "Studi-WG der PH Zug",
+      "short": "PH Zug Studi-WG",
+      "op": "PH Zug (Pädagogische Hochschule Zug)",
+      "street": "Rägetenweg 4, 6300 Zug",
+      "url": "https://www.zg.ch/behoerden/direktion-fur-bildung-und-kultur/phzg/ausbildung/studium/studi-wg",
+      "ch": "market",
+      "chips": [
+        ["check", "PH Zug students first; other people in education if rooms are free"],
+        ["ok", "Furnished"]
+      ],
+      "how": "Ask the WG office (studi-wg@phzg.ch) for a viewing, then send the binding registration form (on request); rooms go in order of registration",
+      "when": "Any time; free rooms are posted on the PH Zug page",
+      "rent": "CHF 600–1,135 incl. utilities (2024 example: CHF 730 flat rate)",
+      "wait": "Not published; usually one or two rooms free at a time",
+      "note": "Student flat-share run by PH Zug with 17 furnished rooms of 10–32 m², a few minutes on foot from PH Zug and the bus stop St. Michael. Each room has its own bathroom or shares one with at most one other room. Shared kitchen and common rooms. ETH students count as 'externals in education' and get a room only if PH Zug students leave one free. Zug is about 25–30 min from Zürich HB by train.",
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "17 furnished rooms, 10–32 m² · CHF 600–1,135",
+          "bath": "own or shared by 2",
+          "kitchen": "shared by the WG (17)"
+        }
+      ],
+      "other": [
+        "PH Zug tells exchange students to expect CHF 600–1,000 for a WG room in Zug and CHF 1,000–1,800 for a furnished studio"
+      ],
+      "area": "zug",
+      "lng": 8.521169,
+      "lat": 47.162111,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 61,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Zug, St. Michael",
+            "time": "6 min"
+          },
+          {
+            "kind": "bus",
+            "line": "603",
+            "text": "Zug, St. Michael → Zug, Metalli/Bahnhof",
+            "time": "7 min"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Zug",
+            "time": "5 min"
+          },
+          {
+            "kind": "train",
+            "line": "IR 70",
+            "text": "Zug → Zürich HB",
+            "time": "22 min",
+            "color": "#f00"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Bahnhofplatz/HB",
+            "time": "7 min"
+          },
+          {
+            "kind": "tram",
+            "line": "6",
+            "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
+            "time": "5 min",
+            "color": "#ca7d3c"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 61,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 71
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 68
+        }
+      ],
+      "apply": {
+        "date": "2027-03-31",
+        "text": "Right after admission (end of March): rooms go in order of binding registration; PH Zug students first"
       }
     },
     {
@@ -11259,6 +11464,98 @@
       "apply": {
         "date": "2027-08-31",
         "text": "Interim use ends Aug 2027, so probably not available for Sept 2027"
+      }
+    },
+    {
+      "name": "HSLU Student Accommodation Dreilinden",
+      "short": "Dreilinden Rotkreuz",
+      "op": "HSLU",
+      "street": "Buonaserstrasse 14 (Zentrum Dreilinden), 6343 Rotkreuz",
+      "url": "https://www.hslu.ch/en/lucerne-university-of-applied-sciences-and-arts/campus/living-in-lucerne/wohnen/property",
+      "ch": "queue",
+      "chips": [
+        ["no", "Booked through HSLU for HSLU students"],
+        ["check", "New: rooms from September 2026"]
+      ],
+      "how": "E-mail HSLU housing with your HSLU enrolment confirmation during the booking period",
+      "when": "Fixed term 7 Sep 2026 – 30 Jul 2027; booking periods per semester",
+      "rent": "CHF 790 incl. utilities · deposit CHF 1,100; semester rent paid in advance",
+      "wait": "Not published (new house)",
+      "note": "New: spacious furnished single rooms of 18–24 m² with private shower and WC, some with a small balcony, on the first, second and part of the third floor of the Dreilinden centre, opposite Rotkreuz station. The building also holds day schools and municipal offices. Shared laundry and cooking facilities, Wi-Fi.",
+      "rooms": [
+        {
+          "kind": "room",
+          "note": "Single rooms 18–24 m² · CHF 790",
+          "bath": "own",
+          "kitchen": "shared"
+        }
+      ],
+      "other": [],
+      "area": "zug",
+      "lng": 8.430819,
+      "lat": 47.140833,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 60,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Rotkreuz",
+            "time": "5 min"
+          },
+          {
+            "kind": "train",
+            "line": "IR",
+            "text": "Rotkreuz → Zürich Enge",
+            "time": "36 min",
+            "color": "#f00"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Zürich Enge, Bahnhof",
+            "time": "3 min"
+          },
+          {
+            "kind": "tram",
+            "line": "8",
+            "text": "Zürich Enge, Bahnhof → Bellevue",
+            "time": "5 min",
+            "color": "#a8b51f"
+          },
+          {
+            "kind": "tram",
+            "line": "9",
+            "text": "Bellevue → ETH/Universitätsspital",
+            "time": "5 min",
+            "color": "#11296f"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 60,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 70
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 62
+        }
+      ],
+      "apply": {
+        "date": "2027-12-31",
+        "text": "Not for ETH students: HSLU books these rooms for its own students"
       }
     }
   ]

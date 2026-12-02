@@ -5699,5 +5699,172 @@
     "min": 17
    }
   ]
+ },
+ "zug-phzg-studi-wg": {
+  "conn": {
+   "door": 61,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Zug, St. Michael",
+     "time": "6 min"
+    },
+    {
+     "kind": "bus",
+     "line": "603",
+     "text": "Zug, St. Michael → Zug, Metalli/Bahnhof",
+     "time": "7 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Zug",
+     "time": "5 min"
+    },
+    {
+     "kind": "train",
+     "line": "IR 70",
+     "text": "Zug → Zürich HB",
+     "time": "22 min",
+     "color": "#f00"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bahnhofplatz/HB",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
+     "time": "5 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 71
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 68
+   }
+  ]
+ },
+ "zug-hslu-suurstoffi": {
+  "conn": {
+   "door": 70,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Rotkreuz, Birkenstrasse",
+     "time": "5 min"
+    },
+    {
+     "kind": "bus",
+     "line": "651",
+     "text": "Rotkreuz, Birkenstrasse → Rotkreuz, Bahnhof Nord",
+     "time": "3 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Rotkreuz",
+     "time": "3 min"
+    },
+    {
+     "kind": "train",
+     "line": "IR 75",
+     "text": "Rotkreuz → Zürich HB",
+     "time": "37 min",
+     "color": "#f00"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bahnhofplatz/HB",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
+     "time": "6 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 77
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 69
+   }
+  ]
+ },
+ "zug-hslu-dreilinden": {
+  "conn": {
+   "door": 60,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Rotkreuz",
+     "time": "5 min"
+    },
+    {
+     "kind": "train",
+     "line": "IR",
+     "text": "Rotkreuz → Zürich Enge",
+     "time": "36 min",
+     "color": "#f00"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Zürich Enge, Bahnhof",
+     "time": "3 min"
+    },
+    {
+     "kind": "tram",
+     "line": "8",
+     "text": "Zürich Enge, Bahnhof → Bellevue",
+     "time": "5 min",
+     "color": "#a8b51f"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Bellevue → ETH/Universitätsspital",
+     "time": "5 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 70
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 62
+   }
+  ]
  }
 }
