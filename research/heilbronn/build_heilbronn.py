@@ -21,6 +21,22 @@ AREAS = [
     {"id": "city", "label": "Rest of Heilbronn", "style": "dashed", "legend": "Dashed · elsewhere in Heilbronn (Sontheim, Böckingen, Neckargartach)", "town": "Heilbronn"},
 ]
 
+# Best time to apply for moving in on 1 Oct 2027 (TUM winter semester 2027/28). Key: dorm id prefix or operator.
+STW = ("2027-01-15", "From January 2027 (applications up to 9 months ahead); places are allocated from 15 July. Apply as early as you can")
+PRIVATE = ("2027-06-01", "Estimate: as soon as you are admitted, at the latest in August 2027 (TUM: private dorm places are rare; start two months before the semester)")
+APPLY = {
+    "Studierendenwerk Heidelberg": STW,
+    "i Live": ("2027-03-01", "From March 2027, when the website takes requests for the next term"),
+    "Böhringer Creativbau": ("2027-03-01", "Estimate: spring 2027; ask for an apartment whose 'occupied until' date is before October"),
+    "lohtor": ("2027-05-01", "Estimate: spring–summer 2027 (winter contracts run from 1 Sep)"),
+    "wh1-wollhaus-living": ("2027-08-15", "Any time (1- or 6-month stays); useful as a stopgap while searching"),
+    "wohnraum-heilbronn": ("2027-08-01", "Estimate: August–September 2027 (WG rooms let as they come free)"),
+    "rheno-silesia": ("2027-06-01", "Ask the fraternity (men only, membership expected)"),
+}
+def apply_of(e):
+    a = APPLY.get(e["id"]) or APPLY.get(e["op"]) or PRIVATE
+    return {"date": a[0], "text": a[1]}
+
 dorms = []
 for e in details:
     if e.get("id") == "_general" or e.get("offmap") or e["id"] in DROP:
@@ -32,6 +48,7 @@ for e in details:
     if e.get("parts"):
         x["parts"] = e["parts"]
     x["other"] = e.get("facts_other") or []
+    x["apply"] = apply_of(e)
     g = google.get(e["id"])
     if g and g.get("rating"):
         x["rating"], x["rev"] = g["rating"], g.get("rev") or {"good": [], "bad": [], "basis": "no written reviews."}
@@ -51,7 +68,7 @@ for field, val, text in (L("comments.json") or {}).get("items", []):
         if d.get(field, "").startswith(val) and text not in d["other"]:
             d["other"].append(text)
 
-dorms.sort(key=lambda d: ([a["id"] for a in AREAS].index(d["area"]), d.get("campus", 999)))
+dorms.sort(key=lambda d: (d["apply"]["date"], d.get("campus", 999)))
 
 offmap = [{"name": o["name"], "url": o["url"], "note": re.sub(r"\s+", " ", o.get("note", ""))[:160]} for o in details if o.get("offmap")]
 pad = .008

@@ -1,5 +1,5 @@
 {
- "_about": "Student comments from outside Google Maps, added to a dorm's 'other' list by build_zurich.py. Each item: [field, start of value, text]. Field is name, op or street.",
+ "_about": "Student comments from outside Google Maps, added to a dorm's 'other' list by build_zurich.py. Each item: [field, start of value, text]. Field is name, op or street. Second pass (Dec 2026): exchange-student reports from PH Ludwigsburg, TU Dortmund and the University of Tokyo.",
  "items": [
   [
    "street",
@@ -30,6 +30,26 @@
    "op",
    "WOKO",
    "Students' tip (VSUZH, 2025): WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal too; write a personal message, not a copy-paste."
+  ],
+  [
+   "street",
+   "Caesar-Ritz-Strasse",
+   "An exchange student (PH Ludwigsburg report, 2024/25) recommends it: 13 international students per floor sharing one large, well-equipped kitchen and five bathrooms; a cleaner does kitchen and bathrooms once a week; WOKO provided dishes and bedding."
+  ],
+  [
+   "street",
+   "Bülachhof",
+   "An exchange student (University of Tokyo report, 2024) calls it the best-rated WOKO house among exchange students: the 4-person flats are fairly spacious and good for having people over."
+  ],
+  [
+   "street",
+   "Alte Landstrasse 98",
+   "Exchange students (University of Tokyo reports, about 2024; TU Dortmund report, 2019): about 50–60 residents, quiet and green; rooms are large, with own WC and washbasin, some with a balcony. The one kitchen is cleaned weekly but gets dirty fast. Zollikon is outside the city zone, so the ZVV pass costs about CHF 850 instead of about CHF 600; about 25 min by tram or 20 min by bike to ETH Zentrum. Rent about CHF 750 (2024)."
+  ],
+  [
+   "op",
+   "WOKO",
+   "Deposit: WOKO does not publish the amount. An ETH exchange student (BOKU Wien report, 2019/20) paid about CHF 1,400, due a few weeks before arrival, for a CHF 625 room."
   ]
  ]
 }

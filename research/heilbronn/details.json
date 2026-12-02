@@ -884,10 +884,10 @@
   "name": "Mikro-Apartments Stadtsiedlung",
   "short": "Stadtsiedlung",
   "op": "Stadtsiedlung Heilbronn",
-  "street": "Next to SLK-Kliniken, Neckargartach, Heilbronn (street not published)",
+  "street": "Am Gesundbrunnen 34, 74078 Heilbronn (Neckargartach)",
   "url": "https://www.wohnheim-stadtsiedlung.de/",
-  "lng": 9.1924276,
-  "lat": 49.1548208,
+  "lng": 9.1940358,
+  "lat": 49.1551206,
   "area": "city",
   "ch": "market",
   "ch_why": "Municipal housing company; send a rental enquiry.",
@@ -903,15 +903,21 @@
   ],
   "how": "Use the rental enquiry form on the website or e-mail wohnheim@stadtsiedlung.de",
   "when": "Not published on the website",
-  "rent": "€460 warm · 1-room apartment about 20 m²",
+  "rent": "€460–863 warm, furnished: 1-room apartment 20–37 m² €460–863, 2-room €767, penthouse €1,116–1,349 (WG rooms €330–355 only for SLK nurse trainees)",
   "wait": "Not published on the website",
-  "note": "150 furnished micro-apartments (HHN list); 1-room, 2-room and penthouse types; 2/3-person WGs only for SLK nurse trainees. Coordinates are approximate.",
+  "note": "150 furnished micro-apartments next to the SLK clinic and the Am Gesundbrunnen outdoor pool in Neckargartach, each with balcony or roof terrace; bring your own mattress. Common rooms for cooking and studying, laundry with washers and dryers, lift, bike parking, city bus. 2/3-person WGs only for SLK nurse trainees. Google lists it as 'Wohnheim Stadtsiedlung' at Am Gesundbrunnen 34.",
   "rooms": [
    {
     "kind": "studio",
-    "note": "1-room apartments about 20 m² · €460 warm",
-    "bath": "private",
-    "kitchen": null
+    "note": "1-room apartments 20–37 m² · €460–863 warm",
+    "bath": "own",
+    "kitchen": "own fitted kitchen (2 hobs, oven)"
+   },
+   {
+    "kind": "studio",
+    "note": "2-room apartments 33 m² · €767; penthouses 48–58 m² · €1,116–1,349",
+    "bath": "own",
+    "kitchen": "own fitted kitchen"
    }
   ],
   "places": 150,

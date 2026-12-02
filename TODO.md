@@ -12,24 +12,26 @@ Open items first, roughly in the order worth doing. Finished work is listed unde
 
 ## Next
 
-1. [ ] **Zurich: open questions left** (minor; most need an e-mail to the provider):
-   - WOKO deposit amount: not published; WOKO says a deposit is paid "if relevant" after the room is confirmed and is refunded within about 12 weeks
-   - livingscience rent and Empa guesthouse price: not published (Empa: ETH students pay the all-inclusive external price)
-   - Studenten Dahei: which street number belongs to which house
-2. [ ] **Bathroom and kitchen sharing, last gaps:** Munich 31/31, Zurich 135/137, Heilbronn 19/24. Not published anywhere: Zurich SSWZ Schaffhauserstrasse (layout not out yet) and the Empa guesthouse (mix of rooms and flats); Heilbronn Albrecht, Stay4Job, Rosenberg Quartier, Käthchenhof, Rheno-Silesia (their sites give no details).
-3. [ ] **Student comments, second pass:** Reddit can only be reached through web-search snippets (direct and mirror access is blocked), so few first-hand accounts were found. Try student newspapers (ZS, Polykum), the ETH/UZH Housing Office pages, exchange reports (e.g. FU Berlin, WU Wien Erasmus reports on Zurich) and, for Heilbronn, the TUM student council pages.
+Everything below needs an e-mail to the provider or a visit; web sources are used up (rechecked Dec 2026).
+
+1. [ ] **Zurich, ask the providers:**
+   - livingscience rent and Empa guesthouse price (Empa: ETH students pay the all-inclusive external price)
+   - Studenten Dahei: which street number belongs to which house (ZHAW only says 10 rooms in two houses)
+   - WOKO deposit: still not published; one exchange report (2019/20) mentions about CHF 1,400, now shown on the map
+2. [ ] **Bathroom and kitchen sharing, last gaps:** Munich 31/31, Zurich 135/137, Heilbronn 19/24. Not published: Zurich SSWZ Schaffhauserstrasse (layout not out yet) and the Empa guesthouse; Heilbronn Albrecht, Stay4Job (site loads no text), Rosenberg Quartier (Schwarz Group says only "apartments and studios, fully furnished"), Käthchenhof, Rheno-Silesia.
 
 ## Heilbronn, open
 
-- [ ] **Rents not published**: THE PLAZE, Stay4Job, Albrecht, Studibude, Lohtor, Käthchenhof, E|1 and the three i Live houses. W|27 and GEWO rents are TUM 2024 figures.
+- [ ] **Rents not published**: THE PLAZE, Stay4Job, Albrecht, Studibude, Lohtor, Käthchenhof, E|1 and the three i Live houses (rechecked Dec 2026; one i Live sublet ad showed €513 + €204 utilities, not used). W|27, GEWO and Rosenberg rents are TUM 2024 figures.
 - [ ] **Unconfirmed**:
-  - whether Rosenberg Quartier still takes students (its Google listing is a hotel)
-  - whether "Wohnheim Stadtsiedlung" (Am Gesundbrunnen 34) on Google is our Neckargartach micro-apartments
+  - whether Rosenberg Quartier still takes students (its Google listing is a hotel; the TUM deck of Aug 2024 still lists it)
   - whether Stay4Job is student housing (Google lists it as a condominium)
-  - approximate markers for Käthchenhof, Wohnraum Heilbronn, Stadtsiedlung, WH|1, E|1
-- [ ] **Best time to apply** (`apply` estimates, as for Zurich) once the Heilbronn timeline is known. STW Heidelberg: apply by 15 Jul for the winter semester.
+  - approximate markers for Käthchenhof, Wohnraum Heilbronn (scattered flats) and WH|1
 
 ## Done
+
+- **Student comments, second pass** (Dec 2026): exchange-student reports (PH Ludwigsburg 2024/25, University of Tokyo about 2024, TU Dortmund 2019, BOKU Wien 2019/20) added for Cäsar-Ritz-Strasse, Bülachhof, Alte Landstrasse 98 and the WOKO deposit (`research/zurich/comments.json`). HU Berlin reports sit behind a bot check and KTH reports behind a login, so they were skipped. ZS, Polykum and the Housing Office pages had no first-hand dorm accounts. Heilbronn: no student reviews beyond the student council's warning; TUM's own guides add only general advice.
+- **Heilbronn** (Dec 2026): best time to apply for moving in on 1 Oct 2027, shown in an "Apply" row; the map list is now sorted by it, as for Zurich. Stadtsiedlung micro-apartments confirmed at Am Gesundbrunnen 34 (the site names the pool and SLK clinic next door), marker fixed, full rent table (€460–1,349) and own kitchen and bath added. E|1 marker is exact (geocoded school address).
 
 - **Zurich**
   - 134 dorms with official details and travel times to ETH Zentrum, Hönggerberg and UZH BIN (search.ch). No placeholders left (JUWO, Hönggerberg, betahouse and Empa filled in with curl, `research/zurich/make_b3.py`).
