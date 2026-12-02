@@ -1,0 +1,398 @@
+[
+ {
+  "id": "woko-brauerstrasse-99",
+  "name": "WOKO Brauerstrasse 99",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Brauerstrasse 99, 8004 Zürich"
+ },
+ {
+  "id": "woko-b-rglistrasse-21-23",
+  "name": "WOKO Bürglistrasse 21/23",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Bürglistrasse 21/23, 8400 Winterthur"
+ },
+ {
+  "id": "woko-chorgasse-7",
+  "name": "WOKO Chorgasse 7",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Chorgasse 7, 8001 Zürich"
+ },
+ {
+  "id": "woko-culmannstrasse-26",
+  "name": "WOKO Culmannstrasse 26",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Culmannstrasse 26, 8006 Zürich"
+ },
+ {
+  "id": "woko-dolderstrasse-39",
+  "name": "WOKO Dolderstrasse 39",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Dolderstrasse 39, 8032 Zürich"
+ },
+ {
+  "id": "woko-eckstrasse-12",
+  "name": "WOKO Eckstrasse 12",
+  "operator": "WOKO (owner most likely Stiftung SWOWI)",
+  "address": "Eckstrasse 12, 8400 Winterthur"
+ },
+ {
+  "id": "woko-enzenb-hlstrasse-81",
+  "name": "WOKO Enzenbühlstrasse 81",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Enzenbühlstrasse 81, 8008 Zürich"
+ },
+ {
+  "id": "woko-erismannhof-16",
+  "name": "WOKO Erismannhof 16",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Erismannhof 16, 8004 Zürich"
+ },
+ {
+  "id": "woko-freilagerstrasse-90-92",
+  "name": "WOKO Freilagerstrasse 90/92",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Freilagerstrasse 90/92, 8047 Zürich"
+ },
+ {
+  "id": "woko-fuhrstrasse-2",
+  "name": "WOKO Fuhrstrasse 2",
+  "operator": "WOKO (owner most likely Stiftung SWOWI)",
+  "address": "Fuhrstrasse 2, 8820 Wädenswil"
+ },
+ {
+  "id": "woko-genossenschaftstrasse-13-18",
+  "name": "WOKO Genossenschaftstrasse 13/18",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Genossenschaftstrasse 13/18, 8050 Zürich"
+ },
+ {
+  "id": "woko-germaniastrasse-103",
+  "name": "WOKO Germaniastrasse 103",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Germaniastrasse 103, 8044 Zürich"
+ },
+ {
+  "id": "woko-gsteigstrasse-18",
+  "name": "WOKO Gsteigstrasse 18",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Gsteigstrasse 18, 8049 Zürich"
+ },
+ {
+  "id": "woko-gubelstrasse-44",
+  "name": "WOKO Gubelstrasse 44",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Gubelstrasse 44, 8050 Zürich"
+ },
+ {
+  "id": "woko-gubelstrasse-46",
+  "name": "WOKO Gubelstrasse 46",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Gubelstrasse 46, 8050 Zürich"
+ },
+ {
+  "id": "woko-hafnerstrasse-17-konradstrasse-49-55",
+  "name": "WOKO Hafnerstrasse 17, Konradstrasse 49-55",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Hafnerstrasse 17, Konradstrasse 49-55, 8005 Zürich"
+ },
+ {
+  "id": "woko-hirzenbachstrasse-4",
+  "name": "WOKO Hirzenbachstrasse 4",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Hirzenbachstrasse 4, 8051 Zürich"
+ },
+ {
+  "id": "woko-hochstrasse-108",
+  "name": "WOKO Hochstrasse 108",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Hochstrasse 108, 8044 Zürich"
+ },
+ {
+  "id": "woko-ilanzhofweg-5",
+  "name": "WOKO Ilanzhofweg 5",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Ilanzhofweg 5, 8057 Zürich"
+ },
+ {
+  "id": "woko-immenweg-39-41",
+  "name": "WOKO Immenweg 39/41",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Immenweg 39/41, 8050 Zürich"
+ },
+ {
+  "id": "woko-j-gerstrasse-25-47",
+  "name": "WOKO Jägerstrasse 25-47",
+  "operator": "WOKO (owner most likely Stiftung SWOWI)",
+  "address": "Jägerstrasse 25-47, 8406 Winterthur"
+ },
+ {
+  "id": "woko-kantstrasse-20",
+  "name": "WOKO Kantstrasse 20",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Kantstrasse 20, 8044 Zürich"
+ },
+ {
+  "id": "woko-kapfsteig-1-3",
+  "name": "WOKO Kapfsteig 1/3",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Kapfsteig 1/3, 8032 Zürich"
+ },
+ {
+  "id": "woko-karl-heid-strasse-6-8",
+  "name": "WOKO Karl-Heid-Strasse 6/8",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Karl-Heid-Strasse 6/8, 8953 Dietikon"
+ },
+ {
+  "id": "woko-kirchgasse-36",
+  "name": "WOKO Kirchgasse 36",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Kirchgasse 36, 8001 Zürich"
+ },
+ {
+  "id": "woko-meierwiesenstrasse-68",
+  "name": "WOKO Meierwiesenstrasse 68",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Meierwiesenstrasse 68, 8064 Zürich"
+ },
+ {
+  "id": "woko-m-nstergasse-25",
+  "name": "WOKO Münstergasse 25",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Münstergasse 25, 8001 Zürich"
+ },
+ {
+  "id": "woko-nelkenstrasse-11",
+  "name": "WOKO Nelkenstrasse 11",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Nelkenstrasse 11, 8006 Zürich"
+ },
+ {
+  "id": "woko-obertor-32",
+  "name": "WOKO Obertor 32",
+  "operator": "WOKO (owner most likely Stiftung SWOWI)",
+  "address": "Obertor 32, 8400 Winterthur"
+ },
+ {
+  "id": "woko-pflanzschulstrasse-6a",
+  "name": "WOKO Pflanzschulstrasse 6a",
+  "operator": "WOKO (owner most likely Stiftung SWOWI)",
+  "address": "Pflanzschulstrasse 6a, 8400 Winterthur"
+ },
+ {
+  "id": "woko-riedtli-siedlung",
+  "name": "WOKO Riedtli-Siedlung",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Riedtli-Siedlung (Götzstrasse 4/8, Kinkelstrasse 44, Röslibrunnenweg 5, Scheuchzerstrasse 96, Stolzestrasse 19), 8006 Zürich"
+ },
+ {
+  "id": "woko-r-ntgenstrasse-86",
+  "name": "WOKO Röntgenstrasse 86",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Röntgenstrasse 86, 8005 Zürich"
+ },
+ {
+  "id": "woko-r-tihofstrasse-48",
+  "name": "WOKO Rütihofstrasse 48",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Rütihofstrasse 48, 8049 Zürich"
+ },
+ {
+  "id": "woko-schaffhauserstrasse-133",
+  "name": "WOKO Schaffhauserstrasse 133",
+  "operator": "WOKO (owner most likely Stiftung SWOWI)",
+  "address": "Schaffhauserstrasse 133, 8400 Winterthur"
+ },
+ {
+  "id": "woko-sch-nleinstrasse-14",
+  "name": "WOKO Schönleinstrasse 14",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Schönleinstrasse 14, 8032 Zürich"
+ },
+ {
+  "id": "woko-siedlung-sonnenhalde",
+  "name": "WOKO Siedlung Sonnenhalde",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Siedlung Sonnenhalde, Ankenweid 44/55, 8041 Zürich"
+ },
+ {
+  "id": "woko-sonneggstrasse-17",
+  "name": "WOKO Sonneggstrasse 17",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Sonneggstrasse 17, 8006 Zürich"
+ },
+ {
+  "id": "woko-sonneggstrasse-23",
+  "name": "WOKO Sonneggstrasse 23",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Sonneggstrasse 23, 8006 Zürich"
+ },
+ {
+  "id": "woko-sonneggstrasse-27",
+  "name": "WOKO Sonneggstrasse 27",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Sonneggstrasse 27, 8006 Zürich"
+ },
+ {
+  "id": "woko-sophienstrasse-1",
+  "name": "WOKO Sophienstrasse 1",
+  "operator": "WOKO (Ius Alumni-Haus of Alumni-Stiftung RWF UZH)",
+  "address": "Sophienstrasse 1, 8032 Zürich"
+ },
+ {
+  "id": "woko-stettbachstrasse-36-38",
+  "name": "WOKO Stettbachstrasse 36/38",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Stettbachstrasse 36/38, 8051 Zürich"
+ },
+ {
+  "id": "woko-st-blistrasse-7",
+  "name": "WOKO Stäblistrasse 7",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Stäblistrasse 7, 8006 Zürich"
+ },
+ {
+  "id": "woko-talhofweg-20",
+  "name": "WOKO Talhofweg 20",
+  "operator": "WOKO (owner most likely Stiftung SWOWI)",
+  "address": "Talhofweg 20, 8408 Winterthur"
+ },
+ {
+  "id": "woko-turnerstrasse-21",
+  "name": "WOKO Turnerstrasse 21",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Turnerstrasse 21, 8006 Zürich"
+ },
+ {
+  "id": "woko-wildbachstrasse-18",
+  "name": "WOKO Wildbachstrasse 18",
+  "operator": "WOKO (owner most likely Stiftung SWOWI)",
+  "address": "Wildbachstrasse 18, 8400 Winterthur"
+ },
+ {
+  "id": "woko-zederstrasse-12",
+  "name": "WOKO Zederstrasse 12",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Zederstrasse 12, 8032 Zürich"
+ },
+ {
+  "id": "woko-z-richbergstrasse-27",
+  "name": "WOKO Zürichbergstrasse 27",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Zürichbergstrasse 27, 8032 Zürich"
+ },
+ {
+  "id": "woko-z-richbergstrasse-24",
+  "name": "WOKO Zürichbergstrasse 24",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Zürichbergstrasse 24, 8032 Zürich"
+ },
+ {
+  "id": "juwo-algierstrasse-6",
+  "name": "JUWO Algierstrasse 6",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Algierstrasse 6, 8048 Zürich"
+ },
+ {
+  "id": "juwo-asternweg-4",
+  "name": "JUWO Asternweg 4",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Asternweg 4, Zürich"
+ },
+ {
+  "id": "juwo-breitensteinstrasse-7",
+  "name": "JUWO Breitensteinstrasse 7",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Breitensteinstrasse 7, 8037 Zürich"
+ },
+ {
+  "id": "juwo-enzianweg-5",
+  "name": "JUWO Enzianweg 5",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Enzianweg 5, 8048 Zürich"
+ },
+ {
+  "id": "juwo-friesstrasse-35",
+  "name": "JUWO Friesstrasse 35",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Friesstrasse 35, 8050 Zürich"
+ },
+ {
+  "id": "juwo-neumattstrasse-4",
+  "name": "JUWO Neumattstrasse 4",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Neumattstrasse 4, 8953 Dietikon"
+ },
+ {
+  "id": "juwo-neumattstrasse-8",
+  "name": "JUWO Neumattstrasse 8",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Neumattstrasse 8, 8953 Dietikon"
+ },
+ {
+  "id": "juwo-parkring-27",
+  "name": "JUWO Parkring 27",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Parkring 27, 8002 Zürich"
+ },
+ {
+  "id": "juwo-pfirsichstrasse-5",
+  "name": "JUWO Pfirsichstrasse 5",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Pfirsichstrasse 5, 8006 Zürich"
+ },
+ {
+  "id": "juwo-r-telstrasse-48",
+  "name": "JUWO Rötelstrasse 48",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Rötelstrasse 48, Zürich"
+ },
+ {
+  "id": "juwo-rothstrasse-1",
+  "name": "JUWO Rothstrasse 1",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Rothstrasse 1, 8057 Zürich"
+ },
+ {
+  "id": "juwo-sihlamtsstrasse-15",
+  "name": "JUWO Sihlamtsstrasse 15",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Sihlamtsstrasse 15, 8001 Zürich"
+ },
+ {
+  "id": "juwo-sihlhallenstrasse-33",
+  "name": "JUWO Sihlhallenstrasse 33",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Sihlhallenstrasse 33, 8004 Zürich"
+ },
+ {
+  "id": "juwo-steinackerweg-14",
+  "name": "JUWO Steinackerweg 14",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Steinackerweg 14, Zürich"
+ },
+ {
+  "id": "coliving-the-flag-z-rich",
+  "name": "THE FLAG Zürich",
+  "operator": "THE FLAG (hotel/serviced apartments)",
+  "address": "Baslerstrasse 100, 8048 Zürich"
+ },
+ {
+  "id": "zug-phzg-studi-wg",
+  "name": "Studi-WG der PH Zug",
+  "operator": "PH Zug",
+  "address": "Rägetenweg 4, 6300 Zug"
+ },
+ {
+  "id": "zug-hslu-suurstoffi",
+  "name": "HSLU Student Accommodation Suurstoffi 12 + 18",
+  "operator": "HSLU (with JUWO)",
+  "address": "Suurstoffi 12 + 18, 6343 Rotkreuz"
+ },
+ {
+  "id": "zug-hslu-dreilinden",
+  "name": "HSLU Student Accommodation Dreilinden",
+  "operator": "HSLU",
+  "address": "Buonaserstrasse 14, 6343 Rotkreuz"
+ }
+]

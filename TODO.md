@@ -16,10 +16,8 @@ Open items first, roughly in the order worth doing. Finished work is listed unde
    - WOKO deposit amount: not published; WOKO says a deposit is paid "if relevant" after the room is confirmed and is refunded within about 12 weeks
    - livingscience rent and Empa guesthouse price: not published (Empa: ETH students pay the all-inclusive external price)
    - Studenten Dahei: which street number belongs to which house
-   - Turicerhaus: read its 10 Google reviews (with the small-house Google pass, item 4)
 2. [ ] **Bathroom and kitchen sharing, last gaps:** Munich 31/31, Zurich 135/137, Heilbronn 19/24. Not published anywhere: Zurich SSWZ Schaffhauserstrasse (layout not out yet) and the Empa guesthouse (mix of rooms and flats); Heilbronn Albrecht, Stay4Job, Rosenberg Quartier, Käthchenhof, Rheno-Silesia (their sites give no details).
 3. [ ] **Student comments, second pass:** Reddit can only be reached through web-search snippets (direct and mirror access is blocked), so few first-hand accounts were found. Try student newspapers (ZS, Polykum), the ETH/UZH Housing Office pages, exchange reports (e.g. FU Berlin, WU Wien Erasmus reports on Zurich) and, for Heilbronn, the TUM student council pages.
-4. [ ] **Zurich: Google Maps for the small houses.** 63 small WOKO/JUWO houses (under 30 places) are still "not checked"; most probably have no own listing; also the three Zug houses. Low priority.
 
 ## Heilbronn, open
 
@@ -45,5 +43,6 @@ Open items first, roughly in the order worth doing. Finished work is listed unde
 - **Student comments, first pass** (Dec 2026): Reddit r/ethz remarks on Freilagerstrasse, Bächlerstrasse and living on Hönggerberg; the VSUZH tip on where WOKO/JUWO flats post free rooms; the TUM Heilbronn student council's warning about the public dorms (`research/*/comments.json`).
 - **Second pass on WOKO details** (Dec 2026): dropped 8 notes that quoted one-off resident sublet ads (they go stale within weeks); corrected Binz 111 (417 units, about 237 for students, moved in Sept 2018); kept annual-report facts.
 - **When to search and apply** (Dec 2026): answered in Traditional Chinese and Thai in `research/zurich/apply-timing.md`.
+- **Google Maps, small houses** (Dec 2026, batch 5, `research/zurich/google_g5.json`): all 137 Zurich houses now looked up. Of the 66 left, only Ius Alumni-Haus (4.0 ★, 3) and THE FLAG (hotel listing, 4.4 ★, 1,567 guest reviews) have their own listing; the small WOKO/JUWO houses and the three Zug houses have none. Turicerhaus reviews read (5.0 ★, 10).
 - **Heilbronn**: third city with 24 residences (`research/heilbronn/details.json`), travel times to TUM Campus Heilbronn from EFA-BW (`tools/transit_heilbronn.py`), Google Maps for all 24 (21 with a listing).
 - **Code**: refactor (CSS by component, colours as variables, one render function per panel section, data checks in `tools/check_data.py`, U6 names dropped, mobile layout); legend rows hide and show their dorms; search box; editable dorm number.
