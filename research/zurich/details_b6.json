@@ -1,0 +1,43 @@
+[
+ {
+  "id": "other-turicerhaus",
+  "name": "Turicerhaus",
+  "short": "Turicerhaus",
+  "op": "Genossenschaft Turicerhaus (AV Turicia)",
+  "street": "Nordstrasse 22, 8006 Zürich",
+  "url": "https://turicia.ch/index.asp?inc=fuer_interessierte/wohnen_im_turicerhaus.asp",
+  "ch": "select",
+  "ch_why": "You contact the house head, who decides.",
+  "chips": [
+   [
+    "ok",
+    "Yes, students"
+   ],
+   [
+    "check",
+    "House of a student association (AV Turicia)"
+   ]
+  ],
+  "how": "Contact the house head (Hauschef) through the Turicia website",
+  "when": "Not published; ask when a room comes free",
+  "rent": "CHF 300–600 depending on room size",
+  "wait": "Not published",
+  "note": "20 rooms of different sizes, partly furnished, with WLAN and a washbasin; showers and WCs on each floor; one shared kitchen on the 2nd floor; a party cellar used by the association. Founded 1963 to give students at Zurich universities cheap rooms near the universities. Whether membership of AV Turicia is expected is not stated.",
+  "rooms": [
+   {
+    "kind": "room",
+    "note": "20 rooms, partly furnished · CHF 300–600",
+    "bath": "shared on the floor",
+    "kitchen": "one for the house (about 20)"
+   }
+  ],
+  "places": 20,
+  "facts_other": [
+   "Google Maps lists it as a student dormitory, 5.0 ★ from 10 ratings (Dec 2026)"
+  ],
+  "sources": [
+   "https://www.turicia.ch/turicerhaus/studentenwohnheim-turicer-haus",
+   "https://turicia.ch/index.asp?inc=fuer_interessierte/wohnen_im_turicerhaus.asp"
+  ]
+ }
+]

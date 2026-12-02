@@ -889,5 +889,19 @@
   ],
   "shared_listing": null,
   "other_residences_seen": []
+ },
+ {
+  "id": "other-turicerhaus",
+  "listing": "Genossenschaft Turicerhaus (Student dormitory)",
+  "maps_url": null,
+  "rating": "5.0 ★ (10)",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "rating only; written reviews not read yet."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
  }
 ]

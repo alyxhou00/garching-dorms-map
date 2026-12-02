@@ -2591,5 +2591,23 @@
    "https://www.everythingcoliving.com/coliving-blogs/top-coliving-spaces-in-zurich"
   ],
   "id": "coliving-bavivi-z-rich"
+ },
+ {
+  "name": "Turicerhaus",
+  "operator": "Genossenschaft Turicerhaus (AV Turicia)",
+  "address": "Nordstrasse 22, 8006 Zürich",
+  "url": "https://www.turicia.ch/turicerhaus/studentenwohnheim-turicer-haus",
+  "places": 20,
+  "eligibility": "Students at Zurich universities",
+  "special": "House of the student association AV Turicia",
+  "rent_hint": "CHF 300–600",
+  "lat": 47.3851912,
+  "lng": 8.5387203,
+  "group": "other",
+  "status": "open",
+  "sources": [
+   "https://turicia.ch/index.asp?inc=fuer_interessierte/wohnen_im_turicerhaus.asp"
+  ],
+  "id": "other-turicerhaus"
  }
 ]

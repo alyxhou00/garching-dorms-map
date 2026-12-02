@@ -5651,5 +5651,46 @@
     "min": 45
    }
   ]
+ },
+ "other-turicerhaus": {
+  "conn": {
+   "door": 17,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Ottikerstrasse",
+     "time": "8 min"
+    },
+    {
+     "kind": "tram",
+     "line": "7",
+     "text": "Ottikerstrasse → Haldenegg",
+     "time": "2 min",
+     "color": "#000000"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Haldenegg → ETH/Universitätsspital",
+     "time": "2 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 22
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 21
+   }
+  ]
  }
 }

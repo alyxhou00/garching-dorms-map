@@ -103,6 +103,7 @@ APPLY = [
     (None, "WOKO", "2027-06-15", "Mid-June to about 21 July 2027: rooms for 1 Sep are posted in summer; the proposal is due 6 weeks before move-in"),
     (None, "SSWZ", "2027-06-15", "Like WOKO, mid-June to July 2027, if the house is finished"),
     (None, "Titania", "2027-06-15", "Estimate: June–July 2027, when a flat comes free"),
+    ("Turicerhaus", None, "2027-06-15", "Estimate: ask the house head in spring; rooms come free for the autumn semester"),
     (None, "Danho", "2027-07-01", "Estimate: July–August 2027 (rooms let as they come free)"),
     (None, "Private", "2027-07-01", "Estimate: July–August 2027 (1–3 months' notice)"),
     (None, "Rudolf Scherrer", "2027-07-01", "Estimate: July–August 2027 (rooms let as they come free)"),

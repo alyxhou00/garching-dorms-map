@@ -557,7 +557,7 @@
   "rooms": [
    {
     "kind": "wg",
-    "note": "65 rooms (text says 67) in 10 flats: 4 for 5, 1 for 6, 3 for 7, 1 for 8, 1 for 10+"
+    "note": "65 rooms in 10 flats: 4 for 5, 1 for 6, 3 for 7, 1 for 8, 1 for 10+"
    }
   ],
   "places": 65,
