@@ -1,7 +1,7 @@
-/* Student dorms along the U6: full-bleed map, legend top left, one floating detail panel. */
+/* Student dorms map: full-bleed map, legend top left, one floating detail panel. */
 :root {
   --bg: #f4f3ef; --panel: #ffffff; --raise: #f1efe9; --ink: #1f1e1b; --muted: #6d6a62; --line: #e4e1d8;
-  --stwm: #c2603e; --no: #b3412e; --eswm: #3f6d8f; --priv: #5d7a55; --good: #2f7a4b; --warn: #a8701a;
+  --queue: #c2603e; --no: #b3412e; --select: #3f6d8f; --market: #5d7a55; --good: #2f7a4b; --warn: #a8701a;
   --shadow: 0 8px 30px rgba(0,0,0,.12);
   --font: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "Geist Mono", ui-monospace, Menlo, monospace;
@@ -10,7 +10,7 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #15171a; --panel: #1c1d20; --raise: #2a2b2f; --ink: #ecebe6; --muted: #a29e94; --line: #34353a;
-    --stwm: #e0805c; --no: #e57a66; --eswm: #79a6c8; --priv: #8fb185; --good: #6cc08d; --warn: #e0b05a;
+    --queue: #e0805c; --no: #e57a66; --select: #79a6c8; --market: #8fb185; --good: #6cc08d; --warn: #e0b05a;
     --shadow: 0 8px 30px rgba(0,0,0,.45);
     color-scheme: dark;
   }
@@ -34,21 +34,22 @@ body { background: var(--bg); color: var(--ink); font: 14px/1.5 var(--font); -we
 .mk.on .mk-in { background: var(--c); color: var(--panel); transform: scale(1.08); }
 
 
-/* U-Bahn stations: blue square U, label beside it */
+/* stations of the city's line (or campuses): coloured badge, label beside it */
 .stn { pointer-events: none; }
 .stn-in { display: flex; align-items: center; gap: 5px; transform: translateX(calc(50% - 9px)); }
 .stn .u {
-  width: 18px; height: 18px; border-radius: 4px; background: #0065ae; color: #fff;
+  min-width: 18px; height: 18px; padding: 0 3px; border-radius: 4px; background: var(--hub); color: #fff;
   font: 700 12px/18px var(--font); text-align: center; box-shadow: 0 0 0 2px var(--panel);
 }
 .stn .s {
-  font-size: 11.5px; font-weight: 500; color: #0065ae; white-space: nowrap;
+  font-size: 11.5px; font-weight: 500; color: var(--hub); white-space: nowrap;
   text-shadow: 0 0 3px var(--panel), 0 0 3px var(--panel), 0 0 3px var(--panel);
 }
-@media (prefers-color-scheme: dark) { .stn .s { color: #7fb2e5; } }
-body.far .stn .s { display: none; }
-.sw.u6 { width: 14px; height: 4px; border-radius: 2px; background: #0065ae; }
-.legend .ux { display: inline-grid; place-items: center; width: 14px; height: 14px; border-radius: 3px; background: #0065ae; color: #fff; font: 700 9px/1 var(--font); }
+@media (prefers-color-scheme: dark) { .stn .s { color: color-mix(in srgb, var(--hub) 50%, #fff); } }
+body.far .stn:not(.keep) .s { display: none; }
+.sw.hubline { width: 14px; height: 4px; border-radius: 2px; background: var(--hub); }
+.legend .ux { display: inline-grid; place-items: center; min-width: 14px; height: 14px; padding: 0 2px; border-radius: 3px; background: var(--hub); color: #fff; font: 700 9px/1 var(--font); }
+.legend .city { margin: 0 0 4px; }
 
 /* legend */
 .legend {
@@ -151,7 +152,7 @@ button:focus-visible, a:focus-visible, .mk-in:focus-visible { outline: 2px solid
 .pt { transform: translateX(calc(50% - 5px)); }
 /* panel additions */
 .u6row { display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted); margin-top: 2px; }
-.u6row .u { width: 16px; height: 16px; border-radius: 3px; background: #0065ae; color: #fff; font: 700 10px/16px var(--font); text-align: center; flex: none; }
+.u6row .u { min-width: 16px; height: 16px; padding: 0 3px; border-radius: 3px; background: var(--hub); color: #fff; font: 700 10px/16px var(--font); text-align: center; flex: none; }
 .chip.no { color: var(--no); } .chip.far { color: var(--muted); border-style: dotted; }
 .parts { display: grid; gap: 8px; border-top: 1px solid var(--line); padding-top: 12px; }
 .parts[hidden] { display: none; }
@@ -184,8 +185,14 @@ button.pt-name:hover { text-decoration-color: var(--c); }
 .bd.u2 { background: #c3022d; }
 .bd.u3 { background: #ed6720; }
 .bd.u6 { background: #0065ae; }
+.bd.tram { background: #0a6bb5; }
+.bd.s { background: #1f2a44; }
+.bd.train { background: #c60018; }
+.bd.funi { background: #6b4f9e; }
+.bd.boat { background: #1d7f9a; }
 .cn-t { font-size: 12.5px; display: flex; flex-direction: column; line-height: 1.35; padding-top: 1px; }
 .cn-time { color: var(--muted); font-size: 12px; }
 .cn-alt { font-size: 12.5px; color: var(--muted); margin: 8px 0 0; }
 .cn-campus { font-size: 12.5px; margin: 6px 0 0; }
+.cn-alt[hidden], .note[hidden] { display: none; }
 .cn-src { color: var(--muted); }

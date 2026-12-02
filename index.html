@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Student Dorms Along the U6</title>
+<title>Student Dorms Map</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -11,15 +11,16 @@
 <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
-<div id="map" aria-label="Map of student dorms along the U6, Garching to Münchner Freiheit"></div>
+<div id="map" aria-label="Map of student dorms"></div>
 
 <div class="legend" aria-label="Legend">
-  <b>Student dorms along the U6</b>
+  <label class="areas city">City
+    <select id="go-city"></select>
+  </label>
+  <b id="legend-title">Student dorms</b>
   <div id="legend-items"></div>
   <label class="areas">Zoom to
-    <select id="go-area">
-      <option value="all">All areas</option>
-    </select>
+    <select id="go-area"></select>
   </label>
 </div>
 
@@ -53,10 +54,11 @@
       <ul class="rooms" id="p-rooms"></ul>
     </div>
     <div class="sec">
-      <div class="label">Getting to the U6</div>
+      <div class="label" id="p-conn-label"></div>
       <ol class="conn" id="p-conn"></ol>
       <p class="cn-alt" id="p-conn-alt"></p>
-      <p class="cn-campus"><span id="p-campus"></span><span class="cn-src"> · MVG route planner, Monday about 8:00</span></p>
+      <p class="cn-campus"><span id="p-campus"></span><span class="cn-src" id="p-conn-src"></span></p>
+      <p class="cn-alt" id="p-also" hidden></p>
     </div>
     <p class="note" id="p-note"></p>
     <div class="parts" id="p-parts" hidden>

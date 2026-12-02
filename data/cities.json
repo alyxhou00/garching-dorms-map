@@ -1,0 +1,4 @@
+[
+  { "id": "munich", "label": "Munich (Garching)", "file": "data/munich.json" },
+  { "id": "zurich", "label": "Zurich", "file": "data/zurich.json" }
+]

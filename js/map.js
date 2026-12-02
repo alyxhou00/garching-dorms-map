@@ -1,23 +1,27 @@
-// The map: base style, U6 line and stations, dorm markers and clustering.
+// The map: base style, the city's transit line and stops, dorm markers and clustering.
 /* global maplibregl */
-import { U6_COLOR, U6_LINE, U6_STOPS } from "./u6.js";
 import { reduceMotion, isNarrow } from "./util.js";
 
-export const COL = { stwm: "var(--stwm)", eswm: "var(--eswm)", priv: "var(--priv)" };
+/** Marker colour for an allocation channel (CSS custom property per channel). */
+export const channelColor = ch => `var(--${ch})`;
+
 const STYLE_LIGHT = "https://tiles.openfreemap.org/styles/positron";
 const STYLE_DARK = "https://tiles.openfreemap.org/styles/dark";
 const dark = matchMedia("(prefers-color-scheme: dark)");
 
 /** Space the open panel takes up, so the map can keep things visible next to it. */
 export const panelPadding = () => isNarrow() ? { bottom: innerHeight * .56 } : { right: 380 };
+const fitPadding = () => isNarrow() ? { top: 40, bottom: innerHeight * .58, left: 30, right: 30 } : { top: 60, bottom: 60, left: 60, right: 400 };
 
 export function createMap(state) {
   const map = new maplibregl.Map({
     container: "map", style: dark.matches ? STYLE_DARK : STYLE_LIGHT,
-    bounds: [[11.642, 48.2485], [11.664, 48.2605]], fitBoundsOptions: { padding: { top: 60, bottom: 60, left: 60, right: 400 } },
+    center: [10, 48], zoom: 5,
     attributionControl: { compact: true }, dragRotate: false, pitchWithRotate: false
   });
   map.touchZoomRotate.disableRotation();
+  // the container can be 0×0 while the page is still laying out (or hidden); follow its real size
+  new ResizeObserver(() => map.resize()).observe(map.getContainer());
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-left");
   map.addControl(new maplibregl.ScaleControl({ unit: "metric" }), "bottom-left");
 
@@ -26,45 +30,73 @@ export function createMap(state) {
   map.on("error", () => { if (!fellBack && dark.matches && !map.isStyleLoaded()) { fellBack = true; map.setStyle(STYLE_LIGHT); } });
   dark.addEventListener("change", () => map.setStyle(dark.matches ? STYLE_DARK : STYLE_LIGHT));
 
-  map.on("style.load", () => addU6(map));
-  addStations(map);
+  // a new style drops our layers, so draw the lines again
+  map.on("style.load", () => { state.styleReady = true; drawLines(state); });
+  // hide stop names when zoomed out
+  const labelZoom = () => document.body.classList.toggle("far", map.getZoom() < (state.city?.hub.labelZoom ?? 0));
+  map.on("zoom", labelZoom);
+  state.labelZoom = labelZoom;
+
   state.map = map;
+  setupClustering(state);
   return map;
 }
 
-function addU6(map) {
-  if (map.getSource("u6")) return;
-  map.addSource("u6", { type: "geojson", data: { type: "Feature", geometry: { type: "LineString", coordinates: U6_LINE } } });
-  const layout = { "line-cap": "round", "line-join": "round" };
-  map.addLayer({ id: "u6-casing", type: "line", source: "u6", layout,
-    paint: { "line-color": dark.matches ? "#15171a" : "#ffffff", "line-width": ["interpolate", ["linear"], ["zoom"], 11, 4, 16, 9], "line-opacity": .9 } });
-  map.addLayer({ id: "u6-line", type: "line", source: "u6", layout,
-    paint: { "line-color": U6_COLOR, "line-width": ["interpolate", ["linear"], ["zoom"], 11, 2, 16, 5] } });
+/** Swap everything on the map for another city. */
+export function showCity(state, onSelect) {
+  const { map } = state;
+  state.cityMarkers?.forEach(m => m.remove());
+  state.markers?.forEach(m => m.remove());
+  state.cityMarkers = addStops(state);
+  state.markers = addDormMarkers(state, onSelect);
+  if (state.styleReady) drawLines(state);
+  state.clearClusters();
+  state.labelZoom();
+  map.fitBounds(state.city.view, { padding: fitPadding(), duration: 0 });
 }
 
-function addStations(map) {
-  U6_STOPS.forEach(([n, lng, lat]) => {
-    const el = document.createElement("div");
-    el.className = "stn";
-    el.innerHTML = '<span class="stn-in"><span class="u" aria-hidden="true">U</span><span class="s"></span></span>';
-    el.querySelector(".s").textContent = n;
-    new maplibregl.Marker({ element: el, anchor: "center" }).setLngLat([lng, lat]).addTo(map);
+let drawnLines = [];
+function drawLines(state) {
+  const { map, city } = state;
+  if (!city) return;
+  drawnLines.forEach(id => {
+    [`${id}-casing`, `${id}-line`].forEach(l => map.getLayer(l) && map.removeLayer(l));
+    if (map.getSource(id)) map.removeSource(id);
   });
-  // hide station names when zoomed out
-  const labelZoom = () => document.body.classList.toggle("far", map.getZoom() < 12.6);
-  map.on("zoom", labelZoom); labelZoom();
+  drawnLines = [];
+  (city.lines || []).forEach(({ id, color, coords }) => {
+    map.addSource(id, { type: "geojson", data: { type: "Feature", geometry: { type: "LineString", coordinates: coords } } });
+    const layout = { "line-cap": "round", "line-join": "round" };
+    map.addLayer({ id: `${id}-casing`, type: "line", source: id, layout,
+      paint: { "line-color": dark.matches ? "#15171a" : "#ffffff", "line-width": ["interpolate", ["linear"], ["zoom"], 11, 4, 16, 9], "line-opacity": .9 } });
+    map.addLayer({ id: `${id}-line`, type: "line", source: id, layout,
+      paint: { "line-color": color, "line-width": ["interpolate", ["linear"], ["zoom"], 11, 2, 16, 5] } });
+    drawnLines.push(id);
+  });
+}
+
+/** Stations of the city's line, or campus markers: a coloured badge with the name beside it. */
+function addStops({ map, city }) {
+  return (city.stops || []).map(([n, lng, lat, badge, keep]) => {
+    const el = document.createElement("div");
+    el.className = "stn" + (keep ? " keep" : "");
+    el.style.setProperty("--hub", city.hub.color);
+    el.innerHTML = '<span class="stn-in"><span class="u" aria-hidden="true"></span><span class="s"></span></span>';
+    el.querySelector(".u").textContent = badge || city.hub.badge;
+    el.querySelector(".s").textContent = n;
+    return new maplibregl.Marker({ element: el, anchor: "center" }).setLngLat([lng, lat]).addTo(map);
+  });
 }
 
 /** One label marker per dorm. The marker root stays unstyled so MapLibre can position it. */
-export function addDormMarkers(state, onSelect) {
-  const { map, dorms } = state;
-  state.markers = dorms.map((d, i) => {
+function addDormMarkers(state, onSelect) {
+  return state.dorms.map((d, i) => {
     const root = document.createElement("div");
-    root.className = `mk st-${d.areaInfo.style}`;
+    root.className = `mk st-${d.areaInfo?.style || "solid"}`;
     const inner = document.createElement("span");
     inner.className = "mk-in"; inner.tabIndex = 0;
     inner.setAttribute("role", "button");
-    inner.style.setProperty("--c", COL[d.ch]);
+    inner.style.setProperty("--c", channelColor(d.ch));
     inner.textContent = d.short;
     if (d.parts && d.parts.length > 1 && !d.partsLabel) {
       const b = document.createElement("span"); b.className = "pc"; b.textContent = d.parts.length;
@@ -74,23 +106,24 @@ export function addDormMarkers(state, onSelect) {
     inner.addEventListener("click", () => onSelect(i, false));
     inner.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); onSelect(i, true); } });
     root.appendChild(inner);
-    return new maplibregl.Marker({ element: root, anchor: "bottom" }).setLngLat([d.lng, d.lat]).addTo(map);
+    return new maplibregl.Marker({ element: root, anchor: "bottom" }).setLngLat([d.lng, d.lat]).addTo(state.map);
   });
-  setupClustering(state);
 }
 
 /** Labels that would overlap on screen collapse into a count bubble; click it to zoom in. */
 function setupClustering(state) {
-  const { map, dorms, markers } = state;
+  const { map } = state;
   const pool = [];
   const widthOf = i => {
-    const el = markers[i].getElement().firstChild;
-    if (!el._w || el._w < 10) el._w = el.offsetWidth || (dorms[i].short.length * 7 + 28);
+    const el = state.markers[i].getElement().firstChild;
+    if (!el._w || el._w < 10) el._w = el.offsetWidth || (state.dorms[i].short.length * 7 + 28);
     return el._w;
   };
-  const centre = ids => [ids.reduce((s, i) => s + dorms[i].lng, 0) / ids.length, ids.reduce((s, i) => s + dorms[i].lat, 0) / ids.length];
+  const centre = ids => [ids.reduce((s, i) => s + state.dorms[i].lng, 0) / ids.length, ids.reduce((s, i) => s + state.dorms[i].lat, 0) / ids.length];
 
   function recluster() {
+    const { dorms, markers } = state;
+    if (!markers?.length) return;
     // 1. greedy grouping by screen overlap; the open dorm always stays on its own
     const groups = [];
     dorms.forEach((d, i) => {
@@ -126,8 +159,8 @@ function setupClustering(state) {
       const names = g.m.map(i => dorms[i].short);
       c.b.title = names.join(" · ");
       c.b.setAttribute("aria-label", `${g.m.length} dorms here: ${names.join(", ")}. Zoom in`);
-      c.b.style.setProperty("--c", COL[dorms[g.m[0]].ch]);
-      c.el.classList.toggle("away", g.m.every(i => dorms[i].areaInfo.style !== "solid"));
+      c.b.style.setProperty("--c", channelColor(dorms[g.m[0]].ch));
+      c.el.classList.toggle("away", g.m.every(i => dorms[i].areaInfo?.style !== "solid"));
       used++;
     });
     for (let k = used; k < pool.length; k++) pool[k].el.style.display = "none";
@@ -139,7 +172,7 @@ function setupClustering(state) {
     const c = { el, b, members: [], marker: new maplibregl.Marker({ element: el, anchor: "bottom" }).setLngLat([0, 0]).addTo(map) };
     b.addEventListener("click", () => {
       const pad = isNarrow() ? { top: 80, bottom: innerHeight * .58, left: 60, right: 60 } : { top: 120, bottom: 120, left: 120, right: 460 };
-      map.fitBounds(bounds(c.members.map(i => dorms[i])), { padding: pad, maxZoom: Math.max(map.getZoom() + 2, 17.5), duration: reduceMotion ? 0 : 700 });
+      map.fitBounds(bounds(c.members.map(i => state.dorms[i])), { padding: pad, maxZoom: Math.max(map.getZoom() + 2, 17.5), duration: reduceMotion ? 0 : 700 });
     });
     pool.push(c);
     return c;
@@ -147,15 +180,15 @@ function setupClustering(state) {
 
   let raf = 0;
   state.recluster = () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; recluster(); }); };
+  state.clearClusters = () => { pool.forEach(c => { c.el.style.display = "none"; }); state.recluster(); };
   map.on("move", state.recluster); map.on("load", state.recluster);
   addEventListener("resize", state.recluster);
-  if (document.fonts) document.fonts.ready.then(() => { markers.forEach(m => m.getElement().firstChild._w = 0); state.recluster(); });
+  if (document.fonts) document.fonts.ready.then(() => { state.markers?.forEach(m => m.getElement().firstChild._w = 0); state.recluster(); });
 }
 
 const bounds = pts => [[Math.min(...pts.map(p => p.lng)), Math.min(...pts.map(p => p.lat))], [Math.max(...pts.map(p => p.lng)), Math.max(...pts.map(p => p.lat))]];
 
 /** Zoom so that every dorm passing the filter is in view. */
 export function fitDorms(state, filter) {
-  const pad = isNarrow() ? { top: 40, bottom: innerHeight * .58, left: 30, right: 30 } : { top: 60, bottom: 60, left: 60, right: 400 };
-  state.map.fitBounds(bounds(state.dorms.filter(filter)), { padding: pad, maxZoom: 15, duration: reduceMotion ? 0 : 900 });
+  state.map.fitBounds(bounds(state.dorms.filter(filter)), { padding: fitPadding(), maxZoom: 15, duration: reduceMotion ? 0 : 900 });
 }

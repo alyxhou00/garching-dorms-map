@@ -1,0 +1,24 @@
+{
+  "city": {
+    "title": "Student dorms in Zurich",
+    "description": "student dorms in and around Zurich, with travel times to ETH Zentrum",
+    "view": [[8.47, 47.345], [8.6, 47.42]],
+    "campus": "ETH Zentrum (CAB, Universitätstrasse 6)",
+    "transitSource": "ZVV timetable (search.ch), Monday about 8:00",
+    "reviewsRead": "Dec 2026",
+    "hub": {
+      "name": "ETH Zentrum", "badge": "ETH", "color": "#215caf",
+      "section": "Getting to ETH Zentrum",
+      "legend": "ETH and UZH computer science sites"
+    },
+    "stops": [
+      ["ETH Zentrum (CAB)", 8.54874, 47.37834, "ETH", true],
+      ["ETH Hönggerberg", 8.5076, 47.4086, "ETH", true],
+      ["UZH Informatik (BIN)", 8.5367, 47.4144, "UZH", true]
+    ]
+  },
+  "areas": [],
+  "channels": {},
+  "templates": {},
+  "dorms": []
+}
