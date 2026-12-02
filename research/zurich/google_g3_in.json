@@ -1,0 +1,314 @@
+[
+ {
+  "id": "juwo-haus-eber-herdernstrasse-56",
+  "name": "JUWO Haus Eber (Herdernstrasse 56)",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Herdernstrasse 56, 8004 Zürich"
+ },
+ {
+  "id": "juwo-m-llerstrasse-65-67",
+  "name": "JUWO Müllerstrasse 65/67",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Müllerstrasse 65/67, 8004 Zürich"
+ },
+ {
+  "id": "juwo-neumattstrasse-4",
+  "name": "JUWO Neumattstrasse 4",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Neumattstrasse 4, 8953 Dietikon"
+ },
+ {
+  "id": "juwo-neumattstrasse-8",
+  "name": "JUWO Neumattstrasse 8",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Neumattstrasse 8, 8953 Dietikon"
+ },
+ {
+  "id": "juwo-oerlikonerstrasse-75",
+  "name": "JUWO Oerlikonerstrasse 75",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Oerlikonerstrasse 75, 8057 Zürich"
+ },
+ {
+  "id": "juwo-parkring-27",
+  "name": "JUWO Parkring 27",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Parkring 27, 8002 Zürich"
+ },
+ {
+  "id": "juwo-pfirsichstrasse-5",
+  "name": "JUWO Pfirsichstrasse 5",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Pfirsichstrasse 5, 8006 Zürich"
+ },
+ {
+  "id": "juwo-r-telstrasse-48",
+  "name": "JUWO Rötelstrasse 48",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Rötelstrasse 48, Zürich"
+ },
+ {
+  "id": "juwo-rothstrasse-1",
+  "name": "JUWO Rothstrasse 1",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Rothstrasse 1, 8057 Zürich"
+ },
+ {
+  "id": "juwo-sihlamtsstrasse-15",
+  "name": "JUWO Sihlamtsstrasse 15",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Sihlamtsstrasse 15, 8001 Zürich"
+ },
+ {
+  "id": "juwo-sihlhallenstrasse-33",
+  "name": "JUWO Sihlhallenstrasse 33",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Sihlhallenstrasse 33, 8004 Zürich"
+ },
+ {
+  "id": "juwo-steinackerweg-14",
+  "name": "JUWO Steinackerweg 14",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Steinackerweg 14, Zürich"
+ },
+ {
+  "id": "campus-student-village-eth-h-nggerberg-hwo",
+  "name": "Student Village ETH Hönggerberg (HWO)",
+  "operator": "Livit AG (management); built 2015/16 by a student-housing foundation together with ETH Zurich",
+  "address": "Paul-Feyerabend-Hof 1/3/5, 8049 Zürich"
+ },
+ {
+  "id": "campus-livingscience-hww-h-nggerberg",
+  "name": "livingscience / HWW Hönggerberg",
+  "operator": "Luzerner Pensionskasse (developer Losinger Marazzi), on ETH campus land",
+  "address": "Peter-Debye-Weg 13/15/17, 8093 Zürich"
+ },
+ {
+  "id": "other-ref-studentinnenhaus-freudenbergstrasse",
+  "name": "Ref. Studentinnenhaus Freudenbergstrasse",
+  "operator": "Stiftung Reformierte Studentinnen- und Studentenhäuser Zürich",
+  "address": "Freudenbergstrasse 16, 8044 Zürich"
+ },
+ {
+  "id": "other-ref-studierendenhaus-moussonstrasse",
+  "name": "Ref. Studierendenhaus Moussonstrasse",
+  "operator": "Stiftung Reformierte Studentinnen- und Studentenhäuser Zürich",
+  "address": "Moussonstrasse 17, 8044 Zürich"
+ },
+ {
+  "id": "other-ref-studentenhaus-r-telstrasse-100",
+  "name": "Ref. Studentenhaus Rötelstrasse 100",
+  "operator": "Stiftung Reformierte Studentinnen- und Studentenhäuser Zürich",
+  "address": "Rötelstrasse 100, 8057 Zürich"
+ },
+ {
+  "id": "other-ref-studentinnenhaus-steinwiesstrasse",
+  "name": "Ref. StudentInnenhaus Steinwiesstrasse",
+  "operator": "Stiftung Reformierte Studentinnen- und Studentenhäuser Zürich",
+  "address": "Steinwiesstrasse 35, 8032 Zürich"
+ },
+ {
+  "id": "other-studentenhaus-allenmoos",
+  "name": "Studentenhaus Allenmoos",
+  "operator": "Kulturgemeinschaft Arbor (spiritual care by Opus Dei)",
+  "address": "Berninastrasse 85, 8057 Zürich"
+ },
+ {
+  "id": "other-studentinnenhaus-sonnegg",
+  "name": "Studentinnenhaus Sonnegg",
+  "operator": "Kulturgemeinschaft Arbor (spiritual care by Opus Dei)",
+  "address": "Scheuchzerstrasse 27, 8006 Zürich"
+ },
+ {
+  "id": "other-haus-justinus-foyer-st-justin-z-rich",
+  "name": "Haus Justinus (Foyer St-Justin Zürich)",
+  "operator": "Oeuvre / Fondation St-Justin (Catholic)",
+  "address": "Freudenbergstrasse 146, 8044 Zürich"
+ },
+ {
+  "id": "other-studentenhaus-vinzenz",
+  "name": "Studentenhaus Vinzenz",
+  "operator": "Vinzenzverein (Catholic charity), run as Studentenhaus Danho",
+  "address": "Loorenstrasse 74, 8053 Zürich"
+ },
+ {
+  "id": "other-studentenhaus-fl-hgasse",
+  "name": "Studentenhaus Flühgasse",
+  "operator": "Studentenhaus Danho",
+  "address": "Flühgasse 32, 8008 Zürich"
+ },
+ {
+  "id": "other-studentenhaus-anna-stockar",
+  "name": "Studentenhaus Anna-Stockar",
+  "operator": "Studentenhaus Danho",
+  "address": "Anna-Stockar-Weg 15, 8702 Zollikon"
+ },
+ {
+  "id": "other-studentenhaus-alv",
+  "name": "Studentenhaus ALV",
+  "operator": "Genossenschaft Studentenhaus ALV (founded by the Akademisch Landwirtschaftliche Verbindung)",
+  "address": "Wehntalerstrasse 41, 8057 Zürich"
+ },
+ {
+  "id": "other-studenten-und-lehrlingshaus-des-rotary-clu",
+  "name": "Studenten- und Lehrlingshaus des Rotary Club Zürich",
+  "operator": "Verein Studenten- und Lehrlingshaus des Rotary Club Zürich",
+  "address": "Bergstrasse 126/128, 8032 Zürich"
+ },
+ {
+  "id": "other-hillel-haus-z-rich",
+  "name": "Hillel-Haus Zürich",
+  "operator": "Augustin Keller Loge (B'nai B'rith); letting via HEV Zürich",
+  "address": "Zürich-Oerlikon (street not published; ask HEV Zürich, Albisstrasse 28)"
+ },
+ {
+  "id": "other-wohnhaus-pro-filia",
+  "name": "Wohnhaus PRO FILIA",
+  "operator": "PRO FILIA Kantonalverein Zürich",
+  "address": "Mühlebachstrasse 88, 8008 Zürich"
+ },
+ {
+  "id": "other-wohngruppe-arche-pro-filia",
+  "name": "Wohngruppe Arche (PRO FILIA)",
+  "operator": "PRO FILIA Kantonalverein Zürich",
+  "address": "Rötelstrasse 69, 8037 Zürich"
+ },
+ {
+  "id": "other-pension-villa-laetitia",
+  "name": "Pension Villa Laetitia",
+  "operator": "Pension Villa Laetitia (private pension)",
+  "address": "Clausiusstrasse 52, 8006 Zürich"
+ },
+ {
+  "id": "other-loge21",
+  "name": "Loge21",
+  "operator": "p-vision ag (private)",
+  "address": "Bäumlistrasse 21, 8404 Winterthur"
+ },
+ {
+  "id": "other-loge71",
+  "name": "Loge71",
+  "operator": "p-vision ag (private)",
+  "address": "Frauenfelderstrasse 71, 8404 Winterthur"
+ },
+ {
+  "id": "other-studentenwohnhaus-sch-tzenstrasse",
+  "name": "Studentenwohnhaus Schützenstrasse",
+  "operator": "Rudolf Scherrer AG (private)",
+  "address": "Schützenstrasse 56, 8400 Winterthur"
+ },
+ {
+  "id": "other-studentenwohnen-livit-winterthur-untere-br",
+  "name": "Studentenwohnen Livit Winterthur (Untere Briggerstrasse)",
+  "operator": "Livit AG (commercial)",
+  "address": "Untere Briggerstrasse, 8406 Winterthur"
+ },
+ {
+  "id": "other-studenten-dahei",
+  "name": "Studenten Dahei",
+  "operator": "Private landlords",
+  "address": "Breitestrasse 127 / 149 / 160, 8400 Winterthur"
+ },
+ {
+  "id": "other-swg-t-ssblick",
+  "name": "SWG Tössblick",
+  "operator": "Private",
+  "address": "Seemerrütiweg 2, 8483 Kollbrunn"
+ },
+ {
+  "id": "other-titania-haus-w-denswil",
+  "name": "Titania Haus Wädenswil",
+  "operator": "Cooperative of alumni of the Studentenverbindung Titania",
+  "address": "Florhofstrasse 15, 8820 Wädenswil"
+ },
+ {
+  "id": "other-maximilianeum",
+  "name": "Maximilianeum",
+  "operator": "Maximilianeum (non-profit, Catholic origin 1906)",
+  "address": "Leonhardstrasse 11-13 and Auf der Mauer 19, 8001 Zürich"
+ },
+ {
+  "id": "other-betahouse-co-living-haus-53-haus-55-57",
+  "name": "betahouse Co-Living (Haus 53 & Haus 55/57)",
+  "operator": "betahouse (private co-living operator)",
+  "address": "Bergstrasse 53-57, 8032 Zürich"
+ },
+ {
+  "id": "other-empa-eawag-guesthouse-d-bendorf",
+  "name": "Empa/Eawag Guesthouse Dübendorf",
+  "operator": "Empa & Eawag (property management Wincasa AG)",
+  "address": "Seidenstrasse 14 / 18 / 24, 8600 Dübendorf"
+ },
+ {
+  "id": "other-ost-campus-rapperswil-jona-student-residen",
+  "name": "OST Campus Rapperswil-Jona student residences (Eichwies)",
+  "operator": "Unknown (shown on OST campus map)",
+  "address": "Eichwiesstrasse 6, 10, 18b, 8645 Jona (Rapperswil-Jona SG)"
+ },
+ {
+  "id": "coliving-city-pop-altstetten",
+  "name": "City Pop Altstetten",
+  "operator": "City Pop (Zurich-based micro-living operator)",
+  "address": "Bernerstrasse Süd 167-169, 8048 Zürich"
+ },
+ {
+  "id": "coliving-city-pop-zurich-city-incl-city-pop-2nig",
+  "name": "City Pop Zurich City (incl. City Pop 2NIGHT)",
+  "operator": "City Pop (Zurich-based micro-living operator)",
+  "address": "Militärstrasse 106, 8004 Zürich"
+ },
+ {
+  "id": "coliving-city-pop-zurich-urban",
+  "name": "City Pop Zurich Urban",
+  "operator": "City Pop (Zurich-based micro-living operator)",
+  "address": "Rotbuchstrasse 9, 8006 Zürich"
+ },
+ {
+  "id": "coliving-city-pop-zurich-oerlikon-central",
+  "name": "City Pop Zurich Oerlikon Central",
+  "operator": "City Pop (Zurich-based micro-living operator)",
+  "address": "Siewerdtstrasse 75, 8050 Zürich"
+ },
+ {
+  "id": "coliving-city-pop-oerlikon-towers",
+  "name": "City Pop Oerlikon Towers",
+  "operator": "City Pop (Zurich-based micro-living operator)",
+  "address": "Hagenholzstrasse 59, 8050 Zürich"
+ },
+ {
+  "id": "coliving-city-pop-zurich-oerlikon-viktoriastrass",
+  "name": "City Pop Zurich Oerlikon (Viktoriastrasse)",
+  "operator": "City Pop (Zurich-based micro-living operator)",
+  "address": "Viktoriastrasse 29, 8057 Zürich"
+ },
+ {
+  "id": "coliving-city-pop-baden-konnex",
+  "name": "City Pop Baden Konnex",
+  "operator": "City Pop",
+  "address": "Brown Boveri Strasse 7a, 5400 Baden AG"
+ },
+ {
+  "id": "coliving-tomodomo-domo-central",
+  "name": "TomoDomo Domo Central",
+  "operator": "TomoDomo Coliving",
+  "address": "Leonhardstrasse 1, 8001 Zürich"
+ },
+ {
+  "id": "coliving-tomodomo-tenna",
+  "name": "TomoDomo Tenna",
+  "operator": "TomoDomo Coliving",
+  "address": "Hamelirainstrasse 3, 8302 Kloten"
+ },
+ {
+  "id": "coliving-the-flag-z-rich",
+  "name": "THE FLAG Zürich",
+  "operator": "THE FLAG (hotel/serviced apartments)",
+  "address": "Baslerstrasse 100, 8048 Zürich"
+ },
+ {
+  "id": "coliving-bavivi-z-rich",
+  "name": "bavivi Zürich",
+  "operator": "bavivi (microliving & coliving brand)",
+  "address": "Bühlstrasse 10, 8055 Zürich (unverified; brand also lists 8001/8004 locations)"
+ }
+]

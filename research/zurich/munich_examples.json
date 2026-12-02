@@ -1,0 +1,221 @@
+[
+ {
+  "short": "HHG",
+  "name": "Hochschulhaus Garching",
+  "area": "garching",
+  "ch": "eswm",
+  "op": "ESWM",
+  "street": "Enzianstraße 5+7",
+  "lng": 11.65516,
+  "lat": 48.25701,
+  "rating": "4.5 ★ (50)",
+  "chips": [
+   [
+    "ok",
+    "Yes"
+   ],
+   [
+    "check",
+    "Only one ESWM house: HHG or GLH"
+   ]
+  ],
+  "how": "ESWM online form, only one ESWM house per person",
+  "when": "Deadline 30 May for the winter semester",
+  "rent": "from €547 · 20.6–24 m² apartment",
+  "wait": "No queue. Chosen or not, each semester",
+  "note": "Home address must be outside MVV zones M–4. Enrolment in Munich needed at move-in. Stay 1–6 semesters.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "95 apartments, 20–39 m²"
+   }
+  ],
+  "conn": {
+   "station": "Garching",
+   "door": 8,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Untere Straßäcker",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "230",
+     "text": "Untere Straßäcker → Garching",
+     "time": "3 min"
+    }
+   ]
+  },
+  "walk": {
+   "m": 1052,
+   "station": "Garching"
+  },
+  "campus": 7,
+  "parts": [
+   {
+    "name": "Enzianstraße 5"
+   },
+   {
+    "name": "Enzianstraße 7"
+   }
+  ],
+  "other": [
+   "Residents run their own house app and wiki (Google Play, HHG wiki)",
+   "Mix of students, PhDs and university staff (ESWM)",
+   "The application form expects residents to take on responsibility in the community (ESWM form)"
+  ],
+  "rev": {
+   "good": [
+    "Strong community: bar nights, tutor events, movie nights",
+    "Quiet and safe; friendly, helpful residents",
+    "Lidl, Rewe and the U6 close by; rent seen as fair",
+    "Party room you can book, with a big screen"
+   ],
+   "bad": [
+    "Apartments are small",
+    "No sofa or TV provided"
+   ],
+   "basis": "all 13 written reviews (of 50 ratings), newest about a year ago."
+  },
+  "url": "https://eswm.de/haeuser/hhg"
+ },
+ {
+  "short": "Unity Beta",
+  "name": "Unity Beta",
+  "area": "north",
+  "ch": "priv",
+  "op": "Private",
+  "street": "Freisinger Landstraße 86–90, 80939 München",
+  "lng": 11.62752,
+  "lat": 48.20016,
+  "rating": "3.6 ★ (103)",
+  "chips": [
+   [
+    "ok",
+    "Yes"
+   ],
+   [
+    "check",
+    "Caretaker complaints"
+   ]
+  ],
+  "how": "Online reservation form on wohnen-in-bayern.com (Grammer Immobilien); contact +49 9621 7659-15",
+  "when": "Any time; earlier requests win",
+  "rent": "from €657 warm (≈ 19 m²), €713 with balcony · double €1,200",
+  "wait": "No list: the order requests arrive in decides",
+  "note": "482 apartments built 2015, run by Grammer Immobilien (same as Unity Alpha). Students and trainees only. Deposit from €1,700. Kitchenette with hob and fridge, no oven.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "19–45 m², most with balcony or roof deck"
+   }
+  ],
+  "conn": {
+   "station": "Studentenstadt",
+   "door": 8,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Josef-Wirth-Weg",
+     "time": "3 min"
+    },
+    {
+     "kind": "bus",
+     "line": "181",
+     "text": "Josef-Wirth-Weg → Studentenstadt",
+     "time": "5 min · about every 10 min"
+    }
+   ],
+   "alt": "Or bus 182 to U6 Kieferngarten (6 min)."
+  },
+  "walk": {
+   "m": 1645,
+   "station": "Freimann"
+  },
+  "campus": 26,
+  "parts": [
+   {
+    "name": "Freisinger Landstraße 86"
+   },
+   {
+    "name": "Freisinger Landstraße 88"
+   },
+   {
+    "name": "Freisinger Landstraße 90"
+   }
+  ],
+  "other": [
+   "Landlord website: from €657 (19 m²), €713 with balcony, €1,200 double; first come, first served (wohnen-in-bayern.com)",
+   "A listing describes 482 furnished apartments of 19–45 m², most with balcony, loggia or roof deck, near the Isar and the Englischer Garten; rent covers all costs (WG-Gesucht)"
+  ],
+  "rev": {
+   "good": [
+    "Next to the Isar meadows and woods",
+    "Fairly new, clean and well kept; furnished; study rooms, party and bike cellar",
+    "Aldi a few steps away"
+   ],
+   "bad": [
+    "Many reviews describe a rude, aggressive caretaker, especially at move-out (others defend him)",
+    "Large deposit deductions at move-out; one says cash without a receipt",
+    "Internet outages; uncomfortable furniture, no oven; flats close together; bugs in summer"
+   ],
+   "basis": "51 written reviews read (of 103 ratings), newest 5 months ago."
+  },
+  "url": "https://wohnen-in-bayern.com/en/objekt/apartmentanlage-unity-%CE%B2/"
+ },
+ {
+  "short": "Pater-Rupert-Mayer",
+  "name": "Pater-Rupert-Mayer-Heim",
+  "area": "north",
+  "ch": "eswm",
+  "op": "Assoc.",
+  "street": "Kaiserplatz 13, 80803 München",
+  "lng": 11.57999,
+  "lat": 48.16146,
+  "rating": "3.8 ★ (25)",
+  "chips": [
+   [
+    "ok",
+    "Yes"
+   ],
+   [
+    "check",
+    "Post only; need statement"
+   ]
+  ],
+  "how": "Post the signed form, photo, CV, cover letter and need statement to Kaiserplatz 13 (email applications are not accepted)",
+  "when": "Must arrive by 15 July (winter) / 15 January (summer)",
+  "rent": "€389–571 (cold €234–416 + €155 costs) + own electricity",
+  "wait": "Chosen each semester; no carry-over list",
+  "note": "120 places, mixed dorm, reopened 2023 after renovation. Students on BAföG or with little money are preferred; 20% of rooms for international students (max. 3 per country). Residents' speakers pre-select, then the management decides.",
+  "rooms": [
+   {
+    "kind": "room",
+    "note": "120 places; rooms 8.5–12 m² with washbasin; men's and women's showers, WCs and kitchens on each floor"
+   }
+  ],
+  "walk": {
+   "m": 686,
+   "station": "Münchner Freiheit"
+  },
+  "campus": 33,
+  "other": [
+   "House website: postal applications only; deadlines 15 July and 15 January; rooms 8.5–12 m² with washbasin, showers and kitchens on each floor (prm-heim.de)",
+   "LMU's list of dorms (Aug 2026): 91 rooms, €184–276 (LMU)"
+  ],
+  "rev": {
+   "good": [
+    "Freshly renovated; quiet, pleasant area",
+    "Nice people, relaxed atmosphere (older reviews)"
+   ],
+   "bad": [
+    "Recent reviews describe controlling management; every visitor must be reported by email",
+    "One claims only German women will be accepted from now on (unconfirmed)",
+    "Dirty shared kitchen and bath; noise at night"
+   ],
+   "basis": "all 9 written reviews (of 25 ratings), newest 6 months ago."
+  },
+  "url": "https://www.pater-rupert-mayer-heim.de/bewerbung"
+ }
+]

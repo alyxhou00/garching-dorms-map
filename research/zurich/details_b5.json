@@ -1,0 +1,777 @@
+[
+ {
+  "id": "_general",
+  "operators": "Private landlords and commercial operators, not WOKO/JUWO. Winterthur: Loge21 and Loge71 (website by p-vision ag, managed by Wintimmo Treuhand und Verwaltungs AG), Rudolf Scherrer AG (Schützenstrasse 56), Livit AG (Untere Briggerstrasse 31), Studenten Dahei (family-run, Daniela). Kollbrunn: SWG Tössblick. Wädenswil: Titania Haus (cooperative of Titania fraternity alumni). Co-living: City Pop AG (Bernerstrasse Süd 169, 8048 Zürich), TomoDomo GmbH, THE FLAG (hotel group, THE FLAG Holding GmbH, Germany), bavivi AG (Pfingstweidstrasse 106d, 8005 Zürich).",
+  "eligibility": "Student houses: enrolment at any university or Hochschule is enough for Loge21, Loge71, Livit Briggerstrasse, Studenten Dahei (ETH named) and Titania, so ETH/UZH students may live there. SWG Tössblick is for ZHAW students only (FAQ). Schützenstrasse 56 states no eligibility rule; its form asks for 'Hochschule/Arbeitgeber'. Co-living (City Pop, TomoDomo, THE FLAG, bavivi): open to anyone, no student status needed and no student discount published.",
+  "how": "No central system. Winterthur houses: apply to each house directly (Loge21/71 via the Melon.rent online form; Livit and Schützenstrasse with a PDF form by e-mail; Dahei by contacting Daniela; Tössblick via its enquiry form). Most ask for proof of enrolment, ID/permit and a debt-collection extract (Betreibungsauszug). Co-living: City Pop and THE FLAG are booked online; TomoDomo needs a video application or intro call and an interview; bavivi rooms are advertised on flatfox.",
+  "deposit": "Loge21/71: bank deposit or deposit insurance (amount not published) + final cleaning CHF 200 / 150. Schützenstrasse 56: 2 months' rent. Livit: 3 months' rent + CHF 150 final cleaning. Dahei: 1 month's rent. Tössblick: CHF 2,000. TomoDomo: CHF 600 + CHF 279 service fee + CHF 165 final cleaning. City Pop: deposit shown in the app, by credit card, plus mandatory final cleaning. bavivi: deposit 'per Swiss tenancy law', amount not published.",
+  "stay": "Student houses let open-ended for the length of studies; Loge21/71 allow 3 months after exmatriculation and end only per 31 Jan / 31 Aug (3 months' notice); Livit 2 months' notice; Tössblick ends automatically at exmatriculation. City Pop 4-52 weeks (Thursday to Thursday). TomoDomo from 2 months. THE FLAG from 1 night (long-stay rate from 30 nights).",
+  "commute": "Winterthur and Kollbrunn are outside Zurich: Winterthur HB to Zürich HB about 20-25 min by train (Dahei site: about 45 min door to Zürich HB); Kollbrunn about 40 min to Zürich (Tössblick site); Wädenswil about 25 min; Baden about 15-20 min; Kloten 15 min (TomoDomo site).",
+  "budget": "For comparison, WOKO rooms in Zurich cost about CHF 400-800 incl. utilities. Winterthur private houses (CHF 630-1,100) are in the same range or a little above. Co-living in Zurich starts at about CHF 1,600 (TomoDomo) and CHF 2,000 (City Pop) per month; THE FLAG about CHF 2,400+. No co-living operator publishes a student discount.",
+  "sources": [
+   "https://www.zhaw.ch/de/studium/vor-dem-studium/studentisches-wohnen",
+   "https://loge21.ch/miete/",
+   "https://www.loge71.ch/miete/",
+   "https://www.studentenwohnen.ch/de/infos/faq.html",
+   "https://xn--swg-tssblick-8ib.ch/faq/",
+   "https://citypop.com/terms-conditions",
+   "https://www.tomodomo.ch/how-it-works",
+   "https://hotel.the-flag.de/en/longstay",
+   "https://www.bavivi.com/legal/terms"
+  ]
+ },
+ {
+  "id": "other-loge21",
+  "name": "Loge21",
+  "short": "Loge21",
+  "op": "Private (Wintimmo)",
+  "street": "Bäumlistrasse 21, 8404 Winterthur",
+  "url": "https://loge21.ch/",
+  "ch": "market",
+  "ch_why": "Private house: you apply online for a free room and sign the contract in the same tool; no list or committee.",
+  "chips": [
+   [
+    "ok",
+    "Yes, any university student"
+   ],
+   [
+    "check",
+    "Winterthur: ~25 min train to Zurich"
+   ]
+  ],
+  "how": "Online application via the Melon.rent form on loge21.ch/miete with enrolment confirmation, ID/permit and debt-collection extract; sign the contract in the tool",
+  "when": "Any time a room is free; contracts end only per 31 Jan or 31 Aug (3 months' notice), so most rooms free up for Feb and Sep",
+  "rent": "CHF 980 · wheelchair-accessible extra-large room CHF 1,100 · room with own shower/WC, shared kitchen; Wi-Fi included, utilities not itemised",
+  "wait": "No list; availability not shown on the website",
+  "note": "Students only (valid enrolment at any Hochschule); may stay 3 months after exmatriculation. Furnished (bed 120×200, desk, wardrobe, own fridge); bring bedding and towels. One-time final cleaning CHF 200; deposit as bank deposit or deposit insurance (amount not published). No parties, pets or subletting.",
+  "rooms": [
+   {
+    "kind": "part",
+    "note": "19 furnished rooms with own shower/WC and fridge (1 wheelchair-accessible); shared kitchen, lounge, 2 terraces"
+   }
+  ],
+  "places": 19,
+  "facts_other": [
+   "Listed by ZHAW among private student housing in Winterthur (zhaw.ch)",
+   "Sister house of Loge71; notices go to Wintimmo Treuhand und Verwaltungs AG, Winterthur (loge21.ch/miete)"
+  ],
+  "sources": [
+   "https://loge21.ch/",
+   "https://loge21.ch/miete/",
+   "https://www.zhaw.ch/de/studium/vor-dem-studium/studentisches-wohnen"
+  ]
+ },
+ {
+  "id": "other-loge71",
+  "name": "Loge71",
+  "short": "Loge71",
+  "op": "Private (Wintimmo)",
+  "street": "Frauenfelderstrasse 71, 8404 Winterthur",
+  "url": "https://www.loge71.ch/",
+  "ch": "market",
+  "ch_why": "Private house: you apply online for a free room and sign the contract in the same tool; no list or committee.",
+  "chips": [
+   [
+    "ok",
+    "Yes, any university student"
+   ],
+   [
+    "check",
+    "Winterthur: ~25 min train to Zurich"
+   ]
+  ],
+  "how": "Online application via the Melon.rent form on loge71.ch/miete with enrolment confirmation, ID/permit and debt-collection extract; sign the contract in the tool",
+  "when": "Any time a room is free; contracts end only per 31 Jan or 31 Aug (3 months' notice), so most rooms free up for Feb and Sep",
+  "rent": "CHF 800–840 all-inclusive (Wi-Fi, cleaning of common areas) · room with shared showers/WCs and kitchen",
+  "wait": "No list; availability not shown on the website",
+  "note": "Students only (valid enrolment at any Hochschule); may stay 3 months after exmatriculation. Furnished (bed 120×200, desk, shelves); bring bedding and towels. One-time final cleaning CHF 150; deposit as bank deposit or deposit insurance (amount not published). Subletting only by exception (e.g. semester abroad).",
+  "rooms": [
+   {
+    "kind": "room",
+    "note": "17 furnished rooms; 4 showers and 4 WCs shared; common kitchen, bar, lounge, large terrace"
+   }
+  ],
+  "places": 17,
+  "facts_other": [
+   "Featured in a SonntagsZeitung article, Dec 2022 (PDF linked on loge71.ch)",
+   "Listed by ZHAW among private student housing in Winterthur (zhaw.ch)"
+  ],
+  "sources": [
+   "https://www.loge71.ch/",
+   "https://www.loge71.ch/miete/",
+   "https://www.zhaw.ch/de/studium/vor-dem-studium/studentisches-wohnen"
+  ]
+ },
+ {
+  "id": "other-studentenwohnhaus-sch-tzenstrasse",
+  "name": "Studentenwohnhaus Schützenstrasse 56",
+  "short": "Schützenstrasse 56",
+  "op": "Rudolf Scherrer AG",
+  "street": "Schützenstrasse 56, 8400 Winterthur",
+  "url": "http://www.studentenwohnhaus.ch/",
+  "ch": "market",
+  "ch_why": "Private landlord: free rooms are shown on the website and you send the application form for a specific room.",
+  "chips": [
+   [
+    "ok",
+    "Yes (no eligibility rule published)"
+   ],
+   [
+    "check",
+    "Winterthur: ~25 min train to Zurich"
+   ]
+  ],
+  "how": "Check free rooms on the floor plan at studentenwohnhaus.ch, then send the PDF application form with a debt-collection extract to rs-haus@bluewin.ch",
+  "when": "Any time a room is free; no dates published",
+  "rent": "from CHF 630 incl. utilities · room; 3 showers, 2 kitchenettes and a lounge per 7 rooms",
+  "wait": "No list; availability shown on the website",
+  "note": "Furnished single rooms with internet/Wi-Fi and mechanical ventilation. Deposit 2 months' rent; personal liability insurance required. Smoke-free; guests max 2 nights per week (CHF 30/night after). Garden, laundry, solar roof. Room sizes, minimum and maximum stay not published.",
+  "rooms": [
+   {
+    "kind": "room",
+    "note": "14 furnished single rooms in two groups of 7"
+   }
+  ],
+  "places": 14,
+  "facts_other": [
+   "ZHAW lists it as 'Studentenwohnhaus Rudolf Scherrer AG' (zhaw.ch)",
+   "The application form asks for 'Hochschule/Arbeitgeber' and 'Studium/Beruf', so non-students may not be excluded (studentenwohnhaus.ch form)"
+  ],
+  "sources": [
+   "http://www.studentenwohnhaus.ch/",
+   "http://www.studentenwohnhaus.ch/anmeldeformular.pdf",
+   "http://www.studentenwohnhaus.ch/hausordnung.pdf",
+   "https://www.zhaw.ch/de/studium/vor-dem-studium/studentisches-wohnen"
+  ]
+ },
+ {
+  "id": "other-studentenwohnen-livit-winterthur-untere-br",
+  "name": "Studentenwohnen Winterthur (Livit)",
+  "short": "Livit Briggerstr.",
+  "op": "Livit",
+  "street": "Untere Briggerstrasse 31, 8406 Winterthur",
+  "url": "https://www.studentenwohnen.ch/",
+  "ch": "market",
+  "ch_why": "Commercial landlord: send the form and enrolment proof; rooms are let as they come free.",
+  "chips": [
+   [
+    "ok",
+    "Yes, any university student"
+   ],
+   [
+    "check",
+    "Winterthur: ~25 min train to Zurich"
+   ]
+  ],
+  "how": "Send the signed registration form and enrolment (or admission) confirmation to service@livit.ch; viewings with the property manager on weekdays",
+  "when": "Any time a room is free; notice 2 months to any month-end except December",
+  "rent": "Not published on the website (varies by m²); incl. electricity, internet, heating, water · room with bath shared by 2",
+  "wait": "No list; availability not shown on the website",
+  "note": "105 furnished rooms (bed 90×200, desk, wardrobe, mini fridge, washbasin), about 20 per floor; two rooms share a lockable shower/WC; shared kitchens, lounge, courtyard and terrace. Deposit 3 months' rent + CHF 150 final cleaning. Open-ended while enrolled; CHF 300 moving bonus for leases of at least one year.",
+  "rooms": [
+   {
+    "kind": "room",
+    "note": "105 rooms; shower/WC shared by 2 rooms, kitchens shared"
+   }
+  ],
+  "places": 105,
+  "facts_other": [
+   "House number: the website's location page gives Untere Briggerstrasse 31; ZHAW's list says '105', which is the room count (studentenwohnen.ch, zhaw.ch)"
+  ],
+  "sources": [
+   "https://www.studentenwohnen.ch/",
+   "https://www.studentenwohnen.ch/de/standort.html",
+   "https://www.studentenwohnen.ch/de/infos/faq.html",
+   "https://www.studentenwohnen.ch/de/die-zimmer.html",
+   "https://www.zhaw.ch/de/studium/vor-dem-studium/studentisches-wohnen"
+  ]
+ },
+ {
+  "id": "other-studenten-dahei",
+  "name": "Studenten Dahei",
+  "short": "Studenten Dahei",
+  "op": "Private (family)",
+  "street": "Breitestrasse 127 / 149 / 160, 8400 Winterthur",
+  "url": "https://studenten-dahei.ch/",
+  "ch": "select",
+  "ch_why": "The landlady (Daniela) meets every applicant in person or by video and decides herself.",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ],
+   [
+    "check",
+    "~45 min to Zürich HB"
+   ]
+  ],
+  "how": "Contact Daniela yourself by e-mail, phone or WhatsApp (+41 79 217 79 54), say what and where you study, and arrange a viewing or video call; the room is yours once she confirms and the deposit is paid",
+  "when": "Any time a room is free; 1 month's notice to any month-end",
+  "rent": "CHF 680–890 incl. heating, electricity, Wi-Fi · room in a house-share of 5–6, 8–17 m²",
+  "wait": "No list; applications by parents or friends are not answered",
+  "note": "For students of a university, ETH or university of applied sciences in Winterthur or Zurich. Fully furnished incl. bedding. Deposit 1 month's rent; stays up to 4 months pay a CHF 200 fee. Cleaning rota, no pets, no smoking, liability insurance required.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "17 rooms in 3 houses (website also says 16): 8–17 m², CHF 680–890; shared kitchen, showers, common room, garden"
+   }
+  ],
+  "parts": [
+   {
+    "name": "Breiti 1",
+    "note": "5 rooms, CHF 780–890"
+   },
+   {
+    "name": "Breiti 2",
+    "note": "6 rooms, CHF 680–890"
+   },
+   {
+    "name": "Breiti 3",
+    "note": "6 rooms, CHF 720–890"
+   }
+  ],
+  "places": 17,
+  "facts_other": [
+   "ZHAW lists 10 furnished rooms in two houses (older count) (zhaw.ch)"
+  ],
+  "sources": [
+   "https://studenten-dahei.ch/",
+   "https://studenten-dahei.ch/zimmer-rooms/",
+   "https://studenten-dahei.ch/unsere-haeuser/",
+   "https://studenten-dahei.ch/bedingungen-information/",
+   "https://studenten-dahei.ch/wie-komme-ich-zu-meinem-zimmer/",
+   "https://studenten-dahei.ch/kontakt-contact/"
+  ]
+ },
+ {
+  "id": "other-swg-t-ssblick",
+  "name": "SWG Tössblick",
+  "short": "Tössblick",
+  "op": "Private",
+  "street": "Seemerrütiweg 2, 8483 Kollbrunn",
+  "url": "https://xn--swg-tssblick-8ib.ch/",
+  "ch": "market",
+  "ch_why": "Private landlord: enquire for a free room via the form; no list.",
+  "chips": [
+   [
+    "no",
+    "ZHAW students only"
+   ]
+  ],
+  "how": "Enquiry form for the room type on swg-tössblick.ch (or info@swg-tössblick.ch) with application form, ZHAW enrolment, ID/permit, liability insurance and debt-collection extract",
+  "when": "Any time a room is free; 2 months' notice",
+  "rent": "CHF 900 (15.5 m²) / CHF 980 (20 m² with loggia) incl. electricity, water, heating, Wi-Fi · room with own bath, shared kitchen",
+  "wait": "No rooms available (website, Dec 2026)",
+  "note": "One flat-share of 6 furnished rooms (bed 140×200), each with own shower/WC. Deposit CHF 2,000. Tenancy ends automatically at exmatriculation. 3 min from Kollbrunn station, about 40 min by train to Zurich. No pets, no cooking in rooms.",
+  "rooms": [
+   {
+    "kind": "part",
+    "note": "6 rooms, 15.5–20 m², own shower/WC, shared kitchen and living room"
+   }
+  ],
+  "places": 6,
+  "facts_other": [],
+  "sources": [
+   "https://xn--swg-tssblick-8ib.ch/",
+   "https://xn--swg-tssblick-8ib.ch/faq/",
+   "https://www.zhaw.ch/de/studium/vor-dem-studium/studentisches-wohnen"
+  ]
+ },
+ {
+  "id": "other-titania-haus-w-denswil",
+  "name": "Titania Haus Wädenswil",
+  "short": "Titania Haus",
+  "op": "Titania alumni coop.",
+  "street": "Florhofstrasse 15, 8820 Wädenswil",
+  "url": "http://haus.titania.ch/",
+  "ch": "select",
+  "ch_why": "Small house run by the fraternity's alumni cooperative; you apply by e-mail and they choose.",
+  "chips": [
+   [
+    "ok",
+    "Yes, students"
+   ],
+   [
+    "check",
+    "Fraternity membership 'welcome'"
+   ]
+  ],
+  "how": "Apply by e-mail to wegas@titania.ch (the 'Bewerben' page only gives this contact)",
+  "when": "When a flat is free; no dates published",
+  "rent": "CHF 940–1,330 incl. utilities and Wi-Fi · own 1- to 2.5-room flat",
+  "wait": "Table shows 1 flat (Floreat) free, but the page also says all flats are taken (website, Dec 2026)",
+  "note": "6 flats renovated in 2015, lake view, near Wädenswil station; single or double occupancy; common room in the basement. Membership of the Titania student fraternity is not required but wished for. Wädenswil is about 25 min by train from Zürich HB. Sizes, deposit and stay limits not published.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "6 flats: Veritas, Floreat 1 room CHF 940; Crambambuli 1.5 rooms CHF 1,050; Vivat 2 rooms CHF 1,180; Gaudeamus 2 rooms CHF 1,200; Academia 2.5 rooms CHF 1,330"
+   }
+  ],
+  "places": 6,
+  "facts_other": [
+   "ZHAW lists it under Wädenswil student housing; fraternity membership not required (zhaw.ch)"
+  ],
+  "sources": [
+   "http://haus.titania.ch/",
+   "http://haus.titania.ch/bewerben.html",
+   "https://www.zhaw.ch/de/studium/vor-dem-studium/studentisches-wohnen"
+  ]
+ },
+ {
+  "id": "coliving-city-pop-altstetten",
+  "name": "City Pop Altstetten",
+  "short": "City Pop Altstetten",
+  "op": "City Pop",
+  "street": "Bernerstrasse Süd 167–169, 8048 Zürich",
+  "url": "https://citypop.com/cities/zurich",
+  "ch": "market",
+  "ch_why": "Commercial serviced apartments booked online like a hotel stay; no selection.",
+  "chips": [
+   [
+    "check",
+    "Anyone can book; no student rate"
+   ],
+   [
+    "check",
+    "~CHF 2,000+/month: not a student budget"
+   ]
+  ],
+  "how": "Book online or in the City Pop app with a credit card; pay the first 8 weeks, the deposit and final cleaning up front",
+  "when": "Any time; check-in and check-out on Thursdays only; bookable up to 39 weeks ahead",
+  "rent": "CHF 520–560/week ≈ CHF 2,253–2,427/month all-incl. · studio 23–35 m² (2.5 rooms, 50 m²: CHF 750/week ≈ 3,250)",
+  "wait": "No list: free units can be booked instantly",
+  "note": "City Pop's head office building, Altstetten. Furnished micro-apartment with kitchenette and own bath; bills and Wi-Fi included, cleaning and laundry extra via the app. Stay 4-52 weeks; same weekly rate for 4, 24 or 52 weeks (no long-stay or student discount seen, Dec 2026). Shortening a booking needs 6 weeks' notice, City Pop's approval and a fee.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "Pop S–XL 23–35 m², CHF 520–560/week; 2.5-room 50 m² CHF 750/week"
+   }
+  ],
+  "places": null,
+  "facts_other": [
+   "Booking search for a Feb 2027 start: same weekly rate for 4, 24 and 52 weeks (citypop.com, Dec 2026)"
+  ],
+  "sources": [
+   "https://citypop.com/cities/zurich",
+   "https://citypop.com/booking/en/buildings/zurich",
+   "https://citypop.com/terms-conditions"
+  ]
+ },
+ {
+  "id": "coliving-city-pop-zurich-city-incl-city-pop-2nig",
+  "name": "City Pop Zurich City (incl. City Pop 2NIGHT)",
+  "short": "City Pop City",
+  "op": "City Pop",
+  "street": "Militärstrasse 106, 8004 Zürich",
+  "url": "https://citypop.com/cities/zurich",
+  "ch": "market",
+  "ch_why": "Commercial serviced apartments booked online like a hotel stay; no selection.",
+  "chips": [
+   [
+    "check",
+    "Anyone can book; no student rate"
+   ],
+   [
+    "check",
+    "~CHF 2,000+/month: not a student budget"
+   ]
+  ],
+  "how": "Book online or in the City Pop app with a credit card; pay the first 8 weeks, the deposit and final cleaning up front",
+  "when": "Any time; check-in and check-out on Thursdays only; bookable up to 39 weeks ahead",
+  "rent": "CHF 525–700/week ≈ CHF 2,275–3,033/month all-incl. · studio 19–43 m²",
+  "wait": "No list: free units can be booked instantly",
+  "note": "Kreis 4, near Zürich HB. Furnished micro-apartment with kitchenette and own bath; bills and Wi-Fi included, cleaning and laundry extra via the app. Stay 4-52 weeks; same weekly rate for 4, 24 or 52 weeks (no long-stay or student discount seen, Dec 2026). Shortening a booking needs 6 weeks' notice, City Pop's approval and a fee.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "Pop S Compact to 2.5 rooms: 19–43 m², CHF 525–700/week"
+   }
+  ],
+  "places": null,
+  "facts_other": [
+   "The same building has City Pop 2NIGHT: hotel-style rooms for 1–27 nights (citypop.com)",
+   "A 2025 portal ad gave 19–46 m² from CHF 525/week (homegate.ch)"
+  ],
+  "sources": [
+   "https://citypop.com/cities/zurich",
+   "https://citypop.com/booking/en/buildings/zurich",
+   "https://citypop.com/terms-conditions"
+  ]
+ },
+ {
+  "id": "coliving-city-pop-zurich-urban",
+  "name": "City Pop Zurich Urban",
+  "short": "City Pop Urban",
+  "op": "City Pop",
+  "street": "Rotbuchstrasse 9, 8006 Zürich",
+  "url": "https://citypop.com/cities/zurich",
+  "ch": "market",
+  "ch_why": "Commercial serviced apartments booked online like a hotel stay; no selection.",
+  "chips": [
+   [
+    "check",
+    "Anyone can book; no student rate"
+   ],
+   [
+    "check",
+    "~CHF 2,000+/month: not a student budget"
+   ]
+  ],
+  "how": "Book online or in the City Pop app with a credit card; pay the first 8 weeks, the deposit and final cleaning up front",
+  "when": "Any time; check-in and check-out on Thursdays only; bookable up to 39 weeks ahead",
+  "rent": "CHF 475–590/week ≈ CHF 2,058–2,557/month all-incl. · studio 16–30 m²",
+  "wait": "No list: free units can be booked instantly",
+  "note": "Kreis 6 (Unterstrass). Furnished micro-apartment with kitchenette and own bath; bills and Wi-Fi included, cleaning and laundry extra via the app. Stay 4-52 weeks; same weekly rate for 4, 24 or 52 weeks (no long-stay or student discount seen, Dec 2026). Shortening a booking needs 6 weeks' notice, City Pop's approval and a fee.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "Pop S Compact 16 m² (CHF 475/week) to XL Deluxe 30 m² (CHF 590/week); 'Easy' variants slightly cheaper"
+   }
+  ],
+  "places": null,
+  "facts_other": [
+   "A 2025 portal ad gave 'from CHF 460/week' (homegate.ch)"
+  ],
+  "sources": [
+   "https://citypop.com/cities/zurich",
+   "https://citypop.com/booking/en/buildings/zurich",
+   "https://citypop.com/terms-conditions"
+  ]
+ },
+ {
+  "id": "coliving-city-pop-zurich-oerlikon-central",
+  "name": "City Pop Zurich Oerlikon Central",
+  "short": "City Pop Oerlikon C.",
+  "op": "City Pop",
+  "street": "Siewerdtstrasse 75, 8050 Zürich",
+  "url": "https://citypop.com/cities/zurich",
+  "ch": "market",
+  "ch_why": "Commercial serviced apartments booked online like a hotel stay; no selection.",
+  "chips": [
+   [
+    "check",
+    "Anyone can book; no student rate"
+   ],
+   [
+    "check",
+    "~CHF 2,000+/month: not a student budget"
+   ]
+  ],
+  "how": "Book online or in the City Pop app with a credit card; pay the first 8 weeks, the deposit and final cleaning up front",
+  "when": "Any time; check-in and check-out on Thursdays only; bookable up to 39 weeks ahead",
+  "rent": "CHF 505–690/week ≈ CHF 2,188–2,990/month all-incl. · studio 23–49 m²",
+  "wait": "No list: free units can be booked instantly",
+  "note": "Oerlikon. Furnished micro-apartment with kitchenette and own bath; bills and Wi-Fi included, cleaning and laundry extra via the app. Stay 4-52 weeks; same weekly rate for 4, 24 or 52 weeks (no long-stay or student discount seen, Dec 2026). Shortening a booking needs 6 weeks' notice, City Pop's approval and a fee.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "Pop M 23–24 m² from CHF 505/week to 2.5 rooms 49 m² CHF 690/week; most with balcony"
+   }
+  ],
+  "places": null,
+  "facts_other": [],
+  "sources": [
+   "https://citypop.com/cities/zurich",
+   "https://citypop.com/booking/en/buildings/zurich",
+   "https://citypop.com/terms-conditions"
+  ]
+ },
+ {
+  "id": "coliving-city-pop-oerlikon-towers",
+  "name": "City Pop Oerlikon Towers",
+  "short": "City Pop Towers",
+  "op": "City Pop",
+  "street": "Hagenholzstrasse 59, 8050 Zürich",
+  "url": "https://citypop.com/cities/zurich",
+  "ch": "market",
+  "ch_why": "Commercial serviced apartments booked online like a hotel stay; no selection.",
+  "chips": [
+   [
+    "check",
+    "Anyone can book; no student rate"
+   ],
+   [
+    "check",
+    "~CHF 2,000+/month: not a student budget"
+   ]
+  ],
+  "how": "Book online or in the City Pop app with a credit card; pay the first 8 weeks, the deposit and final cleaning up front",
+  "when": "Any time; check-in and check-out on Thursdays only; bookable up to 39 weeks ahead",
+  "rent": "CHF 520–720/week ≈ CHF 2,253–3,120/month all-incl. · studio 24–54 m²",
+  "wait": "No list: free units can be booked instantly",
+  "note": "Oerlikon, east of the station. Furnished micro-apartment with kitchenette and own bath; bills and Wi-Fi included, cleaning and laundry extra via the app. Stay 4-52 weeks; same weekly rate for 4, 24 or 52 weeks (no long-stay or student discount seen, Dec 2026). Shortening a booking needs 6 weeks' notice, City Pop's approval and a fee.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "Pop S Compact 24 m² CHF 520/week to 2.5 rooms 54 m² CHF 720/week"
+   }
+  ],
+  "places": null,
+  "facts_other": [],
+  "sources": [
+   "https://citypop.com/cities/zurich",
+   "https://citypop.com/booking/en/buildings/zurich",
+   "https://citypop.com/terms-conditions"
+  ]
+ },
+ {
+  "id": "coliving-city-pop-zurich-oerlikon-viktoriastrass",
+  "name": "City Pop Oerlikon Viktoria",
+  "short": "City Pop Viktoria",
+  "op": "City Pop",
+  "street": "Viktoriastrasse 29, 8057 Zürich",
+  "url": "https://citypop.com/cities/zurich",
+  "ch": "market",
+  "ch_why": "Commercial serviced apartments booked online like a hotel stay; no selection.",
+  "chips": [
+   [
+    "check",
+    "Anyone can book; no student rate"
+   ],
+   [
+    "check",
+    "~CHF 2,000+/month: not a student budget"
+   ]
+  ],
+  "how": "Book online or in the City Pop app with a credit card; pay the first 8 weeks, the deposit and final cleaning up front",
+  "when": "Any time; check-in and check-out on Thursdays only; bookable up to 39 weeks ahead",
+  "rent": "CHF 460–600/week ≈ CHF 1,993–2,600/month all-incl. · studio 22–35 m²",
+  "wait": "No list: free units can be booked instantly",
+  "note": "Cheapest City Pop in Zurich. Furnished micro-apartment with kitchenette and own bath; bills and Wi-Fi included, cleaning and laundry extra via the app. Stay 4-52 weeks; same weekly rate for 4, 24 or 52 weeks (no long-stay or student discount seen, Dec 2026). Shortening a booking needs 6 weeks' notice, City Pop's approval and a fee.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "Pop S 22 m² CHF 460–500/week; 2.5 rooms 35 m² CHF 600/week"
+   }
+  ],
+  "places": null,
+  "facts_other": [
+   "Called 'City Pop Zurich Oerlikon' on the city page and 'City Pop Oerlikon Viktoria' in the booking engine (citypop.com)"
+  ],
+  "sources": [
+   "https://citypop.com/cities/zurich",
+   "https://citypop.com/booking/en/buildings/zurich",
+   "https://citypop.com/terms-conditions"
+  ]
+ },
+ {
+  "id": "coliving-city-pop-baden-konnex",
+  "name": "City Pop Baden Konnex",
+  "short": "City Pop Baden",
+  "op": "City Pop",
+  "street": "Brown Boveri Strasse 7a, 5400 Baden",
+  "url": "https://citypop.com/cities/baden",
+  "ch": "market",
+  "ch_why": "Commercial serviced apartments booked online like a hotel stay; no selection.",
+  "chips": [
+   [
+    "check",
+    "Anyone can book; no student rate"
+   ],
+   [
+    "check",
+    "~CHF 1,600+/month, outside Zurich"
+   ]
+  ],
+  "how": "Book online or in the City Pop app with a credit card; pay the first 8 weeks, the deposit and final cleaning up front",
+  "when": "Any time; check-in and check-out on Thursdays only; bookable up to 39 weeks ahead",
+  "rent": "CHF 365–445/week ≈ CHF 1,582–1,928/month all-incl. · studio 22–33 m²",
+  "wait": "No list: free units can be booked instantly",
+  "note": "Next to Baden station (canton Aargau), about 15–20 min by train to Zürich HB. Furnished micro-apartment with kitchenette and own bath; bills and Wi-Fi included, cleaning and laundry extra via the app. Stay 4-52 weeks; same weekly rate for 4, 24 or 52 weeks (no long-stay or student discount seen, Dec 2026). Shortening a booking needs 6 weeks' notice, City Pop's approval and a fee.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "Pop S 22 m² CHF 365/week to Pop XL 33 m² CHF 445/week"
+   }
+  ],
+  "places": null,
+  "facts_other": [],
+  "sources": [
+   "https://citypop.com/cities/baden",
+   "https://citypop.com/terms-conditions"
+  ]
+ },
+ {
+  "id": "coliving-tomodomo-domo-central",
+  "name": "TomoDomo Domo Central",
+  "short": "Domo Central",
+  "op": "TomoDomo",
+  "street": "Leonhardstrasse 1, 8001 Zürich",
+  "url": "https://www.tomodomo.ch/our-communities",
+  "ch": "select",
+  "ch_why": "TomoDomo interviews every applicant for 'fit' before you may book a room.",
+  "chips": [
+   [
+    "no",
+    "Apparently no longer offered"
+   ]
+  ],
+  "how": "Not bookable now: Domo Central is missing from TomoDomo's community list and its page redirects to an empty 'central-old' page",
+  "when": "Not published on the website",
+  "rent": "Not published any more · earlier: from CHF 1,436 all-incl. (guide) and CHF 1,595 for a 16 m² room (portal ad)",
+  "wait": "Not listed (TomoDomo website, Dec 2026)",
+  "note": "Former Hotel Leoneck at Central, about 5 min walk from ETH/UZH Zentrum; coliving rooms with four shared kitchens. Treat as closed unless TomoDomo confirms otherwise (the FAQ still mentions Central with month-to-month notice).",
+  "rooms": [
+   {
+    "kind": "unk",
+    "note": "Former hotel rooms; a 16 m² room was advertised earlier"
+   }
+  ],
+  "places": null,
+  "facts_other": [
+   "Converted former Hotel Leoneck with four shared kitchens (comparis.ch listing)",
+   "Coliving guide quoted from CHF 1,436/month incl. weekly cleaning, utilities and internet (holafly.com)",
+   "Portal ad: 16 m² room CHF 1,595/month (comparis.ch)"
+  ],
+  "sources": [
+   "https://www.tomodomo.ch/our-communities",
+   "https://www.tomodomo.ch/how-it-works",
+   "https://www.tomodomo.ch/central",
+   "https://en.comparis.ch/immobilien/marktplatz/details/show/33607450",
+   "https://esim.holafly.com/digital-nomad/coliving-zurich/"
+  ]
+ },
+ {
+  "id": "coliving-tomodomo-tenna",
+  "name": "TomoDomo Tenna",
+  "short": "TomoDomo Tenna",
+  "op": "TomoDomo",
+  "street": "Hamelirainstrasse 3, 8302 Kloten",
+  "url": "https://www.tomodomo.ch/tenna",
+  "ch": "select",
+  "ch_why": "You send a video application or have an intro call and a personal interview; TomoDomo decides if it's a 'match'.",
+  "chips": [
+   [
+    "check",
+    "Anyone; no student rate"
+   ],
+   [
+    "check",
+    "~CHF 1,600+/month, in Kloten"
+   ]
+  ],
+  "how": "Choose Tenna on tomodomo.ch, send a video application or book an intro call (reply within 3 days), then pick and book a room",
+  "when": "Any time; immediate move-in often possible",
+  "rent": "from CHF 1,599/month all-incl. (Alpeggio Suite 28 m² from CHF 1,679) + about CHF 15/month shared budget · suite with own bath, shared kitchen",
+  "wait": "No list; 1 room shown available (website, Dec 2026)",
+  "note": "62 furnished suites, 66 residents, 4 shared kitchens, coworking lobby; 1 min from Kloten station, 15 min by train to Zürich HB. Minimum 2 months, 2 months' notice. Deposit CHF 600 + service fee CHF 279 + final cleaning CHF 165. Residents mostly 26–36; no student discount published. Residence registration possible.",
+  "rooms": [
+   {
+    "kind": "part",
+    "note": "62 suites (Alpeggio, Primavera, Estate Double, Piz Beverin), e.g. 28 m² with private bath; 4 shared kitchens"
+   }
+  ],
+  "places": 66,
+  "facts_other": [
+   "Address Hamelirainstrasse 3, 8302 Kloten and CHF 1,599 from a portal ad by TomoDomo GmbH (homegate.ch)",
+   "Another ad showed a Tenna room at CHF 1,495 (comparis.ch)"
+  ],
+  "sources": [
+   "https://www.tomodomo.ch/tenna",
+   "https://www.tomodomo.ch/our-communities",
+   "https://www.tomodomo.ch/how-it-works",
+   "https://www.homegate.ch/rent/4002895135"
+  ]
+ },
+ {
+  "id": "coliving-the-flag-z-rich",
+  "name": "THE FLAG Zürich",
+  "short": "THE FLAG",
+  "op": "THE FLAG (hotel)",
+  "street": "Baslerstrasse 100, 8048 Zürich",
+  "url": "https://hotel.the-flag.de/en/zurich",
+  "ch": "market",
+  "ch_why": "3-star hotel with serviced long-stay rooms; book online like a hotel.",
+  "chips": [
+   [
+    "check",
+    "Anyone; hotel, not student housing"
+   ],
+   [
+    "no",
+    "~CHF 2,400+/month, no kitchen"
+   ]
+  ],
+  "how": "Book on the-flag.de (the long-stay rate appears for 30+ nights) or by e-mail; also listed on HousingAnywhere",
+  "when": "Any time; free cancellation of long stays until 14 days before arrival",
+  "rent": "Hotel from CHF 95/night; reduced long-stay rate (30+ nights) not published · HousingAnywhere: CHF 2,433–3,300 (18 m²) to CHF 5,103–5,800 (30 m²) per month",
+  "wait": "No list; hotel availability",
+  "note": "Hotel rooms 18–30 m² with own bath, no kitchen (kettle, fridge, microwave on request); breakfast, weekly cleaning and linen for 30+ nights, gym, coworking, rooftop terrace. No minimum stay. No student discount; not realistic on a student budget.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "Hotel rooms and lofts 18–30+ m², own bath, no kitchen"
+   }
+  ],
+  "places": null,
+  "facts_other": [
+   "HousingAnywhere lists it as 'student accommodation' with studios CHF 2,433–5,800/month and 'no kitchen' (housinganywhere.com)"
+  ],
+  "sources": [
+   "https://hotel.the-flag.de/en/zurich",
+   "https://hotel.the-flag.de/en/zurich/faq",
+   "https://hotel.the-flag.de/en/longstay",
+   "https://housinganywhere.com/s/Zurich--Switzerland/student-accommodation/the-flag-zurich-1045263"
+  ]
+ },
+ {
+  "id": "coliving-bavivi-z-rich",
+  "name": "bavivi Zürich",
+  "short": "bavivi",
+  "op": "bavivi AG",
+  "street": "No fixed house; current room: Singlistrasse 2, 8049 Zürich (office Pfingstweidstrasse 106d, 8005 Zürich)",
+  "url": "https://www.bavivi.com/",
+  "ch": "market",
+  "ch_why": "Rooms in individual furnished flat-shares advertised on flatfox; you apply per room.",
+  "chips": [
+   [
+    "check",
+    "Anyone; ads name students"
+   ],
+   [
+    "check",
+    "~CHF 1,640+/month per WG room"
+   ]
+  ],
+  "how": "Apply for a listed room via bavivi's flatfox page or contact bavivi (Calendly or contact form)",
+  "when": "Rooms advertised as flats are set up; Singlistrasse 2 from 1 Feb 2027",
+  "rent": "Singlistrasse 2: CHF 1,640/month (flatfox price; the ad title says CHF 2,200 excl. utilities) · 25 m² room in a 4-room WG",
+  "wait": "No list; 1 room advertised in Zurich (flatfox, Dec 2026)",
+  "note": "Not a residence: bavivi rents rooms in ordinary flats it furnishes as WGs (fibre internet, monthly cleaning of shared areas, 'all-inclusive'). Ads target people 28–35 plus students. First month's rent and a deposit (amount not published) before key handover. The earlier address Bühlstrasse 10 was a real bavivi WG, but its ad is archived.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "Rooms 22–28 m² in 3–4-room flat-shares, shared kitchen and bath"
+   }
+  ],
+  "parts": [
+   {
+    "name": "Singlistrasse 2, 8049 Zürich",
+    "note": "4-room WG, 25 m² room, CHF 1,640, from 1 Feb 2027 (active ad)"
+   },
+   {
+    "name": "Bühlstrasse 10, 8055 Zürich",
+    "note": "4-room WG, rooms 25–27 m², CHF 1,710 (ad archived)"
+   },
+   {
+    "name": "Gotthelfstrasse 48, 8003 Zürich",
+    "note": "3-room WG, rooms 22–28 m², CHF 1,820 (ad removed)"
+   }
+  ],
+  "places": null,
+  "facts_other": [
+   "bavivi AG flatfox listings: Singlistrasse 2 active, Bühlstrasse 10 archived, Gotthelfstrasse 48 removed (flatfox.ch, Dec 2026)",
+   "Homepage shows only Bühlstrasse 10 as a Zurich listing; the other cards are template placeholders (bavivi.com)",
+   "Company working since 2024, 12 staff (bavivi.com/about)"
+  ],
+  "sources": [
+   "https://www.bavivi.com/",
+   "https://www.bavivi.com/legal/imprint",
+   "https://www.bavivi.com/legal/terms",
+   "https://flatfox.ch/de/bavivi/listings/",
+   "https://flatfox.ch/en/flat/singlistrasse-2-8049-zurich/86581324/",
+   "https://flatfox.ch/en/flat/buhlstrasse-10-8055-zurich/85594092",
+   "https://flatfox.ch/en/flat/gotthelfstrasse-48-8003-zurich/85570593"
+  ]
+ }
+]

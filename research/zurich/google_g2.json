@@ -1,0 +1,640 @@
+[
+ {
+  "id": "woko-kellerweg-2",
+  "listing": null,
+  "maps_url": null,
+  "rating": "No Google listing",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "no listing for the house itself, so no reviews (searched address and \"WOKO\"/\"student housing\" + address; Google only knows the plain address)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": [
+   "Moussonstrasse 16 (apartment complex, 4.7 ★ (16), shown in student-housing results; may be a student house)",
+   "Studentenwohnheim I (OST), Oberseestrasse 99, Rapperswil (4.4 ★ (28)); master only has OST Eichwies",
+   "betahouse Self-Check In Hostel (student housing center, 3.2 ★ (87), no address shown)"
+  ]
+ },
+ {
+  "id": "woko-kirchgasse-36",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-leonhardshalde-15-17-19",
+  "listing": null,
+  "maps_url": null,
+  "rating": "No Google listing",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "no listing for the house itself, so no reviews (searched \"student housing\" + address; no listing at this address)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-lerchenhalde-37-43",
+  "listing": null,
+  "maps_url": null,
+  "rating": "No Google listing",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "no listing for the house itself, so no reviews (searched \"student housing\" + address; no listing at this address)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-lerchenrain-7-13",
+  "listing": null,
+  "maps_url": null,
+  "rating": "No Google listing",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "no listing for the house itself, so no reviews (searched \"student housing\" + address; no listing at this address)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-max-bill-platz-11-15",
+  "listing": null,
+  "maps_url": null,
+  "rating": "No Google listing",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "no listing for the house itself, so no reviews (searched \"student housing\" + address; no listing at this address)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-meierhofstrasse-1-3",
+  "listing": "Studentenwohnheim (Condominium complex, Meierhofstrasse 3, 8820 Wädenswil)",
+  "maps_url": "https://www.google.com/maps/place/Studentenwohnheim/data=!4m7!3m6!1s0x479aaf5c6b6e91b5:0xec1050f4a23a468f!8m2!3d47.2251314!4d8.6784251!16s%2Fg%2F11t85zt2dh",
+  "rating": "1.0 ★ (1)",
+  "rev": {
+   "good": [],
+   "bad": [
+    "One resident says people smoke weed and cigarettes all the time",
+    "Calls it a horrible place to live"
+   ],
+   "basis": "only 1 written review (of 1 rating), about 2 years ago."
+  },
+  "raw": [
+   {
+    "stars": 1,
+    "age": "2 years ago",
+    "text": "People are smoking weed / cigarettes all the time. It's literally living with junkies. Horrible place to live."
+   }
+  ],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-meierwiesenstrasse-62",
+  "listing": "WOKO (Apartment building, Meierwiesenstrasse 62)",
+  "maps_url": "https://www.google.com/maps/place/WOKO/data=!4m7!3m6!1s0x47900b002f1c8025:0x6d46ebd9f38d4bec!8m2!3d47.394591!4d8.4905041!16s%2Fg%2F11zyvlsdyf",
+  "rating": "No reviews yet",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "listing exists but has no ratings or reviews."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-meierwiesenstrasse-68",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-m-nstergasse-25",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-nelkenstrasse-11",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-obertor-32",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-pflanzschulstrasse-6a",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-rebh-sliweg-1-3-5",
+  "listing": null,
+  "maps_url": null,
+  "rating": "No Google listing",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "no listing for the house itself, so no reviews (searched \"student housing\" + address; no listing at this address)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-riedtli-siedlung",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-r-ntgenstrasse-86",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-r-tihofstrasse-48",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-schaffhauserstrasse-133",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-sch-nleinstrasse-14",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-siedlung-sonnenhalde",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-sonneggstrasse-17",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-sonneggstrasse-23",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-sonneggstrasse-27",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-sophienstrasse-1",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-stettbachstrasse-36-38",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-st-blistrasse-7",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-talhofweg-20",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-tannenrauchstrasse-35",
+  "listing": null,
+  "maps_url": null,
+  "rating": "No Google listing",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "no listing for the house itself, so no reviews (searched \"student housing\" + address; no listing at this address)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-technikumstrasse-36",
+  "listing": "Studierendenwohnheim Türmlihuus (Student dormitory, Technikumstrasse 36, Winterthur)",
+  "maps_url": "https://www.google.com/maps/place/Studierendenwohnheim+T%C3%BCrmlihuus/data=!4m7!3m6!1s0x479a994e1978a83f:0x6abecddf108bfe45!8m2!3d47.4979469!4d8.7289572!16s%2Fg%2F11j4ttyqhw",
+  "rating": "5.0 ★ (8)",
+  "rev": {
+   "good": [
+    "Great atmosphere; easy to meet people, good for newcomers to Switzerland",
+    "Own house bar and parties",
+    "Private space when you want it, company when you want it"
+   ],
+   "bad": [
+    "No complaints in the reviews",
+    "Reviews are few and mostly old"
+   ],
+   "basis": "all 3 written reviews (of 8 ratings, all 5 stars), mostly 4-6 years old; newest rating about a year ago."
+  },
+  "raw": [
+   {
+    "stars": 5,
+    "age": "6 years ago",
+    "text": "Lived here 6 months, best shared-living experience in Europe; fun, own private moments but people around if you want."
+   },
+   {
+    "stars": 5,
+    "age": "6 years ago",
+    "text": "Lived there 2 years and love it; very good atmosphere, great to meet people if new to Switzerland; bar and awesome parties."
+   },
+   {
+    "stars": 5,
+    "age": "4 years ago",
+    "text": "(German, dialect) I live here and it's cool."
+   }
+  ],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-turnerstrasse-21",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-ueberlandstrasse-17",
+  "listing": null,
+  "maps_url": null,
+  "rating": "No Google listing",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "no listing for the house itself, so no reviews (searched \"student housing\" + address; no listing at this address)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-uetlibergstrasse-111-111a-111b",
+  "listing": null,
+  "maps_url": null,
+  "rating": "No Google listing",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "no listing for the house itself, so no reviews (searched address, \"Studentenhaus\"/\"student housing\" + address; Google only knows the plain address)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-wildbachstrasse-18",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-witellikerstrasse-20",
+  "listing": null,
+  "maps_url": null,
+  "rating": "No Google listing",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "no listing for the house itself, so no reviews (searched \"student housing\" + address; no listing at this address)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-zederstrasse-12",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-z-richbergstrasse-27",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-z-richbergstrasse-24",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "woko-schaffhauserstrasse-560-562-planned",
+  "listing": null,
+  "maps_url": null,
+  "rating": "No Google listing",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "no listing for the house itself, so no reviews (house is still planned; no listing found)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "juwo-algierstrasse-6",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "juwo-asternweg-4",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "juwo-breitensteinstrasse-7",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "juwo-enzianweg-5",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "juwo-friesstrasse-35",
+  "listing": null,
+  "maps_url": null,
+  "rating": "not checked",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "not checked (small house under 30 places, skipped to save time)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ }
+]

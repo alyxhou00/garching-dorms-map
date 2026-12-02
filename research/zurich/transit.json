@@ -1,0 +1,3882 @@
+{
+ "woko-alte-landstrasse-98": {
+  "conn": {
+   "door": 29,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Zollikon, Beugi",
+     "time": "3 min"
+    },
+    {
+     "kind": "bus",
+     "line": "912",
+     "text": "Zollikon, Beugi → Bellevue",
+     "time": "14 min",
+     "color": "#ffffff"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Bellevue → ETH/Universitätsspital",
+     "time": "5 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 47
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 36
+   }
+  ]
+ },
+ "woko-altstetterstrasse-183": {
+  "conn": {
+   "door": 35,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Lindenplatz",
+     "time": "5 min"
+    },
+    {
+     "kind": "bus",
+     "line": "80",
+     "text": "Lindenplatz → Zürich Altstetten, Bahnhof",
+     "time": "2 min",
+     "color": "#cbcfb3"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Zürich Altstetten",
+     "time": "4 min"
+    },
+    {
+     "kind": "s",
+     "line": "S11",
+     "text": "Zürich Altstetten → Zürich HB",
+     "time": "6 min",
+     "color": "#039"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bahnhofplatz/HB",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
+     "time": "6 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 24
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 28
+   }
+  ]
+ },
+ "woko-altstetterstrasse-336": {
+  "conn": {
+   "door": 31,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Albisriederdörfli",
+     "time": "2 min"
+    },
+    {
+     "kind": "bus",
+     "line": "67",
+     "text": "Albisriederdörfli → Zürich Wiedikon, Bahnhof",
+     "time": "10 min",
+     "color": "#ffffff"
+    },
+    {
+     "kind": "tram",
+     "line": "14",
+     "text": "Zürich Wiedikon, Bahnhof → ETH/Universitätsspital",
+     "time": "13 min",
+     "color": "#008dc5"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 25
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 29
+   }
+  ]
+ },
+ "woko-am-wasser-6-15": {
+  "conn": {
+   "door": 37,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Dübendorf, Neugut Süd",
+     "time": "5 min"
+    },
+    {
+     "kind": "bus",
+     "line": "759",
+     "text": "Dübendorf, Neugut Süd → Altried",
+     "time": "2 min",
+     "color": "#ffffff"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Altried → Haldenbach",
+     "time": "19 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "4 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 35
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 21
+   }
+  ]
+ },
+ "woko-badenerstrasse-280": {
+  "conn": {
+   "door": 25,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Zypressenstrasse",
+     "time": "1 min"
+    },
+    {
+     "kind": "tram",
+     "line": "3",
+     "text": "Zypressenstrasse → Kunsthaus",
+     "time": "16 min",
+     "color": "#00892f"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Kunsthaus → ETH/Universitätsspital",
+     "time": "3 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 26
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 22
+   }
+  ]
+ },
+ "woko-bahnhaldenstrasse-9-11": {
+  "conn": {
+   "door": 29,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Seebacherplatz",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "768",
+     "text": "Seebacherplatz → Zürich Oerlikon, Bahnhof Ost",
+     "time": "3 min",
+     "color": "#ffffff"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Zürich Oerlikon, Bahnhof Ost → Haldenbach",
+     "time": "15 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "4 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 20
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 11
+   }
+  ]
+ },
+ "woko-blumenfeldstrasse-104": {
+  "conn": {
+   "door": 37,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Blumenfeldstrasse",
+     "time": "6 min"
+    },
+    {
+     "kind": "bus",
+     "line": "61",
+     "text": "Blumenfeldstrasse → Sternen Oerlikon",
+     "time": "13 min",
+     "color": "#a9a39b"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Sternen Oerlikon → Haldenbach",
+     "time": "13 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "4 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 19
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 24
+   }
+  ]
+ },
+ "woko-bl-tenstrasse-17": {
+  "conn": {
+   "door": 18,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Berninaplatz",
+     "time": "3 min"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Berninaplatz → Haldenbach",
+     "time": "11 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "4 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 23
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 11
+   }
+  ]
+ },
+ "woko-brauerstrasse-99": {
+  "conn": {
+   "door": 22,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Bäckeranlage",
+     "time": "3 min"
+    },
+    {
+     "kind": "bus",
+     "line": "31",
+     "text": "Bäckeranlage → Kunsthaus",
+     "time": "12 min",
+     "color": "#a5a2c6"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Kunsthaus → ETH/Universitätsspital",
+     "time": "3 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 27
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 22
+   }
+  ]
+ },
+ "woko-bucheggstrasse-4-12": {
+  "conn": {
+   "door": 21,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Rosengartenstrasse",
+     "time": "5 min"
+    },
+    {
+     "kind": "bus",
+     "line": "46",
+     "text": "Rosengartenstrasse → Central",
+     "time": "8 min",
+     "color": "#c1d59f"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Central → ETH/Universitätsspital",
+     "time": "4 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 19
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 19
+   }
+  ]
+ },
+ "woko-dolderstrasse-39": {
+  "conn": {
+   "door": 19,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Hottingerplatz",
+     "time": "6 min"
+    },
+    {
+     "kind": "tram",
+     "line": "3",
+     "text": "Hottingerplatz → Kunsthaus",
+     "time": "1 min",
+     "color": "#00892f"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Kunsthaus → ETH/Universitätsspital",
+     "time": "3 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 30
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 33
+   }
+  ]
+ },
+ "woko-genossenschaftstrasse-13-18": {
+  "conn": {
+   "door": 30,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Riedbach",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "787",
+     "text": "Riedbach → Zürich Oerlikon, Bahnhof Ost",
+     "time": "3 min",
+     "color": "#ffffff"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Zürich Oerlikon, Bahnhof Ost → Haldenbach",
+     "time": "15 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "4 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 25
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 8
+   }
+  ]
+ },
+ "woko-hochstrasse-108": {
+  "conn": {
+   "door": 13,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Kirche Fluntern",
+     "time": "5 min"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Kirche Fluntern → ETH/Universitätsspital",
+     "time": "5 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 29
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 26
+   }
+  ]
+ },
+ "woko-kirchgasse-36": {
+  "conn": {
+   "door": 11,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Kunsthaus",
+     "time": "5 min"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Kunsthaus → ETH/Universitätsspital",
+     "time": "3 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 29
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 27
+   }
+  ]
+ },
+ "woko-m-nstergasse-25": {
+  "conn": {
+   "door": 11,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Rathaus",
+     "time": "2 min"
+    },
+    {
+     "kind": "tram",
+     "line": "4",
+     "text": "Rathaus → Central",
+     "time": "2 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Central → ETH/Universitätsspital",
+     "time": "3 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 23
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 26
+   }
+  ]
+ },
+ "woko-schaffhauserstrasse-133": {
+  "conn": {
+   "door": 51,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Winterthur, Friedhof",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "3",
+     "text": "Winterthur, Friedhof → Winterthur, Hauptbahnhof",
+     "time": "10 min",
+     "color": "#12a537"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Winterthur",
+     "time": "5 min"
+    },
+    {
+     "kind": "s",
+     "line": "S12",
+     "text": "Winterthur → Zürich Stadelhofen",
+     "time": "16 min",
+     "color": "#039"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bellevue",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Bellevue → ETH/Universitätsspital",
+     "time": "5 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 62
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 49
+   }
+  ]
+ },
+ "woko-st-blistrasse-7": {
+  "conn": {
+   "door": 7,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Winkelriedstrasse",
+     "time": "3 min"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Winkelriedstrasse → Haldenbach",
+     "time": "0 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "4 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 23
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 20
+   }
+  ]
+ },
+ "woko-talhofweg-20": {
+  "conn": {
+   "door": 52,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Winterthur, Oberfeld",
+     "time": "5 min"
+    },
+    {
+     "kind": "bus",
+     "line": "2",
+     "text": "Winterthur, Oberfeld → Winterthur, Museumstrasse/HB",
+     "time": "6 min",
+     "color": "#e30513"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Winterthur",
+     "time": "5 min"
+    },
+    {
+     "kind": "s",
+     "line": "S23",
+     "text": "Winterthur → Zürich HB",
+     "time": "20 min",
+     "color": "#039"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bahnhofstrasse/HB",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Bahnhofstrasse/HB → ETH/Universitätsspital",
+     "time": "6 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 54
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 41
+   }
+  ]
+ },
+ "woko-zederstrasse-12": {
+  "conn": {
+   "door": 9,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Platte",
+     "time": "4 min"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Platte → ETH/Universitätsspital",
+     "time": "2 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 24
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 27
+   }
+  ]
+ },
+ "woko-schaffhauserstrasse-560-562-planned": {
+  "conn": {
+   "door": 30,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Ettenfeld",
+     "time": "2 min"
+    },
+    {
+     "kind": "bus",
+     "line": "768",
+     "text": "Ettenfeld → Zürich Oerlikon, Bahnhof Ost",
+     "time": "6 min",
+     "color": "#ffffff"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Zürich Oerlikon, Bahnhof Ost → Haldenbach",
+     "time": "15 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "4 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 26
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 12
+   }
+  ]
+ },
+ "juwo-algierstrasse-6": {
+  "conn": {
+   "door": 32,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Rautistrasse",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "80",
+     "text": "Rautistrasse → Zürich Altstetten, Bahnhof",
+     "time": "3 min",
+     "color": "#cbcfb3"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Zürich Altstetten",
+     "time": "4 min"
+    },
+    {
+     "kind": "s",
+     "line": "S19",
+     "text": "Zürich Altstetten → Zürich HB",
+     "time": "5 min",
+     "color": "#039"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bahnhofplatz/HB",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
+     "time": "6 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 24
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 28
+   }
+  ]
+ },
+ "juwo-asternweg-4": {
+  "conn": {
+   "door": 20,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Berninaplatz",
+     "time": "5 min"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Berninaplatz → ETH/Universitätsspital",
+     "time": "12 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 25
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 13
+   }
+  ]
+ },
+ "juwo-breitensteinstrasse-7": {
+  "conn": {
+   "door": 24,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Rosengartenstrasse",
+     "time": "8 min"
+    },
+    {
+     "kind": "bus",
+     "line": "46",
+     "text": "Rosengartenstrasse → Central",
+     "time": "8 min",
+     "color": "#c1d59f"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Central → ETH/Universitätsspital",
+     "time": "4 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 16
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 22
+   }
+  ]
+ },
+ "juwo-enzianweg-5": {
+  "conn": {
+   "door": 33,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Freihofstrasse",
+     "time": "2 min"
+    },
+    {
+     "kind": "tram",
+     "line": "2",
+     "text": "Freihofstrasse → Bellevue",
+     "time": "17 min",
+     "color": "#e20a16"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Bellevue → ETH/Universitätsspital",
+     "time": "5 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 25
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 24
+   }
+  ]
+ },
+ "juwo-friesstrasse-35": {
+  "conn": {
+   "door": 24,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Zürich Oerlikon, Bahnhof Ost",
+     "time": "5 min"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Zürich Oerlikon, Bahnhof Ost → ETH/Universitätsspital",
+     "time": "16 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 21
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 6
+   }
+  ]
+ },
+ "juwo-haus-eber-herdernstrasse-56": {
+  "conn": {
+   "door": 29,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Herdernstrasse",
+     "time": "5 min"
+    },
+    {
+     "kind": "bus",
+     "line": "31",
+     "text": "Herdernstrasse → Kunsthaus",
+     "time": "17 min",
+     "color": "#a5a2c6"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Kunsthaus → ETH/Universitätsspital",
+     "time": "3 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 27
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 24
+   }
+  ]
+ },
+ "juwo-m-llerstrasse-65-67": {
+  "conn": {
+   "door": 20,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Stauffacher",
+     "time": "6 min"
+    },
+    {
+     "kind": "tram",
+     "line": "14",
+     "text": "Stauffacher → ETH/Universitätsspital",
+     "time": "11 min",
+     "color": "#008dc5"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 28
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 24
+   }
+  ]
+ },
+ "juwo-neumattstrasse-4": {
+  "conn": {
+   "door": 34,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Dietikon",
+     "time": "7 min"
+    },
+    {
+     "kind": "s",
+     "line": "S19",
+     "text": "Dietikon → Zürich HB",
+     "time": "11 min",
+     "color": "#039"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bahnhofplatz/HB",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
+     "time": "6 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 32
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 33
+   }
+  ]
+ },
+ "juwo-neumattstrasse-8": {
+  "conn": {
+   "door": 34,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Dietikon",
+     "time": "7 min"
+    },
+    {
+     "kind": "s",
+     "line": "S19",
+     "text": "Dietikon → Zürich HB",
+     "time": "11 min",
+     "color": "#039"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bahnhofplatz/HB",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
+     "time": "6 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 32
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 33
+   }
+  ]
+ },
+ "juwo-oerlikonerstrasse-75": {
+  "conn": {
+   "door": 19,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Berninaplatz",
+     "time": "4 min"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Berninaplatz → ETH/Universitätsspital",
+     "time": "12 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 24
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 12
+   }
+  ]
+ },
+ "juwo-parkring-27": {
+  "conn": {
+   "door": 20,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Zürich Enge, Bahnhof",
+     "time": "4 min"
+    },
+    {
+     "kind": "tram",
+     "line": "8",
+     "text": "Zürich Enge, Bahnhof → Bellevue",
+     "time": "5 min",
+     "color": "#a8b51f"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Bellevue → ETH/Universitätsspital",
+     "time": "5 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 31
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 23
+   }
+  ]
+ },
+ "juwo-pfirsichstrasse-5": {
+  "conn": {
+   "door": 15,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Röslistrasse",
+     "time": "6 min"
+    },
+    {
+     "kind": "tram",
+     "line": "7",
+     "text": "Röslistrasse → Haldenegg",
+     "time": "3 min",
+     "color": "#000000"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Haldenegg → ETH/Universitätsspital",
+     "time": "2 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 21
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 19
+   }
+  ]
+ },
+ "juwo-r-telstrasse-48": {
+  "conn": {
+   "door": 19,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Lettenstrasse",
+     "time": "6 min"
+    },
+    {
+     "kind": "bus",
+     "line": "46",
+     "text": "Lettenstrasse → Central",
+     "time": "5 min",
+     "color": "#c1d59f"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Central → ETH/Universitätsspital",
+     "time": "4 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 21
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 19
+   }
+  ]
+ },
+ "juwo-rothstrasse-1": {
+  "conn": {
+   "door": 17,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Schaffhauserplatz",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "7",
+     "text": "Schaffhauserplatz → Haldenegg",
+     "time": "4 min",
+     "color": "#000000"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Haldenegg → ETH/Universitätsspital",
+     "time": "2 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 21
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 19
+   }
+  ]
+ },
+ "juwo-sihlamtsstrasse-15": {
+  "conn": {
+   "door": 21,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Stockerstrasse",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "13",
+     "text": "Stockerstrasse → Bahnhofstrasse/HB",
+     "time": "4 min",
+     "color": "#ffc100"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Bahnhofstrasse/HB → ETH/Universitätsspital",
+     "time": "6 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 31
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 26
+   }
+  ]
+ },
+ "juwo-sihlhallenstrasse-33": {
+  "conn": {
+   "door": 21,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Militär-/Langstrasse",
+     "time": "3 min"
+    },
+    {
+     "kind": "bus",
+     "line": "31",
+     "text": "Militär-/Langstrasse → Kunsthaus",
+     "time": "11 min",
+     "color": "#a5a2c6"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Kunsthaus → ETH/Universitätsspital",
+     "time": "3 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 24
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 24
+   }
+  ]
+ },
+ "juwo-steinackerweg-14": {
+  "conn": {
+   "door": 33,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Goldackerweg",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "80",
+     "text": "Goldackerweg → Triemli",
+     "time": "2 min",
+     "color": "#cbcfb3"
+    },
+    {
+     "kind": "tram",
+     "line": "14",
+     "text": "Triemli → ETH/Universitätsspital",
+     "time": "22 min",
+     "color": "#008dc5"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 29
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 33
+   }
+  ]
+ },
+ "campus-student-village-eth-h-nggerberg-hwo": {
+  "conn": {
+   "door": 25,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop ETH Hönggerberg",
+     "time": "6 min"
+    },
+    {
+     "kind": "bus",
+     "line": "E",
+     "text": "ETH Hönggerberg → ETH/Universitätsspital",
+     "time": "16 min",
+     "color": "#ffffff"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 3
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 22
+   }
+  ]
+ },
+ "campus-livingscience-hww-h-nggerberg": {
+  "conn": {
+   "door": 25,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop ETH Hönggerberg",
+     "time": "6 min"
+    },
+    {
+     "kind": "bus",
+     "line": "E",
+     "text": "ETH Hönggerberg → ETH/Universitätsspital",
+     "time": "16 min",
+     "color": "#ffffff"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 3
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 22
+   }
+  ]
+ },
+ "other-wohngruppe-arche-pro-filia": {
+  "conn": {
+   "door": 19,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Lettenstrasse",
+     "time": "6 min"
+    },
+    {
+     "kind": "bus",
+     "line": "46",
+     "text": "Lettenstrasse → Central",
+     "time": "5 min",
+     "color": "#c1d59f"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Central → ETH/Universitätsspital",
+     "time": "4 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 18
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 18
+   }
+  ]
+ },
+ "other-pension-villa-laetitia": {
+  "conn": {
+   "door": 7,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "7 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 19
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 25
+   }
+  ]
+ },
+ "coliving-city-pop-zurich-oerlikon-central": {
+  "conn": {
+   "door": 25,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Hallenbad Oerlikon",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "62",
+     "text": "Hallenbad Oerlikon → Sternen Oerlikon",
+     "time": "2 min",
+     "color": "#cac0b6"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Sternen Oerlikon → Haldenbach",
+     "time": "13 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "4 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 25
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 8
+   }
+  ]
+ },
+ "coliving-city-pop-oerlikon-towers": {
+  "conn": {
+   "door": 26,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Leutschenbach",
+     "time": "5 min"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Leutschenbach → ETH/Universitätsspital",
+     "time": "18 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 22
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 6
+   }
+  ]
+ },
+ "woko-b-chlerstrasse-44-46": {
+  "conn": {
+   "door": 33,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Zehntenhausplatz",
+     "time": "6 min"
+    },
+    {
+     "kind": "bus",
+     "line": "61",
+     "text": "Zehntenhausplatz → Sternen Oerlikon",
+     "time": "9 min",
+     "color": "#a9a39b"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Sternen Oerlikon → Haldenbach",
+     "time": "13 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "4 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 15
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 20
+   }
+  ]
+ },
+ "woko-b-lachhof-1-3": {
+  "conn": {
+   "door": 20,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Berninaplatz",
+     "time": "5 min"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Berninaplatz → ETH/Universitätsspital",
+     "time": "12 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 25
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 13
+   }
+  ]
+ },
+ "woko-b-lachstrasse-1-11": {
+  "conn": {
+   "door": 20,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Tierspital",
+     "time": "6 min"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Tierspital → ETH/Universitätsspital",
+     "time": "11 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 24
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 14
+   }
+  ]
+ },
+ "woko-b-rglistrasse-21-23": {
+  "conn": {
+   "door": 48,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Winterthur, Hinterwiesli",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "2",
+     "text": "Winterthur, Hinterwiesli → Winterthur, Museumstrasse/HB",
+     "time": "3 min",
+     "color": "#e30513"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Winterthur",
+     "time": "5 min"
+    },
+    {
+     "kind": "s",
+     "line": "S23",
+     "text": "Winterthur → Zürich HB",
+     "time": "20 min",
+     "color": "#039"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bahnhofstrasse/HB",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Bahnhofstrasse/HB → ETH/Universitätsspital",
+     "time": "6 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 50
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 37
+   }
+  ]
+ },
+ "woko-caesar-ritz-strasse-1-7": {
+  "conn": {
+   "door": 33,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Holzerhurd",
+     "time": "6 min"
+    },
+    {
+     "kind": "bus",
+     "line": "32",
+     "text": "Holzerhurd → Bucheggplatz",
+     "time": "12 min",
+     "color": "#ccb2d1"
+    },
+    {
+     "kind": "tram",
+     "line": "17",
+     "text": "Bucheggplatz → Schaffhauserplatz",
+     "time": "2 min",
+     "color": "#8e224d"
+    },
+    {
+     "kind": "tram",
+     "line": "7",
+     "text": "Schaffhauserplatz → Haldenegg",
+     "time": "4 min",
+     "color": "#000000"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Haldenegg → ETH/Universitätsspital",
+     "time": "2 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 17
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 23
+   }
+  ]
+ },
+ "woko-chorgasse-7": {
+  "conn": {
+   "door": 11,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Neumarkt",
+     "time": "3 min"
+    },
+    {
+     "kind": "bus",
+     "line": "31",
+     "text": "Neumarkt → Kunsthaus",
+     "time": "1 min",
+     "color": "#a5a2c6"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Kunsthaus → ETH/Universitätsspital",
+     "time": "3 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 23
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 24
+   }
+  ]
+ },
+ "woko-culmannstrasse-26": {
+  "conn": {
+   "door": 5,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "5 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 22
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 23
+   }
+  ]
+ },
+ "woko-eckstrasse-12": {
+  "conn": {
+   "door": 48,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Winterthur, Brunngasse",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "3",
+     "text": "Winterthur, Brunngasse → Winterthur, Hauptbahnhof",
+     "time": "7 min",
+     "color": "#12a537"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Winterthur",
+     "time": "5 min"
+    },
+    {
+     "kind": "s",
+     "line": "S12",
+     "text": "Winterthur → Zürich Stadelhofen",
+     "time": "16 min",
+     "color": "#039"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bellevue",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Bellevue → ETH/Universitätsspital",
+     "time": "5 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 53
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 40
+   }
+  ]
+ },
+ "woko-eduard-steiner-strasse-7": {
+  "conn": {
+   "door": 44,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Winterthur, Brühleck",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "7",
+     "text": "Winterthur, Brühleck → Winterthur, Hauptbahnhof",
+     "time": "3 min",
+     "color": "#e73089"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Winterthur",
+     "time": "5 min"
+    },
+    {
+     "kind": "s",
+     "line": "S12",
+     "text": "Winterthur → Zürich Stadelhofen",
+     "time": "16 min",
+     "color": "#039"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bellevue",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Bellevue → ETH/Universitätsspital",
+     "time": "5 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 50
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 37
+   }
+  ]
+ },
+ "woko-elsastrasse-17": {
+  "conn": {
+   "door": 26,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Zypressenstrasse",
+     "time": "2 min"
+    },
+    {
+     "kind": "tram",
+     "line": "3",
+     "text": "Zypressenstrasse → Kunsthaus",
+     "time": "16 min",
+     "color": "#00892f"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Kunsthaus → ETH/Universitätsspital",
+     "time": "3 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 29
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 23
+   }
+  ]
+ },
+ "woko-enzenb-hlstrasse-81": {
+  "conn": {
+   "door": 26,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Friedhof Enzenbühl",
+     "time": "5 min"
+    },
+    {
+     "kind": "tram",
+     "line": "4",
+     "text": "Friedhof Enzenbühl → Bellevue",
+     "time": "12 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Bellevue → ETH/Universitätsspital",
+     "time": "5 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 41
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 38
+   }
+  ]
+ },
+ "woko-erismannhof-16": {
+  "conn": {
+   "door": 25,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Güterbahnhof",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "31",
+     "text": "Güterbahnhof → Kunsthaus",
+     "time": "14 min",
+     "color": "#a5a2c6"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Kunsthaus → ETH/Universitätsspital",
+     "time": "3 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 27
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 21
+   }
+  ]
+ },
+ "woko-freilagerstrasse-90-92": {
+  "conn": {
+   "door": 39,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Rautistrasse",
+     "time": "7 min"
+    },
+    {
+     "kind": "bus",
+     "line": "67",
+     "text": "Rautistrasse → Zürich Wiedikon, Bahnhof",
+     "time": "12 min",
+     "color": "#ffffff"
+    },
+    {
+     "kind": "tram",
+     "line": "14",
+     "text": "Zürich Wiedikon, Bahnhof → ETH/Universitätsspital",
+     "time": "14 min",
+     "color": "#008dc5"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 27
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 31
+   }
+  ]
+ },
+ "woko-fuhrstrasse-2": {
+  "conn": {
+   "door": 47,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Wädenswil, Mühlebach",
+     "time": "3 min"
+    },
+    {
+     "kind": "bus",
+     "line": "123",
+     "text": "Wädenswil, Mühlebach → Wädenswil, Bahnhof",
+     "time": "5 min",
+     "color": "#ffffff"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Wädenswil",
+     "time": "3 min"
+    },
+    {
+     "kind": "s",
+     "line": "S25",
+     "text": "Wädenswil → Zürich HB",
+     "time": "17 min",
+     "color": "#039"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bahnhofstrasse/HB",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Bahnhofstrasse/HB → ETH/Universitätsspital",
+     "time": "6 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 61
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 49
+   }
+  ]
+ },
+ "woko-germaniastrasse-103": {
+  "conn": {
+   "door": 15,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Rigiblick",
+     "time": "1 min"
+    },
+    {
+     "kind": "funi",
+     "line": "FUN23",
+     "text": "Rigiblick → Seilbahn Rigiblick",
+     "time": "5 min"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Seilbahn Rigiblick → ETH/Universitätsspital",
+     "time": "3 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 29
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 26
+   }
+  ]
+ },
+ "woko-gsteigstrasse-18": {
+  "conn": {
+   "door": 26,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Meierhofplatz",
+     "time": "3 min"
+    },
+    {
+     "kind": "bus",
+     "line": "46",
+     "text": "Meierhofplatz → Central",
+     "time": "15 min",
+     "color": "#c1d59f"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Central → ETH/Universitätsspital",
+     "time": "4 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 10
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 23
+   }
+  ]
+ },
+ "woko-gubelstrasse-44": {
+  "conn": {
+   "door": 22,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Sternen Oerlikon",
+     "time": "5 min"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Sternen Oerlikon → Haldenbach",
+     "time": "13 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "4 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 22
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 11
+   }
+  ]
+ },
+ "woko-gubelstrasse-46": {
+  "conn": {
+   "door": 22,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Sternen Oerlikon",
+     "time": "5 min"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Sternen Oerlikon → Haldenbach",
+     "time": "13 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "4 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 22
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 11
+   }
+  ]
+ },
+ "woko-g-rtnerstrasse-4": {
+  "conn": {
+   "door": 48,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Winterthur, Pflanzschulstrasse",
+     "time": "5 min"
+    },
+    {
+     "kind": "bus",
+     "line": "3",
+     "text": "Winterthur, Pflanzschulstrasse → Winterthur, Hauptbahnhof",
+     "time": "6 min",
+     "color": "#12a537"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Winterthur",
+     "time": "5 min"
+    },
+    {
+     "kind": "s",
+     "line": "S12",
+     "text": "Winterthur → Zürich Stadelhofen",
+     "time": "16 min",
+     "color": "#039"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bellevue",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Bellevue → ETH/Universitätsspital",
+     "time": "5 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 59
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 43
+   }
+  ]
+ },
+ "woko-hafnerstrasse-17-konradstrasse-49-55": {
+  "conn": {
+   "door": 16,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Bahnhofplatz/HB",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
+     "time": "6 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 26
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 18
+   }
+  ]
+ },
+ "woko-hirzenbachstrasse-4": {
+  "conn": {
+   "door": 28,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Probstei",
+     "time": "5 min"
+    },
+    {
+     "kind": "tram",
+     "line": "7",
+     "text": "Probstei → Haldenegg",
+     "time": "17 min",
+     "color": "#000000"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Haldenegg → ETH/Universitätsspital",
+     "time": "2 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 32
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 20
+   }
+  ]
+ },
+ "woko-ilanzhofweg-5": {
+  "conn": {
+   "door": 14,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Schaffhauserplatz",
+     "time": "4 min"
+    },
+    {
+     "kind": "tram",
+     "line": "7",
+     "text": "Schaffhauserplatz → Haldenegg",
+     "time": "4 min",
+     "color": "#000000"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Haldenegg → ETH/Universitätsspital",
+     "time": "2 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 19
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 18
+   }
+  ]
+ },
+ "woko-immenweg-39-41": {
+  "conn": {
+   "door": 24,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Birchdörfli",
+     "time": "6 min"
+    },
+    {
+     "kind": "bus",
+     "line": "32",
+     "text": "Birchdörfli → Bucheggplatz",
+     "time": "3 min",
+     "color": "#ccb2d1"
+    },
+    {
+     "kind": "tram",
+     "line": "17",
+     "text": "Bucheggplatz → Schaffhauserplatz",
+     "time": "2 min",
+     "color": "#8e224d"
+    },
+    {
+     "kind": "tram",
+     "line": "7",
+     "text": "Schaffhauserplatz → Haldenegg",
+     "time": "4 min",
+     "color": "#000000"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Haldenegg → ETH/Universitätsspital",
+     "time": "2 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 18
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 15
+   }
+  ]
+ },
+ "woko-j-gerstrasse-25-47": {
+  "conn": {
+   "door": 46,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Winterthur, Loki",
+     "time": "5 min"
+    },
+    {
+     "kind": "bus",
+     "line": "7",
+     "text": "Winterthur, Loki → Winterthur, Hauptbahnhof",
+     "time": "4 min",
+     "color": "#e73089"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Winterthur",
+     "time": "5 min"
+    },
+    {
+     "kind": "s",
+     "line": "S12",
+     "text": "Winterthur → Zürich Stadelhofen",
+     "time": "16 min",
+     "color": "#039"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bellevue",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Bellevue → ETH/Universitätsspital",
+     "time": "5 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 57
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 39
+   }
+  ]
+ },
+ "woko-kantstrasse-20": {
+  "conn": {
+   "door": 13,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "13 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 28
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 27
+   }
+  ]
+ },
+ "woko-kapfsteig-1-3": {
+  "conn": {
+   "door": 18,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Wetlistrasse",
+     "time": "1 min"
+    },
+    {
+     "kind": "tram",
+     "line": "4",
+     "text": "Wetlistrasse → Bellevue",
+     "time": "8 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Bellevue → ETH/Universitätsspital",
+     "time": "5 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 33
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 30
+   }
+  ]
+ },
+ "woko-karl-heid-strasse-6-8": {
+  "conn": {
+   "door": 37,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Dietikon, Rapidplatz",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "309",
+     "text": "Dietikon, Rapidplatz → Dietikon, Bahnhof",
+     "time": "2 min",
+     "color": "#008dc5"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Dietikon",
+     "time": "3 min"
+    },
+    {
+     "kind": "s",
+     "line": "S19",
+     "text": "Dietikon → Zürich HB",
+     "time": "11 min",
+     "color": "#039"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bahnhofplatz/HB",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
+     "time": "6 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 35
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 37
+   }
+  ]
+ },
+ "woko-kellerweg-2": {
+  "conn": {
+   "door": 30,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Triemli",
+     "time": "5 min"
+    },
+    {
+     "kind": "tram",
+     "line": "14",
+     "text": "Triemli → ETH/Universitätsspital",
+     "time": "22 min",
+     "color": "#008dc5"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 31
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 31
+   }
+  ]
+ },
+ "woko-leonhardshalde-15-17-19": {
+  "conn": {
+   "door": 11,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Central",
+     "time": "5 min"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Central → ETH/Universitätsspital",
+     "time": "3 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 22
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 24
+   }
+  ]
+ },
+ "woko-lerchenhalde-37-43": {
+  "conn": {
+   "door": 26,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Lerchenhalde",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "80",
+     "text": "Lerchenhalde → ETH Hönggerberg",
+     "time": "1 min",
+     "color": "#cbcfb3"
+    },
+    {
+     "kind": "bus",
+     "line": "E",
+     "text": "ETH Hönggerberg → ETH/Universitätsspital",
+     "time": "16 min",
+     "color": "#ffffff"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 9
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 19
+   }
+  ]
+ },
+ "woko-lerchenrain-7-13": {
+  "conn": {
+   "door": 30,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Lerchenrain",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "37",
+     "text": "Lerchenrain → ETH Hönggerberg",
+     "time": "3 min",
+     "color": "#ffffff"
+    },
+    {
+     "kind": "bus",
+     "line": "E",
+     "text": "ETH Hönggerberg → ETH/Universitätsspital",
+     "time": "16 min",
+     "color": "#ffffff"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 11
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 21
+   }
+  ]
+ },
+ "woko-max-bill-platz-11-15": {
+  "conn": {
+   "door": 26,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Zürich Oerlikon, Bahnhof Ost",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Zürich Oerlikon, Bahnhof Ost → ETH/Universitätsspital",
+     "time": "16 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 16
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 9
+   }
+  ]
+ },
+ "woko-meierhofstrasse-1-3": {
+  "conn": {
+   "door": 42,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Wädenswil",
+     "time": "9 min"
+    },
+    {
+     "kind": "s",
+     "line": "S25",
+     "text": "Wädenswil → Zürich HB",
+     "time": "17 min",
+     "color": "#039"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bahnhofstrasse/HB",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Bahnhofstrasse/HB → ETH/Universitätsspital",
+     "time": "6 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 56
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 45
+   }
+  ]
+ },
+ "woko-meierwiesenstrasse-62": {
+  "conn": {
+   "door": 30,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Zürich Altstetten",
+     "time": "9 min"
+    },
+    {
+     "kind": "s",
+     "line": "S19",
+     "text": "Zürich Altstetten → Zürich HB",
+     "time": "5 min",
+     "color": "#039"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bahnhofplatz/HB",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
+     "time": "6 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 19
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 28
+   }
+  ]
+ },
+ "woko-meierwiesenstrasse-68": {
+  "conn": {
+   "door": 30,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Zürich Altstetten",
+     "time": "9 min"
+    },
+    {
+     "kind": "s",
+     "line": "S19",
+     "text": "Zürich Altstetten → Zürich HB",
+     "time": "5 min",
+     "color": "#039"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bahnhofplatz/HB",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
+     "time": "6 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 19
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 28
+   }
+  ]
+ },
+ "woko-nelkenstrasse-11": {
+  "conn": {
+   "door": 7,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "7 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 21
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 25
+   }
+  ]
+ },
+ "woko-obertor-32": {
+  "conn": {
+   "door": 45,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Winterthur, Stadthaus",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "3",
+     "text": "Winterthur, Stadthaus → Winterthur, Hauptbahnhof",
+     "time": "4 min",
+     "color": "#12a537"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Winterthur",
+     "time": "5 min"
+    },
+    {
+     "kind": "s",
+     "line": "S12",
+     "text": "Winterthur → Zürich Stadelhofen",
+     "time": "16 min",
+     "color": "#039"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bellevue",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Bellevue → ETH/Universitätsspital",
+     "time": "5 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 50
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 37
+   }
+  ]
+ },
+ "woko-pflanzschulstrasse-6a": {
+  "conn": {
+   "door": 51,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Winterthur, Deutweg",
+     "time": "8 min"
+    },
+    {
+     "kind": "bus",
+     "line": "2",
+     "text": "Winterthur, Deutweg → Winterthur, Hauptbahnhof",
+     "time": "7 min",
+     "color": "#e30513"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Winterthur",
+     "time": "5 min"
+    },
+    {
+     "kind": "s",
+     "line": "S12",
+     "text": "Winterthur → Zürich Stadelhofen",
+     "time": "16 min",
+     "color": "#039"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bellevue",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Bellevue → ETH/Universitätsspital",
+     "time": "5 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 58
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 45
+   }
+  ]
+ },
+ "woko-rebh-sliweg-1-3-5": {
+  "conn": {
+   "door": 26,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Glaubtenstrasse",
+     "time": "5 min"
+    },
+    {
+     "kind": "bus",
+     "line": "32",
+     "text": "Glaubtenstrasse → Bucheggplatz",
+     "time": "6 min",
+     "color": "#ccb2d1"
+    },
+    {
+     "kind": "tram",
+     "line": "17",
+     "text": "Bucheggplatz → Schaffhauserplatz",
+     "time": "2 min",
+     "color": "#8e224d"
+    },
+    {
+     "kind": "tram",
+     "line": "7",
+     "text": "Schaffhauserplatz → Haldenegg",
+     "time": "4 min",
+     "color": "#000000"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Haldenegg → ETH/Universitätsspital",
+     "time": "2 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 12
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 16
+   }
+  ]
+ },
+ "woko-riedtli-siedlung": {
+  "conn": {
+   "door": 12,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Röslistrasse",
+     "time": "3 min"
+    },
+    {
+     "kind": "tram",
+     "line": "7",
+     "text": "Röslistrasse → Haldenegg",
+     "time": "3 min",
+     "color": "#000000"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Haldenegg → ETH/Universitätsspital",
+     "time": "2 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 22
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 20
+   }
+  ]
+ },
+ "woko-r-ntgenstrasse-86": {
+  "conn": {
+   "door": 20,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Quellenstrasse",
+     "time": "3 min"
+    },
+    {
+     "kind": "tram",
+     "line": "51",
+     "text": "Quellenstrasse → Stampfenbachplatz",
+     "time": "6 min",
+     "color": "#221f21"
+    },
+    {
+     "kind": "bus",
+     "line": "46",
+     "text": "Stampfenbachplatz → Central",
+     "time": "2 min",
+     "color": "#c1d59f"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Central → ETH/Universitätsspital",
+     "time": "4 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 20
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 22
+   }
+  ]
+ },
+ "woko-r-tihofstrasse-48": {
+  "conn": {
+   "door": 36,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Rütihof",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "46",
+     "text": "Rütihof → Central",
+     "time": "24 min",
+     "color": "#c1d59f"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Central → ETH/Universitätsspital",
+     "time": "4 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 22
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 35
+   }
+  ]
+ },
+ "woko-sch-nleinstrasse-14": {
+  "conn": {
+   "door": 8,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Kantonsschule",
+     "time": "4 min"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Kantonsschule → ETH/Universitätsspital",
+     "time": "1 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 24
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 27
+   }
+  ]
+ },
+ "woko-siedlung-sonnenhalde": {
+  "conn": {
+   "door": 38,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Marbachweg",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "70",
+     "text": "Marbachweg → Renggerstrasse",
+     "time": "9 min",
+     "color": "#ffffff"
+    },
+    {
+     "kind": "tram",
+     "line": "7",
+     "text": "Renggerstrasse → Central",
+     "time": "16 min",
+     "color": "#000000"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Central → ETH/Universitätsspital",
+     "time": "4 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 50
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 48
+   }
+  ]
+ },
+ "woko-sonneggstrasse-17": {
+  "conn": {
+   "door": 3,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 21
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 23
+   }
+  ]
+ },
+ "woko-sonneggstrasse-23": {
+  "conn": {
+   "door": 4,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "4 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 20
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 24
+   }
+  ]
+ },
+ "woko-sonneggstrasse-27": {
+  "conn": {
+   "door": 4,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "4 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 20
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 23
+   }
+  ]
+ },
+ "woko-sophienstrasse-1": {
+  "conn": {
+   "door": 16,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Hottingerplatz",
+     "time": "3 min"
+    },
+    {
+     "kind": "tram",
+     "line": "3",
+     "text": "Hottingerplatz → Kunsthaus",
+     "time": "1 min",
+     "color": "#00892f"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Kunsthaus → ETH/Universitätsspital",
+     "time": "3 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 27
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 30
+   }
+  ]
+ },
+ "woko-stettbachstrasse-36-38": {
+  "conn": {
+   "door": 24,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Schwamendingerplatz",
+     "time": "6 min"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Schwamendingerplatz → Haldenbach",
+     "time": "14 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "4 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 29
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 17
+   }
+  ]
+ },
+ "woko-tannenrauchstrasse-35": {
+  "conn": {
+   "door": 31,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Jugendherberge",
+     "time": "3 min"
+    },
+    {
+     "kind": "bus",
+     "line": "66",
+     "text": "Jugendherberge → Zürich Enge, Bahnhof/Bederstr.",
+     "time": "7 min",
+     "color": "#ffffff"
+    },
+    {
+     "kind": "tram",
+     "line": "13",
+     "text": "Zürich Enge, Bahnhof/Bederstr. → Bahnhofstrasse/HB",
+     "time": "7 min",
+     "color": "#ffc100"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Bahnhofstrasse/HB → ETH/Universitätsspital",
+     "time": "6 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 43
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 34
+   }
+  ]
+ },
+ "woko-technikumstrasse-36": {
+  "conn": {
+   "door": 41,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Winterthur",
+     "time": "10 min"
+    },
+    {
+     "kind": "s",
+     "line": "S12",
+     "text": "Winterthur → Zürich Stadelhofen",
+     "time": "16 min",
+     "color": "#039"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bellevue",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "9",
+     "text": "Bellevue → ETH/Universitätsspital",
+     "time": "5 min",
+     "color": "#11296f"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 48
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 35
+   }
+  ]
+ }
+}

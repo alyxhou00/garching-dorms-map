@@ -1,0 +1,2595 @@
+[
+ {
+  "name": "WOKO Alte Landstrasse 98",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Alte Landstrasse 98, 8702 Zollikon",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/alte-landstrasse-98",
+  "places": 57,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Student house in the former Beugi retirement home in Zollikon. Five studios and 52 rooms are spread over three floors. Rent CHF 518-1458/month.",
+  "rent_hint": null,
+  "lat": 47.337113,
+  "lng": 8.575184,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/alte-landstrasse-98",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-alte-landstrasse-98"
+ },
+ {
+  "name": "WOKO Altstetterstrasse 183",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Altstetterstrasse 183, 8048 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/altstetterstrasse-183",
+  "places": 39,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents. Age limit 30 applies at this property.",
+  "special": "Student house located outside the city center in Altstetten. 36 furnished rooms and 3 studios are spread over three floors and all have their own shower and WC/sink. Rent CHF 449-745/month.",
+  "rent_hint": null,
+  "lat": 47.385247,
+  "lng": 8.485433,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/altstetterstrasse-183",
+   "https://www.woko.ch/en/liegenschaften",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent"
+  ],
+  "id": "woko-altstetterstrasse-183"
+ },
+ {
+  "name": "WOKO Altstetterstrasse 336",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Altstetterstrasse 336, 8047 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/altstetterstrasse-336",
+  "places": 10,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Newly renovated house at the foot of the Üetliberg in 2014. Idyllically situated, the old farmhouse offers 10 rooms spread over 4 floors. Rent CHF 450-840/month.",
+  "rent_hint": null,
+  "lat": 47.375536,
+  "lng": 8.48425,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/altstetterstrasse-336",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-altstetterstrasse-336"
+ },
+ {
+  "name": "WOKO Am Wasser 6/15",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Am Wasser 6/15, 8600 Dübendorf",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/am-wasser-615",
+  "places": 56,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Student apartments on the Zwicky site, near Stettbach station. 52 rooms in 14 apartments, 4 studios and 2 common rooms. Rent CHF 520-1230/month.",
+  "rent_hint": null,
+  "lat": 47.403488,
+  "lng": 8.604086,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/am-wasser-615",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-am-wasser-6-15"
+ },
+ {
+  "name": "WOKO Badenerstrasse 280",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Badenerstrasse 280, 8004 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/badenerstrasse-280",
+  "places": 31,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Student house in the lively Kreis 4 district. 31 rooms are spread over four floors and form a 2-bed, as well as several 3-bed and 4-bed shared flats. Rent CHF 409-681/month.",
+  "rent_hint": null,
+  "lat": 47.376715,
+  "lng": 8.514314,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/badenerstrasse-280",
+   "https://www.woko.ch/en/liegenschaften",
+   "https://sswz.ch/liegenschaften/"
+  ],
+  "id": "woko-badenerstrasse-280"
+ },
+ {
+  "name": "WOKO Bahnhaldenstrasse 9-11",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Bahnhaldenstrasse 9-11, 8052 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/bahnhaldenstrasse-911",
+  "places": 103,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents. Age limit 30 applies at this property.",
+  "special": "Student apartments in the immediate vicinity of Seebach station with a total of 103 rooms. The 18 shared apartments are divided into five apartments with 4 rooms, one apartment with 5 rooms and six apartments each with 6 and 7 rooms. Rent CHF 583-800/month.",
+  "rent_hint": null,
+  "lat": 47.418924,
+  "lng": 8.545938,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/bahnhaldenstrasse-911",
+   "https://www.woko.ch/en/liegenschaften",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent"
+  ],
+  "id": "woko-bahnhaldenstrasse-9-11"
+ },
+ {
+  "name": "WOKO Blumenfeldstrasse 104",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Blumenfeldstrasse 104, 8046 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/blumenfeldstrasse-104",
+  "places": 6,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "In Zürich Affoltern, we are renting out six unfurnished rooms in a single-family house. The rooms are spread over three floors and can be furnished individually to suit your needs. Rent CHF 527-802/month.",
+  "rent_hint": null,
+  "lat": 47.426332,
+  "lng": 8.505776,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/blumenfeldstrasse-104",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-blumenfeldstrasse-104"
+ },
+ {
+  "name": "WOKO Blütenstrasse 17",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Blütenstrasse 17, 8057 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/bluetenstrasse-17",
+  "places": 15,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "The 15 rooms are spread over 4 floors. The beautiful indoor seating area invites you to linger. Rent CHF 569-710/month.",
+  "rent_hint": null,
+  "lat": 47.404285,
+  "lng": 8.546767,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/bluetenstrasse-17",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-bl-tenstrasse-17"
+ },
+ {
+  "name": "WOKO Brauerstrasse 99",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Brauerstrasse 99, 8004 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/brauerstrasse-99",
+  "places": 18,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Four 4-room apartments and one 2-room apartment on Brauerstrasse in the trendy Kreis 4 district. Each of the rooms has its own bathroom (shower/WC). Rent CHF 591-1337/month.",
+  "rent_hint": null,
+  "lat": 47.379517,
+  "lng": 8.523537,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/brauerstrasse-99",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-brauerstrasse-99"
+ },
+ {
+  "name": "WOKO Bucheggstrasse 4-12",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Bucheggstrasse 4-12, 8037 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/bucheggstrasse-4-12",
+  "places": 130,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents. Age limit 30 applies at this property.",
+  "special": "SSWZ \"Rosengarten\" student residence (opened Sept 2020, 18 flat-shares, music room, bar). Student apartments near Bucheggplatz with a total of 130 rooms. The offer includes 18 shared flats with 3-10 rooms. Rent CHF 529-1032/month.",
+  "rent_hint": null,
+  "lat": 47.396082,
+  "lng": 8.527823,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/bucheggstrasse-4-12",
+   "https://www.woko.ch/en/liegenschaften",
+   "https://sswz.ch/liegenschaften/",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent"
+  ],
+  "id": "woko-bucheggstrasse-4-12"
+ },
+ {
+  "name": "WOKO Bächlerstrasse 44/46",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Bächlerstrasse 44/46, 8046 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/baechlerstrasse-4446",
+  "places": 179,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents. Age limit 30 applies at this property.",
+  "special": "Two student houses near ETH Hönggerberg with a total of 179 rooms. Each house comprises 9 shared flats with between 8 and 11 rooms. Rent CHF 501-706/month.",
+  "rent_hint": null,
+  "lat": 47.419523,
+  "lng": 8.502582,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/baechlerstrasse-4446",
+   "https://www.woko.ch/en/liegenschaften",
+   "https://sswz.ch/liegenschaften/",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent"
+  ],
+  "id": "woko-b-chlerstrasse-44-46"
+ },
+ {
+  "name": "WOKO Bülachhof 1-3",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Bülachhof 1-3, 8057 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/buelachhof-1-3",
+  "places": 219,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents. Age limit 30 applies at this property.",
+  "special": "Student housing estate right next to the UZH Irchel. Bülachhof offers 219 rooms spread over 31 2-bed shared flats and 40 4-bed shared flats. Rent CHF 464-661/month.",
+  "rent_hint": null,
+  "lat": 47.402054,
+  "lng": 8.547645,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/buelachhof-1-3",
+   "https://www.woko.ch/en/liegenschaften",
+   "https://sswz.ch/liegenschaften/",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent"
+  ],
+  "id": "woko-b-lachhof-1-3"
+ },
+ {
+  "name": "WOKO Bülachstrasse 1-11",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Bülachstrasse 1-11, 8057 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/buelachstrasse-1-11",
+  "places": 261,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents. Age limit 30 applies at this property.",
+  "special": "\"Netzwerk\" estate next to UZH Irchel (SSWZ). Student housing estate right next to UZH Irchel. Bülachstrasse, also known as \"Netzwerk\", comprises 261 rooms spread over 48 shared flats. Rent CHF 397-743/month.",
+  "rent_hint": null,
+  "lat": 47.400805,
+  "lng": 8.548155,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/buelachstrasse-1-11",
+   "https://www.woko.ch/en/liegenschaften",
+   "https://sswz.ch/liegenschaften/",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent"
+  ],
+  "id": "woko-b-lachstrasse-1-11"
+ },
+ {
+  "name": "WOKO Bürglistrasse 21/23",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Bürglistrasse 21/23, 8400 Winterthur",
+  "url": "https://www.woko.ch/en/our-service/properties/winterthur/buerglistrasse-2123",
+  "places": 77,
+  "eligibility": "WOKO rules: students/doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME, ZHAW (all ZHAW departments may rent in Winterthur/Wädenswil). Min. 6 months, max. 8 years.",
+  "special": "The two Minergie-standard student houses offer a total of 77 places to live. 12 shared flats with 4 to 7 rooms, each with a kitchen and shared bathroom facilities. Rent CHF 575-910/month.",
+  "rent_hint": null,
+  "lat": 47.505123,
+  "lng": 8.715299,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/winterthur/buerglistrasse-2123",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-b-rglistrasse-21-23"
+ },
+ {
+  "name": "WOKO Caesar-Ritz-Strasse 1-7",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Caesar-Ritz-Strasse 1-7, 8046 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/caesar-ritz-strasse-1-7",
+  "places": 332,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents. Age limit 30 applies at this property.",
+  "special": "Largest WOKO/SSWZ house. Student apartments near ETH Hönggerberg with a total of 332 rooms. The offer includes 30 shared flats with 7-9 rooms, six shared flats with 13-15 rooms and five shared flats with 2-3 rooms. Rent CHF 533-927/month.",
+  "rent_hint": null,
+  "lat": 47.425321,
+  "lng": 8.497794,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/caesar-ritz-strasse-1-7",
+   "https://www.woko.ch/en/liegenschaften",
+   "https://sswz.ch/liegenschaften/",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent"
+  ],
+  "id": "woko-caesar-ritz-strasse-1-7"
+ },
+ {
+  "name": "WOKO Chorgasse 7",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Chorgasse 7, 8001 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/chorgasse-7",
+  "places": 8,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Old town house in a quiet location. The 8-person flat share is spread over four floors. Rent CHF 252-611/month.",
+  "rent_hint": null,
+  "lat": 47.373421,
+  "lng": 8.546555,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/chorgasse-7",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-chorgasse-7"
+ },
+ {
+  "name": "WOKO Culmannstrasse 26",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Culmannstrasse 26, 8006 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/culmannstrasse-26",
+  "places": 60,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents. Age limit 30 applies at this property.",
+  "special": "Student house from the turn of the century in a quiet location in the university quarter. The house comprises eight shared flats with 7 or 8 rooms and shared bathrooms. Rent CHF 606-741/month.",
+  "rent_hint": null,
+  "lat": 47.380901,
+  "lng": 8.547612,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/culmannstrasse-26",
+   "https://www.woko.ch/en/liegenschaften",
+   "https://sswz.ch/liegenschaften/",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent"
+  ],
+  "id": "woko-culmannstrasse-26"
+ },
+ {
+  "name": "WOKO Dolderstrasse 39",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Dolderstrasse 39, 8032 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/dolderstrasse-39",
+  "places": 54,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "The student residence in the university district has 54 rooms, with 18 rooms distributed across each of its three floors. All rooms are furnished and equipped with a washbasin. Rent CHF 645-645/month.",
+  "rent_hint": null,
+  "lat": 47.371027,
+  "lng": 8.560004,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/dolderstrasse-39",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-dolderstrasse-39"
+ },
+ {
+  "name": "WOKO Eckstrasse 12",
+  "operator": "WOKO (owner most likely Stiftung SWOWI)",
+  "address": "Eckstrasse 12, 8400 Winterthur",
+  "url": "https://www.woko.ch/en/our-service/properties/winterthur/eckstrasse-12",
+  "places": 12,
+  "eligibility": "WOKO rules: students/doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME, ZHAW (all ZHAW departments may rent in Winterthur/Wädenswil). Min. 6 months, max. 8 years.",
+  "special": "Three-storey building in a central location with 12 one-room apartments, which are rented exclusively to students and all have their own kitchen and bathroom. The ZHAW and the main railway station are within easy reach. Rent CHF 540-660/month.",
+  "rent_hint": null,
+  "lat": 47.507947,
+  "lng": 8.723973,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/winterthur/eckstrasse-12",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-eckstrasse-12"
+ },
+ {
+  "name": "WOKO Eduard-Steiner-Strasse 7",
+  "operator": "WOKO (owner most likely Stiftung SWOWI)",
+  "address": "Eduard-Steiner-Strasse 7, 8400 Winterthur",
+  "url": "https://www.woko.ch/en/our-service/properties/winterthur/eduard-steiner-strasse-7",
+  "places": 64,
+  "eligibility": "WOKO rules: students/doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME, ZHAW (all ZHAW departments may rent in Winterthur/Wädenswil). Min. 6 months, max. 8 years.",
+  "special": "Comfortable rooms with private washbasin on five floors, each with a large kitchen and lounge. There is also an extension with smaller rooms and a small separate kitchen. Rent CHF 560-750/month.",
+  "rent_hint": null,
+  "lat": 47.497827,
+  "lng": 8.71556,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/winterthur/eduard-steiner-strasse-7",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-eduard-steiner-strasse-7"
+ },
+ {
+  "name": "WOKO Elsastrasse 17",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Elsastrasse 17, 8004 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/elsastrasse-17",
+  "places": 21,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Student house in the lively Kreis 4 district. 21 rooms are spread over five floors. Rent CHF 470-580/month.",
+  "rent_hint": null,
+  "lat": 47.376821,
+  "lng": 8.514409,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/elsastrasse-17",
+   "https://www.woko.ch/en/liegenschaften",
+   "https://sswz.ch/liegenschaften/"
+  ],
+  "id": "woko-elsastrasse-17"
+ },
+ {
+  "name": "WOKO Enzenbühlstrasse 81",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Enzenbühlstrasse 81, 8008 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/enzenbuehlstrasse-81",
+  "places": 8,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Two-family house in a beautiful location in district 8. The two shared flats each occupy one floor of the house and share the large garden with a view of the city. Rent CHF 501-933/month.",
+  "rent_hint": null,
+  "lat": 47.351205,
+  "lng": 8.578396,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/enzenbuehlstrasse-81",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-enzenb-hlstrasse-81"
+ },
+ {
+  "name": "WOKO Erismannhof 16",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Erismannhof 16, 8004 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/erismannhof-16",
+  "places": 3,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Flat share for 3 people in a beautifully located urban housing estate Erismannhof near the main train station. The apartment is very simply furnished with a kitchen/living room, shower/WC and wood heating. Rent CHF 337-381/month.",
+  "rent_hint": null,
+  "lat": 47.379156,
+  "lng": 8.518662,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/erismannhof-16",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-erismannhof-16"
+ },
+ {
+  "name": "WOKO Freilagerstrasse 90/92",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Freilagerstrasse 90/92, 8047 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/freilagerstrasse-9092",
+  "places": 196,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents. Age limit 30 applies at this property.",
+  "special": "Student apartments on the site of the former bonded warehouse. 196 rooms in 33 apartments and a common room. Rent CHF 597-776/month.",
+  "rent_hint": null,
+  "lat": 47.381113,
+  "lng": 8.488481,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/freilagerstrasse-9092",
+   "https://www.woko.ch/en/liegenschaften",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent"
+  ],
+  "id": "woko-freilagerstrasse-90-92"
+ },
+ {
+  "name": "WOKO Fuhrstrasse 2",
+  "operator": "WOKO (owner most likely Stiftung SWOWI)",
+  "address": "Fuhrstrasse 2, 8820 Wädenswil",
+  "url": "https://www.woko.ch/en/our-service/properties/waedenswil/fuhrstrasse-2",
+  "places": 15,
+  "eligibility": "WOKO rules: students/doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME, ZHAW (all ZHAW departments may rent in Winterthur/Wädenswil). Min. 6 months, max. 8 years.",
+  "special": "The listed timber-framed house at Fuhrstrasse 2 offers accommodation for 15 students with a spacious terrace and wonderful views of Lake Zurich. The property was renovated in 2019 and equipped with new sanitary facilities. Rent CHF 440-735/month.",
+  "rent_hint": null,
+  "lat": 47.2247,
+  "lng": 8.671952,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/waedenswil/fuhrstrasse-2",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-fuhrstrasse-2"
+ },
+ {
+  "name": "WOKO Genossenschaftstrasse 13/18",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Genossenschaftstrasse 13/18, 8050 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/genossenschaftstrasse-1318",
+  "places": 62,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Student apartments on the Hunziker site. 62 rooms in 11 apartments spread over two different buildings. Rent CHF 539-870/month.",
+  "rent_hint": null,
+  "lat": 47.414001,
+  "lng": 8.560294,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/genossenschaftstrasse-1318",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-genossenschaftstrasse-13-18"
+ },
+ {
+  "name": "WOKO Germaniastrasse 103",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Germaniastrasse 103, 8044 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/germaniastrasse-103",
+  "places": 28,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Stylish former hotel from the turn of the century in a prime location on the Zürichberg. The 28 rooms are spread over five floors and form shared flats with 3 to 7 residents. Rent CHF 440-590/month.",
+  "rent_hint": null,
+  "lat": 47.387938,
+  "lng": 8.553761,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/germaniastrasse-103",
+   "https://www.woko.ch/en/liegenschaften",
+   "https://sswz.ch/liegenschaften/"
+  ],
+  "id": "woko-germaniastrasse-103"
+ },
+ {
+  "name": "WOKO Gsteigstrasse 18",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Gsteigstrasse 18, 8049 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/gsteigstrasse-18",
+  "places": 31,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents. Age limit 30 applies at this property.",
+  "special": "Student house with studios in Höngg. The house offers 31 one-room apartments spread over four floors. Rent CHF 850-950/month.",
+  "rent_hint": null,
+  "lat": 47.402715,
+  "lng": 8.500371,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/gsteigstrasse-18",
+   "https://www.woko.ch/en/liegenschaften",
+   "https://sswz.ch/liegenschaften/",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent"
+  ],
+  "id": "woko-gsteigstrasse-18"
+ },
+ {
+  "name": "WOKO Gubelstrasse 44",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Gubelstrasse 44, 8050 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/gubelstrasse-44",
+  "places": 16,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents. Age limit 30 applies at this property.",
+  "special": "Student house from the turn of the century in a quiet location in Oerlikon. The 16 rooms are spread over five floors. Rent CHF 395-662/month.",
+  "rent_hint": null,
+  "lat": 47.409037,
+  "lng": 8.542626,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/gubelstrasse-44",
+   "https://www.woko.ch/en/liegenschaften",
+   "https://sswz.ch/liegenschaften/",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent"
+  ],
+  "id": "woko-gubelstrasse-44"
+ },
+ {
+  "name": "WOKO Gubelstrasse 46",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Gubelstrasse 46, 8050 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/gubelstrasse-46",
+  "places": 11,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Student house from the turn of the century in a quiet location in Oerlikon. The rooms are spread over five floors.",
+  "rent_hint": null,
+  "lat": 47.409069,
+  "lng": 8.5425,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/gubelstrasse-46",
+   "https://www.woko.ch/en/liegenschaften",
+   "https://sswz.ch/liegenschaften/"
+  ],
+  "id": "woko-gubelstrasse-46"
+ },
+ {
+  "name": "WOKO Gärtnerstrasse 4",
+  "operator": "WOKO (owner most likely Stiftung SWOWI)",
+  "address": "Gärtnerstrasse 4, 8400 Winterthur",
+  "url": "https://www.woko.ch/en/our-service/properties/winterthur/gaertnerstrasse-4",
+  "places": 93,
+  "eligibility": "WOKO rules: students/doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME, ZHAW (all ZHAW departments may rent in Winterthur/Wädenswil). Min. 6 months, max. 8 years.",
+  "special": "Comfortable rooms with their own washbasin are complemented by two kitchens and lounges on each floor. A large roof terrace and a pergola in the outdoor area are available to tenants. Rent CHF 570-820/month.",
+  "rent_hint": null,
+  "lat": 47.498009,
+  "lng": 8.736968,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/winterthur/gaertnerstrasse-4",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-g-rtnerstrasse-4"
+ },
+ {
+  "name": "WOKO Hafnerstrasse 17, Konradstrasse 49-55",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Hafnerstrasse 17, Konradstrasse 49-55, 8005 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/hafner-konradstrasse",
+  "places": 22,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Student apartments near the main station. A total of four shared flats with 3 to 7 rooms are available. Rent CHF 296-461/month.",
+  "rent_hint": null,
+  "lat": 47.380184,
+  "lng": 8.53634,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/hafner-konradstrasse",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-hafnerstrasse-17-konradstrasse-49-55"
+ },
+ {
+  "name": "WOKO Hirzenbachstrasse 4",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Hirzenbachstrasse 4, 8051 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/hirzenbachstrasse-4",
+  "places": 32,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "The student house in a quiet location in Schwamendingen was renovated in 2023. The house offers eight apartments with 4 rooms each. Rent CHF 565-710/month.",
+  "rent_hint": null,
+  "lat": 47.401227,
+  "lng": 8.588973,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/hirzenbachstrasse-4",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "aka": "SSWZ also bought the neighbouring Hirzenbachstrasse 2 in 2025",
+  "id": "woko-hirzenbachstrasse-4"
+ },
+ {
+  "name": "WOKO Hochstrasse 108",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Hochstrasse 108, 8044 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/hochstrasse-108",
+  "places": 25,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents. Age limit 30 applies at this property.",
+  "special": "Student house in a quiet location in the university quarter. The house offers 25 rooms on four floors in shared flats of 4 to 7 people. Rent CHF 452-571/month.",
+  "rent_hint": null,
+  "lat": 47.376679,
+  "lng": 8.557606,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/hochstrasse-108",
+   "https://www.woko.ch/en/liegenschaften",
+   "https://sswz.ch/liegenschaften/",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent"
+  ],
+  "id": "woko-hochstrasse-108"
+ },
+ {
+  "name": "WOKO Ilanzhofweg 5",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Ilanzhofweg 5, 8057 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/ilanzhofweg-5",
+  "places": 3,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Flat share for 3 people in a cooperative housing estate between ETH/University Center and Irchel University. Rent CHF 362-454/month.",
+  "rent_hint": null,
+  "lat": 47.393848,
+  "lng": 8.539931,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/ilanzhofweg-5",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-ilanzhofweg-5"
+ },
+ {
+  "name": "WOKO Immenweg 39/41",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Immenweg 39/41, 8050 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/immenweg-3941",
+  "places": 18,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Two new student houses by the All Saints' Church near Bucheggplatz. The total of 18 rooms are spread over three floors. Rent CHF 686-708/month.",
+  "rent_hint": null,
+  "lat": 47.409544,
+  "lng": 8.529574,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/immenweg-3941",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-immenweg-39-41"
+ },
+ {
+  "name": "WOKO Jägerstrasse 25-47",
+  "operator": "WOKO (owner most likely Stiftung SWOWI)",
+  "address": "Jägerstrasse 25-47, 8406 Winterthur",
+  "url": "https://www.woko.ch/en/our-service/properties/winterthur/jaegerstrasse-25-47",
+  "places": 35,
+  "eligibility": "WOKO rules: students/doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME, ZHAW (all ZHAW departments may rent in Winterthur/Wädenswil). Min. 6 months, max. 8 years.",
+  "special": "12 terraced houses offer living space for 11 shared flats of 3 people and one shared flat of 2 people. Each house has a small kitchen and shower/toilet on the ground floor as well as a green outdoor area. Rent CHF 225-625/month.",
+  "rent_hint": null,
+  "lat": 47.494348,
+  "lng": 8.715719,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/winterthur/jaegerstrasse-25-47",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-j-gerstrasse-25-47"
+ },
+ {
+  "name": "WOKO Kantstrasse 20",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Kantstrasse 20, 8044 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/kantstrasse-20",
+  "places": 42,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Student house in a quiet location in the university quarter. 42 rooms are spread over three floors. Rent CHF 396-658/month.",
+  "rent_hint": null,
+  "lat": 47.376807,
+  "lng": 8.557212,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/kantstrasse-20",
+   "https://www.woko.ch/en/liegenschaften",
+   "https://sswz.ch/liegenschaften/"
+  ],
+  "id": "woko-kantstrasse-20"
+ },
+ {
+  "name": "WOKO Kapfsteig 1/3",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Kapfsteig 1/3, 8032 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/kapfsteig-13",
+  "places": 36,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "The two properties Kapfsteig 1 and 3 are used for student housing and commercial purposes. The properties have a basement, a first floor and three upper floors. Rent CHF 750-922/month.",
+  "rent_hint": null,
+  "lat": 47.360308,
+  "lng": 8.568593,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/kapfsteig-13",
+   "https://www.woko.ch/en/liegenschaften",
+   "https://sswz.ch/liegenschaften/"
+  ],
+  "id": "woko-kapfsteig-1-3"
+ },
+ {
+  "name": "WOKO Karl-Heid-Strasse 6/8",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Karl-Heid-Strasse 6/8, 8953 Dietikon",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/karl-heid-strasse",
+  "places": 26,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Apartments in the new BEP building cooperative development near Dietikon station. The 24 rooms are spread over 4 apartments. Rent CHF 580-850/month.",
+  "rent_hint": null,
+  "lat": 47.411007,
+  "lng": 8.406867,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/karl-heid-strasse",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-karl-heid-strasse-6-8"
+ },
+ {
+  "name": "WOKO Kellerweg 2",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Kellerweg 2, 8055 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/kellerweg-2",
+  "places": 6,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Spacious apartment for 6 people at the foot of the Üetliberg. The property has an outdoor seating area that can be shared. Rent CHF 525-680/month.",
+  "rent_hint": null,
+  "lat": 47.367247,
+  "lng": 8.492172,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/kellerweg-2",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-kellerweg-2"
+ },
+ {
+  "name": "WOKO Kirchgasse 36",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Kirchgasse 36, 8001 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/kirchgasse-36",
+  "places": 12,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "House in the middle of Zurich's old town. The 12-person shared flat is spread over four floors. Rent CHF 371-558/month.",
+  "rent_hint": null,
+  "lat": 47.3703,
+  "lng": 8.54559,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/kirchgasse-36",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-kirchgasse-36"
+ },
+ {
+  "name": "WOKO Leonhardshalde 15,17,19",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Leonhardshalde 15,17,19, 8001 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/leonhardshalde-15-19",
+  "places": 37,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Student house from the turn of the century above the \"Central\". 37 rooms spread over five floors. Rent CHF 414-1021/month.",
+  "rent_hint": null,
+  "lat": 47.377023,
+  "lng": 8.545443,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/leonhardshalde-15-19",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-leonhardshalde-15-17-19"
+ },
+ {
+  "name": "WOKO Lerchenhalde 37-43",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Lerchenhalde 37-43, 8046 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/lerchenhalde-37-43",
+  "places": 96,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Student house in the immediate vicinity of ETH Hönggerberg. The 96 rooms are spread over four houses, each with four floors. Rent CHF 296-365/month.",
+  "rent_hint": null,
+  "lat": 47.413241,
+  "lng": 8.509418,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/lerchenhalde-37-43",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-lerchenhalde-37-43"
+ },
+ {
+  "name": "WOKO Lerchenrain 7-13",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Lerchenrain 7-13, 8046 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/lerchenrain-7-13",
+  "places": 96,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Student house in the immediate vicinity of ETH Hönggerberg. The 96 rooms are spread over four houses, each with four floors. Rent CHF 295-365/month.",
+  "rent_hint": null,
+  "lat": 47.413956,
+  "lng": 8.508015,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/lerchenrain-7-13",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-lerchenrain-7-13"
+ },
+ {
+  "name": "WOKO Max-Bill-Platz 11-15",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Max-Bill-Platz 11-15, 8050 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/max-bill-platz-11-15",
+  "places": 116,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Student apartments in Neu-Oerlikon. The 116 rooms are divided into 24 shared flats with 4 to 5 rooms. Rent CHF 584-690/month.",
+  "rent_hint": null,
+  "lat": 47.41437,
+  "lng": 8.539739,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/max-bill-platz-11-15",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-max-bill-platz-11-15"
+ },
+ {
+  "name": "WOKO Meierhofstrasse 1 & 3",
+  "operator": "WOKO (owner most likely Stiftung SWOWI)",
+  "address": "Meierhofstrasse 1 & 3, 8820 Wädenswil",
+  "url": "https://www.woko.ch/en/our-service/properties/waedenswil/meierhofstrasse-1-und-3",
+  "places": 64,
+  "eligibility": "WOKO rules: students/doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME, ZHAW (all ZHAW departments may rent in Winterthur/Wädenswil). Min. 6 months, max. 8 years.",
+  "special": "The two buildings at Meierhofstrasse 1 and 3, which were put into operation in 2021, are in a very attractive location in Wädenswil, with views of the vineyards and Lake Zurich. Rent CHF 670-1180/month.",
+  "rent_hint": null,
+  "lat": 47.22518,
+  "lng": 8.678379,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/waedenswil/meierhofstrasse-1-und-3",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-meierhofstrasse-1-3"
+ },
+ {
+  "name": "WOKO Meierwiesenstrasse 62",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Meierwiesenstrasse 62, 8064 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/meierwiesenstrasse-62",
+  "places": 169,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents. Age limit 30 applies at this property.",
+  "special": "\"StudentHostel\" Altstetten (SSWZ). Student house near Zurich-Altstetten station. Called \"StudentHostel\", the building offers 169 rooms spread over four floors. Rent CHF 575-755/month.",
+  "rent_hint": null,
+  "lat": 47.394591,
+  "lng": 8.490504,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/meierwiesenstrasse-62",
+   "https://www.woko.ch/en/liegenschaften",
+   "https://sswz.ch/liegenschaften/",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent"
+  ],
+  "id": "woko-meierwiesenstrasse-62"
+ },
+ {
+  "name": "WOKO Meierwiesenstrasse 68",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Meierwiesenstrasse 68, 8064 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/meierwiesenstrasse-68",
+  "places": 8,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "The right half of a semi-detached house is used for student accommodation. The property comprises 8 rooms spread over 3 floors. Rent CHF 615-925/month.",
+  "rent_hint": null,
+  "lat": 47.394488,
+  "lng": 8.490301,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/meierwiesenstrasse-68",
+   "https://www.woko.ch/en/liegenschaften",
+   "https://sswz.ch/liegenschaften/"
+  ],
+  "id": "woko-meierwiesenstrasse-68"
+ },
+ {
+  "name": "WOKO Münstergasse 25",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Münstergasse 25, 8001 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/muenstergasse-25",
+  "places": 13,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Old town house in the middle of the lively \"Niederdorf\". The 13 rooms are spread over four floors, and there is also a separate shared flat for two people. Rent CHF 301-500/month.",
+  "rent_hint": null,
+  "lat": 47.371691,
+  "lng": 8.543745,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/muenstergasse-25",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-m-nstergasse-25"
+ },
+ {
+  "name": "WOKO Nelkenstrasse 11",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Nelkenstrasse 11, 8006 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/nelkenstrasse-11",
+  "places": 16,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Student house from the turn of the century in a central location in the university quarter. The 16 rooms are spread over four floors. Rent CHF 561-741/month.",
+  "rent_hint": null,
+  "lat": 47.38208,
+  "lng": 8.546444,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/nelkenstrasse-11",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-nelkenstrasse-11"
+ },
+ {
+  "name": "WOKO Obertor 32",
+  "operator": "WOKO (owner most likely Stiftung SWOWI)",
+  "address": "Obertor 32, 8400 Winterthur",
+  "url": "https://www.woko.ch/en/our-service/properties/winterthur/obertor-32",
+  "places": 27,
+  "eligibility": "WOKO rules: students/doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME, ZHAW (all ZHAW departments may rent in Winterthur/Wädenswil). Min. 6 months, max. 8 years.",
+  "special": "Centrally located property in the old town of Winterthur. Tenants have access to an inner courtyard and a small roof terrace exclusively on the 4th floor. Rent CHF 635-905/month.",
+  "rent_hint": null,
+  "lat": 47.50015,
+  "lng": 8.731863,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/winterthur/obertor-32",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-obertor-32"
+ },
+ {
+  "name": "WOKO Pflanzschulstrasse 6a",
+  "operator": "WOKO (owner most likely Stiftung SWOWI)",
+  "address": "Pflanzschulstrasse 6a, 8400 Winterthur",
+  "url": "https://www.woko.ch/en/our-service/properties/winterthur/pflanzschulstrasse-6a",
+  "places": 9,
+  "eligibility": "WOKO rules: students/doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME, ZHAW (all ZHAW departments may rent in Winterthur/Wädenswil). Min. 6 months, max. 8 years.",
+  "special": "The apartment on the 2nd floor of the Geiselweid property (indoor/outdoor pool) offers living space for 9 tenants. Rent CHF 490-760/month.",
+  "rent_hint": null,
+  "lat": 47.49538,
+  "lng": 8.741632,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/winterthur/pflanzschulstrasse-6a",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-pflanzschulstrasse-6a"
+ },
+ {
+  "name": "WOKO Rebhüsliweg 1, 3, 5",
+  "operator": "WOKO (owner: SSWZ Stiftung für Studentisches Wohnen Zürich)",
+  "address": "Rebhüsliweg 1, 3, 5, 8046 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/rebhuesliweg-1-5",
+  "places": 65,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents. Age limit 30 applies at this property.",
+  "special": "Student housing estate near ETH Hönggerberg. The 67 rooms are spread over 10 vertically organized shared flats in 3 buildings. Rent CHF 477-969/month.",
+  "rent_hint": null,
+  "lat": 47.412583,
+  "lng": 8.517406,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/rebhuesliweg-1-5",
+   "https://www.woko.ch/en/liegenschaften",
+   "https://sswz.ch/liegenschaften/",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent"
+  ],
+  "id": "woko-rebh-sliweg-1-3-5"
+ },
+ {
+  "name": "WOKO Riedtli-Siedlung",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Riedtli-Siedlung (Götzstrasse 4/8, Kinkelstrasse 44, Röslibrunnenweg 5, Scheuchzerstrasse 96, Stolzestrasse 19), 8006 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/riedtli-siedlung",
+  "places": 28,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Riedtli is located near the university district. The 9 apartments of different sizes (Götzstrasse 4/8, Kinkelstrasse 44, Röslibrunnenweg 5, Scheuchzerstrasse 96, Stolzestrasse 19) each offer space for a shared apartment with 3 or 4 people. Rent CHF 403-669/month.",
+  "rent_hint": null,
+  "lat": 47.388944,
+  "lng": 8.54234,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/riedtli-siedlung",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-riedtli-siedlung"
+ },
+ {
+  "name": "WOKO Röntgenstrasse 86",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Röntgenstrasse 86, 8005 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/roentgenstrasse-86",
+  "places": 3,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "In an apartment building in the trendy Kreis 5 district, near the main train station, WOKO rents out an apartment for a 3-bed flat share with balcony. Rent CHF 252-313/month.",
+  "rent_hint": null,
+  "lat": 47.387243,
+  "lng": 8.527233,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/roentgenstrasse-86",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-r-ntgenstrasse-86"
+ },
+ {
+  "name": "WOKO Rütihofstrasse 48",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Rütihofstrasse 48, 8049 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/ruetihofstrasse-48",
+  "places": 8,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Beautiful and bright apartment on the first floor with 8 rooms and two spacious eat-in kitchens. The apartment in a very good location is embedded in a cooperative development. Rent CHF 685-770/month.",
+  "rent_hint": null,
+  "lat": 47.413967,
+  "lng": 8.476805,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/ruetihofstrasse-48",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-r-tihofstrasse-48"
+ },
+ {
+  "name": "WOKO Schaffhauserstrasse 133",
+  "operator": "WOKO (owner most likely Stiftung SWOWI)",
+  "address": "Schaffhauserstrasse 133, 8400 Winterthur",
+  "url": "https://www.woko.ch/en/our-service/properties/winterthur/schaffhauserstrasse-133",
+  "places": 25,
+  "eligibility": "WOKO rules: students/doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME, ZHAW (all ZHAW departments may rent in Winterthur/Wädenswil). Min. 6 months, max. 8 years.",
+  "special": "The property at Schaffhauserstrasse 133 offers living space for 25 tenants. A terrace and a small workshop are available to students. Rent CHF 600-820/month.",
+  "rent_hint": null,
+  "lat": 47.514614,
+  "lng": 8.720631,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/winterthur/schaffhauserstrasse-133",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-schaffhauserstrasse-133"
+ },
+ {
+  "name": "WOKO Schönleinstrasse 14",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Schönleinstrasse 14, 8032 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/schoenleinstrasse-14",
+  "places": 10,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Student house in the university quarter. The 10 rooms are divided into two 5-person shared flats. Rent CHF 549-888/month.",
+  "rent_hint": null,
+  "lat": 47.373833,
+  "lng": 8.552272,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/schoenleinstrasse-14",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-sch-nleinstrasse-14"
+ },
+ {
+  "name": "WOKO Siedlung Sonnenhalde",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Siedlung Sonnenhalde, Ankenweid 44/55, 8041 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/ankenweid-4455",
+  "places": 5,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "2 terraced single-family houses (Ankenweid 44/55) offer living space for 1 shared apartment for 2 people and 1 shared apartment for 3 people. Each house has a kitchen on the ground floor with a living/dining room and bathroom on the first floor. Rent CHF 770-860/month.",
+  "rent_hint": null,
+  "lat": 47.32876,
+  "lng": 8.51535,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/ankenweid-4455",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-siedlung-sonnenhalde"
+ },
+ {
+  "name": "WOKO Sonneggstrasse 17",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Sonneggstrasse 17, 8006 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/sonneggstrasse-17",
+  "places": 24,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "A centrally located student house in the university quarter. The 24 rooms are spread over 4 floors. Rent CHF 750-850/month.",
+  "rent_hint": null,
+  "lat": 47.378974,
+  "lng": 8.546969,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/sonneggstrasse-17",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-sonneggstrasse-17"
+ },
+ {
+  "name": "WOKO Sonneggstrasse 23",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Sonneggstrasse 23, 8006 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/sonneggstrasse-23",
+  "places": 10,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Student house in the university quarter. The 10 rooms are spread over two floors. Rent CHF 460-620/month.",
+  "rent_hint": null,
+  "lat": 47.379371,
+  "lng": 8.546669,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/sonneggstrasse-23",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-sonneggstrasse-23"
+ },
+ {
+  "name": "WOKO Sonneggstrasse 27",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Sonneggstrasse 27, 8006 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/sonneggstrasse-27",
+  "places": 15,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "ETH offices (incl. the ETH/UZH Housing Office) on the ground floor; student rooms above. Student house in the university quarter. ETH rooms are located on the first floor, with 15 student rooms spread over four floors above. Rent CHF 510-530/month.",
+  "rent_hint": null,
+  "lat": 47.379554,
+  "lng": 8.546554,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/sonneggstrasse-27",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-sonneggstrasse-27"
+ },
+ {
+  "name": "WOKO Sophienstrasse 1",
+  "operator": "WOKO (Ius Alumni-Haus of Alumni-Stiftung RWF UZH)",
+  "address": "Sophienstrasse 1, 8032 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/sophienstrasse-1",
+  "places": 20,
+  "eligibility": "WOKO rules; part of the rooms reserved for international incoming law students of UZH (Ius Alumni-Haus, fixed semester contracts).",
+  "special": "Same building as the \"Ius Alumni-Haus\" of the UZH law-faculty alumni foundation; ~16 rooms go to international incoming UZH law students. Student house from the turn of the century near the Kunsthaus. The 20 rooms are spread over four floors. Rent CHF 410-564/month.",
+  "rent_hint": null,
+  "lat": 47.369058,
+  "lng": 8.558036,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/sophienstrasse-1",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-sophienstrasse-1"
+ },
+ {
+  "name": "WOKO Stettbachstrasse 36/38",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Stettbachstrasse 36/38, 8051 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/stettbachstrasse-3638",
+  "places": 6,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "The beautiful and bright 3.5-room apartments are equipped with a kitchen and bathroom and each offer space for a 2-bedroom flat share. The property is located near Schwamendingerplatz with good public transport connections.",
+  "rent_hint": null,
+  "lat": 47.402741,
+  "lng": 8.57233,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/stettbachstrasse-3638",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-stettbachstrasse-36-38"
+ },
+ {
+  "name": "WOKO Stäblistrasse 7",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Stäblistrasse 7, 8006 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/staeblistrasse-7",
+  "places": 3,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Beautiful and bright apartment on the first floor with 3 rooms and a spacious eat-in kitchen. The apartment is in a very good location close to the ETH/UNI center and is very well connected to the public transport network of the city of Zurich. Rent CHF 620-658/month.",
+  "rent_hint": null,
+  "lat": 47.383991,
+  "lng": 8.549601,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/staeblistrasse-7",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-st-blistrasse-7"
+ },
+ {
+  "name": "WOKO Talhofweg 20",
+  "operator": "WOKO (owner most likely Stiftung SWOWI)",
+  "address": "Talhofweg 20, 8408 Winterthur",
+  "url": "https://www.woko.ch/en/our-service/properties/winterthur/talhofweg-20",
+  "places": 8,
+  "eligibility": "WOKO rules: students/doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME, ZHAW (all ZHAW departments may rent in Winterthur/Wädenswil). Min. 6 months, max. 8 years.",
+  "special": "The detached single-family house in Winterthur Wülflingen has 8 rooms spread over 2 floors. On the first floor are 3 rooms, a living/dining kitchen with two large living rooms and two toilets. Rent CHF 420-1165/month.",
+  "rent_hint": null,
+  "lat": 47.510708,
+  "lng": 8.701443,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/winterthur/talhofweg-20",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-talhofweg-20"
+ },
+ {
+  "name": "WOKO Tannenrauchstrasse 35",
+  "operator": "WOKO (owner: City of Zurich)",
+  "address": "Tannenrauchstrasse 35, 8038 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/tannenrauchstrasse-35",
+  "places": 87,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "City-of-Zurich-owned building next to the youth hostel in Wollishofen; renovation from 2025 (to ~90 rooms). The student residence next to the youth hostel has recently undergone extensive interior renovations. It offers 87 functional student rooms in 8 apartments, each with its own sink and fully furnished. Rent CHF 530-770/month.",
+  "rent_hint": null,
+  "lat": 47.347283,
+  "lng": 8.527226,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/tannenrauchstrasse-35",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-tannenrauchstrasse-35"
+ },
+ {
+  "name": "WOKO Technikumstrasse 36",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Technikumstrasse 36, 8400 Winterthur",
+  "url": "https://www.woko.ch/en/our-service/properties/winterthur/technikumstrasse-36",
+  "places": 32,
+  "eligibility": "WOKO rules; tenants chosen by the house community itself (apply via tuermlihuus.jimdosite.com).",
+  "special": "\"Türmlihuus\" (part of the old city wall); part of WOKO but residents recruit new tenants themselves. The property offers 32 residential units on 4 floors, some with their own washbasin in the room. 2 eat-in kitchens and a small kitchen on the first floor as well as several common rooms are available to tenants. Rent CHF 520-680/month.",
+  "rent_hint": null,
+  "lat": 47.49795,
+  "lng": 8.728895,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/winterthur/technikumstrasse-36",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "aka": "Türmlihuus (house runs its own tenant search: https://tuermlihuus.jimdosite.com/)",
+  "id": "woko-technikumstrasse-36"
+ },
+ {
+  "name": "WOKO Turnerstrasse 21",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Turnerstrasse 21, 8006 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/turnerstrasse-21",
+  "places": 20,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Student house from the turn of the century in the university quarter. The 20 rooms are spread over five floors. Rent CHF 300-400/month.",
+  "rent_hint": null,
+  "lat": 47.384729,
+  "lng": 8.543953,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/turnerstrasse-21",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-turnerstrasse-21"
+ },
+ {
+  "name": "WOKO Ueberlandstrasse 17",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Ueberlandstrasse 17, 8953 Dietikon",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/ueberlandstrasse-17",
+  "places": 33,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Student house near Dietikon train station. The 33 rooms are spread over three floors. Rent CHF 440-560/month.",
+  "rent_hint": null,
+  "lat": 47.408259,
+  "lng": 8.406285,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/ueberlandstrasse-17",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-ueberlandstrasse-17"
+ },
+ {
+  "name": "WOKO Uetlibergstrasse 111/111a/111b",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Uetlibergstrasse 111/111a/111b, 8045 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/uetlibergstrasse-111",
+  "places": 234,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Shared with USZ hospital staff. New building in the up-and-coming Binz quarter in Wiedikon with studios and shared apartments. The buildings are occupied by employees of the USZ and students of the City of Zurich, who share the general indoor and outdoor areas. Rent CHF 490-1180/month.",
+  "rent_hint": null,
+  "lat": 47.36042,
+  "lng": 8.518409,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/uetlibergstrasse-111",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-uetlibergstrasse-111-111a-111b"
+ },
+ {
+  "name": "WOKO Wildbachstrasse 18",
+  "operator": "WOKO (owner most likely Stiftung SWOWI)",
+  "address": "Wildbachstrasse 18, 8400 Winterthur",
+  "url": "https://www.woko.ch/en/our-service/properties/winterthur/wildbachstrasse-18",
+  "places": 21,
+  "eligibility": "WOKO rules: students/doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME, ZHAW (all ZHAW departments may rent in Winterthur/Wädenswil). Min. 6 months, max. 8 years.",
+  "special": "The property at Wildbachstrasse 18 offers 21 rooms in an attractive residential location. Rent CHF 400-870/month.",
+  "rent_hint": null,
+  "lat": 47.496149,
+  "lng": 8.731179,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/winterthur/wildbachstrasse-18",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-wildbachstrasse-18"
+ },
+ {
+  "name": "WOKO Witellikerstrasse 20",
+  "operator": "WOKO (owner: Stiftung für Studentenhäuser / Swiss Re)",
+  "address": "Witellikerstrasse 20, 8008 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/witellikerstrasse-20",
+  "places": 100,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "\"Studentenhaus Witellika\", owned by the Stiftung für Studentenhäuser (founded by Swiss Re 1963, opened 1969), let by WOKO. Student house in Zurich Hirslanden. The offer includes a 4-room shared flat, three 9-room and five 13-room shared flats as well as four studios. Rent CHF 500-790/month.",
+  "rent_hint": null,
+  "lat": 47.352218,
+  "lng": 8.576033,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/witellikerstrasse-20",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-witellikerstrasse-20"
+ },
+ {
+  "name": "WOKO Zederstrasse 12",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Zederstrasse 12, 8032 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/zederstrasse-12",
+  "places": 9,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Student house in the university quarter. The 8 rooms are spread over four floors. Rent CHF 441-605/month.",
+  "rent_hint": null,
+  "lat": 47.374111,
+  "lng": 8.553847,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/zederstrasse-12",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-zederstrasse-12"
+ },
+ {
+  "name": "WOKO Zürichbergstrasse 27",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Zürichbergstrasse 27, 8032 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/zuerichbergstrasse-27",
+  "places": 4,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "This 4-room apartment offers living space for a student shared apartment. It is located in an apartment building at Zürichbergstrasse 27. Rent CHF 570-940/month.",
+  "rent_hint": null,
+  "lat": 47.373837,
+  "lng": 8.554023,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/zuerichbergstrasse-27",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-z-richbergstrasse-27"
+ },
+ {
+  "name": "WOKO Zürichbergstrasse 24",
+  "operator": "WOKO Studentische Wohngenossenschaft",
+  "address": "Zürichbergstrasse 24, 8032 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/zuerichbergstrasse-2424a",
+  "places": 28,
+  "eligibility": "WOKO rules: enrolled full-time BSc/MSc or doctoral students of UZH, ETH, ZHdK, PHZH, HfH, KME (ZHAW: in Zurich only Applied Psychology/Social Work; other ZHAW departments only Winterthur/Wädenswil). Min. 6 months, max. 8 years (doctoral 2 years). Exchange students via university contingents.",
+  "special": "Student house in the university quarter. The 28 rooms are spread over three floors. Rent CHF 344-761/month.",
+  "rent_hint": null,
+  "lat": 47.373424,
+  "lng": 8.553366,
+  "group": "woko",
+  "status": "open",
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/zuerichbergstrasse-2424a",
+   "https://www.woko.ch/en/liegenschaften"
+  ],
+  "id": "woko-z-richbergstrasse-24"
+ },
+ {
+  "name": "SSWZ Schaffhauserstrasse 560-562 (planned)",
+  "operator": "SSWZ Stiftung für Studentisches Wohnen Zürich (to be let by WOKO)",
+  "address": "Schaffhauserstrasse 560-562, 8052 Zürich",
+  "url": "https://sswz.ch/aktuell/",
+  "places": 115,
+  "eligibility": "Expected: WOKO rules (UZH/ETH etc. students).",
+  "special": "Listed 1955 office building bought 2024 and being converted into student housing using re-used materials; completion planned 2027, about 115 students.",
+  "rent_hint": null,
+  "lat": 47.425327,
+  "lng": 8.554089,
+  "group": "woko",
+  "status": "planned",
+  "sources": [
+   "https://sswz.ch/aktuell/",
+   "https://sswz.ch/liegenschaften/"
+  ],
+  "planned": true,
+  "id": "woko-schaffhauserstrasse-560-562-planned"
+ },
+ {
+  "name": "JUWO Algierstrasse 6",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Algierstrasse 6, 8048 Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 15,
+  "eligibility": "JUWO: age 16-28, in education/training (study, apprenticeship, internship), gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 2026 (newest property); mostly unfurnished flat-shares.",
+  "rent_hint": null,
+  "lat": 47.381869,
+  "lng": 8.482876,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/",
+   "https://www.juwo.ch/de/faq/faq-portal.php"
+  ],
+  "id": "juwo-algierstrasse-6"
+ },
+ {
+  "name": "JUWO Asternweg 4",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Asternweg 4, Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 12,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 2025.",
+  "rent_hint": null,
+  "lat": 47.40452,
+  "lng": 8.545499,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-asternweg-4"
+ },
+ {
+  "name": "JUWO Breitensteinstrasse 7",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Breitensteinstrasse 7, 8037 Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 14,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned (city Baurecht) since 1986.",
+  "rent_hint": null,
+  "lat": 47.39273,
+  "lng": 8.522407,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-breitensteinstrasse-7"
+ },
+ {
+  "name": "JUWO Enzianweg 5",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Enzianweg 5, 8048 Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 8,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 2015.",
+  "rent_hint": null,
+  "lat": 47.382959,
+  "lng": 8.498618,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-enzianweg-5"
+ },
+ {
+  "name": "JUWO Friesstrasse 35",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Friesstrasse 35, 8050 Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 27,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 2006.",
+  "rent_hint": null,
+  "lat": 47.415838,
+  "lng": 8.546067,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-friesstrasse-35"
+ },
+ {
+  "name": "JUWO Haus Eber (Herdernstrasse 56)",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Herdernstrasse 56, 8004 Zürich",
+  "url": "https://juwo.ch/de/juwo-liegenschaften/haus-eber/index.php",
+  "places": 95,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO flagship: listed historic house renovated and flanked by two new buildings (2018-2024), 2- to 7-person flat-shares with common rooms.",
+  "rent_hint": null,
+  "lat": 47.382987,
+  "lng": 8.506106,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/",
+   "https://www.stadt-zuerich.ch/de/aktuell/medienmitteilungen/2026/10/stadtrat-verguenstigt-wohnraum-fuer-junge-erwachsene-in-ausbildung.html"
+  ],
+  "id": "juwo-haus-eber-herdernstrasse-56"
+ },
+ {
+  "name": "JUWO Müllerstrasse 65/67",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Müllerstrasse 65/67, 8004 Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 40,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 2011.",
+  "rent_hint": null,
+  "lat": 47.37591,
+  "lng": 8.528715,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-m-llerstrasse-65-67"
+ },
+ {
+  "name": "JUWO Neumattstrasse 4",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Neumattstrasse 4, 8953 Dietikon",
+  "url": "https://www.juwo.ch/de/news/meldungen/Juwo-baut-fuer-Junge.php",
+  "places": 6,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "Single-family house rebuilt for young people; first tenants July 2026.",
+  "rent_hint": null,
+  "lat": 47.407357,
+  "lng": 8.402024,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/",
+   "https://www.juwo.ch/de/news/meldungen/Juwo-baut-fuer-Junge.php"
+  ],
+  "id": "juwo-neumattstrasse-4"
+ },
+ {
+  "name": "JUWO Neumattstrasse 8",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Neumattstrasse 8, 8953 Dietikon",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 9,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 2022.",
+  "rent_hint": null,
+  "lat": 47.407246,
+  "lng": 8.402366,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-neumattstrasse-8"
+ },
+ {
+  "name": "JUWO Oerlikonerstrasse 75",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Oerlikonerstrasse 75, 8057 Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 34,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 1998; currently being renovated and extended to Minergie-P, places doubling from 34 to 68 (city loan Oct 2026).",
+  "rent_hint": null,
+  "lat": 47.404501,
+  "lng": 8.545874,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/",
+   "https://www.stadt-zuerich.ch/de/aktuell/medienmitteilungen/2026/10/stadtrat-verguenstigt-wohnraum-fuer-junge-erwachsene-in-ausbildung.html"
+  ],
+  "id": "juwo-oerlikonerstrasse-75"
+ },
+ {
+  "name": "JUWO Parkring 27",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Parkring 27, 8002 Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 10,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 1995.",
+  "rent_hint": null,
+  "lat": 47.365713,
+  "lng": 8.530436,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-parkring-27"
+ },
+ {
+  "name": "JUWO Pfirsichstrasse 5",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Pfirsichstrasse 5, 8006 Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 9,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 1999.",
+  "rent_hint": null,
+  "lat": 47.389272,
+  "lng": 8.537757,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-pfirsichstrasse-5"
+ },
+ {
+  "name": "JUWO Rötelstrasse 48",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Rötelstrasse 48, Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 14,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 2008.",
+  "rent_hint": null,
+  "lat": 47.392955,
+  "lng": 8.534609,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-r-telstrasse-48"
+ },
+ {
+  "name": "JUWO Rothstrasse 1",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Rothstrasse 1, 8057 Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 11,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 2008.",
+  "rent_hint": null,
+  "lat": 47.393067,
+  "lng": 8.534614,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-rothstrasse-1"
+ },
+ {
+  "name": "JUWO Sihlamtsstrasse 15",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Sihlamtsstrasse 15, 8001 Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 16,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 1988.",
+  "rent_hint": null,
+  "lat": 47.369711,
+  "lng": 8.531001,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-sihlamtsstrasse-15"
+ },
+ {
+  "name": "JUWO Sihlhallenstrasse 33",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Sihlhallenstrasse 33, 8004 Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 8,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 1998.",
+  "rent_hint": null,
+  "lat": 47.380255,
+  "lng": 8.525692,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-sihlhallenstrasse-33"
+ },
+ {
+  "name": "JUWO Steinackerweg 14",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Steinackerweg 14, Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 12,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 2025.",
+  "rent_hint": null,
+  "lat": 47.371875,
+  "lng": 8.486881,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-steinackerweg-14"
+ },
+ {
+  "name": "Student Village ETH Hönggerberg (HWO)",
+  "operator": "Livit AG (management); built 2015/16 by a student-housing foundation together with ETH Zurich",
+  "address": "Paul-Feyerabend-Hof 1/3/5, 8049 Zürich",
+  "url": "https://studentvillage.ch/",
+  "places": 497,
+  "eligibility": "ETH Zurich students; currently full, no waiting list.",
+  "special": "Three interlocking 6-storey timber buildings on the Science City campus; 497 rooms/studios, 2 guest rooms, music rooms.",
+  "rent_hint": null,
+  "lat": 47.407255,
+  "lng": 8.505767,
+  "group": "campus",
+  "status": "open",
+  "sources": [
+   "https://studentvillage.ch/",
+   "https://www.zuerich.com/en/visit/attractions/student-village-science-city-eth-zurich",
+   "https://www.emchberger.ch/en/reference/hwo-new-student-housing-eth-zurich?division=67"
+  ],
+  "id": "campus-student-village-eth-h-nggerberg-hwo"
+ },
+ {
+  "name": "livingscience / HWW Hönggerberg",
+  "operator": "Luzerner Pensionskasse (developer Losinger Marazzi), on ETH campus land",
+  "address": "Peter-Debye-Weg 13/15/17, 8093 Zürich",
+  "url": "https://livingscience.ch/",
+  "places": 404,
+  "eligibility": "Intended for ETH Zurich students; applications currently closed (waiting list full).",
+  "special": "Furnished rooms in studios and 2- and 6-room flat-shares, each with own bathroom. Pension-fund owned, so semi-commercial rather than non-profit.",
+  "rent_hint": null,
+  "lat": 47.407275,
+  "lng": 8.504882,
+  "group": "campus",
+  "status": "borderline",
+  "sources": [
+   "https://livingscience.ch/",
+   "https://implenia.com/en/references/detail/ref/eth-hww-living-science-1/"
+  ],
+  "id": "campus-livingscience-hww-h-nggerberg"
+ },
+ {
+  "name": "Ref. Studentinnenhaus Freudenbergstrasse",
+  "operator": "Stiftung Reformierte Studentinnen- und Studentenhäuser Zürich",
+  "address": "Freudenbergstrasse 16, 8044 Zürich",
+  "url": "https://www.studentenhaeuser.ch/haus-in-der-freudenbergstrasse/",
+  "places": 14,
+  "eligibility": "Women students only; any nationality or religion; community participation expected.",
+  "special": "Old villa on the Zürichberg near UZH/ETH, 14 unfurnished rooms, big garden and terrace, house parents.",
+  "rent_hint": null,
+  "lat": 47.380572,
+  "lng": 8.559648,
+  "group": "other",
+  "status": "open",
+  "sources": [
+   "https://www.studentenhaeuser.ch/haus-in-der-freudenbergstrasse/",
+   "https://www.studentenhaeuser.ch/aufnahmekriterien/"
+  ],
+  "id": "other-ref-studentinnenhaus-freudenbergstrasse"
+ },
+ {
+  "name": "Ref. Studierendenhaus Moussonstrasse",
+  "operator": "Stiftung Reformierte Studentinnen- und Studentenhäuser Zürich",
+  "address": "Moussonstrasse 17, 8044 Zürich",
+  "url": "https://www.studentenhaeuser.ch/haeuser/haus-in-der-moussonstrasse/",
+  "places": 18,
+  "eligibility": "Co-ed Bachelor/Master students of any religion, ideally at the start of studies; max. 2 years; recommended age 18-22 at move-in.",
+  "special": "Historic house 5-10 min walk from the ETH/UZH main buildings; international community of 18, roof terrace.",
+  "rent_hint": null,
+  "lat": 47.375676,
+  "lng": 8.555021,
+  "group": "other",
+  "status": "open",
+  "sources": [
+   "https://www.studentenhaeuser.ch/haeuser/haus-in-der-moussonstrasse/"
+  ],
+  "id": "other-ref-studierendenhaus-moussonstrasse"
+ },
+ {
+  "name": "Ref. Studentenhaus Rötelstrasse 100",
+  "operator": "Stiftung Reformierte Studentinnen- und Studentenhäuser Zürich",
+  "address": "Rötelstrasse 100, 8057 Zürich",
+  "url": "https://www.studentenhaeuser.ch/haeuser/haus-in-der-roetelstrasse/",
+  "places": null,
+  "eligibility": "Co-ed; students up to Master level only; min. one semester.",
+  "special": "Furnished single and double rooms, roof terrace, house parents; probably about 30 places (the foundation has about 80 over 4 houses).",
+  "rent_hint": null,
+  "lat": 47.395952,
+  "lng": 8.532442,
+  "group": "other",
+  "status": "open",
+  "sources": [
+   "https://www.studentenhaeuser.ch/haeuser/haus-in-der-roetelstrasse/",
+   "https://www.studentenhaeuser.ch/"
+  ],
+  "id": "other-ref-studentenhaus-r-telstrasse-100"
+ },
+ {
+  "name": "Ref. StudentInnenhaus Steinwiesstrasse",
+  "operator": "Stiftung Reformierte Studentinnen- und Studentenhäuser Zürich",
+  "address": "Steinwiesstrasse 35, 8032 Zürich",
+  "url": "https://www.studentenhaeuser.ch/haeuser/haus-in-der-steinwiesstrasse/",
+  "places": 16,
+  "eligibility": "Co-ed students; basic German required; applications in May for the autumn semester.",
+  "special": "The foundation's oldest house; classic old building near UZH with a garden, single and double rooms.",
+  "rent_hint": null,
+  "lat": 47.370609,
+  "lng": 8.553388,
+  "group": "other",
+  "status": "open",
+  "sources": [
+   "https://www.studentenhaeuser.ch/haeuser/haus-in-der-steinwiesstrasse/"
+  ],
+  "id": "other-ref-studentinnenhaus-steinwiesstrasse"
+ },
+ {
+  "name": "Studentenhaus Allenmoos",
+  "operator": "Kulturgemeinschaft Arbor (spiritual care by Opus Dei)",
+  "address": "Berninastrasse 85, 8057 Zürich",
+  "url": "https://allenmoos.ch/",
+  "places": 28,
+  "eligibility": "Male students (ETH/UZH etc.); rooms let for a full academic year; half board compulsory during term.",
+  "special": "Catholic/Opus Dei-inspired house: 28 furnished single rooms, chapel, library, study rooms, housekeeping staff; CHF 850/month plus CHF 100/week half board; subsidised by alumni.",
+  "rent_hint": null,
+  "lat": 47.404918,
+  "lng": 8.542188,
+  "group": "other",
+  "status": "open",
+  "sources": [
+   "https://allenmoos.ch/infrastruktur-und-preise/",
+   "https://allenmoos.ch/wer-sind-wir/",
+   "https://www.arbor.ch/index.php/praesenz-arbor/studentenhaeuser"
+  ],
+  "id": "other-studentenhaus-allenmoos"
+ },
+ {
+  "name": "Studentinnenhaus Sonnegg",
+  "operator": "Kulturgemeinschaft Arbor (spiritual care by Opus Dei)",
+  "address": "Scheuchzerstrasse 27, 8006 Zürich",
+  "url": "https://sonnegg-zh.ch/",
+  "places": null,
+  "eligibility": "Female students (ETH, UZH, ZHAW etc.).",
+  "special": "Women-only Catholic/Opus Dei-inspired residence since 1968, with cultural talks and a study atmosphere. Number of places not published.",
+  "rent_hint": null,
+  "lat": 47.384396,
+  "lng": 8.544761,
+  "group": "other",
+  "status": "open",
+  "sources": [
+   "https://sonnegg-zh.ch/",
+   "https://www.arbor.ch/index.php/praesenz-arbor/studentenhaeuser"
+  ],
+  "id": "other-studentinnenhaus-sonnegg"
+ },
+ {
+  "name": "Haus Justinus (Foyer St-Justin Zürich)",
+  "operator": "Oeuvre / Fondation St-Justin (Catholic)",
+  "address": "Freudenbergstrasse 146, 8044 Zürich",
+  "url": "https://www.justinus.ch/en/zurich",
+  "places": 65,
+  "eligibility": "Students from all over the world (any religion); stay up to the length of the degree, max. 10 semesters; apply 15 Apr-15 May and 15 Nov-15 Dec.",
+  "special": "International student house since 1962: 65 furnished rooms (10-18 m2), city and Alps view, chapel, music and study rooms, residents share house duties.",
+  "rent_hint": null,
+  "lat": 47.387194,
+  "lng": 8.553951,
+  "group": "other",
+  "status": "open",
+  "sources": [
+   "https://www.justinus.ch/en/zurich",
+   "https://www.justinus.ch/en/zurich/rooms",
+   "https://www.justinus.ch/en/zurich/faq/"
+  ],
+  "id": "other-haus-justinus-foyer-st-justin-z-rich"
+ },
+ {
+  "name": "Studentenhaus Vinzenz",
+  "operator": "Vinzenzverein (Catholic charity), run as Studentenhaus Danho",
+  "address": "Loorenstrasse 74, 8053 Zürich",
+  "url": "https://studentenhaus-danho.ch/",
+  "places": 129,
+  "eligibility": "Students and doctoral students from all over the world.",
+  "special": "129 simply furnished single and double rooms in an old and a new building, large communal kitchen; CHF 550-900 all-in, no deposit.",
+  "rent_hint": null,
+  "lat": 47.363867,
+  "lng": 8.593101,
+  "group": "other",
+  "status": "open",
+  "sources": [
+   "https://studentenhaus-danho.ch/",
+   "http://www.studentenhaus-vinzenz.ch/"
+  ],
+  "id": "other-studentenhaus-vinzenz"
+ },
+ {
+  "name": "Studentenhaus Flühgasse",
+  "operator": "Studentenhaus Danho",
+  "address": "Flühgasse 32, 8008 Zürich",
+  "url": "https://studentenhaus-danho.ch/",
+  "places": 63,
+  "eligibility": "Students and doctoral students.",
+  "special": "Near Lake Zurich: 63 rooms, some with lake view, shared balcony reachable from every room. Unclear whether the operator is non-profit or private.",
+  "rent_hint": null,
+  "lat": 47.348487,
+  "lng": 8.566701,
+  "group": "other",
+  "status": "borderline",
+  "sources": [
+   "https://studentenhaus-danho.ch/"
+  ],
+  "id": "other-studentenhaus-fl-hgasse"
+ },
+ {
+  "name": "Studentenhaus Anna-Stockar",
+  "operator": "Studentenhaus Danho",
+  "address": "Anna-Stockar-Weg 15, 8702 Zollikon",
+  "url": "https://studentenhaus-danho.ch/",
+  "places": 25,
+  "eligibility": "Students and doctoral students.",
+  "special": "25 single and double rooms plus 1 apartment near the lake (fare zone 110). Unclear whether the operator is non-profit or private.",
+  "rent_hint": null,
+  "lat": 47.346907,
+  "lng": 8.570049,
+  "group": "other",
+  "status": "borderline",
+  "sources": [
+   "https://studentenhaus-danho.ch/"
+  ],
+  "id": "other-studentenhaus-anna-stockar"
+ },
+ {
+  "name": "Studentenhaus ALV",
+  "operator": "Genossenschaft Studentenhaus ALV (founded by the Akademisch Landwirtschaftliche Verbindung)",
+  "address": "Wehntalerstrasse 41, 8057 Zürich",
+  "url": "https://alvhaus.ch/",
+  "places": 73,
+  "eligibility": "Enrolled UZH or ETH students, max. age 28; must buy 6 cooperative shares (CHF 600, refundable).",
+  "special": "Cooperative since 1964; all 73 rooms have their own bathroom and kitchenette; renovated and extended 2023-24 (lift, accessible rooms); CHF 550-1000 all-in.",
+  "rent_hint": null,
+  "lat": 47.399497,
+  "lng": 8.537952,
+  "group": "other",
+  "status": "open",
+  "sources": [
+   "https://alvhaus.ch/traegerschaft",
+   "https://alvhaus.ch/konditionen",
+   "https://alvhaus.ch/zimmer"
+  ],
+  "id": "other-studentenhaus-alv"
+ },
+ {
+  "name": "Studenten- und Lehrlingshaus des Rotary Club Zürich",
+  "operator": "Verein Studenten- und Lehrlingshaus des Rotary Club Zürich",
+  "address": "Bergstrasse 126/128, 8032 Zürich",
+  "url": "https://www.rotary-zuerich.ch/willkommen/studenten-und-lehrlingshaus/",
+  "places": 42,
+  "eligibility": "Young people in education, both sexes: students (ETH, UZH, ZHdK), interns, apprentices.",
+  "special": "Run by Rotary since 1963; about 42 furnished rooms with washbasin; residents from 20+ nations.",
+  "rent_hint": null,
+  "lat": 47.367187,
+  "lng": 8.564506,
+  "group": "other",
+  "status": "open",
+  "sources": [
+   "https://www.rotary-zuerich.ch/willkommen/studenten-und-lehrlingshaus/"
+  ],
+  "id": "other-studenten-und-lehrlingshaus-des-rotary-clu"
+ },
+ {
+  "name": "Hillel-Haus Zürich",
+  "operator": "Augustin Keller Loge (B'nai B'rith); letting via HEV Zürich",
+  "address": "Zürich-Oerlikon (street not published; ask HEV Zürich, Albisstrasse 28)",
+  "url": "https://www.akl.ch/projekte/hillel-haus-zuerich",
+  "places": 25,
+  "eligibility": "Jewish young people in education (ZHdK guide: age 18-28).",
+  "special": "25 furnished single rooms with kitchenette, kosher communal kitchen, library; close to UZH Irchel.",
+  "rent_hint": null,
+  "lat": 47.4035,
+  "lng": 8.5435,
+  "group": "other",
+  "status": "open",
+  "sources": [
+   "https://www.akl.ch/projekte/hillel-haus-zuerich",
+   "https://zhdk.ch/file/live/7e/7ec341e3d8192cd26fd46273c296132b3aaff0a2/20231023_wohnen_in_zuerich_und_winterthur_pub.pdf"
+  ],
+  "approx": true,
+  "id": "other-hillel-haus-z-rich"
+ },
+ {
+  "name": "Wohnhaus PRO FILIA",
+  "operator": "PRO FILIA Kantonalverein Zürich",
+  "address": "Mühlebachstrasse 88, 8008 Zürich",
+  "url": "https://profilia-zuerich.ch/unterkuenfte-wohngruppe-arche-und-wohnhaus-pro-filia/",
+  "places": 32,
+  "eligibility": "Young women in education, age 16-25.",
+  "special": "Women-only, multicultural, central location in Seefeld, affordable.",
+  "rent_hint": null,
+  "lat": 47.361549,
+  "lng": 8.55408,
+  "group": "other",
+  "status": "open",
+  "sources": [
+   "https://profilia-zuerich.ch/unterkuenfte-wohngruppe-arche-und-wohnhaus-pro-filia/",
+   "https://zhdk.ch/file/live/7e/7ec341e3d8192cd26fd46273c296132b3aaff0a2/20231023_wohnen_in_zuerich_und_winterthur_pub.pdf"
+  ],
+  "id": "other-wohnhaus-pro-filia"
+ },
+ {
+  "name": "Wohngruppe Arche (PRO FILIA)",
+  "operator": "PRO FILIA Kantonalverein Zürich",
+  "address": "Rötelstrasse 69, 8037 Zürich",
+  "url": "https://profilia-zuerich.ch/unterkuenfte-wohngruppe-arche-und-wohnhaus-pro-filia/",
+  "places": 16,
+  "eligibility": "Young women in education, age 18-30.",
+  "special": "Women-only multicultural flat-share group.",
+  "rent_hint": null,
+  "lat": 47.393494,
+  "lng": 8.533534,
+  "group": "other",
+  "status": "open",
+  "sources": [
+   "https://profilia-zuerich.ch/unterkuenfte-wohngruppe-arche-und-wohnhaus-pro-filia/",
+   "https://zhdk.ch/file/live/7e/7ec341e3d8192cd26fd46273c296132b3aaff0a2/20231023_wohnen_in_zuerich_und_winterthur_pub.pdf"
+  ],
+  "id": "other-wohngruppe-arche-pro-filia"
+ },
+ {
+  "name": "Pension Villa Laetitia",
+  "operator": "Pension Villa Laetitia (private pension)",
+  "address": "Clausiusstrasse 52, 8006 Zürich",
+  "url": "http://www.villa-laetitia.ch/",
+  "places": 22,
+  "eligibility": "Women only, age 18-25, with proof of a study or training place.",
+  "special": "Stately old house 5 min from ETH: 22 rooms, breakfast Mon-Fri, weekly cleaning, CHF 800-1000. Private, but listed by the ETH/UZH housing office.",
+  "rent_hint": null,
+  "lat": 47.380148,
+  "lng": 8.545633,
+  "group": "other",
+  "status": "borderline",
+  "sources": [
+   "http://www.villa-laetitia.ch/"
+  ],
+  "id": "other-pension-villa-laetitia"
+ },
+ {
+  "name": "Loge21",
+  "operator": "p-vision ag (private)",
+  "address": "Bäumlistrasse 21, 8404 Winterthur",
+  "url": "https://loge21.ch/",
+  "places": 19,
+  "eligibility": "Students of ZHAW, universities etc.",
+  "special": "Purpose-built: 19 furnished rooms, each with own shower/WC and fridge, 2 terraces. Private.",
+  "rent_hint": null,
+  "lat": 47.508013,
+  "lng": 8.752771,
+  "group": "other",
+  "status": "borderline",
+  "sources": [
+   "https://loge21.ch/",
+   "https://www.zhaw.ch/de/studium/vor-dem-studium/studentisches-wohnen"
+  ],
+  "id": "other-loge21"
+ },
+ {
+  "name": "Loge71",
+  "operator": "p-vision ag (private)",
+  "address": "Frauenfelderstrasse 71, 8404 Winterthur",
+  "url": "https://www.loge71.ch/",
+  "places": 17,
+  "eligibility": "Students of ZHAW, universities etc.",
+  "special": "Purpose-built student house: 17 furnished rooms, big terrace. Private.",
+  "rent_hint": null,
+  "lat": 47.502939,
+  "lng": 8.751699,
+  "group": "other",
+  "status": "borderline",
+  "sources": [
+   "https://www.loge71.ch/",
+   "https://www.zhaw.ch/de/studium/vor-dem-studium/studentisches-wohnen"
+  ],
+  "id": "other-loge71"
+ },
+ {
+  "name": "Studentenwohnhaus Schützenstrasse",
+  "operator": "Rudolf Scherrer AG (private)",
+  "address": "Schützenstrasse 56, 8400 Winterthur",
+  "url": "http://www.studentenwohnhaus.ch/",
+  "places": 14,
+  "eligibility": "Students.",
+  "special": "14 furnished single rooms from CHF 630 incl. costs, garden, solar roof. Private.",
+  "rent_hint": null,
+  "lat": 47.504773,
+  "lng": 8.71996,
+  "group": "other",
+  "status": "borderline",
+  "sources": [
+   "http://www.studentenwohnhaus.ch/",
+   "https://www.zhaw.ch/de/studium/vor-dem-studium/studentisches-wohnen"
+  ],
+  "id": "other-studentenwohnhaus-sch-tzenstrasse"
+ },
+ {
+  "name": "Studentenwohnen Livit Winterthur (Untere Briggerstrasse)",
+  "operator": "Livit AG (commercial)",
+  "address": "Untere Briggerstrasse 31, 8406 Winterthur",
+  "url": "http://www.studentenwohnen.ch",
+  "places": null,
+  "eligibility": "Students (listed by ZHAW).",
+  "special": "Commercial student rooms listed by ZHAW; capacity not checked.",
+  "rent_hint": null,
+  "lat": 47.492198,
+  "lng": 8.712903,
+  "group": "other",
+  "status": "borderline",
+  "sources": [
+   "https://www.zhaw.ch/de/studium/vor-dem-studium/studentisches-wohnen"
+  ],
+  "id": "other-studentenwohnen-livit-winterthur-untere-br"
+ },
+ {
+  "name": "Studenten Dahei",
+  "operator": "Private landlords",
+  "address": "Breitestrasse 127 / 149 / 160, 8400 Winterthur",
+  "url": "https://studenten-dahei.ch/",
+  "places": 10,
+  "eligibility": "Students of a university, ETH or university of applied sciences in Winterthur or Zurich.",
+  "special": "About 10 furnished WG rooms in two family-run houses. Private.",
+  "rent_hint": null,
+  "lat": 47.490048,
+  "lng": 8.718299,
+  "group": "other",
+  "status": "borderline",
+  "sources": [
+   "https://studenten-dahei.ch/",
+   "https://www.zhaw.ch/de/studium/vor-dem-studium/studentisches-wohnen"
+  ],
+  "id": "other-studenten-dahei"
+ },
+ {
+  "name": "SWG Tössblick",
+  "operator": "Private",
+  "address": "Seemerrütiweg 2, 8483 Kollbrunn",
+  "url": "https://swg-tössblick.ch/",
+  "places": 6,
+  "eligibility": "ZHAW students (BSc, MSc, PhD).",
+  "special": "6 furnished rooms (CHF 900-980) in one student flat-share. Private.",
+  "rent_hint": null,
+  "lat": 47.457645,
+  "lng": 8.770903,
+  "group": "other",
+  "status": "borderline",
+  "sources": [
+   "https://www.zhaw.ch/de/studium/vor-dem-studium/studentisches-wohnen"
+  ],
+  "id": "other-swg-t-ssblick"
+ },
+ {
+  "name": "Titania Haus Wädenswil",
+  "operator": "Cooperative of alumni of the Studentenverbindung Titania",
+  "address": "Florhofstrasse 15, 8820 Wädenswil",
+  "url": "http://haus.titania.ch",
+  "places": null,
+  "eligibility": "Students (ZHAW Wädenswil); fraternity membership welcome but not required.",
+  "special": "Renovated 2015, lake view: 3 one-room and 3 two-room apartments plus a common room (about 9 places).",
+  "rent_hint": null,
+  "lat": 47.231415,
+  "lng": 8.66964,
+  "group": "other",
+  "status": "borderline",
+  "sources": [
+   "http://haus.titania.ch",
+   "https://www.zhaw.ch/de/studium/vor-dem-studium/studentisches-wohnen"
+  ],
+  "id": "other-titania-haus-w-denswil"
+ },
+ {
+  "name": "Maximilianeum",
+  "operator": "Maximilianeum (non-profit, Catholic origin 1906)",
+  "address": "Leonhardstrasse 11-13 and Auf der Mauer 19, 8001 Zürich",
+  "url": "https://www.maximilianeum.ch/unsere-hauser/max-12/",
+  "places": 136,
+  "eligibility": "Young adults in education (students and apprentices) up to age 30; co-ed; waiting lists twice a year.",
+  "special": "Main house: 72 single and double rooms with half board Mon-Fri, dining hall, courtyard, roof terrace; about 60% of residents study at ETH.",
+  "rent_hint": null,
+  "lat": 47.378571,
+  "lng": 8.545325,
+  "group": "other",
+  "status": "open",
+  "sources": [
+   "https://www.maximilianeum.ch/unsere-hauser/",
+   "https://www.maximilianeum.ch/uber-uns/",
+   "https://www.maximilianeum.ch/geschichte/"
+  ],
+  "parts": [
+   "Maximilianeum Max 12 (Leonhardstrasse 12, 8001 Zürich, 72)",
+   "Maximilianeum Max 13 (Leonhardstrasse 13, 8001 Zürich, 32)",
+   "Maximilianeum Max 19 (Auf der Mauer 19, 8001 Zürich, 28)",
+   "Maximilianeum Max 11 (Leonhardstrasse 11, 8001 Zürich, 4)"
+  ],
+  "id": "other-maximilianeum"
+ },
+ {
+  "name": "betahouse Co-Living (Haus 53 & Haus 55/57)",
+  "operator": "betahouse (private co-living operator)",
+  "address": "Bergstrasse 53-57, 8032 Zürich",
+  "url": "https://www.betahouse.ch/",
+  "places": 138,
+  "eligibility": "Students only; fixed-term contracts (interim use, stays possible until Aug 2027); deposit 3 months' rent, guarantor if no own income",
+  "special": "Student-only co-living in 3 houses with shared kitchens, living rooms, garden and two roof terraces with lake view; temporary use, currently sold out",
+  "rent_hint": "CHF 999-1,290/month all-inclusive (rooms ~10-14 m2, shared bath/kitchen)",
+  "lat": 47.373268,
+  "lng": 8.562956,
+  "group": "other",
+  "status": "open",
+  "sources": [
+   "https://www.betahouse.ch/",
+   "https://www.betahouse.ch/haus5557",
+   "https://www.homegate.ch/rent/4003327607",
+   "https://www.homegate.ch/rent/4003363101"
+  ],
+  "id": "other-betahouse-co-living-haus-53-haus-55-57"
+ },
+ {
+  "name": "Empa/Eawag Guesthouse Dübendorf",
+  "operator": "Empa & Eawag (property management Wincasa AG)",
+  "address": "Seidenstrasse 14 / 18 / 24, 8600 Dübendorf",
+  "url": "https://www.empa.ch/web/s608/guesthouses",
+  "places": 116,
+  "eligibility": "Priority Empa/Eawag trainees, interns, students, PhDs, guests; then ETH Zurich students (proof of study, external price); externals if free; max 1 year",
+  "special": "Furnished rooms and 1.5-room apartments in a Minergie building next to the Empa/Eawag campus",
+  "rent_hint": null,
+  "lat": 47.404891,
+  "lng": 8.606688,
+  "group": "other",
+  "status": "borderline",
+  "sources": [
+   "https://www.empa.ch/web/s608/guesthouses",
+   "https://www.empa.ch/web/s608/terms-of-stay"
+  ],
+  "id": "other-empa-eawag-guesthouse-d-bendorf"
+ },
+ {
+  "name": "OST Campus Rapperswil-Jona student residences (Eichwies)",
+  "operator": "Unknown (shown on OST campus map)",
+  "address": "Eichwiesstrasse 6, 10, 18b, 8645 Jona (Rapperswil-Jona SG)",
+  "url": "https://www.ost.ch/en/university-of-applied-sciences/campus/rapperswil-jona-campus",
+  "places": null,
+  "eligibility": "Presumably OST students (unverified)",
+  "special": "Two 'Studentenwohnheime' marked next to Techpark Eichwies on the OST campus plan; operator, size and eligibility not found",
+  "rent_hint": null,
+  "lat": 47.224647,
+  "lng": 8.8356,
+  "group": "other",
+  "status": "borderline",
+  "sources": [
+   "https://www.ost.ch/fileadmin/dateiliste/4_fachhochschule/4.6_campus_rapperswil/lageplan-rj_en_2025-11.pdf"
+  ],
+  "id": "other-ost-campus-rapperswil-jona-student-residen"
+ },
+ {
+  "name": "City Pop Altstetten",
+  "operator": "City Pop (Zurich-based micro-living operator)",
+  "address": "Bernerstrasse Süd 167-169, 8048 Zürich",
+  "url": "https://citypop.com/cities/zurich",
+  "places": null,
+  "eligibility": "Anyone (marketed to students, freelancers, expats, couples); apartments from 4 weeks (Thursday check-in), rooms 1-27 nights",
+  "special": "App-based furnished micro-apartments with bills and Wi-Fi included; pages mention 'relocations, projects and studies'",
+  "rent_hint": "Weekly all-inclusive rate shown at booking (Bern example: CHF 1,400-1,600/month in 2022)",
+  "lat": 47.39431,
+  "lng": 8.486584,
+  "group": "coliving",
+  "status": "borderline",
+  "sources": [
+   "https://citypop.com/cities/zurich",
+   "https://www.srf.ch/news/wirtschaft/mini-wohnungen-statt-bueros-mikroapartments-auf-zeit-das-steckt-hinter-dem-neuen-wohntrend"
+  ],
+  "id": "coliving-city-pop-altstetten"
+ },
+ {
+  "name": "City Pop Zurich City (incl. City Pop 2NIGHT)",
+  "operator": "City Pop (Zurich-based micro-living operator)",
+  "address": "Militärstrasse 106, 8004 Zürich",
+  "url": "https://citypop.com/cities/zurich",
+  "places": null,
+  "eligibility": "Anyone (marketed to students, freelancers, expats, couples); apartments from 4 weeks (Thursday check-in), rooms 1-27 nights",
+  "special": "App-based furnished micro-apartments with bills and Wi-Fi included; pages mention 'relocations, projects and studies'",
+  "rent_hint": "Weekly all-inclusive rate shown at booking (Bern example: CHF 1,400-1,600/month in 2022)",
+  "lat": 47.379298,
+  "lng": 8.528829,
+  "group": "coliving",
+  "status": "borderline",
+  "sources": [
+   "https://citypop.com/cities/zurich",
+   "https://www.srf.ch/news/wirtschaft/mini-wohnungen-statt-bueros-mikroapartments-auf-zeit-das-steckt-hinter-dem-neuen-wohntrend"
+  ],
+  "id": "coliving-city-pop-zurich-city-incl-city-pop-2nig"
+ },
+ {
+  "name": "City Pop Zurich Urban",
+  "operator": "City Pop (Zurich-based micro-living operator)",
+  "address": "Rotbuchstrasse 9, 8006 Zürich",
+  "url": "https://citypop.com/cities/zurich",
+  "places": null,
+  "eligibility": "Anyone (marketed to students, freelancers, expats, couples); apartments from 4 weeks (Thursday check-in), rooms 1-27 nights",
+  "special": "App-based furnished micro-apartments with bills and Wi-Fi included; pages mention 'relocations, projects and studies'",
+  "rent_hint": "Weekly all-inclusive rate shown at booking (Bern example: CHF 1,400-1,600/month in 2022)",
+  "lat": 47.390825,
+  "lng": 8.537653,
+  "group": "coliving",
+  "status": "borderline",
+  "sources": [
+   "https://citypop.com/cities/zurich",
+   "https://www.srf.ch/news/wirtschaft/mini-wohnungen-statt-bueros-mikroapartments-auf-zeit-das-steckt-hinter-dem-neuen-wohntrend"
+  ],
+  "id": "coliving-city-pop-zurich-urban"
+ },
+ {
+  "name": "City Pop Zurich Oerlikon Central",
+  "operator": "City Pop (Zurich-based micro-living operator)",
+  "address": "Siewerdtstrasse 75, 8050 Zürich",
+  "url": "https://citypop.com/cities/zurich",
+  "places": null,
+  "eligibility": "Anyone (marketed to students, freelancers, expats, couples); apartments from 4 weeks (Thursday check-in), rooms 1-27 nights",
+  "special": "App-based furnished micro-apartments with bills and Wi-Fi included; pages mention 'relocations, projects and studies'",
+  "rent_hint": "Weekly all-inclusive rate shown at booking (Bern example: CHF 1,400-1,600/month in 2022)",
+  "lat": 47.412426,
+  "lng": 8.554769,
+  "group": "coliving",
+  "status": "borderline",
+  "sources": [
+   "https://citypop.com/cities/zurich",
+   "https://www.srf.ch/news/wirtschaft/mini-wohnungen-statt-bueros-mikroapartments-auf-zeit-das-steckt-hinter-dem-neuen-wohntrend"
+  ],
+  "id": "coliving-city-pop-zurich-oerlikon-central"
+ },
+ {
+  "name": "City Pop Oerlikon Towers",
+  "operator": "City Pop (Zurich-based micro-living operator)",
+  "address": "Hagenholzstrasse 59, 8050 Zürich",
+  "url": "https://citypop.com/cities/zurich",
+  "places": null,
+  "eligibility": "Anyone (marketed to students, freelancers, expats, couples); apartments from 4 weeks (Thursday check-in), rooms 1-27 nights",
+  "special": "App-based furnished micro-apartments with bills and Wi-Fi included; pages mention 'relocations, projects and studies'",
+  "rent_hint": "Weekly all-inclusive rate shown at booking (Bern example: CHF 1,400-1,600/month in 2022)",
+  "lat": 47.414606,
+  "lng": 8.555342,
+  "group": "coliving",
+  "status": "borderline",
+  "sources": [
+   "https://citypop.com/cities/zurich",
+   "https://www.srf.ch/news/wirtschaft/mini-wohnungen-statt-bueros-mikroapartments-auf-zeit-das-steckt-hinter-dem-neuen-wohntrend"
+  ],
+  "id": "coliving-city-pop-oerlikon-towers"
+ },
+ {
+  "name": "City Pop Zurich Oerlikon (Viktoriastrasse)",
+  "operator": "City Pop (Zurich-based micro-living operator)",
+  "address": "Viktoriastrasse 29, 8057 Zürich",
+  "url": "https://citypop.com/cities/zurich",
+  "places": null,
+  "eligibility": "Anyone (marketed to students, freelancers, expats, couples); apartments from 4 weeks (Thursday check-in), rooms 1-27 nights",
+  "special": "App-based furnished micro-apartments with bills and Wi-Fi included; pages mention 'relocations, projects and studies'",
+  "rent_hint": "Weekly all-inclusive rate shown at booking (Bern example: CHF 1,400-1,600/month in 2022)",
+  "lat": 47.404078,
+  "lng": 8.550452,
+  "group": "coliving",
+  "status": "borderline",
+  "sources": [
+   "https://citypop.com/cities/zurich",
+   "https://www.srf.ch/news/wirtschaft/mini-wohnungen-statt-bueros-mikroapartments-auf-zeit-das-steckt-hinter-dem-neuen-wohntrend"
+  ],
+  "id": "coliving-city-pop-zurich-oerlikon-viktoriastrass"
+ },
+ {
+  "name": "City Pop Baden Konnex",
+  "operator": "City Pop",
+  "address": "Brown Boveri Strasse 7a, 5400 Baden AG",
+  "url": "https://citypop.com/cities/baden",
+  "places": null,
+  "eligibility": "Anyone; from 4 weeks",
+  "special": "Micro-apartments in the Konnex building next to Baden station (~15 min train to Zurich)",
+  "rent_hint": "Weekly all-inclusive rate at booking",
+  "lat": 47.48027,
+  "lng": 8.304587,
+  "group": "coliving",
+  "status": "borderline",
+  "sources": [
+   "https://citypop.com/cities/baden"
+  ],
+  "id": "coliving-city-pop-baden-konnex"
+ },
+ {
+  "name": "TomoDomo Domo Central",
+  "operator": "TomoDomo Coliving",
+  "address": "Leonhardstrasse 1, 8001 Zürich",
+  "url": "https://tomodomo.ch",
+  "places": null,
+  "eligibility": "Anyone (community-oriented coliving; not student-specific)",
+  "special": "Furnished coliving rooms right next to ETH/UZH centre campus",
+  "rent_hint": "~CHF 1,100-1,800/month all-inclusive (directory estimate)",
+  "lat": 47.379175,
+  "lng": 8.545304,
+  "group": "coliving",
+  "status": "borderline",
+  "sources": [
+   "https://www.tomodomo.ch/our-communities",
+   "https://findyourcoliving.com/zurich",
+   "https://www.everythingcoliving.com/coliving-blogs/top-coliving-spaces-in-zurich"
+  ],
+  "id": "coliving-tomodomo-domo-central"
+ },
+ {
+  "name": "TomoDomo Tenna",
+  "operator": "TomoDomo Coliving",
+  "address": "Hamelirainstrasse 3, 8302 Kloten",
+  "url": "https://tomodomo.ch",
+  "places": null,
+  "eligibility": "Anyone",
+  "special": "'Urban village' coliving near the airport",
+  "rent_hint": "From CHF 1,599/month",
+  "lat": 47.448587,
+  "lng": 8.584837,
+  "group": "coliving",
+  "status": "borderline",
+  "sources": [
+   "https://www.tomodomo.ch/our-communities",
+   "https://findyourcoliving.com/zurich",
+   "https://www.everythingcoliving.com/coliving-blogs/top-coliving-spaces-in-zurich"
+  ],
+  "id": "coliving-tomodomo-tenna"
+ },
+ {
+  "name": "THE FLAG Zürich",
+  "operator": "THE FLAG (hotel/serviced apartments)",
+  "address": "Baslerstrasse 100, 8048 Zürich",
+  "url": "https://hotel.the-flag.de/en/zurich",
+  "places": 101,
+  "eligibility": "Students and working professionals (per HousingAnywhere); any length",
+  "special": "Hybrid hotel/serviced-apartment house listed as 'student residence' on HousingAnywhere; gym, rooftop terrace, breakfast",
+  "rent_hint": "CHF ~2,433-5,800/month (HousingAnywhere studios 18-30 m2)",
+  "lat": 47.387424,
+  "lng": 8.493985,
+  "group": "coliving",
+  "status": "borderline",
+  "sources": [
+   "https://housinganywhere.com/s/Zurich--Switzerland/student-accommodation/the-flag-zurich-1045263",
+   "https://hotel.the-flag.de/en/zurich"
+  ],
+  "id": "coliving-the-flag-z-rich"
+ },
+ {
+  "name": "bavivi Zürich",
+  "operator": "bavivi (microliving & coliving brand)",
+  "address": "Bühlstrasse 10, 8055 Zürich (unverified; brand also lists 8001/8004 locations)",
+  "url": "https://www.bavivi.com/",
+  "places": null,
+  "eligibility": "Young professionals, students, expats, digital nomads; long-term",
+  "special": "Sustainable microliving/coliving explicitly naming students as target group",
+  "rent_hint": "All-inclusive (amount not published)",
+  "lat": 47.367812,
+  "lng": 8.515656,
+  "group": "coliving",
+  "status": "borderline",
+  "sources": [
+   "https://www.bavivi.com/",
+   "https://www.everythingcoliving.com/coliving-blogs/top-coliving-spaces-in-zurich"
+  ],
+  "id": "coliving-bavivi-z-rich"
+ }
+]

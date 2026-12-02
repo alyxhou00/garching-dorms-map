@@ -1,0 +1,1667 @@
+[
+ {
+  "id": "_general",
+  "op": "WOKO (Studentische Wohngenossenschaft Zürich)",
+  "about": "Non-profit student housing cooperative founded by students in 1956; over 70 properties with about 4,000 rooms in Zurich, Winterthur and Wädenswil. Manages houses owned by the SSWZ foundation, ETH, UZH and the SWOWI foundation, plus buildings rented from the city, canton and private owners. Rooms, not flats, are let; most are in shared flats of 2–15.",
+  "eligibility": "Main tenants must be enrolled full-time (Bachelor/Master) or as doctoral students at UZH, ETH Zurich, KME, ZHdK, PHZH, HfH or ZHAW. ZHAW students of Applied Psychology and Social Work may rent in Zurich; other ZHAW departments only in Winterthur and Wädenswil. Non-students may sublet only during the semester break.",
+  "age_limit": "Upper age limit 30 (city youth-housing loan) in: Altstetterstrasse 183, Bächlerstrasse 44–46, Bahnhaldenstrasse 9/11, Bülachhof 1–3, Bülachstrasse 1–11, Caesar-Ritz-Strasse 1–7, Culmannstrasse 26, Freilagerstrasse 90/92, Gsteigstrasse 18, Gubelstrasse 44, Hochstrasse 108, Meierwiesenstrasse 62, Rebhüsliweg 1–5, Bucheggstrasse 4–12. Room ads there say the contract is issued only until the 30th birthday, so the maximum stay can be shorter. Other houses have no age limit.",
+  "stay": "Minimum 6 months. Maximum 8 years for full-time students, 2 years for doctoral students (new 2-year contract when switching to a PhD). Move out at the latest 4 months after exmatriculation. A tenant may sublet their room for up to 12 months in total, with WOKO's approval.",
+  "how": "No waiting list. All free rooms are advertised on woko.ch ('Available units'; also on common portals). Contact the person in the ad or apply via its link; most rooms are chosen by the shared flat, some are allocated by WOKO directly. The flat fills in a 'flat-share proposal'; you bring it in person to the WOKO desk (Hardturmstrasse 3, Zurich; Winterthur desk at Eduard-Steiner-Strasse 7) with an admission/enrolment confirmation from an eligible university. The proposal must reach WOKO at least 6 weeks before the start, otherwise WOKO allocates the room. After checks you pay the deposit (if applicable) and get the contract.",
+  "exchange_and_new_masters": "Exchange students and new Master's students from abroad get rooms through the universities' housing offices, not WOKO directly. ETH's contingent for new international Master's students is small and limited to ESOP scholarship holders and direct-doctorate students (September start) and three Joint Master programmes (February start); UZH calls its contingent 'very small'.",
+  "rent": "Rent includes furniture (where furnished) and all ancillary costs. Doctoral students earning over CHF 26,400 a year pay a surcharge. Two people in one room only where the contract allows it, on application, with a surcharge. No pets.",
+  "deposit": "A rent deposit is paid 'if applicable' before the contract is issued; the amount is not published on the website. Refunded to a bank account, usually within 12 weeks after the end of the contract, minus deductions for damage, poor cleaning or missing keys/furniture.",
+  "other": "Semester deep clean of shared areas with WOKO inspection; resident 'house representatives' are the first contact. Register with the municipality within 14 days. Personal liability insurance recommended.",
+  "free_rooms_snapshot": "On 2 Dec 2026 woko.ch listed 7 room ads in all: 3 sublets at Caesar-Ritz-Strasse, 1 room at Bürglistrasse (Winterthur), 2 sublets at Meierwiesenstrasse 62 and 1 studio sublet at Uetlibergstrasse 111; the rest were parking spaces.",
+  "facts_other": [
+   "An older WOKO brochure said that usually about 50 people apply for each room that becomes free (woko-imagebroschure.pdf, now offline; via web search)",
+   "The SWOWI foundation offers about 280 rooms for ZHAW students in Winterthur, all run by WOKO (zhaw.ch)",
+   "Older WOKO pages and ads seen via web search gave the age limit as 28; the current rules page says 30 (woko.ch)"
+  ],
+  "sources": [
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties",
+   "https://www.woko.ch/en/about-us/woko",
+   "https://www.woko.ch/en/your-service/overview-of-accommodation",
+   "https://ethz.ch/en/studies/international/after-admission/accommodation.html",
+   "https://int.uzh.ch/en/in/degree-seeking-students/faq_international_ma.html",
+   "https://www.zhaw.ch/en/study/before-your-studies/student-accommodation",
+   "https://sswz.ch/liegenschaften/"
+  ]
+ },
+ {
+  "id": "woko-alte-landstrasse-98",
+  "name": "WOKO Alte Landstrasse 98",
+  "short": "Alte Landstr. 98",
+  "op": "WOKO",
+  "street": "Alte Landstrasse 98, 8702 Zollikon",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/alte-landstrasse-98",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 518–1,458 incl. utilities · mostly single rooms with own WC and washbasin (5 studios)",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Furnished. Former 'Beugi' retirement home: showers shared on each floor, one large shared kitchen with dining area; Wi-Fi in the whole house; lift, garden, barbecue area. 30 min to ETH/UZH Zentrum, 45 min to Hönggerberg.",
+  "rooms": [
+   {
+    "kind": "room",
+    "note": "52 rooms over 3 floors; most with own WC and washbasin; shared showers per floor and one big kitchen"
+   },
+   {
+    "kind": "studio",
+    "note": "5 studios"
+   }
+  ],
+  "places": 57,
+  "facts_other": [],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/alte-landstrasse-98",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties"
+  ]
+ },
+ {
+  "id": "woko-altstetterstrasse-183",
+  "name": "WOKO Altstetterstrasse 183",
+  "short": "Altstetterstr. 183",
+  "op": "WOKO",
+  "street": "Altstetterstrasse 183, 8048 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/altstetterstrasse-183",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ],
+   [
+    "check",
+    "Under 30 only"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 449–745 incl. utilities · room with own shower/WC, shared kitchen (3 studios)",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Under 30 only (city youth-housing loan); the contract runs only until your 30th birthday. Furnished; every room has its own shower and WC/sink and an internet and TV connection. One eat-in kitchen with balcony per floor; party room and garden. 20 min to Hönggerberg.",
+  "rooms": [
+   {
+    "kind": "part",
+    "note": "36 rooms over 3 floors with own shower/WC; eat-in kitchen shared per floor (about 12 per floor)"
+   },
+   {
+    "kind": "studio",
+    "note": "3 studios, one per floor, own kitchen and balcony"
+   }
+  ],
+  "places": 39,
+  "facts_other": [],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/altstetterstrasse-183",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties"
+  ]
+ },
+ {
+  "id": "woko-altstetterstrasse-336",
+  "name": "WOKO Altstetterstrasse 336",
+  "short": "Altstetterstr. 336",
+  "op": "WOKO",
+  "street": "Altstetterstrasse 336, 8047 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/altstetterstrasse-336",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 450–840 incl. utilities · room in a 10-person house share",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Unfurnished. Old farmhouse at the foot of the Üetliberg, renovated 2014; 10 residents share one kitchen, 6 toilets, 5 showers, a lounge and a garden.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "10 rooms over 4 floors, one shared household"
+   }
+  ],
+  "places": 10,
+  "facts_other": [],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/altstetterstrasse-336",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties"
+  ]
+ },
+ {
+  "id": "woko-am-wasser-6-15",
+  "name": "WOKO Am Wasser 6/15",
+  "short": "Am Wasser",
+  "op": "WOKO",
+  "street": "Am Wasser 6/15, 8600 Dübendorf",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/am-wasser-615",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 520–1,230 incl. utilities · room in a flat for 3–4 (plus studios; split of the range not published)",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Unfurnished rooms; the common rooms are furnished. Zwicky site near Stettbach station; lift, two common rooms. 20 min to ETH/UZH Zentrum, 15 min to Irchel.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "52 rooms: ten 4-person and four 3-person flats over 2 floors"
+   },
+   {
+    "kind": "studio",
+    "note": "4 studios per the text (the facts table lists 1)"
+   }
+  ],
+  "places": 56,
+  "facts_other": [
+   "WOKO's 2012 annual report announced 56 student rooms on the Zwicky site, with the Adimora real-estate fund as partner (WOKO annual report 2012, via web search)",
+   "A past resident ad offered a 12 m² room in a 3-person flat for CHF 694 (expired woko.ch ad, via web search)"
+  ],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/am-wasser-615",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties",
+   "https://www.woko.ch/files/documents/3550/annual-report-2012.pdf"
+  ]
+ },
+ {
+  "id": "woko-badenerstrasse-280",
+  "name": "WOKO Badenerstrasse 280",
+  "short": "Badenerstr. 280",
+  "op": "WOKO",
+  "street": "Badenerstrasse 280, 8004 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/badenerstrasse-280",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 409–681 incl. utilities · room in a flat for 2–4 (1 studio)",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Furnished. Kreis 4; each flat has its own kitchen (some with balcony) and shower/WC; TV connection in every room; roof terrace. 15 min to ETH/UZH Zentrum.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "30 rooms: one 2-person, four 3-person and four 4-person flats"
+   },
+   {
+    "kind": "studio",
+    "note": "1 studio"
+   }
+  ],
+  "places": 31,
+  "facts_other": [
+   "Built 1918, 9 flats; one of the first houses of the SSWZ foundation, with herringbone parquet and a covered balcony to the courtyard (sswz.ch)"
+  ],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/badenerstrasse-280",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties",
+   "https://sswz.ch/liegenschaft/badenerstrasse/"
+  ]
+ },
+ {
+  "id": "woko-bahnhaldenstrasse-9-11",
+  "name": "WOKO Bahnhaldenstrasse 9–11",
+  "short": "Bahnhaldenstr.",
+  "op": "WOKO",
+  "street": "Bahnhaldenstrasse 9–11, 8052 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/bahnhaldenstrasse-911",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ],
+   [
+    "check",
+    "Under 30 only"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 583–800 incl. utilities · room in a flat for 4–7",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Under 30 only (city youth-housing loan); the contract runs only until your 30th birthday. Some rooms are let on fixed-term short contracts with other conditions/prices. Furnished, internet in every room; flats off an open access gallery, attic flats share a roof terrace; common room, barbecue. Next to Seebach station, 15 min by bus to Hönggerberg.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "103 rooms in 18 flats: five for 4, one for 5, six for 6, six for 7"
+   }
+  ],
+  "places": 103,
+  "facts_other": [],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/bahnhaldenstrasse-911",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties"
+  ]
+ },
+ {
+  "id": "woko-blumenfeldstrasse-104",
+  "name": "WOKO Blumenfeldstrasse 104",
+  "short": "Blumenfeldstr.",
+  "op": "WOKO",
+  "street": "Blumenfeldstrasse 104, 8046 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/blumenfeldstrasse-104",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 527–802 incl. utilities · room in a 6-person house",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Unfurnished: bring your own furniture. Single-family house in Affoltern; 6 residents share kitchen, bathroom, shower and two toilets; tiled stove on the ground floor. 20 min to Hönggerberg.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "6 rooms over 3 floors"
+   }
+  ],
+  "places": 6,
+  "facts_other": [],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/blumenfeldstrasse-104",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties"
+  ]
+ },
+ {
+  "id": "woko-bl-tenstrasse-17",
+  "name": "WOKO Blütenstrasse 17",
+  "short": "Blütenstr. 17",
+  "op": "WOKO",
+  "street": "Blütenstrasse 17, 8057 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/bluetenstrasse-17",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 569–710 incl. utilities · room in a 15-person house share",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Unfurnished. 15 residents share several bathrooms, one kitchen and a common room; internet, garden. 15 min to ETH/UZH Zentrum and Irchel.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "15 rooms over 4 floors, one shared household"
+   }
+  ],
+  "places": 15,
+  "facts_other": [],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/bluetenstrasse-17",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties"
+  ]
+ },
+ {
+  "id": "woko-brauerstrasse-99",
+  "name": "WOKO Brauerstrasse 99",
+  "short": "Brauerstr. 99",
+  "op": "WOKO",
+  "street": "Brauerstrasse 99, 8004 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/brauerstrasse-99",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 591–1,337 incl. utilities · room with own bathroom in a flat for 2–4",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Unfurnished. Every room has its own shower/WC; kitchen and dining room on the first floor. Kreis 4, 20 min to ETH/UZH Zentrum.",
+  "rooms": [
+   {
+    "kind": "part",
+    "note": "18 rooms: four 4-room flats and one 2-room flat, each room with own shower/WC"
+   }
+  ],
+  "places": 18,
+  "facts_other": [],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/brauerstrasse-99",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties"
+  ]
+ },
+ {
+  "id": "woko-bucheggstrasse-4-12",
+  "name": "WOKO Bucheggstrasse 4–12 (Rosengarten)",
+  "short": "Rosengarten",
+  "op": "WOKO",
+  "street": "Bucheggstrasse 4–12, 8037 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/bucheggstrasse-4-12",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ],
+   [
+    "check",
+    "Under 30 only"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 529–1,032 incl. utilities · room in a flat for 3–10",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Under 30 only (city youth-housing loan); the contract runs only until your 30th birthday. Furnished, internet in every room; shared bathrooms and loggias per flat; music room, bar and lounge. On a very busy road (the building doubles as a noise barrier). 15 min by bus to Hönggerberg, 10 min to Irchel.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "130 rooms in 18 maisonette flats: two for 3, seven for 7, seven for 8, one for 9, one for 10"
+   }
+  ],
+  "places": 130,
+  "facts_other": [
+   "Built 2020 for the SSWZ foundation: a 100 m+ clinker building along the Bucheggstrasse, called the busiest road in Switzerland, acting as a noise barrier; two maisonette flats share a loggia (sswz.ch)"
+  ],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/bucheggstrasse-4-12",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties",
+   "https://sswz.ch/liegenschaft/bucheggstrasse/"
+  ]
+ },
+ {
+  "id": "woko-b-chlerstrasse-44-46",
+  "name": "WOKO Bächlerstrasse 44/46",
+  "short": "Bächlerstr.",
+  "op": "WOKO",
+  "street": "Bächlerstrasse 44/46, 8046 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/baechlerstrasse-4446",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ],
+   [
+    "check",
+    "Under 30 only"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 501–706 incl. utilities · room in a flat for 8–11",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Under 30 only (city youth-housing loan); the contract runs only until your 30th birthday. Some rooms are let on fixed-term short contracts with other conditions/prices. Furnished, internet in every room; big eat-in kitchen, shared bathrooms, most flats with balcony or terrace. 10 min by bus to ETH Hönggerberg.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "179 rooms in 18 flats (2 houses × 9): two for 8, six for 9, ten for 10–11"
+   }
+  ],
+  "parts": [
+   {
+    "name": "Bächlerstrasse 44",
+    "note": "9 flats"
+   },
+   {
+    "name": "Bächlerstrasse 46",
+    "note": "9 flats"
+   }
+  ],
+  "places": 179,
+  "facts_other": [
+   "Built 2011 by the Werner H. Spross foundation; SSWZ's house with the most rooms per flat; the 10-person flats largely run themselves and exchange students have been placed in them from time to time (sswz.ch)",
+   "Past resident ads offered 14–15 m² rooms in flats of 10–11 for about CHF 520–680 (expired woko.ch ads, via web search)"
+  ],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/baechlerstrasse-4446",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties",
+   "https://sswz.ch/liegenschaft/baechlerstrasse/"
+  ]
+ },
+ {
+  "id": "woko-b-lachhof-1-3",
+  "name": "WOKO Bülachhof 1–3",
+  "short": "Bülachhof",
+  "op": "WOKO",
+  "street": "Bülachhof 1–3, 8057 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/buelachhof-1-3",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ],
+   [
+    "check",
+    "Under 30 only"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 464–661 incl. utilities · room in a flat for 2 or 4 (3 studios)",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Under 30 only (city youth-housing loan); the contract runs only until your 30th birthday. Some rooms are let on fixed-term short contracts with other conditions/prices. Furnished, internet and TV connection; roof terraces, bar and games room. 10 min walk to UZH Irchel, 30 min to Hönggerberg.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "216 rooms: 28 flats for 2 and 40 flats for 4"
+   },
+   {
+    "kind": "studio",
+    "note": "3 studios"
+   }
+  ],
+  "places": 219,
+  "facts_other": [
+   "Built 2003 after an architecture competition, as one ensemble with the Bülachstrasse estate; flats off open access galleries (sswz.ch, which counts 222 rooms)"
+  ],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/buelachhof-1-3",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties",
+   "https://sswz.ch/liegenschaft/buelachhof/"
+  ]
+ },
+ {
+  "id": "woko-b-lachstrasse-1-11",
+  "name": "WOKO Bülachstrasse 1–11 (Netzwerk)",
+  "short": "Netzwerk",
+  "op": "WOKO",
+  "street": "Bülachstrasse 1–11, 8057 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/buelachstrasse-1-11",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ],
+   [
+    "check",
+    "Under 30 only"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 397–743 incl. utilities · room in a flat for 2 or 5–9 (5 studios)",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Under 30 only (city youth-housing loan); the contract runs only until your 30th birthday. Furnished; multi-storey flats with kitchen-living room, internet and TV connection. Roof terraces, music rooms, workshop, volleyball court, bar. 10 min walk to UZH Irchel.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "256 rooms in 43 flats: seven for 2, eleven for 5, seven for 6, five for 7, seven for 8, six for 9"
+   },
+   {
+    "kind": "studio",
+    "note": "5 studios"
+   }
+  ],
+  "places": 261,
+  "facts_other": [
+   "Built 1994; SSWZ's second-largest house; the bar is run by students; also hosts shops and a daycare (sswz.ch, which counts 266 rooms at Bülachstrasse 1–13)"
+  ],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/buelachstrasse-1-11",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties",
+   "https://sswz.ch/liegenschaft/buelachstrasse/"
+  ]
+ },
+ {
+  "id": "woko-b-rglistrasse-21-23",
+  "name": "WOKO Bürglistrasse 21/23",
+  "short": "Bürglistrasse",
+  "op": "WOKO",
+  "street": "Bürglistrasse 21/23, 8400 Winterthur",
+  "url": "https://www.woko.ch/en/our-service/properties/winterthur/buerglistrasse-2123",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ],
+   [
+    "check",
+    "In Winterthur, far from ETH/UZH"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 575–910 incl. utilities · room in a flat for 4–7 (also studios and 1-room flats)",
+  "wait": "No waiting list; 1 room ad (from 1 Feb 2027) on woko.ch (2 Dec 2026)",
+  "note": "Furnished, internet. Two Minergie houses in Winterthur, 5 min by bus to ZHAW and the main station; commuting to ETH/UZH means the train to Zurich.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "63 rooms in 12 flats: six for 4, three for 6, three for 7"
+   },
+   {
+    "kind": "part",
+    "note": "8 studios that share a kitchen"
+   },
+   {
+    "kind": "studio",
+    "note": "2 studios with own kitchen and 4 one-room flats"
+   }
+  ],
+  "parts": [
+   {
+    "name": "Bürglistrasse 21"
+   },
+   {
+    "name": "Bürglistrasse 23"
+   }
+  ],
+  "places": 77,
+  "facts_other": [
+   "ZHAW lists Bürglistrasse 21/23 (77 units) as WOKO's own student houses in Winterthur, beside the ~280 rooms of the SWOWI foundation (zhaw.ch)",
+   "A resident ad offers a 17 m² room in a 2-person flat for CHF 627 from 1 Feb 2027 (woko.ch, Dec 2026)"
+  ],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/winterthur/buerglistrasse-2123",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties",
+   "https://www.zhaw.ch/en/study/before-your-studies/student-accommodation"
+  ]
+ },
+ {
+  "id": "woko-caesar-ritz-strasse-1-7",
+  "name": "WOKO Caesar-Ritz-Strasse 1–7",
+  "short": "Caesar-Ritz",
+  "op": "WOKO",
+  "street": "Caesar-Ritz-Strasse 1–7, 8046 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/caesar-ritz-strasse-1-7",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ],
+   [
+    "check",
+    "Under 30 only"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 533–927 incl. utilities · room in a flat for 2–15, most with own small bathroom",
+  "wait": "No waiting list; 3 sublet ads (Dec 2026 to Jul 2027) on woko.ch (2 Dec 2026)",
+  "note": "Under 30 only (city youth-housing loan); the contract runs only until your 30th birthday. Some rooms are let on fixed-term short contracts with other conditions/prices. Furnished; eat-in kitchen, showers and separate WCs per flat, loggia or garden. Bar, music room, barbecue area. 15 min by bus to ETH Hönggerberg.",
+  "rooms": [
+   {
+    "kind": "part",
+    "note": "Most rooms have a small own bathroom; kitchen shared in the flat"
+   },
+   {
+    "kind": "wg",
+    "note": "332 rooms in 41 flats: four for 2, one for 3, nine for 7, fifteen for 8, six for 9, six for 13–15"
+   }
+  ],
+  "places": 332,
+  "facts_other": [
+   "Built 2014; SSWZ's largest house, 140 m long over 7 floors, with art textile blinds by Shirana Shahbazi; residents from many countries (sswz.ch)",
+   "Residents advertised 15 m² furnished rooms for CHF 541–564 as sublets (woko.ch ads, Dec 2026)"
+  ],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/caesar-ritz-strasse-1-7",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties",
+   "https://sswz.ch/liegenschaft/caesar-ritz-strasse/"
+  ]
+ },
+ {
+  "id": "woko-chorgasse-7",
+  "name": "WOKO Chorgasse 7",
+  "short": "Chorgasse 7",
+  "op": "WOKO",
+  "street": "Chorgasse 7, 8001 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/chorgasse-7",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 252–611 incl. utilities · room in an 8-person house share",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Unfurnished. Old-town house: 8 residents share one large kitchen-living room, one shower/WC per floor; garden seating. 5 min walk to ETH/UZH Zentrum.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "8 rooms over 4 floors"
+   }
+  ],
+  "places": 8,
+  "facts_other": [],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/chorgasse-7",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties"
+  ]
+ },
+ {
+  "id": "woko-culmannstrasse-26",
+  "name": "WOKO Culmannstrasse 26",
+  "short": "Culmannstr. 26",
+  "op": "WOKO",
+  "street": "Culmannstrasse 26, 8006 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/culmannstrasse-26",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ],
+   [
+    "check",
+    "Under 30 only"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 606–741 incl. utilities · room in a flat for 7–8",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Under 30 only (city youth-housing loan); the contract runs only until your 30th birthday. Some rooms are let on fixed-term short contracts with other conditions/prices. Furnished, internet in every room; bathrooms shared per flat, but one large kitchen with dining/lounge for the whole house; roof terrace. 5 min walk to ETH/UZH Zentrum.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "60 rooms: four flats for 7 and four for 8; one kitchen for the whole house"
+   }
+  ],
+  "places": 60,
+  "facts_other": [
+   "Built 1907, fully renovated 2011; roof terrace with a view over the city (sswz.ch)"
+  ],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/culmannstrasse-26",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties",
+   "https://sswz.ch/liegenschaft/culmannstrasse/"
+  ]
+ },
+ {
+  "id": "woko-dolderstrasse-39",
+  "name": "WOKO Dolderstrasse 39",
+  "short": "Dolderstr. 39",
+  "op": "WOKO",
+  "street": "Dolderstrasse 39, 8032 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/dolderstrasse-39",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 645 incl. utilities (all rooms) · corridor room with washbasin",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Some rooms are let on fixed-term short contracts with other conditions/prices. Furnished; each floor of 18 rooms shares two kitchens, three showers and four toilets; lounge with terrace on the 4th floor, small balcony per floor, lift. 20 min to ETH/UZH Zentrum.",
+  "rooms": [
+   {
+    "kind": "room",
+    "note": "54 rooms, 18 per floor on 3 floors, with washbasin"
+   }
+  ],
+  "places": 54,
+  "facts_other": [],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/dolderstrasse-39",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties"
+  ]
+ },
+ {
+  "id": "woko-eckstrasse-12",
+  "name": "WOKO Eckstrasse 12",
+  "short": "Eckstrasse",
+  "op": "WOKO",
+  "street": "Eckstrasse 12, 8400 Winterthur",
+  "url": "https://www.woko.ch/en/our-service/properties/winterthur/eckstrasse-12",
+  "ch": "select",
+  "ch_why": "No waiting list; each free studio is advertised and the tenant is chosen per ad (WOKO allocates some rooms itself)",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ],
+   [
+    "check",
+    "In Winterthur, far from ETH/UZH"
+   ]
+  ],
+  "how": "Apply to a free-studio ad on woko.ch (contact person or link in the ad), then bring the proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 540–660 incl. utilities · studio with own kitchen and bathroom",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Furnished. 12 one-room flats let only to students; 10 min walk to ZHAW, 10 min by bus to Winterthur station.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "12 one-room flats with own kitchen and bathroom"
+   }
+  ],
+  "places": 12,
+  "facts_other": [],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/winterthur/eckstrasse-12",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties"
+  ]
+ },
+ {
+  "id": "woko-eduard-steiner-strasse-7",
+  "name": "WOKO Eduard-Steiner-Strasse 7",
+  "short": "Eduard-Steiner",
+  "op": "WOKO",
+  "street": "Eduard-Steiner-Strasse 7, 8400 Winterthur",
+  "url": "https://www.woko.ch/en/our-service/properties/winterthur/eduard-steiner-strasse-7",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ],
+   [
+    "check",
+    "In Winterthur, far from ETH/UZH"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 560–750 incl. utilities · corridor room with washbasin (1 studio)",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Furnished, internet, music room, lift. Five floors with a large kitchen and lounge each; an annex has smaller rooms and its own small kitchen. 10 min walk to ZHAW and Winterthur station; WOKO's Winterthur desk is in this house.",
+  "rooms": [
+   {
+    "kind": "room",
+    "note": "63 rooms with washbasin; kitchen and lounge shared per floor (groups of 7 to 10+)"
+   },
+   {
+    "kind": "studio",
+    "note": "1 studio"
+   }
+  ],
+  "places": 64,
+  "facts_other": [],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/winterthur/eduard-steiner-strasse-7",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties"
+  ]
+ },
+ {
+  "id": "woko-elsastrasse-17",
+  "name": "WOKO Elsastrasse 17",
+  "short": "Elsastrasse",
+  "op": "WOKO",
+  "street": "Elsastrasse 17, 8004 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/elsastrasse-17",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 470–580 incl. utilities · room in a group of 3–4",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Furnished, TV connection. Residents of two floors share one kitchen; one shower/WC per floor. Kreis 4, near Albisriederplatz.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "21 rooms over 5 floors: three groups of 3 and three of 4"
+   }
+  ],
+  "places": 21,
+  "facts_other": [
+   "Built 1923, converted to student housing in 2002 (sswz.ch)"
+  ],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/elsastrasse-17",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties",
+   "https://sswz.ch/liegenschaft/elsastrasse/"
+  ]
+ },
+ {
+  "id": "woko-enzenb-hlstrasse-81",
+  "name": "WOKO Enzenbühlstrasse 81",
+  "short": "Enzenbühlstr.",
+  "op": "WOKO",
+  "street": "Enzenbühlstrasse 81, 8008 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/enzenbuehlstrasse-81",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 501–933 incl. utilities · room in a flat for 4",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Unfurnished. Two-family house in Kreis 8; each flat fills one floor; large shared garden with a city view. 30 min to ETH/UZH Zentrum.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "8 rooms: two flats for 4"
+   }
+  ],
+  "places": 8,
+  "facts_other": [],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/enzenbuehlstrasse-81",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties"
+  ]
+ },
+ {
+  "id": "woko-erismannhof-16",
+  "name": "WOKO Erismannhof 16",
+  "short": "Erismannhof",
+  "op": "WOKO",
+  "street": "Erismannhof 16, 8004 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/erismannhof-16",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 337–381 incl. utilities · room in a flat for 3",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Unfurnished and very simple: kitchen-living room, shower/WC and wood-fired heating. In the Erismannhof housing estate near the main station.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "3 rooms in one flat"
+   }
+  ],
+  "places": 3,
+  "facts_other": [],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/erismannhof-16",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties"
+  ]
+ },
+ {
+  "id": "woko-freilagerstrasse-90-92",
+  "name": "WOKO Freilagerstrasse 90/92",
+  "short": "Freilager",
+  "op": "WOKO",
+  "street": "Freilagerstrasse 90/92, 8047 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/freilagerstrasse-9092",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ],
+   [
+    "check",
+    "Under 30 only"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 597–776 incl. utilities · room in a flat for 4–7",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Under 30 only (city youth-housing loan); the contract runs only until your 30th birthday. Some rooms are let on fixed-term short contracts with other conditions/prices. Furnished (bed, mattress, desk, chair, wardrobe, bookcase), internet; music room, bar, lift. About 30–35 min to ETH/UZH Zentrum and Hönggerberg.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "196 rooms in 33 flats over 6 floors: eleven for 4, one for 5, twenty-one for 7"
+   }
+  ],
+  "places": 196,
+  "facts_other": [
+   "196 students moved into the new Freilager Zürich district in spring 2016; Zürcher Freilager AG paid for the fit-out, about CHF 2 million (WOKO annual report 2016, via web search)",
+   "A past ad offered a 13 m² room for CHF 636 (expired woko.ch ad, via web search)"
+  ],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/freilagerstrasse-9092",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties",
+   "https://woko.ch/files/documents/4552/geschaftsbericht-2016.pdf"
+  ]
+ },
+ {
+  "id": "woko-fuhrstrasse-2",
+  "name": "WOKO Fuhrstrasse 2",
+  "short": "Fuhrstrasse",
+  "op": "WOKO",
+  "street": "Fuhrstrasse 2, 8820 Wädenswil",
+  "url": "https://www.woko.ch/en/our-service/properties/waedenswil/fuhrstrasse-2",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ],
+   [
+    "check",
+    "In Wädenswil, far from ETH/UZH"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 440–735 incl. utilities · room in a flat for 4–7",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Unfurnished. Listed half-timbered house above Lake Zurich, renovated 2019 with new bathrooms; terrace with lake view. 10 min walk to ZHAW Wädenswil.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "15 places per the text; the facts table lists flats for 4, 5, 6 and 7"
+   }
+  ],
+  "places": 15,
+  "facts_other": [],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/waedenswil/fuhrstrasse-2",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties"
+  ]
+ },
+ {
+  "id": "woko-genossenschaftstrasse-13-18",
+  "name": "WOKO Genossenschaftstrasse 13/18",
+  "short": "Hunziker",
+  "op": "WOKO",
+  "street": "Genossenschaftstrasse 13/18, 8050 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/genossenschaftstrasse-1318",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 539–870 incl. utilities · room in a flat for 4–10",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Unfurnished rooms; the common rooms are furnished. On the Hunziker site; the 10-person flat spans two floors; the site has various common rooms. 10 min by bus to UZH Oerlikon, 30 min to ETH/UZH Zentrum.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "62 rooms in 11 flats: four for 4, four for 5, two for 8, one for 10"
+   }
+  ],
+  "parts": [
+   {
+    "name": "Genossenschaftstrasse 13"
+   },
+   {
+    "name": "Genossenschaftstrasse 18"
+   }
+  ],
+  "places": 62,
+  "facts_other": [
+   "The Hunziker site was built by the cooperative 'mehr als wohnen' with 13 buildings (zuerich.com)"
+  ],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/genossenschaftstrasse-1318",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties",
+   "https://www.zuerich.com/en/visit/attractions/hunziker-areal"
+  ]
+ },
+ {
+  "id": "woko-germaniastrasse-103",
+  "name": "WOKO Germaniastrasse 103",
+  "short": "Germaniastr.",
+  "op": "WOKO",
+  "street": "Germaniastrasse 103, 8044 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/germaniastrasse-103",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 440–590 incl. utilities · room in a flat for 3–7",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Furnished. Former hotel on the Zürichberg; some rooms with own balcony and/or washbasin; each flat has an eat-in kitchen and showers/WC; large garden with barbecue. 10 min by tram to ETH/UZH Zentrum.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "28 rooms over 5 floors: one flat for 3, one for 4, three for 7"
+   }
+  ],
+  "places": 28,
+  "facts_other": [
+   "Built 1914, listed building at the forest edge by Rigiblick with a lake view; described as very popular with students (sswz.ch)"
+  ],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/germaniastrasse-103",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties",
+   "https://sswz.ch/liegenschaft/germaniastrasse/"
+  ]
+ },
+ {
+  "id": "woko-gsteigstrasse-18",
+  "name": "WOKO Gsteigstrasse 18",
+  "short": "Gsteigstrasse",
+  "op": "WOKO",
+  "street": "Gsteigstrasse 18, 8049 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/gsteigstrasse-18",
+  "ch": "select",
+  "ch_why": "No waiting list; each free studio is advertised and the tenant is chosen per ad (WOKO allocates some rooms itself)",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ],
+   [
+    "check",
+    "Under 30 only"
+   ]
+  ],
+  "how": "Apply to a free-studio ad on woko.ch (contact person or link in the ad), then bring the proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 850–950 incl. utilities · studio with own kitchen",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Under 30 only (city youth-housing loan); the contract runs only until your 30th birthday. Fully furnished studios with kitchen, balcony or garden seat and LAN internet; common room. 5 min to ETH Hönggerberg.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "31 one-room flats over 4 floors"
+   }
+  ],
+  "places": 31,
+  "facts_other": [
+   "Built 1956 as the city's first housing estate for the elderly, bought by SSWZ in 2003; the units are larger than usual student rooms, so tenants are more often lecturers (sswz.ch)"
+  ],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/gsteigstrasse-18",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties",
+   "https://sswz.ch/liegenschaft/gsteigstrasse/"
+  ]
+ },
+ {
+  "id": "woko-gubelstrasse-44",
+  "name": "WOKO Gubelstrasse 44",
+  "short": "Gubelstr. 44",
+  "op": "WOKO",
+  "street": "Gubelstrasse 44, 8050 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/gubelstrasse-44",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ],
+   [
+    "check",
+    "Under 30 only"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 395–662 incl. utilities · room in a flat for 3–4",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Under 30 only (city youth-housing loan); the contract runs only until your 30th birthday. Furnished, TV connection. One flat per floor with kitchen, shower and WC; roof terrace, lounge, courtyard. Oerlikon, 10 min by tram to ETH/UZH Zentrum.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "16 rooms: four flats for 3, one for 4"
+   }
+  ],
+  "places": 16,
+  "facts_other": [
+   "Built 1899, converted for students in 2005 (sswz.ch)"
+  ],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/gubelstrasse-44",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties",
+   "https://sswz.ch/liegenschaft/gubelstrasse/"
+  ]
+ },
+ {
+  "id": "woko-gubelstrasse-46",
+  "name": "WOKO Gubelstrasse 46",
+  "short": "Gubelstr. 46",
+  "op": "WOKO",
+  "street": "Gubelstrasse 46, 8050 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/gubelstrasse-46",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 750 incl. utilities (single published figure) · room in a flat for 2–3",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "No age limit here (unlike No. 44 next door). Unfurnished. One flat per floor with kitchen, shower and WC; roof terrace and courtyard. Oerlikon.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "11 rooms: four flats for 2, one for 3"
+   }
+  ],
+  "places": 11,
+  "facts_other": [
+   "Built 1899 (sswz.ch)"
+  ],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/gubelstrasse-46",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties",
+   "https://sswz.ch/liegenschaft/gubelstrasse-46/"
+  ]
+ },
+ {
+  "id": "woko-g-rtnerstrasse-4",
+  "name": "WOKO Gärtnerstrasse 4",
+  "short": "Gärtnerstrasse",
+  "op": "WOKO",
+  "street": "Gärtnerstrasse 4, 8400 Winterthur",
+  "url": "https://www.woko.ch/en/our-service/properties/winterthur/gaertnerstrasse-4",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ],
+   [
+    "check",
+    "In Winterthur, far from ETH/UZH"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 570–820 incl. utilities · corridor room with washbasin",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Furnished, internet, music room, lift, roof terrace and pergola. Two kitchens and lounges on each floor. 10 min walk to ZHAW and Winterthur station.",
+  "rooms": [
+   {
+    "kind": "room",
+    "note": "93 rooms with washbasin; two kitchens per floor (7 groups of 10+)"
+   }
+  ],
+  "places": 93,
+  "facts_other": [
+   "Some furnished rooms here are kept for ZHAW incoming exchange students, let for 6 or 12 months by the ZHAW Registrar's Office (zhaw.ch)"
+  ],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/winterthur/gaertnerstrasse-4",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties",
+   "https://www.zhaw.ch/en/study/before-your-studies/student-accommodation"
+  ]
+ },
+ {
+  "id": "woko-hafnerstrasse-17-konradstrasse-49-55",
+  "name": "WOKO Hafnerstrasse 17 / Konradstrasse 49–55",
+  "short": "Hafner/Konrad",
+  "op": "WOKO",
+  "street": "Hafnerstrasse 17, Konradstrasse 49–55, 8005 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/hafner-konradstrasse",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 296–461 incl. utilities · room in a flat for 3–7",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Unfurnished. Shared kitchen-living room and shower/WC per flat. Near the main station, 10 min to ETH/UZH Zentrum.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "22 rooms in 4 flats: one for 3, one for 5, two for 7"
+   }
+  ],
+  "places": 22,
+  "facts_other": [],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/hafner-konradstrasse",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties"
+  ]
+ },
+ {
+  "id": "woko-hirzenbachstrasse-4",
+  "name": "WOKO Hirzenbachstrasse 4",
+  "short": "Hirzenbach",
+  "op": "WOKO",
+  "street": "Hirzenbachstrasse 4, 8051 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/hirzenbachstrasse-4",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 565–710 incl. utilities · room in a flat for 4",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Unfurnished. Renovated 2023; flats are let room by room; some rooms with balcony; large garden with barbecue. Schwamendingen, 15 min by tram to Irchel.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "32 rooms in 8 four-room flats"
+   }
+  ],
+  "places": 32,
+  "facts_other": [
+   "SSWZ lists Hirzenbachstrasse 2 (built 1958, 12 flats) in its portfolio since 2025; not confirmed to be this building (sswz.ch)"
+  ],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/hirzenbachstrasse-4",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties",
+   "https://sswz.ch/liegenschaft/hirzenbachstrasse-2/"
+  ]
+ },
+ {
+  "id": "woko-hochstrasse-108",
+  "name": "WOKO Hochstrasse 108",
+  "short": "Hochstrasse",
+  "op": "WOKO",
+  "street": "Hochstrasse 108, 8044 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/hochstrasse-108",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ],
+   [
+    "check",
+    "Under 30 only"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 452–571 incl. utilities · room in a flat for 4–7",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Under 30 only (city youth-housing loan); the contract runs only until your 30th birthday. Furnished, internet and TV connection; kitchen and showers/WC per flat; garden shared with Kantstrasse 20. 10 min walk to ETH/UZH Zentrum.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "25 rooms: one flat for 4, three for 7"
+   }
+  ],
+  "places": 25,
+  "facts_other": [
+   "Built 1998 for students by Gret Loewensberg Architekten, with balconies all round (sswz.ch)"
+  ],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/hochstrasse-108",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties",
+   "https://sswz.ch/liegenschaft/hochstrasse/"
+  ]
+ },
+ {
+  "id": "woko-ilanzhofweg-5",
+  "name": "WOKO Ilanzhofweg 5",
+  "short": "Ilanzhofweg",
+  "op": "WOKO",
+  "street": "Ilanzhofweg 5, 8057 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/ilanzhofweg-5",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 362–454 incl. utilities · room in a flat for 3",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Unfurnished. One flat in a cooperative housing estate between ETH/UZH Zentrum and Irchel.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "3 rooms in one flat"
+   }
+  ],
+  "places": 3,
+  "facts_other": [],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/ilanzhofweg-5",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties"
+  ]
+ },
+ {
+  "id": "woko-immenweg-39-41",
+  "name": "WOKO Immenweg 39/41",
+  "short": "Immenweg",
+  "op": "WOKO",
+  "street": "Immenweg 39/41, 8050 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/immenweg-3941",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 686–708 incl. utilities · room in a flat for 3",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Unfurnished. Two new houses by the Allerheiligen church near Bucheggplatz; each floor is a 3-person flat with kitchen, shower and WC; common room, music room, garden seats.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "18 rooms in six 3-person flats"
+   }
+  ],
+  "parts": [
+   {
+    "name": "Immenweg 39"
+   },
+   {
+    "name": "Immenweg 41"
+   }
+  ],
+  "places": 18,
+  "facts_other": [],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/immenweg-3941",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties"
+  ]
+ },
+ {
+  "id": "woko-j-gerstrasse-25-47",
+  "name": "WOKO Jägerstrasse 25–47",
+  "short": "Jägerstrasse",
+  "op": "WOKO",
+  "street": "Jägerstrasse 25–47, 8406 Winterthur",
+  "url": "https://www.woko.ch/en/our-service/properties/winterthur/jaegerstrasse-25-47",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ],
+   [
+    "check",
+    "In Winterthur, far from ETH/UZH"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 225–625 incl. utilities · room in a terraced house for 3",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Unfurnished. 12 terraced houses, each with a small kitchen and shower/WC on the ground floor and a garden. 10 min by bus to ZHAW and Winterthur station.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "35 rooms: eleven houses for 3, one for 2"
+   }
+  ],
+  "places": 35,
+  "facts_other": [],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/winterthur/jaegerstrasse-25-47",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties"
+  ]
+ },
+ {
+  "id": "woko-kantstrasse-20",
+  "name": "WOKO Kantstrasse 20",
+  "short": "Kantstrasse",
+  "op": "WOKO",
+  "street": "Kantstrasse 20, 8044 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/kantstrasse-20",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 396–658 incl. utilities · room in a large house share (1 studio)",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Furnished, internet and TV connection. All residents share one large kitchen with dining room and lounge; WOKO says it suits people who like a big shared household. Music/guest room, garden. 10 min walk to ETH/UZH Zentrum.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "41 rooms in groups of 6–8 on 3 floors; one kitchen for the whole house"
+   },
+   {
+    "kind": "studio",
+    "note": "1 studio"
+   }
+  ],
+  "places": 42,
+  "facts_other": [
+   "Built 1928 by architect Lux Guyer as a home for women students and teachers; house and garden are protected (sswz.ch)"
+  ],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/kantstrasse-20",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties",
+   "https://sswz.ch/liegenschaft/kantstrasse/"
+  ]
+ },
+ {
+  "id": "woko-kapfsteig-1-3",
+  "name": "WOKO Kapfsteig 1/3",
+  "short": "Kapfsteig",
+  "op": "WOKO",
+  "street": "Kapfsteig 1/3, 8032 Zürich",
+  "url": "https://www.woko.ch/en/our-service/properties/zuerich/kapfsteig-13",
+  "ch": "select",
+  "ch_why": "No waiting list; the flat picks a new flatmate from people who answer the ad, and WOKO checks eligibility",
+  "chips": [
+   [
+    "ok",
+    "Yes, ETH/UZH students"
+   ]
+  ],
+  "how": "Apply to a free-room ad on woko.ch (write to the flat or use the ad's link); the flatmates choose, then you take their proposal and your admission letter to the WOKO desk in person",
+  "when": "No fixed dates: a room is advertised on woko.ch when a tenant leaves; the flat's proposal must reach WOKO at least 6 weeks before move-in",
+  "rent": "CHF 750–922 incl. utilities · room in a flat for 2–3 (3 one-room flats)",
+  "wait": "No waiting list; no room ad for this house on woko.ch (2 Dec 2026)",
+  "note": "Unfurnished. Upper floors for students, businesses below; each flat shares hallway, kitchen and bathroom; laundry in each building. On Forchstrasse, 15 min by tram to ETH/UZH Zentrum.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "33 rooms: three flats for 2, nine for 3"
+   },
+   {
+    "kind": "studio",
+    "note": "3 one-room flats"
+   }
+  ],
+  "parts": [
+   {
+    "name": "Kapfsteig 1"
+   },
+   {
+    "name": "Kapfsteig 3"
+   }
+  ],
+  "places": 36,
+  "facts_other": [
+   "Built 1947; SSWZ's newest property; SSWZ counts 16 flats and 32 rooms (sswz.ch)"
+  ],
+  "sources": [
+   "https://www.woko.ch/en/our-service/properties/zuerich/kapfsteig-13",
+   "https://www.woko.ch/en/our-service/who-is-eligible-to-rent",
+   "https://www.woko.ch/en/quicklinks/faq",
+   "https://www.woko.ch/en/our-service/available-units",
+   "https://www.woko.ch/en/our-service/properties",
+   "https://sswz.ch/liegenschaft/kapfsteig/"
+  ]
+ }
+]

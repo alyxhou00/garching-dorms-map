@@ -1,0 +1,213 @@
+[
+ {
+  "name": "JUWO rented apartment network (scattered flats)",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Gartenhofstrasse 15, 8004 Zürich (office; flats city-wide)",
+  "town": "Zürich (city-wide)",
+  "url": "https://www.juwo.ch/de/wohnangebot/",
+  "places": 2800,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "Besides its 17 own houses, JUWO head-leases and sublets about 2,800-3,000 places in hundreds of ordinary flats; not a single residence.",
+  "lat": null,
+  "lng": null,
+  "status": "borderline",
+  "sources": [
+   "https://www.juwo.ch",
+   "https://www.stadt-zuerich.ch/misc/de/mitteilungsarchiv/medienmitteilungen/2018/09/180912a.html"
+  ]
+ },
+ {
+  "name": "wfs - wohnräume für studierende",
+  "operator": "wfs (private company)",
+  "address": "Birchstrasse 255, 8052 Zürich (office; flats in various locations)",
+  "town": "Zürich and agglomeration",
+  "url": "https://wfss.ch",
+  "places": null,
+  "eligibility": "Students, PhD students, trainees, guest lecturers.",
+  "special": "Since 2005 manages student houses, flats and flat-shares in Zurich and the agglomeration. Private, scattered addresses.",
+  "lat": null,
+  "lng": null,
+  "status": "borderline",
+  "sources": [
+   "https://wfss.ch"
+  ]
+ },
+ {
+  "name": "DACHLADE Jugendwohnraum Winterthur",
+  "operator": "Verein DACHLADE",
+  "address": "Technikumstrasse 38, 8400 Winterthur (office; flats across Winterthur)",
+  "town": "Winterthur",
+  "url": "https://www.dachlade.ch",
+  "places": null,
+  "eligibility": "Age 18-26, in apprenticeship, study, internship or school; net income max. CHF 30,000/yr; must move out within 6 months of finishing.",
+  "special": "Winterthur counterpart of JUWO: cheap WG rooms and flats spread over many buildings.",
+  "lat": null,
+  "lng": null,
+  "status": "borderline",
+  "sources": [
+   "https://www.dachlade.ch",
+   "https://www.zhaw.ch/de/studium/vor-dem-studium/studentisches-wohnen"
+  ]
+ },
+ {
+  "name": "Room Estate coliving flats (e.g. 'Lucy', Wallisellenstrasse 481)",
+  "operator": "Room Estate",
+  "address": "Scattered across Zurich (Oerlikon, Altstetten, Höngg, Affoltern, Aussersihl, Albisrieden, Hirzenbach); example Wallisellenstrasse 481, 8050 Zürich",
+  "town": "Zürich (multiple)",
+  "url": "https://www.roomestate.com/en/zurich",
+  "places": null,
+  "eligibility": "Anyone (young professionals; no Swiss credit history needed)",
+  "rent": "CHF ~1,090-1,490/month per room all-inclusive",
+  "special": "Professionally managed furnished WG rooms; borderline (not student residence)",
+  "lat": 47.411057,
+  "lng": 8.569698,
+  "status": "borderline",
+  "sources": [
+   "https://www.roomestate.com/en/zurich",
+   "https://www.homegate.ch/rent/4003639889",
+   "https://www.everythingcoliving.com/coliving-blogs/top-coliving-spaces-in-zurich"
+  ]
+ },
+ {
+  "name": "Apartment24 / WG-Zimmer in Zürich",
+  "operator": "Apartment24",
+  "address": "Scattered rooms across Zurich, Winterthur, Bülach, Uster etc. (e.g. Langgrütstrasse, Albisstrasse, Rotwandstrasse)",
+  "town": "Zürich and canton (multiple)",
+  "url": "https://www.zimmer-in-zuerich.ch/",
+  "places": null,
+  "eligibility": "Anyone ('ideal for students, commuters and professionals'); minimum 30 days",
+  "rent": "CHF ~950-1,300/month per room all-inclusive",
+  "special": "Claims to be the largest Swiss provider of furnished rooms/coliving; managed WGs",
+  "lat": null,
+  "lng": null,
+  "status": "borderline",
+  "sources": [
+   "https://www.zimmer-in-zuerich.ch/",
+   "https://www.homegate.ch/rent/4003437046"
+  ]
+ },
+ {
+  "name": "A/NTERIM Wolli Base / Zolli Base",
+  "operator": "ANTERIM GmbH",
+  "address": "Nidelbadstrasse, 8038 Zürich-Wollishofen (Wolli Base); Zollikon (Zolli Base, 15 rooms in 5 flats)",
+  "town": "Zürich-Wollishofen / Zollikon",
+  "url": "https://anterim.com",
+  "places": null,
+  "eligibility": "Anyone; medium-term stays of 5+ months, fixed-term interim use",
+  "rent": "CHF ~1,150-1,375/month",
+  "special": "Furnished rooms in interim-use buildings; availability dates expired mid-2026, current status unclear",
+  "lat": 47.331014,
+  "lng": 8.536596,
+  "status": "borderline",
+  "sources": [
+   "https://flatfox.ch/en/flat/8001-zurich/85844485",
+   "https://flatfox.ch/en/flat/nidelbadstrasse-8038-zurich/85549728"
+  ]
+ },
+ {
+  "name": "Intermezzo Flatshare",
+  "operator": "Intermezzo",
+  "address": "Scattered furnished flatshares in Zurich (addresses per listing)",
+  "town": "Zürich (multiple)",
+  "url": "https://www.intermezzo.zuerich/",
+  "places": null,
+  "eligibility": "Students and young professionals; flexible contracts; subletting not allowed",
+  "rent": "All-inclusive package (amount per room)",
+  "special": "Furnished student-oriented flatshare rooms ('Furnished Student Housing in Switzerland')",
+  "lat": null,
+  "lng": null,
+  "status": "borderline",
+  "sources": [
+   "https://www.intermezzo.zuerich/"
+  ]
+ },
+ {
+  "name": "Projekt Interim",
+  "operator": "Projekt Interim (interim-use agency)",
+  "address": "Changing interim-use buildings in Zurich (e.g. former Freiestrasse 65)",
+  "town": "Zürich (multiple)",
+  "url": "https://www.projektinterim.ch",
+  "places": null,
+  "eligibility": "Anyone flexible; recommended by VSUZH to students",
+  "rent": "Historically CHF 180-460/month per room",
+  "special": "Very cheap temporary rooms in buildings awaiting renovation",
+  "lat": null,
+  "lng": null,
+  "status": "borderline",
+  "sources": [
+   "https://www.vsuzh.ch/en/wohnen",
+   "https://www.nau.ch/news/bei-der-letzten-besichtigung-kamen-2000-leute-65307242"
+  ]
+ },
+ {
+  "name": "Blueground Zurich",
+  "operator": "Blueground",
+  "address": "Many furnished apartments across Zurich (Seefeld, Enge, Zurich West)",
+  "town": "Zürich (multiple)",
+  "url": "https://www.theblueground.com/m/student-housing/zurich-che",
+  "places": null,
+  "eligibility": "Anyone, min. 30 days; markets a 'student housing' page (enrolment proof)",
+  "rent": "CHF ~3,100-5,500/month",
+  "special": "Furnished whole apartments; borderline",
+  "lat": null,
+  "lng": null,
+  "status": "borderline",
+  "sources": [
+   "https://www.theblueground.com/m/student-housing/zurich-che",
+   "https://www.everythingcoliving.com/coliving-blogs/top-coliving-spaces-in-zurich"
+  ]
+ },
+ {
+  "name": "VISIONAPARTMENTS Zurich",
+  "operator": "VISIONAPARTMENTS",
+  "address": "~15 buildings in Zurich (e.g. Zweierstrasse 24 HQ, Cramerstrasse 2-6, Binzmühlestrasse, Freyastrasse, Leonhardstrasse, Militärstrasse)",
+  "town": "Zürich (multiple)",
+  "url": "https://visionapartments.com/en",
+  "places": null,
+  "eligibility": "Anyone (business/long-stay); not student-specific",
+  "rent": "e.g. 14 m2 studio CHF 2,602/month (Blick); from CHF 79/night",
+  "special": "Serviced apartments; borderline",
+  "lat": 47.372977,
+  "lng": 8.526194,
+  "status": "borderline",
+  "sources": [
+   "https://visionapartments.com/en/locations/zurich-zweierstrasse",
+   "https://www.blick.ch/wirtschaft/2602-franken-fuer-14-quadratmeter-mikrowelle-direkt-neben-doppelbett-mega-mietpreis-fuer-mini-wohnung-in-zuerich-id20464335.html"
+  ]
+ },
+ {
+  "name": "Guggach Apartôtel",
+  "operator": "Guggach",
+  "address": "Hofwiesenstrasse 135, 8057 Zürich",
+  "town": "Zürich-Unterstrass (Bucheggplatz)",
+  "url": "https://guggach.com",
+  "places": null,
+  "eligibility": "Anyone (expats, newcomers)",
+  "rent": "From ~CHF 2,850/month",
+  "special": "Aparthotel; borderline",
+  "lat": 47.399051,
+  "lng": 8.532578,
+  "status": "borderline",
+  "sources": [
+   "https://www.everythingcoliving.com/coliving-blogs/top-coliving-spaces-in-zurich"
+  ]
+ },
+ {
+  "name": "LivingTown Lofts",
+  "operator": "Livingtown AG",
+  "address": "Baslerstrasse 60, 8048 Zürich",
+  "town": "Zürich-Altstetten",
+  "url": "https://livingtown.ch",
+  "places": 64,
+  "eligibility": "Anyone (digital nomads, expats, professionals); short and long stays",
+  "rent": "CHF ~3,000-4,200/month (per everythingcoliving)",
+  "special": "64 serviced micro-lofts with coworking (Office LAB); not student-targeted",
+  "lat": 47.386675,
+  "lng": 8.496386,
+  "status": "borderline",
+  "sources": [
+   "https://livingtown.ch",
+   "https://www.everythingcoliving.com/coliving-blogs/top-coliving-spaces-in-zurich"
+  ]
+ }
+]

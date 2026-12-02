@@ -1,0 +1,391 @@
+[
+ {
+  "name": "JUWO Algierstrasse 6",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Algierstrasse 6, 8048 Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 15,
+  "eligibility": "JUWO: age 16-28, in education/training (study, apprenticeship, internship), gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 2026 (newest property); mostly unfurnished flat-shares.",
+  "rent_hint": null,
+  "lat": 47.381869,
+  "lng": 8.482876,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/",
+   "https://www.juwo.ch/de/faq/faq-portal.php"
+  ],
+  "id": "juwo-algierstrasse-6"
+ },
+ {
+  "name": "JUWO Asternweg 4",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Asternweg 4, Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 12,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 2025.",
+  "rent_hint": null,
+  "lat": 47.40452,
+  "lng": 8.545499,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-asternweg-4"
+ },
+ {
+  "name": "JUWO Breitensteinstrasse 7",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Breitensteinstrasse 7, 8037 Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 14,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned (city Baurecht) since 1986.",
+  "rent_hint": null,
+  "lat": 47.39273,
+  "lng": 8.522407,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-breitensteinstrasse-7"
+ },
+ {
+  "name": "JUWO Enzianweg 5",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Enzianweg 5, 8048 Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 8,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 2015.",
+  "rent_hint": null,
+  "lat": 47.382959,
+  "lng": 8.498618,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-enzianweg-5"
+ },
+ {
+  "name": "JUWO Friesstrasse 35",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Friesstrasse 35, 8050 Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 27,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 2006.",
+  "rent_hint": null,
+  "lat": 47.415838,
+  "lng": 8.546067,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-friesstrasse-35"
+ },
+ {
+  "name": "JUWO Haus Eber (Herdernstrasse 56)",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Herdernstrasse 56, 8004 Zürich",
+  "url": "https://juwo.ch/de/juwo-liegenschaften/haus-eber/index.php",
+  "places": 95,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO flagship: listed historic house renovated and flanked by two new buildings (2018-2024), 2- to 7-person flat-shares with common rooms.",
+  "rent_hint": null,
+  "lat": 47.382987,
+  "lng": 8.506106,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/",
+   "https://www.stadt-zuerich.ch/de/aktuell/medienmitteilungen/2026/10/stadtrat-verguenstigt-wohnraum-fuer-junge-erwachsene-in-ausbildung.html"
+  ],
+  "id": "juwo-haus-eber-herdernstrasse-56"
+ },
+ {
+  "name": "JUWO Müllerstrasse 65/67",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Müllerstrasse 65/67, 8004 Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 40,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 2011.",
+  "rent_hint": null,
+  "lat": 47.37591,
+  "lng": 8.528715,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-m-llerstrasse-65-67"
+ },
+ {
+  "name": "JUWO Neumattstrasse 4",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Neumattstrasse 4, 8953 Dietikon",
+  "url": "https://www.juwo.ch/de/news/meldungen/Juwo-baut-fuer-Junge.php",
+  "places": 6,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "Single-family house rebuilt for young people; first tenants July 2026.",
+  "rent_hint": null,
+  "lat": 47.407357,
+  "lng": 8.402024,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/",
+   "https://www.juwo.ch/de/news/meldungen/Juwo-baut-fuer-Junge.php"
+  ],
+  "id": "juwo-neumattstrasse-4"
+ },
+ {
+  "name": "JUWO Neumattstrasse 8",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Neumattstrasse 8, 8953 Dietikon",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 9,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 2022.",
+  "rent_hint": null,
+  "lat": 47.407246,
+  "lng": 8.402366,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-neumattstrasse-8"
+ },
+ {
+  "name": "JUWO Oerlikonerstrasse 75",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Oerlikonerstrasse 75, 8057 Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 34,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 1998; currently being renovated and extended to Minergie-P, places doubling from 34 to 68 (city loan Oct 2026).",
+  "rent_hint": null,
+  "lat": 47.404501,
+  "lng": 8.545874,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/",
+   "https://www.stadt-zuerich.ch/de/aktuell/medienmitteilungen/2026/10/stadtrat-verguenstigt-wohnraum-fuer-junge-erwachsene-in-ausbildung.html"
+  ],
+  "id": "juwo-oerlikonerstrasse-75"
+ },
+ {
+  "name": "JUWO Parkring 27",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Parkring 27, 8002 Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 10,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 1995.",
+  "rent_hint": null,
+  "lat": 47.365713,
+  "lng": 8.530436,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-parkring-27"
+ },
+ {
+  "name": "JUWO Pfirsichstrasse 5",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Pfirsichstrasse 5, 8006 Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 9,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 1999.",
+  "rent_hint": null,
+  "lat": 47.389272,
+  "lng": 8.537757,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-pfirsichstrasse-5"
+ },
+ {
+  "name": "JUWO Rötelstrasse 48",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Rötelstrasse 48, Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 14,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 2008.",
+  "rent_hint": null,
+  "lat": 47.392955,
+  "lng": 8.534609,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-r-telstrasse-48"
+ },
+ {
+  "name": "JUWO Rothstrasse 1",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Rothstrasse 1, 8057 Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 11,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 2008.",
+  "rent_hint": null,
+  "lat": 47.393067,
+  "lng": 8.534614,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-rothstrasse-1"
+ },
+ {
+  "name": "JUWO Sihlamtsstrasse 15",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Sihlamtsstrasse 15, 8001 Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 16,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 1988.",
+  "rent_hint": null,
+  "lat": 47.369711,
+  "lng": 8.531001,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-sihlamtsstrasse-15"
+ },
+ {
+  "name": "JUWO Sihlhallenstrasse 33",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Sihlhallenstrasse 33, 8004 Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 8,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 1998.",
+  "rent_hint": null,
+  "lat": 47.380255,
+  "lng": 8.525692,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-sihlhallenstrasse-33"
+ },
+ {
+  "name": "JUWO Steinackerweg 14",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "Steinackerweg 14, Zürich",
+  "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
+  "places": 12,
+  "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
+  "special": "JUWO-owned since 2025.",
+  "rent_hint": null,
+  "lat": 47.371875,
+  "lng": 8.486881,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.juwo.ch/de/juwo-liegenschaften/"
+  ],
+  "id": "juwo-steinackerweg-14"
+ },
+ {
+  "name": "Student Village ETH Hönggerberg (HWO)",
+  "operator": "Livit AG (management); built 2015/16 by a student-housing foundation together with ETH Zurich",
+  "address": "Paul-Feyerabend-Hof 1/3/5, 8049 Zürich",
+  "url": "https://studentvillage.ch/",
+  "places": 497,
+  "eligibility": "ETH Zurich students; currently full, no waiting list.",
+  "special": "Three interlocking 6-storey timber buildings on the Science City campus; 497 rooms/studios, 2 guest rooms, music rooms.",
+  "rent_hint": null,
+  "lat": 47.407255,
+  "lng": 8.505767,
+  "group": "campus",
+  "status": "open",
+  "sources": [
+   "https://studentvillage.ch/",
+   "https://www.zuerich.com/en/visit/attractions/student-village-science-city-eth-zurich",
+   "https://www.emchberger.ch/en/reference/hwo-new-student-housing-eth-zurich?division=67"
+  ],
+  "id": "campus-student-village-eth-h-nggerberg-hwo"
+ },
+ {
+  "name": "livingscience / HWW Hönggerberg",
+  "operator": "Luzerner Pensionskasse (developer Losinger Marazzi), on ETH campus land",
+  "address": "Peter-Debye-Weg 13/15/17, 8093 Zürich",
+  "url": "https://livingscience.ch/",
+  "places": 404,
+  "eligibility": "Intended for ETH Zurich students; applications currently closed (waiting list full).",
+  "special": "Furnished rooms in studios and 2- and 6-room flat-shares, each with own bathroom. Pension-fund owned, so semi-commercial rather than non-profit.",
+  "rent_hint": null,
+  "lat": 47.407275,
+  "lng": 8.504882,
+  "group": "campus",
+  "status": "borderline",
+  "sources": [
+   "https://livingscience.ch/",
+   "https://implenia.com/en/references/detail/ref/eth-hww-living-science-1/"
+  ],
+  "id": "campus-livingscience-hww-h-nggerberg"
+ },
+ {
+  "name": "betahouse Co-Living (Haus 53 & Haus 55/57)",
+  "operator": "betahouse (private co-living operator)",
+  "address": "Bergstrasse 53-57, 8032 Zürich",
+  "url": "https://www.betahouse.ch/",
+  "places": 138,
+  "eligibility": "Students only; fixed-term contracts (interim use, stays possible until Aug 2027); deposit 3 months' rent, guarantor if no own income",
+  "special": "Student-only co-living in 3 houses with shared kitchens, living rooms, garden and two roof terraces with lake view; temporary use, currently sold out",
+  "rent_hint": "CHF 999-1,290/month all-inclusive (rooms ~10-14 m2, shared bath/kitchen)",
+  "lat": 47.373268,
+  "lng": 8.562956,
+  "group": "other",
+  "status": "open",
+  "sources": [
+   "https://www.betahouse.ch/",
+   "https://www.betahouse.ch/haus5557",
+   "https://www.homegate.ch/rent/4003327607",
+   "https://www.homegate.ch/rent/4003363101"
+  ],
+  "id": "other-betahouse-co-living-haus-53-haus-55-57"
+ },
+ {
+  "name": "Empa/Eawag Guesthouse Dübendorf",
+  "operator": "Empa & Eawag (property management Wincasa AG)",
+  "address": "Seidenstrasse 14 / 18 / 24, 8600 Dübendorf",
+  "url": "https://www.empa.ch/web/s608/guesthouses",
+  "places": 116,
+  "eligibility": "Priority Empa/Eawag trainees, interns, students, PhDs, guests; then ETH Zurich students (proof of study, external price); externals if free; max 1 year",
+  "special": "Furnished rooms and 1.5-room apartments in a Minergie building next to the Empa/Eawag campus",
+  "rent_hint": null,
+  "lat": 47.404891,
+  "lng": 8.606688,
+  "group": "other",
+  "status": "borderline",
+  "sources": [
+   "https://www.empa.ch/web/s608/guesthouses",
+   "https://www.empa.ch/web/s608/terms-of-stay"
+  ],
+  "id": "other-empa-eawag-guesthouse-d-bendorf"
+ }
+]

@@ -3289,6 +3289,80 @@
       ]
     },
     {
+      "name": "WOKO Stettbachstrasse 36/38",
+      "short": "Stettbachstrasse",
+      "op": "WOKO",
+      "street": "Stettbachstrasse 36/38, 8051 Zürich",
+      "url": "https://www.woko.ch/en/our-service/properties/zuerich/stettbachstrasse-3638",
+      "ch": "select",
+      "chips": [
+        ["ok", "Yes, ETH/UZH students"]
+      ],
+      "how": "Apply for a specific free room on woko.ch or via the ad's contact; the flat proposes you, then bring the proposal and proof of enrolment to the WOKO desk",
+      "when": "Rooms are posted all year as they come free; ads stay online about 10 days; proposal due at least 6 weeks before move-in",
+      "rent": "CHF 901 incl. utilities · room in a 2-person flat, unfurnished",
+      "wait": "No waiting list; competition per room not published",
+      "note": "Three 3.5-room flats near Schwamendingerplatz, each for two students, with kitchen and bathroom; common rooms furnished; shared garden. About 29 min by tram to ETH Zentrum.",
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "6 rooms in 3 flats for 2"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Stettbachstrasse 36"
+        },
+        {
+          "name": "Stettbachstrasse 38"
+        }
+      ],
+      "other": [],
+      "area": "north",
+      "lng": 8.57233,
+      "lat": 47.402741,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 24,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Schwamendingerplatz",
+            "time": "6 min"
+          },
+          {
+            "kind": "tram",
+            "line": "9",
+            "text": "Schwamendingerplatz → Haldenbach",
+            "time": "14 min",
+            "color": "#11296f"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "4 min"
+          }
+        ]
+      },
+      "campus": 24,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 29
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 17
+        }
+      ]
+    },
+    {
       "name": "JUWO Breitensteinstrasse 7",
       "short": "Breitensteinstr. 7",
       "op": "JUWO",
@@ -4440,46 +4514,6 @@
           "min": 24
         }
       ]
-    },
-    {
-      "name": "WOKO Stettbachstrasse 36/38",
-      "short": "Stettbachstrasse",
-      "op": "WOKO",
-      "street": "Stettbachstrasse 36/38, 8051 Zürich",
-      "url": "https://www.woko.ch/en/our-service/properties/zuerich/stettbachstrasse-3638",
-      "ch": "select",
-      "chips": [
-        ["ok", "Yes, ETH/UZH students"]
-      ],
-      "how": "Apply for a specific free room on woko.ch or via the ad's contact; the flat proposes you, then bring the proposal and proof of enrolment to the WOKO desk",
-      "when": "Rooms are posted all year as they come free; ads stay online about 10 days; proposal due at least 6 weeks before move-in",
-      "rent": "CHF 901 incl. utilities · room in a 2-person flat, unfurnished",
-      "wait": "No waiting list; competition per room not published",
-      "note": "Three 3.5-room flats near Schwamendingerplatz, each for two students, with kitchen and bathroom; common rooms furnished; shared garden. About 29 min by tram to ETH Zentrum.",
-      "rooms": [
-        {
-          "kind": "wg",
-          "note": "6 rooms in 3 flats for 2"
-        }
-      ],
-      "parts": [
-        {
-          "name": "Stettbachstrasse 36"
-        },
-        {
-          "name": "Stettbachstrasse 38"
-        }
-      ],
-      "other": [],
-      "area": "north",
-      "lng": 8.57233,
-      "lat": 47.402741,
-      "rating": "Not looked up yet",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
-      }
     },
     {
       "name": "Reformiertes Studentenhaus Rötelstrasse 100",
@@ -6434,6 +6468,90 @@
       ]
     },
     {
+      "name": "WOKO Tannenrauchstrasse 35",
+      "short": "Tannenrauchstrasse",
+      "op": "WOKO (City of Zurich house)",
+      "street": "Tannenrauchstrasse 35, 8038 Zürich",
+      "url": "https://www.woko.ch/en/our-service/properties/zuerich/tannenrauchstrasse-35",
+      "ch": "select",
+      "chips": [
+        ["ok", "Yes, ETH/UZH students"],
+        ["check", "Reopening Dec 2026"]
+      ],
+      "how": "Apply for a specific free room on woko.ch or via the ad's contact; the flat proposes you, then bring the proposal and proof of enrolment to the WOKO desk",
+      "when": "Rooms are posted all year as they come free; ads stay online about 10 days; proposal due at least 6 weeks before move-in",
+      "rent": "CHF 530–770 incl. utilities · furnished room with washbasin in a large WG; fixed-term short contracts priced differently",
+      "wait": "No waiting list; competition per room not published",
+      "note": "City-owned 1972 house next to the youth hostel in Wollishofen, under renovation since 2025; the city expects WOKO to move tenants back in mid-December 2026. About 30 min to ETH Zentrum, 40 min to Hönggerberg. Roof terrace; only the ground-floor 5-person flat is unfurnished.",
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "87 rooms in 8 flats (6 for 10+, 1 for 5, 1 for 4) · own washbasin · after renovation 90 rooms"
+        }
+      ],
+      "other": [
+        "City press release (Sept 2026): renovation cost rose to CHF 15.9 million; one extra 4-room flat, 90 rooms in total; occupancy by WOKO planned for mid-December 2026 (stadt-zuerich.ch)",
+        "City press release (Apr 2024): building work from Feb 2025 required students to move out temporarily (stadt-zuerich.ch)"
+      ],
+      "area": "south",
+      "lng": 8.527226,
+      "lat": 47.347283,
+      "rating": "No Google listing",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "no listing for the house itself, so no reviews (searched \"student housing\" + address; no listing at this address)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 31,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Jugendherberge",
+            "time": "3 min"
+          },
+          {
+            "kind": "bus",
+            "line": "66",
+            "text": "Jugendherberge → Zürich Enge, Bahnhof/Bederstr.",
+            "time": "7 min",
+            "color": "#ffffff"
+          },
+          {
+            "kind": "tram",
+            "line": "13",
+            "text": "Zürich Enge, Bahnhof/Bederstr. → Bahnhofstrasse/HB",
+            "time": "7 min",
+            "color": "#ffc100"
+          },
+          {
+            "kind": "tram",
+            "line": "10",
+            "text": "Bahnhofstrasse/HB → ETH/Universitätsspital",
+            "time": "6 min",
+            "color": "#e12472"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 31,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 43
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 34
+        }
+      ]
+    },
+    {
       "name": "WOKO Siedlung Sonnenhalde",
       "short": "Sonnenhalde",
       "op": "WOKO",
@@ -6520,42 +6638,6 @@
           "min": 48
         }
       ]
-    },
-    {
-      "name": "WOKO Tannenrauchstrasse 35",
-      "short": "Tannenrauchstrasse",
-      "op": "WOKO (City of Zurich house)",
-      "street": "Tannenrauchstrasse 35, 8038 Zürich",
-      "url": "https://www.woko.ch/en/our-service/properties/zuerich/tannenrauchstrasse-35",
-      "ch": "select",
-      "chips": [
-        ["ok", "Yes, ETH/UZH students"],
-        ["check", "Reopening Dec 2026"]
-      ],
-      "how": "Apply for a specific free room on woko.ch or via the ad's contact; the flat proposes you, then bring the proposal and proof of enrolment to the WOKO desk",
-      "when": "Rooms are posted all year as they come free; ads stay online about 10 days; proposal due at least 6 weeks before move-in",
-      "rent": "CHF 530–770 incl. utilities · furnished room with washbasin in a large WG; fixed-term short contracts priced differently",
-      "wait": "No waiting list; competition per room not published",
-      "note": "City-owned 1972 house next to the youth hostel in Wollishofen, under renovation since 2025; the city expects WOKO to move tenants back in mid-December 2026. About 30 min to ETH Zentrum, 40 min to Hönggerberg. Roof terrace; only the ground-floor 5-person flat is unfurnished.",
-      "rooms": [
-        {
-          "kind": "wg",
-          "note": "87 rooms in 8 flats (6 for 10+, 1 for 5, 1 for 4) · own washbasin · after renovation 90 rooms"
-        }
-      ],
-      "other": [
-        "City press release (Sept 2026): renovation cost rose to CHF 15.9 million; one extra 4-room flat, 90 rooms in total; occupancy by WOKO planned for mid-December 2026 (stadt-zuerich.ch)",
-        "City press release (Apr 2024): building work from Feb 2025 required students to move out temporarily (stadt-zuerich.ch)"
-      ],
-      "area": "south",
-      "lng": 8.527226,
-      "lat": 47.347283,
-      "rating": "No Google listing",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "no listing for the house itself, so no reviews (searched \"student housing\" + address; no listing at this address)."
-      }
     },
     {
       "name": "WOKO Uetlibergstrasse 111 (Binz 111)",
@@ -7197,6 +7279,94 @@
         "bad": [],
         "basis": "not looked up yet (see TODO.md)."
       }
+    },
+    {
+      "name": "Studentenwohnheim Türmlihuus (WOKO Technikumstrasse 36)",
+      "short": "Türmlihuus",
+      "op": "WOKO (self-recruiting house)",
+      "street": "Technikumstrasse 36, 8400 Winterthur",
+      "url": "https://www.woko.ch/en/our-service/properties/winterthur/technikumstrasse-36",
+      "ch": "select",
+      "chips": [
+        ["ok", "Yes, ETH/UZH may rent"],
+        ["check", "ZHAW-focused; house picks"]
+      ],
+      "how": "Answer room ads posted by the house (flatfox, weegee, WOKO site); the residents choose",
+      "when": "When rooms come free; no fixed dates published",
+      "rent": "CHF 520–680 incl. utilities · single room (some with washbasin), shared floor bathrooms and kitchens",
+      "wait": "No list; the residents choose among applicants",
+      "note": "Historic house in Winterthur old town, 5 min on foot to ZHAW. Part of WOKO, but the house recruits its own tenants; WOKO rules apply, so ETH/UZH students may live here, though it is aimed at ZHAW students. Two eat-in kitchens, a small kitchen and several common rooms; party room/bar.",
+      "rooms": [
+        {
+          "kind": "room",
+          "note": "32 rooms over 4 floors in groups of 4–8 · some with washbasin · 2 eat-in kitchens + small kitchen"
+        }
+      ],
+      "other": [
+        "ZHAW: the Türmlihuus is part of WOKO but recruits its tenants itself (zhaw.ch)",
+        "Built 1726 around a tower of the medieval town wall; city bought it in 1959, turned into a student residence in the 1970s; WOKO manages it since 2016; volunteer-run Türmli-Bar in the cellar and tower (winterthur-glossar.ch)",
+        "A resident ad offered a partly furnished 4th-floor room with washbasin for CHF 551 incl. utilities; two WCs and two showers shared by 7 on the floor (flatfox.ch, via search summary, date not shown)",
+        "Another ad: about 17 m², CHF 583, unfurnished except wardrobe and washbasin, min. 6 months (weegee.ch, via search summary, date not shown)"
+      ],
+      "area": "winterthur",
+      "lng": 8.728895,
+      "lat": 47.49795,
+      "rating": "5.0 ★ (8)",
+      "rev": {
+        "good": [
+          "Great atmosphere; easy to meet people, good for newcomers to Switzerland",
+          "Own house bar and parties",
+          "Private space when you want it, company when you want it"
+        ],
+        "bad": ["No complaints in the reviews", "Reviews are few and mostly old"],
+        "basis": "all 3 written reviews (of 8 ratings, all 5 stars), mostly 4-6 years old; newest rating about a year ago."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 41,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Winterthur",
+            "time": "10 min"
+          },
+          {
+            "kind": "s",
+            "line": "S12",
+            "text": "Winterthur → Zürich Stadelhofen",
+            "time": "16 min",
+            "color": "#039"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Bellevue",
+            "time": "7 min"
+          },
+          {
+            "kind": "tram",
+            "line": "9",
+            "text": "Bellevue → ETH/Universitätsspital",
+            "time": "5 min",
+            "color": "#11296f"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 41,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 48
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 35
+        }
+      ]
     },
     {
       "name": "WOKO Eduard-Steiner-Strasse 7",
@@ -8056,48 +8226,6 @@
           "min": 41
         }
       ]
-    },
-    {
-      "name": "Studentenwohnheim Türmlihuus (WOKO Technikumstrasse 36)",
-      "short": "Türmlihuus",
-      "op": "WOKO (self-recruiting house)",
-      "street": "Technikumstrasse 36, 8400 Winterthur",
-      "url": "https://www.woko.ch/en/our-service/properties/winterthur/technikumstrasse-36",
-      "ch": "select",
-      "chips": [
-        ["ok", "Yes, ETH/UZH may rent"],
-        ["check", "ZHAW-focused; house picks"]
-      ],
-      "how": "Answer room ads posted by the house (flatfox, weegee, WOKO site); the residents choose",
-      "when": "When rooms come free; no fixed dates published",
-      "rent": "CHF 520–680 incl. utilities · single room (some with washbasin), shared floor bathrooms and kitchens",
-      "wait": "No list; the residents choose among applicants",
-      "note": "Historic house in Winterthur old town, 5 min on foot to ZHAW. Part of WOKO, but the house recruits its own tenants; WOKO rules apply, so ETH/UZH students may live here, though it is aimed at ZHAW students. Two eat-in kitchens, a small kitchen and several common rooms; party room/bar.",
-      "rooms": [
-        {
-          "kind": "room",
-          "note": "32 rooms over 4 floors in groups of 4–8 · some with washbasin · 2 eat-in kitchens + small kitchen"
-        }
-      ],
-      "other": [
-        "ZHAW: the Türmlihuus is part of WOKO but recruits its tenants itself (zhaw.ch)",
-        "Built 1726 around a tower of the medieval town wall; city bought it in 1959, turned into a student residence in the 1970s; WOKO manages it since 2016; volunteer-run Türmli-Bar in the cellar and tower (winterthur-glossar.ch)",
-        "A resident ad offered a partly furnished 4th-floor room with washbasin for CHF 551 incl. utilities; two WCs and two showers shared by 7 on the floor (flatfox.ch, via search summary, date not shown)",
-        "Another ad: about 17 m², CHF 583, unfurnished except wardrobe and washbasin, min. 6 months (weegee.ch, via search summary, date not shown)"
-      ],
-      "area": "winterthur",
-      "lng": 8.728895,
-      "lat": 47.49795,
-      "rating": "5.0 ★ (8)",
-      "rev": {
-        "good": [
-          "Great atmosphere; easy to meet people, good for newcomers to Switzerland",
-          "Own house bar and parties",
-          "Private space when you want it, company when you want it"
-        ],
-        "bad": ["No complaints in the reviews", "Reviews are few and mostly old"],
-        "basis": "all 3 written reviews (of 8 ratings, all 5 stars), mostly 4-6 years old; newest rating about a year ago."
-      }
     },
     {
       "name": "WOKO Wildbachstrasse 18",
