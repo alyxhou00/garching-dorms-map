@@ -12,11 +12,7 @@ Open research items. Each one is a job for one subagent at most.
 
 ## Zurich
 
-- [ ] **Details still missing.** This agent was stopped before it saved anything:
-  - the 17 JUWO houses (juwo.ch: age, income limit, registration)
-  - Student Village HWO and livingscience HWW on Hönggerberg (rent tables, whether the waiting list is open)
-  - betahouse Co-Living
-  - the Empa/Eawag guesthouse in Dübendorf
+- [x] **Details for JUWO, Hönggerberg, betahouse, Empa** (curl, Dec 2026: `research/zurich/make_b3.py`). Still unknown: rents at Student Village and livingscience (not on their sites), Empa's price (site behind a bot check).
 - [ ] **Gap check.** Stopped before it saved anything. Still to check:
   - OpenStreetMap hits not in our list: Oase Studentenheim (Freiestrasse 38), Foyer St. Anton, Rötelstrasse 98, Leimbachstrasse 160, Forchstrasse 91, Wädenswil Rötibodenstrasse 2/4 and Fuhrstrasse 42, Winterthur St. Gallerstrasse 30, Klosterstrasse 14, Grüzefeldstrasse 27/29, Bleichestrasse 9 and Eichgutstrasse 15
   - leads from Google Maps: Genossenschaft Helveterhaus Zürich, "Moussonstrasse 16" (next to the Reformed house at no. 17?), OST Studentenwohnheim I/II at Oberseestrasse 99/101 in Rapperswil
@@ -41,8 +37,8 @@ Open research items. Each one is a job for one subagent at most.
   - Studenten Dahei: which street number belongs to which house
 
 - [x] **Transit times.** All 133 dorms have connections (search.ch, Dec 2026).
-- [ ] **Placeholders.** Dorms whose details are still missing say so on the map. Fill them in once the details round is done.
-- [ ] **Sort the Zurich dorms by application period.** Earliest window first, then by provider. Use the user's timeline: ETH admission at the end of March 2027, semester start 20 Sep 2027, move-in about 1 Sep. For providers without fixed dates ("all year", "any time"), sort by an estimated best time for that move-in, not by "any time", and show the estimate. For example:
+- [x] **Placeholders.** Dorms whose details are still missing say so on the map. Fill them in once the details round is done.
+- [x] **Sort the Zurich dorms by application period.** Earliest window first, then by provider. Use the user's timeline: ETH admission at the end of March 2027, semester start 20 Sep 2027, move-in about 1 Sep. For providers without fixed dates ("all year", "any time"), sort by an estimated best time for that move-in, not by "any time", and show the estimate. For example:
   - Allenmoos 15 Feb; waiting lists (ALV, Hönggerberg, JUWO, Hillel) right after admission, late March
   - Maximilianeum April; Justinus 15 Apr–15 May; Steinwies and Mousson May
   - Loge21/71 Winterthur about June (contracts end only on 31 Aug with 3 months' notice); Rotary-Haus from June
@@ -57,11 +53,11 @@ Open research items. Each one is a job for one subagent at most.
 
 ## All cities
 
-- [ ] **How many people share a bathroom and a kitchen.** For every room type, record how many people share one bathroom and how many share one kitchen. Add it to the data and show it in the room-type list. Do this for Zurich, retroactively for Munich, and for Heilbronn as it is added.
+- [ ] **How many people share a bathroom and a kitchen.** The page shows `bath` / `kitchen` on a room type when set; so far only the Zurich houses from `make_b3.py` have it. For every room type, record how many people share one bathroom and how many share one kitchen. Add it to the data and show it in the room-type list. Do this for Zurich, retroactively for Munich, and for Heilbronn as it is added.
 
 ## Code
 
-- [ ] **Refactor for maintainability** (asked for after Zurich; not started). Ideas:
+- [x] **Refactor for maintainability** (asked for after Zurich; not started). Ideas:
   - one render function per panel section, driven by the data
   - CSS grouped by component, with the per-city colours as variables
   - a schema for the city files, with `tools/check_data.py` checking it
@@ -70,9 +66,9 @@ Open research items. Each one is a job for one subagent at most.
 
 ## Features
 
-- [ ] **Hide a category from the legend.** Clicking a row in the top-left legend (a channel colour, or an area line style) hides those dorms on the map, and the row turns grey. Clicking it again shows them. Prev/next and the count should skip hidden dorms.
-- [ ] **Search.** A search box that finds a dorm by name, short label, street or operator, then flies to it and opens its panel.
-- [ ] **Jump to a number.** Make the count in the panel footer ("1 of 31") editable: type a number and press Enter to go to that dorm.
+- [x] **Hide a category from the legend.** Clicking a row in the top-left legend (a channel colour, or an area line style) hides those dorms on the map, and the row turns grey. Clicking it again shows them. Prev/next and the count should skip hidden dorms.
+- [x] **Search.** A search box that finds a dorm by name, short label, street or operator, then flies to it and opens its panel.
+- [x] **Jump to a number.** Make the count in the panel footer ("1 of 31") editable: type a number and press Enter to go to that dorm.
 
 ## Heilbronn
 

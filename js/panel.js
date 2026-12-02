@@ -1,4 +1,4 @@
-// The floating detail panel for one dorm, with its pager.
+// The floating detail panel for one dorm, with its pager. Each section has its own render function.
 /* global maplibregl */
 import { $, el, fmtDist, walkMinutes, fmtMinutes, reduceMotion } from "./util.js";
 import { channelColor, panelPadding } from "./map.js";
@@ -10,6 +10,15 @@ const ROOM = {
   room: ["Corridor room", "shared kitchen and bath on the floor"],
   unk: ["Not confirmed", ""]
 };
+
+/** The rows of the facts table: [label, dorm field, monospace?]. Rows without a value are left out. */
+const FACTS = [
+  ["How", d => d.how],
+  ["When", d => d.when],
+  ["Apply", d => d.apply?.text],
+  ["Rent", d => d.rent, true],
+  ["Wait", d => d.wait, true]
+];
 
 const BADGE_TEXT = { bus: "Bus ", tram: "Tram ", s: "", train: "", funi: "", boat: "" };
 
@@ -25,6 +34,7 @@ function isLight(hex) {
 
 const fill = (tpl, station) => tpl.replace("{station}", station);
 const lineName = s => (BADGE_TEXT[s.kind] ?? "") + s.line;
+const list = (id, items, empty) => $(id).replaceChildren(...(items.length ? items.map(x => el("li", null, x)) : [el("li", "none", empty)]));
 
 export function setupPanel(state) {
   let partMarkers = [];
@@ -41,58 +51,89 @@ export function setupPanel(state) {
     panel.hidden = false;
     panel.style.setProperty("--c", channelColor(d.ch));
     panel.style.setProperty("--hub", city.hub.color);
-    $("p-op").textContent = `${d.op} · ${d.areaInfo?.label ?? ""}`;
-    $("p-name").textContent = d.name;
-    $("p-meta").textContent = `${d.rating} · ${d.street}`;
-    renderHubRow(d, walk);
-    const town = d.areaInfo?.town;
-    const dest = d.name + ", " + d.street + (/\b\d{4,5}\b/.test(d.street) || !town ? "" : ", " + town);
-    $("p-dir").href = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(dest)}&travelmode=transit`;
-    $("p-web").href = d.url;
-
-    const chips = d.chips.slice();
-    const far = city.hub.far;
-    if (far && walk && d.nearest && d.nearest.m > far.m) chips.push(["far", `${far.text} · ${fmtMinutes(walk.min)}`]);
-    $("p-chips").replaceChildren(...chips.map(([k, tx]) => el("span", "chip " + k, tx)));
-    $("p-how").textContent = d.how; $("p-when").textContent = d.when;
-    $("p-rent").textContent = d.rent; $("p-wait").textContent = d.wait;
-    $("p-note").textContent = d.note || "";
-    $("p-note").hidden = !d.note;
-
+    renderHead(d, walk);
+    renderChips(d, walk);
+    renderFacts(d);
     renderRooms(d);
     renderConn(d, walk);
     clearParts();
     renderParts(d);
     renderReviews(d);
+    updateCount();
 
-    $("count").textContent = `${state.cur + 1} of ${dorms.length}`;
     markers.forEach((m, j) => m.getElement().classList.toggle("on", j === state.cur));
     if (fly) map.flyTo({ center: [d.lng, d.lat], zoom: Math.max(map.getZoom(), 15.5), padding: panelPadding(), duration: reduceMotion ? 0 : 800 });
     state.recluster();
   }
 
-  /** One line under the name: how you get to the line (Munich) or campus (Zurich). */
+  /** Step through the dorms the legend filters let through. */
+  function step(dir) {
+    const vis = state.visible();
+    if (!vis.length) return;
+    const k = vis.indexOf(state.cur);
+    show(vis[k < 0 ? 0 : (k + dir + vis.length) % vis.length], true);
+  }
+
+  /** "3 of 31", counting only the visible dorms; the number can be typed over to jump. */
+  function updateCount() {
+    const vis = state.visible();
+    const n = $("count-n");
+    n.value = vis.indexOf(state.cur) + 1;
+    n.max = vis.length;
+    n.style.width = `${String(vis.length).length + 2.2}ch`;
+    $("count-of").textContent = `of ${vis.length}`;
+  }
+
+  function renderHead(d, walk) {
+    const town = d.areaInfo?.town;
+    $("p-op").textContent = `${d.op} · ${d.areaInfo?.label ?? ""}`;
+    $("p-name").textContent = d.name;
+    $("p-meta").textContent = `${d.rating} · ${d.street}`;
+    renderHubRow(d, walk);
+    const dest = d.name + ", " + d.street + (/\b\d{4,5}\b/.test(d.street) || !town ? "" : ", " + town);
+    $("p-dir").href = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(dest)}&travelmode=transit`;
+    $("p-web").href = d.url;
+  }
+
+  /** One line under the name: how you get to the line (Munich) or to campus (Zurich). */
   function renderHubRow(d, walk) {
     const { hub } = state.city;
     const u = el("span", "u", hub.badge); u.setAttribute("aria-hidden", "true");
-    let text;
+    let text = "";
     if (d.conn) {
       const via = d.conn.steps.filter(s => s.kind !== "walk").map(lineName).join(" + ");
       const to = hub.rowPrefix != null ? hub.rowPrefix + d.conn.station : hub.name;
       text = via ? `${to} via ${via} · ≈ ${d.conn.door} min` : `${to} · ${d.conn.door} min on foot`;
     } else if (walk) text = `${hub.rowPrefix ?? ""}${walk.st} · ${fmtMinutes(walk.min)} walk (${fmtDist(walk.m)})`;
-    else text = "";
-    $("p-u6").replaceChildren(u, el("span", null, text));
+    $("p-hub").replaceChildren(u, el("span", null, text));
+  }
+
+  function renderChips(d, walk) {
+    const chips = d.chips.slice();
+    const far = state.city.hub.far;
+    if (far && walk && d.nearest && d.nearest.m > far.m) chips.push(["far", `${far.text} · ${fmtMinutes(walk.min)}`]);
+    $("p-chips").replaceChildren(...chips.map(([k, tx]) => el("span", "chip " + k, tx)));
+  }
+
+  function renderFacts(d) {
+    $("p-facts").replaceChildren(...FACTS.flatMap(([label, get, mono]) => {
+      const v = get(d);
+      return v ? [el("dt", null, label), el("dd", mono ? "num" : null, v)] : [];
+    }));
+    $("p-note").textContent = d.note || "";
+    $("p-note").hidden = !d.note;
   }
 
   function renderRooms(d) {
-    $("p-rooms").replaceChildren(...(d.rooms || []).map(({ kind, note }) => {
+    $("p-rooms").replaceChildren(...(d.rooms || []).map(({ kind, note, bath, kitchen }) => {
       const [label, detail] = ROOM[kind] || ROOM.unk;
       const head = el("div", "rt-head");
       head.append(el("span", "rt " + kind, label));
       if (detail) head.append(el("span", "rt-k", detail));
       const li = el("li"); li.append(head);
       if (note) li.append(el("div", "rt-n", note));
+      const share = [bath && `Bath: ${bath}`, kitchen && `Kitchen: ${kitchen}`].filter(Boolean).join(" · ");
+      if (share) li.append(el("div", "rt-share", share));
       return li;
     }));
   }
@@ -103,7 +144,7 @@ export function setupPanel(state) {
     if (s.color) { b.style.background = s.color; b.style.color = isLight(s.color) ? "#111" : "#fff"; }
     return b;
   }
-  function step(s) {
+  function connStep(s) {
     const li = el("li", s.end ? "cn-end" : null); li.append(badge(s));
     const b = el("div", "cn-t"); b.append(el("span", null, s.text)); if (s.time) b.append(el("span", "cn-time", s.time));
     li.append(b); return li;
@@ -114,10 +155,10 @@ export function setupPanel(state) {
     $("p-conn-label").textContent = hub.section;
     $("p-conn-src").textContent = ` · ${city.transitSource}`;
     const rows = d.conn
-      ? d.conn.steps.map(step)
-      : walk ? [step({ kind: "walk", text: `to ${hub.rowPrefix ?? ""}${walk.st}`, time: `${fmtMinutes(walk.min)} · ${fmtDist(walk.m)} on foot` })] : [];
+      ? d.conn.steps.map(connStep)
+      : walk ? [connStep({ kind: "walk", text: `to ${hub.rowPrefix ?? ""}${walk.st}`, time: `${fmtMinutes(walk.min)} · ${fmtDist(walk.m)} on foot` })] : [];
     const station = d.conn ? d.conn.station : walk?.st;
-    if (hub.endStep && station) rows.push(step({ ...hub.endStep, text: fill(hub.endStep.text, station), end: true }));
+    if (hub.endStep && station) rows.push(connStep({ ...hub.endStep, text: fill(hub.endStep.text, station), end: true }));
     $("p-conn").replaceChildren(...rows);
 
     const sum = [];
@@ -137,8 +178,8 @@ export function setupPanel(state) {
 
   function renderParts(d) {
     const box = $("p-parts");
-    if (!d.parts || !d.parts.length) { box.hidden = true; return; }
-    box.hidden = false;
+    box.hidden = !d.parts?.length;
+    if (box.hidden) return;
     $("p-parts-label").textContent = d.partsLabel || (d.parts.length > 1 ? `Made up of ${d.parts.length} parts` : "Made up of");
     $("p-parts-list").replaceChildren(...d.parts.map(p => {
       const li = el("li");
@@ -147,8 +188,7 @@ export function setupPanel(state) {
         name.type = "button"; name.title = "Show on map";
         name.addEventListener("click", () => state.map.flyTo({ center: [p.lng, p.lat], zoom: 17, padding: panelPadding(), duration: reduceMotion ? 0 : 700 }));
         const dot = el("div", "pt");
-        dot.innerHTML = '<span class="pt-dot"></span><span class="pt-label"></span>';
-        dot.querySelector(".pt-label").textContent = p.name;
+        dot.append(el("span", "pt-dot"), el("span", "pt-label", p.name));
         dot.style.setProperty("--c", channelColor(d.ch));
         partMarkers.push(new maplibregl.Marker({ element: dot, anchor: "center" }).setLngLat([p.lng, p.lat]).addTo(state.map));
       }
@@ -159,7 +199,6 @@ export function setupPanel(state) {
   }
 
   function renderReviews(d) {
-    const list = (id, arr, empty) => $(id).replaceChildren(...(arr.length ? arr.map(x => el("li", null, x)) : [el("li", "none", empty)]));
     list("p-good", d.rev.good, "Nothing mentioned");
     list("p-bad", d.rev.bad, "Nothing mentioned");
     list("p-other", d.other || [], "Nothing found outside Google Maps");
@@ -173,8 +212,13 @@ export function setupPanel(state) {
     state.recluster();
   }
 
-  $("prev").addEventListener("click", () => show(state.cur - 1, true));
-  $("next").addEventListener("click", () => show(state.cur + 1, true));
+  $("prev").addEventListener("click", () => step(-1));
+  $("next").addEventListener("click", () => step(1));
   $("close").addEventListener("click", close);
-  return { show, clearParts };
+  $("count-n").addEventListener("change", e => {
+    const vis = state.visible(), k = Math.round(Number(e.target.value)) - 1;
+    if (vis[k] != null) show(vis[k], true); else updateCount();
+  });
+  $("count-n").addEventListener("keydown", e => { if (e.key === "Enter") e.target.blur(); });
+  return { show, close, clearParts, updateCount };
 }

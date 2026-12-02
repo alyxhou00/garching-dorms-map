@@ -13,19 +13,27 @@
 <body>
 <div id="map" aria-label="Map of student dorms"></div>
 
-<div class="legend" aria-label="Legend">
-  <label class="areas city">City
-    <select id="go-city"></select>
+<div class="legend" id="legend" aria-label="Legend">
+  <button class="lg-toggle" id="lg-toggle" type="button" aria-expanded="true" aria-controls="lg-fold" aria-label="Show or hide the legend">≡</button>
+  <label class="lg-pick city">City
+    <select class="select" id="go-city"></select>
   </label>
-  <b id="legend-title">Student dorms</b>
-  <div id="legend-items"></div>
-  <label class="areas">Zoom to
-    <select id="go-area"></select>
-  </label>
-  <details class="offmap" id="offmap" hidden>
-    <summary id="offmap-sum"></summary>
-    <ul id="offmap-list"></ul>
-  </details>
+  <div class="lg-fold" id="lg-fold">
+    <b id="legend-title">Student dorms</b>
+    <div class="lg-items" id="legend-items"></div>
+    <label class="lg-pick">Zoom to
+      <select class="select" id="go-area"></select>
+    </label>
+    <div class="search">
+      <input id="search" type="search" placeholder="Find a dorm: name, street, operator" autocomplete="off" spellcheck="false"
+        role="combobox" aria-label="Find a dorm" aria-expanded="false" aria-controls="search-list" aria-autocomplete="list">
+      <ul id="search-list" role="listbox" hidden></ul>
+    </div>
+    <details class="offmap" id="offmap" hidden>
+      <summary id="offmap-sum"></summary>
+      <ul id="offmap-list"></ul>
+    </details>
+  </div>
 </div>
 
 <section class="panel" id="panel" aria-live="polite">
@@ -36,7 +44,7 @@
     <div class="op" id="p-op"></div>
     <h1 id="p-name"></h1>
     <div class="meta" id="p-meta"></div>
-    <div class="u6row" id="p-u6"></div>
+    <div class="hubrow" id="p-hub"></div>
     <div class="actions">
       <a class="btn primary" id="p-dir" target="_blank" rel="noopener">Directions</a>
       <a class="btn icon" id="p-web" target="_blank" rel="noopener" aria-label="Official page" title="Official page">
@@ -47,12 +55,7 @@
   <div class="p-body">
     <div class="label">Can you apply?</div>
     <div class="chips" id="p-chips"></div>
-    <dl>
-      <dt>How</dt><dd id="p-how"></dd>
-      <dt>When</dt><dd id="p-when"></dd>
-      <dt>Rent</dt><dd class="num" id="p-rent"></dd>
-      <dt>Wait</dt><dd class="num" id="p-wait"></dd>
-    </dl>
+    <dl id="p-facts"></dl>
     <div class="sec">
       <div class="label">Room types</div>
       <ul class="rooms" id="p-rooms"></ul>
@@ -79,7 +82,7 @@
   </div>
   <div class="p-foot">
     <button type="button" id="prev" aria-label="Previous dorm"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-    <span class="count" id="count"></span>
+    <span class="count"><input id="count-n" type="number" min="1" inputmode="numeric" aria-label="Go to dorm number"><span id="count-of"></span></span>
     <button type="button" id="next" aria-label="Next dorm"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
   </div>
 </section>
@@ -92,6 +95,7 @@
   "./js/data.js": "./js/data.js?v=202612021239",
   "./js/map.js": "./js/map.js?v=202612021239",
   "./js/panel.js": "./js/panel.js?v=202612021239",
+  "./js/legend.js": "./js/legend.js?v=202612021239",
   "./js/util.js": "./js/util.js?v=202612021239"
 } }
 </script>

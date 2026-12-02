@@ -25,7 +25,9 @@ Add it to `data/cities.json` and create `data/<id>.json` with a `city` block (ti
 
 The live page is built from the `gh-pages` branch. Run `python tools/bump_version.py` so visitors don't get a mix of old cached scripts and the new page, commit, then push `main` and `git push origin main:gh-pages`.
 
-Code: `index.html` (layout), `css/style.css`, `js/` (`main.js` city picker and legend, `map.js` map and markers, `panel.js` detail panel, `data.js` loading). The old single-file version is on the `single-file-v1` branch.
+Code: `index.html` (layout), `css/style.css` (grouped by component; colours are variables at the top), `js/` (`main.js` wiring and state, `legend.js` legend filters, area picker and search, `map.js` map, markers and clustering, `panel.js` detail panel, one render function per section, `data.js` loading). The old single-file version is on the `single-file-v1` branch.
+
+Optional dorm fields: `apply` (`{date, text}`: estimated best time to apply; the build script sorts Zurich by it) and `bath` / `kitchen` on a room type (who shares them, e.g. `"own"`, `"shared by 4"`).
 
 ---
 
@@ -33,7 +35,6 @@ Code: `index.html` (layout), `css/style.css`, `js/` (`main.js` city picker and l
 - TODO: Add functionalities for finding WGs in the future. Any (unofficial) APIs? 
 - Preferred location for a WG: Garching, Ismaning, (Unterföhring), M Schwabing-Freimann?
 - TODO: Add Zurich, Heilbronn, Stuttgart for comparison?
-- TODO: should look good on mobile!
 
 **Other towns nearby:**
 

@@ -3,8 +3,9 @@
     python tools/check_data.py          # check every city in data/cities.json
     python tools/check_data.py --fix    # also rewrite the files in one consistent format
 
-Checks that every dorm has the fields the page needs, that area, channel, template and room
-ids exist, and that coordinates lie within 50 km of the city. The format is two-space JSON
+Checks that every dorm has the fields the page needs, that area, channel, template, room and
+transit-step ids exist, that optional fields (room sharing, apply estimate) are well formed,
+and that coordinates lie within 50 km of the city. The format is two-space JSON
 with short arrays of plain values (coordinates, chips) kept on one line.
 """
 import json
@@ -17,6 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 REQUIRED = ["short", "name", "area", "ch", "op", "street", "lng", "lat", "rating", "rent", "wait", "rooms", "rev", "url"]
 MAX_KM = 50  # a dorm further than this from the city view is probably a typo
 ROOM_KINDS = {"studio", "part", "wg", "room", "unk"}
+ROOM_KEYS = {"kind", "note", "bath", "kitchen"}  # bath / kitchen: who shares them, e.g. "own", "shared by 4"
 STEP_KINDS = {"walk", "bus", "tram", "s", "train", "funi", "boat", "u2", "u3", "u6", "ubahn"}
 
 
@@ -61,6 +63,11 @@ def check(cid, data):
         for r in d.get("rooms", []):
             if r.get("kind") not in ROOM_KINDS:
                 errs.append(f"{tag}: unknown room kind {r.get('kind')}")
+            if set(r) - ROOM_KEYS:
+                errs.append(f"{tag}: unknown room fields {sorted(set(r) - ROOM_KEYS)}")
+        ap = d.get("apply")
+        if ap is not None and not (isinstance(ap, dict) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", ap.get("date", "")) and ap.get("text")):
+            errs.append(f"{tag}: apply needs a YYYY-MM-DD date and a text")
         for st in (d.get("conn") or {}).get("steps", []):
             if st.get("kind") not in STEP_KINDS:
                 errs.append(f"{tag}: unknown step kind {st.get('kind')}")

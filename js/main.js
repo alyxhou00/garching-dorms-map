@@ -1,53 +1,47 @@
-// Entry point: city picker, legend, map and panel.
+// Entry point: loads a city and wires the city picker, legend, map and panel together.
 import { $, el } from "./util.js";
 import { loadCities, loadCity } from "./data.js";
-import { createMap, showCity, fitDorms, channelColor } from "./map.js";
+import { createMap, showCity, fitDorms } from "./map.js";
+import { buildLegend, setupFold, setupSearch } from "./legend.js";
 import { setupPanel } from "./panel.js";
 
-const state = { city: null, dorms: [], markers: [], cur: 0, panelOpen: true, recluster: () => {} };
-
-function buildLegend(data) {
-  const { city } = data;
-  const item = (swatch, text) => { const s = el("span"); s.append(swatch, text); return s; };
-  const sw = (cls, color) => { const i = el("i", cls); if (color) i.style.setProperty("--c", color); return i; };
-
-  $("legend-title").textContent = city.title;
-  const rows = Object.entries(data.channels).map(([id, c]) => item(sw("sw", channelColor(id)), c.legend));
-  if (city.hub.legend) {
-    const hub = el("span");
-    hub.style.setProperty("--hub", city.hub.color);
-    hub.append(el("i", "ux", city.hub.badge));
-    if (city.lines?.length) hub.append(sw("sw hubline"));
-    hub.append(city.hub.legend);
-    rows.push(hub);
-  }
-  const seen = new Set();
-  data.areas.forEach(a => { if (!seen.has(a.legend)) { seen.add(a.legend); rows.push(item(sw(`sw ln ${a.style}`), a.legend)); } });
-  rows.push(item(el("i", "clx", "3"), "Dorms too close together; click to zoom in"));
-  $("legend-items").replaceChildren(...rows);
-
-  // providers without one address (scattered flats, room networks)
-  const off = city.offmap || [];
-  $("offmap").hidden = !off.length;
-  $("offmap-sum").textContent = `Not on the map (${off.length})`;
-  $("offmap-list").replaceChildren(...off.map(o => {
-    const li = el("li"), a = el("a", null, o.name);
-    a.href = o.url; a.target = "_blank"; a.rel = "noopener";
-    li.append(a, el("span", null, " · " + o.note));
-    return li;
-  }));
-
-  const all = el("option", null, "All areas"); all.value = "all";
-  $("go-area").replaceChildren(all, ...data.areas.map(a => { const o = el("option", null, a.label); o.value = a.id; return o; }));
-}
+/**
+ * Shared state. `hidden` holds the legend filters that are switched off ("ch:<channel>",
+ * "st:<area style>"); `shown(i)` says whether dorm i passes them.
+ */
+const state = {
+  city: null, dorms: [], markers: [], cur: 0, panelOpen: true, hidden: new Set(), recluster: () => {},
+  shown(i) { const d = this.dorms[i]; return !this.hidden.has("ch:" + d.ch) && !this.hidden.has("st:" + (d.areaInfo?.style || "solid")); },
+  /** Indices of the dorms that pass the filters, in pager order. */
+  visible() { return this.dorms.map((_, i) => i).filter(i => this.shown(i)); }
+};
 
 async function start() {
   const cities = await loadCities();
   createMap(state);
   const panel = setupPanel(state);
+  setupFold();
 
   const pick = $("go-city");
   pick.replaceChildren(...cities.map(c => { const o = el("option", null, c.label); o.value = c.id; return o; }));
+
+  function onFilter() {
+    state.recluster(); // hidden dorms leave the map and the clusters
+    if (!state.panelOpen) return;
+    const vis = state.visible();
+    if (!vis.length) panel.close();
+    else if (!state.shown(state.cur)) panel.show(vis.find(i => i > state.cur) ?? vis[0], false);
+    else panel.updateCount();
+  }
+
+  /** Open a dorm from the search; if a legend filter hides it, clear the filters first. */
+  function openFromSearch(i) {
+    if (!state.shown(i)) {
+      document.querySelectorAll("#legend-items button.lg-row").forEach(b => b.setAttribute("aria-pressed", "true"));
+      state.hidden.clear(); // show() reclusters, which brings the markers back
+    }
+    panel.show(i, true);
+  }
 
   async function openCity(id) {
     const entry = cities.find(c => c.id === id) || cities[0];
@@ -56,21 +50,23 @@ async function start() {
     state.city = data.city;
     state.dorms = data.dorms;
     state.cur = 0;
+    state.hidden.clear();
     pick.value = entry.id;
     document.title = data.city.title;
     $("map").setAttribute("aria-label", `Map of ${data.city.description || data.city.title}`);
-    buildLegend(data);
+    buildLegend(state, data, onFilter);
     showCity(state, panel.show);
-    if (state.dorms.length) panel.show(0, false); else { $("panel").hidden = true; state.panelOpen = false; }
+    if (state.dorms.length) panel.show(0, false); else panel.close();
     if (location.hash.slice(1) !== entry.id) history.replaceState(null, "", "#" + entry.id);
   }
 
   pick.addEventListener("change", e => openCity(e.target.value).catch(fail));
   $("go-area").addEventListener("change", e => {
     const v = e.target.value;
-    fitDorms(state, v === "all" ? () => true : d => d.area === v);
+    fitDorms(state, (d, i) => state.shown(i) && (v === "all" || d.area === v));
   });
   addEventListener("hashchange", () => { const id = location.hash.slice(1); if (id && id !== pick.value) openCity(id).catch(fail); });
+  setupSearch(state, openFromSearch);
 
   await openCity(location.hash.slice(1));
   window.showDorm = panel.show; // handy for testing in the console

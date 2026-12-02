@@ -79,9 +79,49 @@ for e in master:
     shorts.add(x["short"])
     dorms.append(x)
 
-# order: by area, then travel time
-order = [a[0] for a in AREAS]
-dorms.sort(key=lambda d: (order.index(d["area"]), d.get("campus", 999)))
+# Best time to apply for moving in on 1 Sep 2027 (ETH admission end of March 2027, semester start
+# 20 Sep 2027). Providers without fixed dates get an estimate. Checked in order; first match wins.
+APPLY = [
+    # (match on name, match on operator, date, text)
+    ("Allenmoos", None, "2027-02-15", "From 15 Feb 2027, when applications for Sept 2027 open"),
+    (None, "Opus Dei", "2027-03-01", "Estimate: spring 2027, as early as possible (semester starts 1 Sep)"),
+    (None, "JUWO", "2027-03-31", "Register right after admission (end of March); offers come from June for 1 Sep"),
+    (None, "ALV", "2027-03-31", "Join the waiting list right after admission (end of March)"),
+    (None, "Luzerner Pensionskasse", "2027-03-31", "Right after admission (end of March), if the waiting list has reopened"),
+    (None, "Livit", "2027-03-31", "Ask right after admission; rooms for 1 Sep free up from June (2 months' notice)"),
+    (None, "Hillel", "2027-03-31", "Ask right after admission; usually full"),
+    ("Hillel", None, "2027-03-31", "Ask right after admission; usually full"),
+    (None, "Alumni-Stiftung", "2027-03-31", "Window opens in March; deadline 15 May 2027"),
+    (None, "OST", "2027-04-01", "With the OST exchange application (OST students only)"),
+    (None, "Josefverein", "2027-04-01", "April 2027 (registration for the autumn semester)"),
+    (None, "St-Justin", "2027-04-15", "15 Apr – 15 May 2027"),
+    (None, "Stiftung Ref.", "2027-05-01", "May 2027 (application period for the autumn semester)"),
+    (None, "PRO FILIA", "2027-05-15", "Estimate: May–June 2027 (no dates published)"),
+    (None, "Wintimmo", "2027-06-01", "About June 2027: contracts end only on 31 Aug with 3 months' notice"),
+    (None, "Rotary", "2027-06-01", "From June 2027 (requests for the winter semester)"),
+    (None, "WOKO", "2027-06-15", "Mid-June to about 21 July 2027: rooms for 1 Sep are posted in summer; the proposal is due 6 weeks before move-in"),
+    (None, "SSWZ", "2027-06-15", "Like WOKO, mid-June to July 2027, if the house is finished"),
+    (None, "Titania", "2027-06-15", "Estimate: June–July 2027, when a flat comes free"),
+    (None, "Danho", "2027-07-01", "Estimate: July–August 2027 (rooms let as they come free)"),
+    (None, "Private", "2027-07-01", "Estimate: July–August 2027 (1–3 months' notice)"),
+    (None, "Rudolf Scherrer", "2027-07-01", "Estimate: July–August 2027 (rooms let as they come free)"),
+    (None, "Empa", "2027-07-15", "Estimate: July–August 2027, if Empa/Eawag leave rooms free"),
+    (None, "City Pop", "2027-08-01", "August 2027, as a fallback (bookable any time)"),
+    (None, "TomoDomo", "2027-08-01", "August 2027, as a fallback (move-in often immediate)"),
+    (None, "THE FLAG", "2027-08-01", "August 2027, as a fallback (bookable any time)"),
+    (None, "betahouse", "2027-08-31", "Interim use ends Aug 2027, so probably not available for Sept 2027"),
+]
+def apply_of(d):
+    for name, op, date, text in APPLY:
+        if (name and name in d["name"]) or (op and op in d["op"]):
+            return {"date": date, "text": text}
+    return {"date": "2027-12-31", "text": "No estimate yet"}
+
+for d in dorms:
+    d["apply"] = apply_of(d)
+
+# order: earliest application window first, then provider, then travel time (sets the pager)
+dorms.sort(key=lambda d: (d["apply"]["date"], d["op"], d.get("campus", 999)))
 
 offmap = [
     {"name": "JUWO flat network", "url": "https://www.juwo.ch", "note": "about 2,800 rooms in ordinary rented flats across the city; age 16–28, low income"},

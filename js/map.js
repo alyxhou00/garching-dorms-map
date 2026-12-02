@@ -127,6 +127,7 @@ function setupClustering(state) {
     // 1. greedy grouping by screen overlap; the open dorm always stays on its own
     const groups = [];
     dorms.forEach((d, i) => {
+      if (!state.shown(i)) { markers[i].getElement().style.display = "none"; return; }
       const p = map.project([d.lng, d.lat]), w = widthOf(i);
       if (state.panelOpen && i === state.cur) { groups.push({ m: [i], keep: true }); return; }
       const g = groups.find(g => !g.keep && Math.abs(g.p.x - p.x) < (g.w + w) / 2 + 6 && Math.abs(g.p.y - p.y) < 30);
@@ -188,7 +189,8 @@ function setupClustering(state) {
 
 const bounds = pts => [[Math.min(...pts.map(p => p.lng)), Math.min(...pts.map(p => p.lat))], [Math.max(...pts.map(p => p.lng)), Math.max(...pts.map(p => p.lat))]];
 
-/** Zoom so that every dorm passing the filter is in view. */
+/** Zoom so that every dorm passing `filter(dorm, index)` is in view. */
 export function fitDorms(state, filter) {
-  state.map.fitBounds(bounds(state.dorms.filter(filter)), { padding: fitPadding(), maxZoom: 15, duration: reduceMotion ? 0 : 900 });
+  const pts = state.dorms.filter(filter);
+  if (pts.length) state.map.fitBounds(bounds(pts), { padding: fitPadding(), maxZoom: 15, duration: reduceMotion ? 0 : 900 });
 }
