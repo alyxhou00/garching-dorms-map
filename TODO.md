@@ -42,6 +42,7 @@ Open research items. Each one is a job for one subagent at most.
 
 - [x] **Transit times.** All 133 dorms have connections (search.ch, Dec 2026).
 - [ ] **Placeholders.** Dorms whose details are still missing say so on the map. Fill them in once the details round is done.
+- [ ] **Sort the Zurich dorms by application period.** Earliest window first (e.g. Allenmoos 15 Feb, Maximilianeum April, Justinus 15 Apr–15 May, Steinwies May, …, WOKO all year, co-living any time), then by provider. Today they are sorted by area, then travel time. The order sets the pager ("1 of 133") and the prev/next buttons.
 - [ ] **Last: when to start searching and applying.** Once the Zurich data is complete, answer in both Traditional Chinese and Thai (Thai marks it as important): given ETH's admission dates and what we know about every dorm, when is the best time to start searching for a room and to apply? ETH dates for the MSc start in autumn 2027:
   - online application (MSc, ESOP, direct doctorate): 1–30 Nov 2026 (deadline 30 Nov, 11:59 CET)
   - admission decision: by the end of March 2027; ESOP decision (about 60 scholarships) also at the end of March
@@ -60,6 +61,12 @@ Open research items. Each one is a job for one subagent at most.
   - a schema for the city files, with `tools/check_data.py` checking it
   - drop leftover U6-specific names (`p-u6`, `.u6row`)
   - make it look good on mobile (README TODO)
+
+## Features
+
+- [ ] **Hide a category from the legend.** Clicking a row in the top-left legend (a channel colour, or an area line style) hides those dorms on the map, and the row turns grey. Clicking it again shows them. Prev/next and the count should skip hidden dorms.
+- [ ] **Search.** A search box that finds a dorm by name, short label, street or operator, then flies to it and opens its panel.
+- [ ] **Jump to a number.** Make the count in the panel footer ("1 of 31") editable: type a number and press Enter to go to that dorm.
 
 ## Heilbronn
 
