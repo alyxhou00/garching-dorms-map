@@ -120,14 +120,14 @@ button.lg-row[aria-pressed="false"] .sw { filter: grayscale(1); }
 .lg-pick.theme { margin-top: 6px; padding-top: 8px; border-top: 1px solid var(--line); }
 
 /* student preset, shown like an account picker */
-.acct { position: relative; }
+.acct { position: relative; margin-left: auto; }
 .acct summary { list-style: none; cursor: pointer; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%;
   border: 1px solid var(--line); background: var(--raise); color: var(--ink); }
 .acct summary:hover, .acct[open] summary { background: var(--line); }
 .acct summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .av { flex: none; display: inline-grid; place-items: center; min-width: 22px; height: 22px; padding: 0 5px; border-radius: 11px;
   background: var(--hub, var(--ink)); color: #fff; font: 700 9px/1 var(--font); letter-spacing: .02em; }
-.acct-menu { position: absolute; left: 0; top: calc(100% + 6px); z-index: 6; width: 240px; max-width: calc(100vw - 40px); padding: 8px;
+.acct-menu { position: absolute; right: 0; top: calc(100% + 6px); z-index: 6; width: 240px; max-width: calc(100vw - 40px); padding: 8px;
   background: var(--panel); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); display: grid; gap: 6px; }
 .acct-head { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; padding: 0 4px; }
 .acct-opt { display: flex; gap: 9px; align-items: center; padding: 7px 8px; border-radius: 8px; background: var(--raise); }
