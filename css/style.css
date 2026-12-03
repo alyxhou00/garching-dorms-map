@@ -193,6 +193,14 @@ button.lg-hearts[aria-pressed="true"] { background: color-mix(in srgb, var(--hea
 .offmap summary { color: var(--ink); font-weight: 500; }
 .offmap ul { margin: 6px 0 0; padding: 0 0 0 14px; display: grid; gap: 4px; max-height: 40vh; overflow-y: auto; }
 .offmap a { color: var(--ink); }
+.offmap li[data-i] { border-radius: 5px; padding: 1px 4px; margin-left: -4px; }
+.offmap li.on { background: var(--raise); }
+.offmap li.on::marker { color: var(--ink); }
+.om-name { all: unset; cursor: pointer; color: var(--ink); text-decoration: underline; text-underline-offset: 2px; text-decoration-color: var(--muted); }
+.om-name:hover { text-decoration-color: var(--ink); }
+.om-name:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 3px; }
+.offmap li.on .om-name { font-weight: 600; text-decoration: none; }
+.om-ext { color: var(--muted) !important; text-decoration: none; font-size: 11px; }
 
 /* ── panel ──────────────────────────────────────────────── */
 .panel {

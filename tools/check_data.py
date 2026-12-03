@@ -47,7 +47,7 @@ def check(cid, data):
     for i, d in enumerate(data.get("dorms", [])):
         tag = f"{cid} #{i} {d.get('short', '?')}"
         for k in REQUIRED:
-            if k not in d:
+            if k not in d and not (d.get("offmap") and k in ("lng", "lat")):  # offmap: no fixed address, no marker
                 errs.append(f"{tag}: missing {k}")
         if not d.get("template") and not (d.get("how") and d.get("when")):
             errs.append(f"{tag}: needs how and when (or a template)")
@@ -74,7 +74,9 @@ def check(cid, data):
         rev = d.get("rev", {})
         if not all(k in rev for k in ("good", "bad", "basis")):
             errs.append(f"{tag}: rev needs good, bad and basis")
-        lng, lat = d.get("lng", 0), d.get("lat", 0)
+        if d.get("offmap") and "lng" in d:
+            errs.append(f"{tag}: an offmap entry has no coordinates")
+        lng, lat = d.get("lng", clng), d.get("lat", clat)
         km = math.hypot((lng - clng) * 111 * math.cos(math.radians(clat)), (lat - clat) * 111)
         if km > MAX_KM:
             errs.append(f"{tag}: coordinates {lat},{lng} are {km:.0f} km from the city")

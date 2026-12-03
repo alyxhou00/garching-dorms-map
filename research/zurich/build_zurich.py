@@ -22,6 +22,7 @@ AREAS = [
     ("lake", "Wädenswil & Rapperswil", "dotted", "Dotted · further out, by S-Bahn", "8820 8645 8640"),
     ("baden", "Baden", "dotted", "Dotted · further out, by S-Bahn", "5400"),
     ("zug", "Zug & Rotkreuz", "dotted", "Dotted · further out, by S-Bahn", "6300 6343 6330 6340"),
+    ("anywhere", "No fixed address", "none", "No fixed address · in the list, not on the map", ""),
 ]
 def area_of(addr):
     for aid, *_, pcs in AREAS:
@@ -112,6 +113,7 @@ APPLY = [
     (None, "Titania", "2027-06-15", "Estimate: June–July 2027, when a flat comes free"),
     ("Turicerhaus", None, "2027-06-15", "Estimate: ask the house head in spring; rooms come free for the autumn semester"),
     (None, "Danho", "2027-07-01", "Estimate: July–August 2027 (rooms let as they come free)"),
+    (None, "ariv", "2027-08-01", "August 2027, as a fallback (bookable any time)"),
     (None, "Private", "2027-07-01", "Estimate: July–August 2027 (1–3 months' notice)"),
     (None, "Rudolf Scherrer", "2027-07-01", "Estimate: July–August 2027 (rooms let as they come free)"),
     (None, "Empa", "2027-07-15", "Estimate: July–August 2027, if Empa/Eawag leave rooms free"),
@@ -160,24 +162,14 @@ for d in dorms:
 # order: earliest application window first, then provider, then travel time (sets the pager)
 dorms.sort(key=lambda d: (d["apply"]["date"], d["op"], d.get("campus", 999)))
 
-offmap = [
-    {"name": "JUWO flat network", "url": "https://www.juwo.ch", "note": "about 2,800 rooms in ordinary rented flats across the city; age 16–28, low income"},
-    {"name": "wfs – Wohnräume für Studierende", "url": "https://wfss.ch", "note": "private, since 2005; flats and rooms in Zurich and the agglomeration for students and PhDs; bed, desk and linen on request; rents not published"},
-    {"name": "DACHLADE", "url": "https://www.dachlade.ch", "note": "youth housing association in Winterthur; age 18–26 in training or study, income up to CHF 30,000/year; rooms about CHF 530–690 incl. CHF 90 service fee; apply online; 3 months' notice (Dec 2026)"},
-    {"name": "Wohnen für Hilfe (Pro Senectute Kanton Zürich)", "url": "https://pszh.ch", "note": "a room in an older person's home in the canton; no rent, help around the house agreed instead; student questionnaire, then personal matching; contact wfh@pszh.ch"},
-    {"name": "Student flats in the city's care centres", "url": "https://www.stadt-zuerich.ch/gesundheitszentren/de/wohnen-im-alter.html", "note": "Gesundheitszentren für das Alter; e.g. Rebwies: 3-person WG, CHF 700 each, paid as neighbourly help; ask on +41 44 412 11 55 or at the houses"},
-    {"name": "Projekt Interim", "url": "https://www.projektinterim.ch", "note": "cheap temporary flats in buildings awaiting renovation, with fixed end dates (listings ran to spring 2027 in Dec 2026); online request form"},
-    {"name": "Intermezzo", "url": "https://www.intermezzo.ch", "note": "furnished interim flat-shares"},
-    {"name": "A/NTERIM", "url": "https://anterim.com", "note": "furnished rooms, studios and flat-shares in interim-use buildings, 5+ months; from about CHF 800–1,350/month; booked online (Dec 2026)"},
-    {"name": "Room Estate", "url": "https://roomestate.ch", "note": "managed co-living flats in several districts"},
-    {"name": "Apartment24 / WG-Zimmer in Zürich", "url": "https://www.apartment24.ch", "note": "furnished rooms in shared flats, several towns; no debt extract or salary proof needed, address registration possible; a Zurich room listed at CHF 1,200/month (Dec 2026)"},
-    {"name": "bavivi", "url": "https://www.bavivi.com", "note": "furnishes ordinary flats as WGs on flexible leases; single rooms advertised on flatfox; its own example: CHF 1,500 + CHF 100 utilities"},
-    {"name": "ariv Apartments (Cham, Zug)", "url": "https://www.ariv.ch", "note": "boutique serviced rooms by Lake Zug with co-working, gym and shared kitchen; one night to a few months, booked online; hotel prices"},
-    {"name": "Blueground", "url": "https://www.theblueground.com", "note": "furnished apartments, not student-priced"},
-    {"name": "VISIONAPARTMENTS", "url": "https://www.visionapartments.com", "note": "serviced apartments, not student-priced"},
-    {"name": "LivingTown", "url": "https://livingtown.ch", "note": "serviced micro-lofts, about CHF 3,000+/month"},
-]
-city["offmap"] = offmap
+# Providers without one address (flats spread over a city, matching schemes, interim-use buildings):
+# no marker, but they stay in the list after the mapped dorms, so the pager and search reach them.
+for x in L("no_address.json"):
+    x = {**x, "area": "anywhere", "offmap": True, "rating": "No Google listing",
+         "rev": {"good": [], "bad": [], "basis": "no single house, so no Google listing."}}
+    x.setdefault("facts", []); x.setdefault("other", [])
+    dorms.append(x)
+city.pop("offmap", None)
 city["view"] = [[8.44, 47.33], [8.62, 47.43]]
 data = {
     "city": city,

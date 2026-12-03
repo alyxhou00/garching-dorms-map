@@ -2663,5 +2663,25 @@
    "https://www.hslu.ch/en/lucerne-university-of-applied-sciences-and-arts/campus/living-in-lucerne/wohnen/property"
   ],
   "id": "zug-hslu-dreilinden"
+ },
+ {
+  "name": "ariv Apartments",
+  "operator": "Future Living AG (ariv)",
+  "address": "Lorzenparkstrasse 15b, 6330 Cham",
+  "url": "https://www.ariv.ch/",
+  "places": null,
+  "eligibility": "Anyone; hotel with serviced apartments",
+  "special": "Serviced studios and apartments with own kitchen and bath; long stays from 28 nights",
+  "rent_hint": null,
+  "lat": 47.19184,
+  "lng": 8.454912,
+  "group": "private",
+  "status": "borderline",
+  "sources": [
+   "https://www.ariv.ch/",
+   "https://www.ariv.ch/rooms",
+   "https://www.ariv.ch/faq"
+  ],
+  "id": "zug-ariv-cham"
  }
 ]

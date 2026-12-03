@@ -55,7 +55,7 @@
   "ch_why": "Email the house; the house parents decide on each application individually.",
   "chips": [
    [
-    "no",
+    "check",
     "Women only"
    ]
   ],
@@ -256,7 +256,7 @@
   "ch_why": "Form, then an info event and personal interview before a contract is offered.",
   "chips": [
    [
-    "no",
+    "check",
     "Women only"
    ]
   ],
@@ -593,7 +593,7 @@
   "ch_why": "Registration form to the house manager, who allocates rooms (process not published).",
   "chips": [
    [
-    "no",
+    "check",
     "Women only"
    ],
    [
@@ -634,7 +634,7 @@
   "ch_why": "Registration form to the house manager, who allocates rooms (process not published).",
   "chips": [
    [
-    "no",
+    "check",
     "Women only"
    ]
   ],
@@ -669,7 +669,7 @@
   "ch_why": "Waiting list; rooms are given by availability, with no choice of room.",
   "chips": [
    [
-    "no",
+    "check",
     "Women only"
    ]
   ],

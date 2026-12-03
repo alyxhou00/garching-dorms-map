@@ -22,7 +22,49 @@ function filterRow(state, key, sw, text, onFilter) {
 
 const row = (...children) => { const s = el("span", "lg-row"); s.append(...children); return s; };
 
-export function buildLegend(state, data, onFilter) {
+/**
+ * "Not on the map": the entries without a fixed address stand in for their markers here. Clicking a
+ * name opens it in the panel (`open(i)`); the arrow opens the provider's site; the entry shown in the
+ * panel is highlighted. Cities whose list is still plain text (`city.offmap`) show name and note.
+ */
+function buildOffmap(state, city, open) {
+  const dorms = state.dorms.map((d, i) => [d, i]).filter(([d]) => d.offmap);
+  const plain = city.offmap || [];
+  $("offmap").hidden = !dorms.length && !plain.length;
+  $("offmap-sum").textContent = `Not on the map (${dorms.length + plain.length})`;
+  const ext = url => {
+    const a = el("a", "om-ext", "↗");
+    a.href = url; a.target = "_blank"; a.rel = "noopener"; a.title = "Official page"; a.setAttribute("aria-label", "Official page");
+    return a;
+  };
+  $("offmap-list").replaceChildren(
+    ...dorms.map(([d, i]) => {
+      const li = el("li"), b = el("button", "om-name", d.name);
+      li.dataset.i = i; b.type = "button";
+      b.addEventListener("click", () => open(i));
+      li.append(b, " ", ext(d.url));
+      return li;
+    }),
+    ...plain.map(o => {
+      const li = el("li"), a = el("a", null, o.name);
+      a.href = o.url; a.target = "_blank"; a.rel = "noopener";
+      li.append(a, el("span", null, " · " + o.note));
+      return li;
+    }));
+  /** Called by the panel: highlight the entry it shows (or none) and bring it into view. */
+  state.onShow = i => {
+    let on = null;
+    $("offmap-list").querySelectorAll("li[data-i]").forEach(li => {
+      const hit = Number(li.dataset.i) === i;
+      li.classList.toggle("on", hit);
+      li.querySelector(".om-name").setAttribute("aria-current", String(hit));
+      if (hit) on = li;
+    });
+    if (on) { $("offmap").open = true; on.scrollIntoView({ block: "nearest" }); }
+  };
+}
+
+export function buildLegend(state, data, onFilter, open) {
   const { city } = data;
   $("legend-title").textContent = city.title;
   $("legend").style.setProperty("--hub", city.hub.color); // the hub badge and the student avatar
@@ -37,7 +79,7 @@ export function buildLegend(state, data, onFilter) {
   }
   // one row per border style; several areas can share one
   const styles = new Map();
-  data.areas.forEach(a => { if (!styles.has(a.style)) styles.set(a.style, a.legend); });
+  data.areas.forEach(a => { if (a.style !== "none" && !styles.has(a.style)) styles.set(a.style, a.legend); }); // "none": listed under "Not on the map" instead
   styles.forEach((legend, style) => rows.push(filterRow(state, "st:" + style, swatch(`sw ln ${style}`), legend, onFilter)));
   rows.push(row(el("i", "clx", "3"), "Dorms too close together; click to zoom in"));
   // your shortlist: show only the hearted dorms (the count is filled in by main.js)
@@ -51,18 +93,10 @@ export function buildLegend(state, data, onFilter) {
   rows.push(hearts);
   $("legend-items").replaceChildren(...rows);
 
-  const off = city.offmap || [];
-  $("offmap").hidden = !off.length;
-  $("offmap-sum").textContent = `Not on the map (${off.length})`;
-  $("offmap-list").replaceChildren(...off.map(o => {
-    const li = el("li"), a = el("a", null, o.name);
-    a.href = o.url; a.target = "_blank"; a.rel = "noopener";
-    li.append(a, el("span", null, " · " + o.note));
-    return li;
-  }));
+  buildOffmap(state, city, open);
 
   const all = el("option", null, "All areas"); all.value = "all";
-  $("go-area").replaceChildren(all, ...data.areas.map(a => { const o = el("option", null, a.label); o.value = a.id; return o; }));
+  $("go-area").replaceChildren(all, ...data.areas.filter(a => a.style !== "none").map(a => { const o = el("option", null, a.label); o.value = a.id; return o; }));
   $("search").value = "";
 }
 

@@ -14,6 +14,12 @@ const STYLE_DARK = "https://tiles.openfreemap.org/styles/dark";
 export const panelPadding = () => isNarrow() ? { bottom: innerHeight * .56 } : { right: 380 };
 const fitPadding = () => isNarrow() ? { top: 40, bottom: innerHeight * .58, left: 30, right: 30 } : { top: 60, bottom: 60, left: 60, right: 400 };
 
+/** fitBounds that still works on a small map: MapLibre skips the move when the padding leaves no room. */
+function fitBox(map, box, opts) {
+  const padding = map.cameraForBounds(box, { padding: opts.padding }) ? opts.padding : 10;
+  map.fitBounds(box, { ...opts, padding });
+}
+
 export function createMap(state) {
   const map = new maplibregl.Map({
     container: "map", style: isDark() ? STYLE_DARK : STYLE_LIGHT,
@@ -47,13 +53,13 @@ export function createMap(state) {
 export function showCity(state, onSelect) {
   const { map } = state;
   state.cityMarkers?.forEach(m => m.remove());
-  state.markers?.forEach(m => m.remove());
+  state.markers?.forEach(m => m?.remove());
   state.cityMarkers = addStops(state);
   state.markers = addDormMarkers(state, onSelect);
   if (state.styleReady) drawLines(state);
   state.clearClusters();
   state.labelZoom();
-  map.fitBounds(state.city.view, { padding: fitPadding(), duration: 0 });
+  fitBox(map, state.city.view, { padding: fitPadding(), duration: 0 });
 }
 
 let drawnLines = [];
@@ -89,9 +95,10 @@ function addStops({ map, city }) {
   });
 }
 
-/** One label marker per dorm. The marker root stays unstyled so MapLibre can position it. */
+/** One label marker per dorm (null for providers without a fixed address). The marker root stays unstyled so MapLibre can position it. */
 function addDormMarkers(state, onSelect) {
   return state.dorms.map((d, i) => {
+    if (d.offmap) return null;
     const root = document.createElement("div");
     root.className = `mk st-${d.areaInfo?.style || "solid"}`;
     const inner = document.createElement("span");
@@ -114,6 +121,7 @@ function addDormMarkers(state, onSelect) {
 /** Show your marks on the markers: a heart (with the application status) or faded when hidden. */
 export function paintMarks(state) {
   state.markers?.forEach((mk, i) => {
+    if (!mk) return;
     const d = state.dorms[i], m = markOf(state.cityId, d), root = mk.getElement(), inner = root.firstChild;
     root.classList.toggle("fav", !!m.heart);
     root.classList.toggle("hid", !!m.hide);
@@ -141,6 +149,7 @@ function setupClustering(state) {
     // 1. greedy grouping by screen overlap; the open dorm always stays on its own
     const groups = [];
     dorms.forEach((d, i) => {
+      if (!markers[i]) return; // no fixed address, no marker
       if (!state.shown(i)) { markers[i].getElement().style.display = "none"; return; }
       const p = map.project([d.lng, d.lat]), w = widthOf(i);
       if (state.panelOpen && i === state.cur) { groups.push({ m: [i], keep: true }); return; }
@@ -198,13 +207,14 @@ function setupClustering(state) {
   state.clearClusters = () => { pool.forEach(c => { c.el.style.display = "none"; }); state.recluster(); };
   map.on("move", state.recluster); map.on("load", state.recluster);
   addEventListener("resize", state.recluster);
-  if (document.fonts) document.fonts.ready.then(() => { state.markers?.forEach(m => m.getElement().firstChild._w = 0); state.recluster(); });
+  if (document.fonts) document.fonts.ready.then(() => { state.markers?.forEach(m => { if (m) m.getElement().firstChild._w = 0; }); state.recluster(); });
 }
 
 const bounds = pts => [[Math.min(...pts.map(p => p.lng)), Math.min(...pts.map(p => p.lat))], [Math.max(...pts.map(p => p.lng)), Math.max(...pts.map(p => p.lat))]];
 
-/** Zoom so that every dorm passing `filter(dorm, index)` is in view. */
+/** Zoom so that every dorm passing `filter(dorm, index)` is in view; the whole city when none of them has a marker. */
 export function fitDorms(state, filter) {
-  const pts = state.dorms.filter(filter);
-  if (pts.length) state.map.fitBounds(bounds(pts), { padding: fitPadding(), maxZoom: 15, duration: reduceMotion ? 0 : 900 });
+  const pts = state.dorms.filter((d, i) => !d.offmap && filter(d, i));
+  const box = pts.length ? bounds(pts) : state.city.view;
+  fitBox(state.map, box, { padding: fitPadding(), maxZoom: 15, duration: reduceMotion ? 0 : 900 });
 }

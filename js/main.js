@@ -89,7 +89,7 @@ async function start() {
     pick.value = entry.id;
     document.title = data.city.title;
     $("map").setAttribute("aria-label", `Map of ${data.city.description || data.city.title}`);
-    buildLegend(state, data, onFilter);
+    buildLegend(state, data, onFilter, openFromSearch);
     showStudent(entry.student);
     showCity(state, panel.show);
     onMarksChanged();

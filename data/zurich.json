@@ -20,83 +20,6 @@
       ["ETH Zentrum (CAB)", 8.54874, 47.37834, "ETH", true],
       ["ETH Hönggerberg", 8.5076, 47.4086, "ETH", true],
       ["UZH Informatik (BIN)", 8.5367, 47.4144, "UZH", true]
-    ],
-    "offmap": [
-      {
-        "name": "JUWO flat network",
-        "url": "https://www.juwo.ch",
-        "note": "about 2,800 rooms in ordinary rented flats across the city; age 16–28, low income"
-      },
-      {
-        "name": "wfs – Wohnräume für Studierende",
-        "url": "https://wfss.ch",
-        "note": "private, since 2005; flats and rooms in Zurich and the agglomeration for students and PhDs; bed, desk and linen on request; rents not published"
-      },
-      {
-        "name": "DACHLADE",
-        "url": "https://www.dachlade.ch",
-        "note": "youth housing association in Winterthur; age 18–26 in training or study, income up to CHF 30,000/year; rooms about CHF 530–690 incl. CHF 90 service fee; apply online; 3 months' notice (Dec 2026)"
-      },
-      {
-        "name": "Wohnen für Hilfe (Pro Senectute Kanton Zürich)",
-        "url": "https://pszh.ch",
-        "note": "a room in an older person's home in the canton; no rent, help around the house agreed instead; student questionnaire, then personal matching; contact wfh@pszh.ch"
-      },
-      {
-        "name": "Student flats in the city's care centres",
-        "url": "https://www.stadt-zuerich.ch/gesundheitszentren/de/wohnen-im-alter.html",
-        "note": "Gesundheitszentren für das Alter; e.g. Rebwies: 3-person WG, CHF 700 each, paid as neighbourly help; ask on +41 44 412 11 55 or at the houses"
-      },
-      {
-        "name": "Projekt Interim",
-        "url": "https://www.projektinterim.ch",
-        "note": "cheap temporary flats in buildings awaiting renovation, with fixed end dates (listings ran to spring 2027 in Dec 2026); online request form"
-      },
-      {
-        "name": "Intermezzo",
-        "url": "https://www.intermezzo.ch",
-        "note": "furnished interim flat-shares"
-      },
-      {
-        "name": "A/NTERIM",
-        "url": "https://anterim.com",
-        "note": "furnished rooms, studios and flat-shares in interim-use buildings, 5+ months; from about CHF 800–1,350/month; booked online (Dec 2026)"
-      },
-      {
-        "name": "Room Estate",
-        "url": "https://roomestate.ch",
-        "note": "managed co-living flats in several districts"
-      },
-      {
-        "name": "Apartment24 / WG-Zimmer in Zürich",
-        "url": "https://www.apartment24.ch",
-        "note": "furnished rooms in shared flats, several towns; no debt extract or salary proof needed, address registration possible; a Zurich room listed at CHF 1,200/month (Dec 2026)"
-      },
-      {
-        "name": "bavivi",
-        "url": "https://www.bavivi.com",
-        "note": "furnishes ordinary flats as WGs on flexible leases; single rooms advertised on flatfox; its own example: CHF 1,500 + CHF 100 utilities"
-      },
-      {
-        "name": "ariv Apartments (Cham, Zug)",
-        "url": "https://www.ariv.ch",
-        "note": "boutique serviced rooms by Lake Zug with co-working, gym and shared kitchen; one night to a few months, booked online; hotel prices"
-      },
-      {
-        "name": "Blueground",
-        "url": "https://www.theblueground.com",
-        "note": "furnished apartments, not student-priced"
-      },
-      {
-        "name": "VISIONAPARTMENTS",
-        "url": "https://www.visionapartments.com",
-        "note": "serviced apartments, not student-priced"
-      },
-      {
-        "name": "LivingTown",
-        "url": "https://livingtown.ch",
-        "note": "serviced micro-lofts, about CHF 3,000+/month"
-      }
     ]
   },
   "areas": [
@@ -168,6 +91,13 @@
       "label": "Zug & Rotkreuz",
       "style": "dotted",
       "legend": "Dotted · further out, by S-Bahn",
+      "town": "Zürich"
+    },
+    {
+      "id": "anywhere",
+      "label": "No fixed address",
+      "style": "none",
+      "legend": "No fixed address · in the list, not on the map",
       "town": "Zürich"
     }
   ],
@@ -12175,6 +12105,105 @@
       }
     },
     {
+      "name": "ariv Apartments",
+      "short": "ariv Cham",
+      "op": "ariv (Future Living AG)",
+      "street": "Lorzenparkstrasse 15b, 6330 Cham",
+      "url": "https://www.ariv.ch/",
+      "ch": "market",
+      "chips": [
+        ["ok", "Yes, anyone (it is a hotel)"],
+        ["check", "Hotel prices; no student discount found"]
+      ],
+      "how": "Book online (\"Book now\"), by phone or by e-mail to zug@ariv.ch; for long stays ask for a personal offer",
+      "when": "Any time; long stays from 28 nights, no fixed end date",
+      "rent": "Not published: rates only in the booking engine or by personal offer · first month paid before arrival; CHF 200 final cleaning",
+      "wait": "None: book what is free",
+      "rooms": [
+        {
+          "kind": "studio",
+          "note": "Cosy 22 m², Comfy 30 m², Spacy 38 m²; suites 50 m² and up",
+          "bath": "own",
+          "kitchen": "own"
+        }
+      ],
+      "desc": "Design hotel with serviced studios and apartments by Lake Zug, run by Future Living AG. Every apartment has a fully equipped kitchen and its own bathroom; there is also a shared community kitchen. Weekly housekeeping included; laundry CHF 4 a wash; breakfast CHF 15. Residence registration possible for stays of 3 months or more (needs a personal mailbox).",
+      "facts": [
+        "Long-stay rates from 28 nights; 5% off from 3 nights and 10% from 7 nights on short stays (ariv.ch, Dec 2026)"
+      ],
+      "other": [],
+      "area": "zug",
+      "lng": 8.454912,
+      "lat": 47.19184,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 72,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Cham, Lorzenpark",
+            "time": "5 min"
+          },
+          {
+            "kind": "bus",
+            "line": "648",
+            "text": "Cham, Lorzenpark → Knonau, Bahnhof",
+            "time": "9 min"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Knonau",
+            "time": "3 min"
+          },
+          {
+            "kind": "s",
+            "line": "S5",
+            "text": "Knonau → Zürich HB",
+            "time": "36 min",
+            "color": "#039"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Bahnhofplatz/HB",
+            "time": "7 min"
+          },
+          {
+            "kind": "tram",
+            "line": "6",
+            "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
+            "time": "5 min",
+            "color": "#ca7d3c"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 72,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 69
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 67
+        }
+      ],
+      "apply": {
+        "date": "2027-08-01",
+        "text": "August 2027, as a fallback (bookable any time)"
+      }
+    },
+    {
       "name": "betahouse Co-Living",
       "short": "betahouse",
       "op": "betahouse",
@@ -12455,6 +12484,381 @@
         "date": "2027-12-31",
         "text": "Not for ETH students: HSLU books these rooms for its own students"
       }
+    },
+    {
+      "name": "JUWO flat network",
+      "short": "JUWO flats",
+      "op": "JUWO",
+      "street": "Ordinary rented flats across the city (office: Gartenhofstrasse 15, 8004 Zürich)",
+      "url": "https://www.juwo.ch/de/wohnangebot/",
+      "ch": "queue",
+      "chips": [
+        ["check", "Age 16–28, income under CHF 30,000/yr"],
+        ["check", "Mostly whole flats: apply as a group"]
+      ],
+      "how": "Create an account in the JUWO portal and upload ID or permit, proof of enrolment and a co-financing form; JUWO then emails flat offers with an online viewing (Teams)",
+      "when": "Register any time; offers come only from 3 months before the wanted move-in date",
+      "rent": "≈ CHF 600 per person incl. utilities (JUWO average) · unfurnished flats and WGs",
+      "wait": "Several months until an offer (JUWO FAQ); free flats are not advertised publicly",
+      "desc": "Besides its own houses (on the map), JUWO head-leases and sublets about 2,800 places in hundreds of ordinary flats across the city. You register once and JUWO offers whichever flat comes free, so there is no single address.",
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "Rooms and whole flats in ordinary buildings",
+          "kitchen": "shared in the flat"
+        }
+      ],
+      "apply": {
+        "date": "2027-03-31",
+        "text": "Register right after admission (end of March); offers come from June for 1 Sep"
+      },
+      "area": "anywhere",
+      "offmap": true,
+      "rating": "No Google listing",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "no single house, so no Google listing."
+      },
+      "facts": [],
+      "other": []
+    },
+    {
+      "name": "wfs – Wohnräume für Studierende",
+      "short": "wfs",
+      "op": "wfs (private)",
+      "street": "Flats and rooms in Zurich and the agglomeration (office: Birchstrasse 255, 8052 Zürich)",
+      "url": "https://wfss.ch/",
+      "ch": "market",
+      "chips": [
+        ["ok", "Yes, students, PhD students, trainees and guest lecturers"]
+      ],
+      "how": "Ask through wfss.ch",
+      "when": "Not published",
+      "rent": "Not published",
+      "wait": "Not published",
+      "desc": "Private company that has managed student houses, flats and flat-shares in Zurich and the agglomeration since 2005. Bed, desk and linen on request.",
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "Rooms in flat-shares and whole flats"
+        }
+      ],
+      "area": "anywhere",
+      "offmap": true,
+      "rating": "No Google listing",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "no single house, so no Google listing."
+      },
+      "facts": [],
+      "other": []
+    },
+    {
+      "name": "DACHLADE Jugendwohnraum Winterthur",
+      "short": "DACHLADE",
+      "op": "Verein DACHLADE",
+      "street": "WG rooms and flats across Winterthur (office: Technikumstrasse 38, 8400 Winterthur)",
+      "url": "https://www.dachlade.ch/",
+      "ch": "market",
+      "chips": [
+        ["check", "Age 18–26, net income under CHF 30,000/yr"],
+        ["check", "In Winterthur: about an hour to ETH"]
+      ],
+      "how": "Online form on each room listing, or at the office by appointment · CHF 50 registration fee",
+      "when": "WG rooms are posted on the website as they come free; 3 months' notice",
+      "rent": "CHF 532–692/month incl. the CHF 90 service fee (two rooms listed, Dec 2026) · no deposit",
+      "wait": "Waiting list only for 1-room flats; WG rooms go as they are posted",
+      "desc": "Winterthur's counterpart of JUWO: cheap WG rooms and flats spread over many buildings, for people in an apprenticeship, study, internship or school. Instead of a deposit you need a co-financing confirmation from a parent or someone else, plus private liability insurance. You must move out within 6 months of finishing.",
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "3-person WGs, e.g. 12 m² for CHF 532 in Oberwinterthur, 24 m² for CHF 692 (Dec 2026)",
+          "kitchen": "shared in the flat",
+          "bath": "shared in the flat"
+        }
+      ],
+      "area": "anywhere",
+      "offmap": true,
+      "rating": "No Google listing",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "no single house, so no Google listing."
+      },
+      "facts": [],
+      "other": []
+    },
+    {
+      "name": "Wohnen für Hilfe (Pro Senectute Kanton Zürich)",
+      "short": "Wohnen für Hilfe",
+      "op": "Pro Senectute Kanton Zürich",
+      "street": "A room in an older person's home somewhere in the canton",
+      "url": "https://pszh.ch/",
+      "ch": "select",
+      "chips": [
+        ["ok", "Yes, students"],
+        ["check", "Matched in person; you help instead of paying rent"]
+      ],
+      "how": "Fill in the student questionnaire; Pro Senectute then matches you with a host in person · contact wfh@pszh.ch",
+      "when": "Any time; depends on a matching host",
+      "rent": "No rent: help around the house is agreed instead",
+      "wait": "Depends on finding a matching host",
+      "desc": "You live in a room in an older person's home and help in the house or garden instead of paying rent. Pro Senectute does the matching and the agreement.",
+      "rooms": [
+        {
+          "kind": "room",
+          "note": "A room in the host's flat or house"
+        }
+      ],
+      "area": "anywhere",
+      "offmap": true,
+      "rating": "No Google listing",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "no single house, so no Google listing."
+      },
+      "facts": [],
+      "other": []
+    },
+    {
+      "name": "Student flats in the city's care centres",
+      "short": "Care-centre flats",
+      "op": "City of Zurich (Gesundheitszentren für das Alter)",
+      "street": "Several care centres in the city, e.g. Rebwies",
+      "url": "https://www.stadt-zuerich.ch/gesundheitszentren/de/wohnen-im-alter.html",
+      "ch": "select",
+      "chips": [
+        ["ok", "Yes, students"],
+        ["check", "Neighbourly help with the residents expected"]
+      ],
+      "how": "Ask on +41 44 412 11 55 or at the care centres directly",
+      "when": "Not published",
+      "rent": "e.g. Rebwies: CHF 700 per person in a 3-person WG, paid partly as neighbourly help",
+      "wait": "Not published",
+      "desc": "Some of the city's care centres for older people let flat-shares to students who spend time with the residents. Which houses have a free room changes, so there is no single address.",
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "e.g. Rebwies: 3-person WG",
+          "kitchen": "shared in the flat"
+        }
+      ],
+      "area": "anywhere",
+      "offmap": true,
+      "rating": "No Google listing",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "no single house, so no Google listing."
+      },
+      "facts": [],
+      "other": []
+    },
+    {
+      "name": "Projekt Interim",
+      "short": "Projekt Interim",
+      "op": "Projekt Interim",
+      "street": "Changing buildings awaiting renovation in Zurich",
+      "url": "https://www.projektinterim.ch/",
+      "ch": "market",
+      "chips": [
+        ["ok", "Yes, anyone flexible"],
+        ["check", "Fixed end date: you move out when the building is renovated"]
+      ],
+      "how": "Online request form on projektinterim.ch",
+      "when": "Whenever a building is listed; listings ran to spring 2027 in Dec 2026",
+      "rent": "Very cheap: historically CHF 180–460/month per room",
+      "wait": "Very popular: one viewing drew about 2,000 people (nau.ch)",
+      "desc": "Lets flats in buildings that are about to be renovated or torn down, for the time until work starts. The buildings change as old leases end, so there is no fixed address.",
+      "facts": ["Recommended to students by the UZH student union VSUZH (vsuzh.ch)"],
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "Rooms and flats in interim-use buildings"
+        }
+      ],
+      "area": "anywhere",
+      "offmap": true,
+      "rating": "No Google listing",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "no single house, so no Google listing."
+      },
+      "other": []
+    },
+    {
+      "name": "Intermezzo Flatshare",
+      "short": "Intermezzo",
+      "op": "Intermezzo Houses AG",
+      "street": "Furnished flat-shares across Zurich (address per listing)",
+      "url": "https://intermezzo.zuerich/",
+      "ch": "market",
+      "chips": [
+        ["ok", "Yes, students and young professionals"],
+        ["check", "No subletting"]
+      ],
+      "how": "Pick a room on intermezzo.zuerich",
+      "when": "Any time; flexible contracts",
+      "rent": "All-inclusive price per room (not readable without JavaScript)",
+      "wait": "Not published",
+      "desc": "Interim-use and serviced-apartment manager (Fällanden) that furnishes flats in buildings awaiting new use and lets the rooms as flat-shares.",
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "Furnished rooms in flat-shares"
+        }
+      ],
+      "area": "anywhere",
+      "offmap": true,
+      "rating": "No Google listing",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "no single house, so no Google listing."
+      },
+      "facts": [],
+      "other": []
+    },
+    {
+      "name": "A/NTERIM",
+      "short": "A/NTERIM",
+      "op": "ANTERIM GmbH",
+      "street": "Interim-use buildings in and around Zurich (e.g. Wollishofen, Zollikon)",
+      "url": "https://anterim.com/",
+      "ch": "market",
+      "chips": [
+        ["ok", "Yes, anyone"],
+        ["check", "At least 5 months; fixed end date"]
+      ],
+      "how": "Book online on anterim.com",
+      "when": "Any time, as rooms are listed",
+      "rent": "From about CHF 800–1,350/month (Dec 2026)",
+      "wait": "None: book what is free",
+      "desc": "Furnished rooms, studios and flat-shares in buildings awaiting new use, for 5 months or more.",
+      "facts": [
+        "Earlier sites: Wolli Base at Nidelbadstrasse, Wollishofen, and Zolli Base in Zollikon with 15 rooms in 5 flats (flatfox ads)"
+      ],
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "Furnished rooms in flat-shares"
+        },
+        {
+          "kind": "studio",
+          "note": "Some studios"
+        }
+      ],
+      "area": "anywhere",
+      "offmap": true,
+      "rating": "No Google listing",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "no single house, so no Google listing."
+      },
+      "other": []
+    },
+    {
+      "name": "Room Estate",
+      "short": "Room Estate",
+      "op": "Room Estate",
+      "street": "Co-living flats in several districts (Oerlikon, Altstetten, Höngg, Affoltern and more)",
+      "url": "https://www.roomestate.com/en/zurich",
+      "ch": "market",
+      "chips": [
+        ["ok", "Yes, anyone"],
+        ["check", "Not student-specific; aimed at young professionals"]
+      ],
+      "how": "Apply on roomestate.com; no Swiss credit history needed",
+      "when": "Any time",
+      "rent": "About CHF 1,090–1,490/month per room, all-inclusive",
+      "wait": "None: rooms listed as free",
+      "desc": "Professionally managed, furnished flat-shares in ordinary buildings across the city.",
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "Furnished rooms in managed flat-shares"
+        }
+      ],
+      "area": "anywhere",
+      "offmap": true,
+      "rating": "No Google listing",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "no single house, so no Google listing."
+      },
+      "facts": [],
+      "other": []
+    },
+    {
+      "name": "Apartment24 / WG-Zimmer in Zürich",
+      "short": "Apartment24",
+      "op": "Apartment24",
+      "street": "Rooms in shared flats in Zurich, Winterthur, Bülach, Uster and more",
+      "url": "https://www.apartment24.ch/",
+      "ch": "market",
+      "chips": [
+        ["ok", "Yes, anyone"],
+        ["check", "At least 30 days"]
+      ],
+      "how": "Book online; no debt extract or salary proof needed",
+      "when": "Any time",
+      "rent": "About CHF 950–1,300/month per room, all-inclusive; one Zurich room at CHF 1,200 (Dec 2026)",
+      "wait": "None: book what is free",
+      "desc": "Furnished rooms in managed flat-shares; address registration possible.",
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "Furnished rooms in managed flat-shares"
+        }
+      ],
+      "area": "anywhere",
+      "offmap": true,
+      "rating": "No Google listing",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "no single house, so no Google listing."
+      },
+      "facts": [],
+      "other": []
+    },
+    {
+      "name": "bavivi",
+      "short": "bavivi",
+      "op": "bavivi",
+      "street": "Ordinary flats across Zurich, furnished as flat-shares",
+      "url": "https://www.bavivi.com/",
+      "ch": "market",
+      "chips": [
+        ["ok", "Yes, anyone"]
+      ],
+      "how": "Single rooms are advertised on flatfox",
+      "when": "Any time; flexible leases",
+      "rent": "Its own example: CHF 1,500 + CHF 100 utilities",
+      "wait": "None: rooms listed as free",
+      "desc": "Furnishes ordinary flats as flat-shares and lets the rooms on flexible leases.",
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "Furnished rooms in flat-shares"
+        }
+      ],
+      "area": "anywhere",
+      "offmap": true,
+      "rating": "No Google listing",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "no single house, so no Google listing."
+      },
+      "facts": [],
+      "other": []
     }
   ]
 }

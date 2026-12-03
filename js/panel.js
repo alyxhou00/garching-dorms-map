@@ -1,7 +1,7 @@
 // The floating detail panel for one dorm, with its pager. Each section has its own render function.
 /* global maplibregl */
 import { $, el, fmtDist, walkMinutes, fmtMinutes, reduceMotion } from "./util.js";
-import { channelColor, panelPadding } from "./map.js";
+import { channelColor, panelPadding, fitDorms } from "./map.js";
 import { markOf, setMark, onMarks, STATUS } from "./marks.js";
 
 const ROOM = {
@@ -65,8 +65,11 @@ export function setupPanel(state) {
     renderReviews(d);
     updateCount();
 
-    markers.forEach((m, j) => m.getElement().classList.toggle("on", j === state.cur));
-    if (fly) map.flyTo({ center: [d.lng, d.lat], zoom: Math.max(map.getZoom(), 15.5), padding: panelPadding(), duration: reduceMotion ? 0 : 800 });
+    markers.forEach((m, j) => m?.getElement().classList.toggle("on", j === state.cur));
+    state.onShow?.(state.cur); // the "Not on the map" list highlights its entry
+    // no fixed address: nothing to fly to, so show the whole city instead
+    if (fly && d.offmap) fitDorms(state, () => false);
+    else if (fly) map.flyTo({ center: [d.lng, d.lat], zoom: Math.max(map.getZoom(), 15.5), padding: panelPadding(), duration: reduceMotion ? 0 : 800 });
     state.recluster();
   }
 
@@ -97,6 +100,7 @@ export function setupPanel(state) {
     const dest = d.name + ", " + d.street + (/\b\d{4,5}\b/.test(d.street) || !town ? "" : ", " + town);
     $("p-dir").href = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(dest)}&travelmode=transit`;
     $("p-web").href = d.url;
+    $("p-dir").hidden = !!d.offmap; // no address to route to
   }
 
   /** One line under the name: how you get to the line (Munich) or to campus (Zurich). */
@@ -110,6 +114,7 @@ export function setupPanel(state) {
       text = via ? `${to} via ${via} · ≈ ${d.conn.door} min` : `${to} · ${d.conn.door} min on foot`;
     } else if (walk) text = `${hub.rowPrefix ?? ""}${walk.st} · ${fmtMinutes(walk.min)} walk (${fmtDist(walk.m)})`;
     $("p-hub").replaceChildren(u, el("span", null, text));
+    $("p-hub").hidden = !text;
   }
 
   function renderChips(d, walk) {
@@ -163,6 +168,7 @@ export function setupPanel(state) {
 
   function renderConn(d, walk) {
     const { city } = state, { hub } = city;
+    $("p-conn").closest(".sec").hidden = !!d.offmap; // no fixed address, so no route to campus
     $("p-conn-label").textContent = hub.section;
     $("p-conn-src").textContent = ` · ${city.transitSource}`;
     const rows = d.conn
@@ -242,7 +248,8 @@ export function setupPanel(state) {
 
   function close() {
     $("panel").hidden = true; state.panelOpen = false; clearParts();
-    state.markers.forEach(m => m.getElement().classList.remove("on"));
+    state.markers.forEach(m => m?.getElement().classList.remove("on"));
+    state.onShow?.(-1);
     state.recluster();
   }
 

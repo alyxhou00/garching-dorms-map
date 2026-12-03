@@ -5866,5 +5866,62 @@
     "min": 62
    }
   ]
+ },
+ "zug-ariv-cham": {
+  "conn": {
+   "door": 72,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Cham, Lorzenpark",
+     "time": "5 min"
+    },
+    {
+     "kind": "bus",
+     "line": "648",
+     "text": "Cham, Lorzenpark → Knonau, Bahnhof",
+     "time": "9 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Knonau",
+     "time": "3 min"
+    },
+    {
+     "kind": "s",
+     "line": "S5",
+     "text": "Knonau → Zürich HB",
+     "time": "36 min",
+     "color": "#039"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bahnhofplatz/HB",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
+     "time": "5 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 69
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 67
+   }
+  ]
  }
 }

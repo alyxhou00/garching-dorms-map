@@ -29,7 +29,7 @@ export async function loadCity(entry) {
     d.areaInfo = areas.get(d.area);
     if (!d.areaInfo) console.warn(`${d.short}: unknown area "${d.area}"`);
     // nearest stop of the city's line in a straight line (used for the "far" pill)
-    d.nearest = stops.reduce((best, [n, lng, lat]) => {
+    d.nearest = d.offmap ? null : stops.reduce((best, [n, lng, lat]) => {
       const m = metres(d.lng, d.lat, lng, lat);
       return !best || m < best.m ? { n, m } : best;
     }, null);
