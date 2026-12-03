@@ -14,16 +14,8 @@ Open items first, roughly in the order worth doing. Finished work is listed unde
 
 0. [ ] **Blog pass for Heilbronn** (Zurich and Munich done Dec 2026, see Done). Same steps as Munich: NTU expo has no Heilbronn partner, so start with Taiwanese and Chinese blogs ("海爾布隆 宿舍", "Heilbronn 宿舍 TUM", "海尔布隆 宿舍 体验"), then English and German ("Heilbronn Wohnheim Erfahrung", r/heilbronn via snippets). Add to `research/heilbronn/comments.json` with source, year and language. Expect little: the campus is new.
 
-0b. [ ] **You: run Gemini to close the Zurich gaps** (Claude can't reach these sources). Ask Gemini for first-hand accounts (rents paid, ratings, comments) of:
-   - the non-WOKO houses with nothing first-hand yet: Justinus, Rötelstrasse 100, Mousson 17, Steinwies 35, Rotary-Haus, Studentenhaus Danho (Flühgasse, Anna-Stockar), Vinzenz, ALV, Maximilianeum, Turicerhaus, Titania Haus;
-   - the KTH exchange reports for ETH (PDFs at `kth.se/polopoly_fs/...ETH...pdf`, e.g. `CH_ETH_TCSCM_Yang_HT19.pdf`, `Master Till Matematik_ethz_ht23...pdf`, `Master_Engineering_Physics_ETH_Parivesh_Autumn24.pdf`): curl gets an HTML page instead of the PDF;
-   - Simplified-Chinese posts the search tool hides: Xiaohongshu (小红书, e.g. @Julilune's Zurich housing guides), Zhihu answers (403 to curl), WeChat articles;
-   - the four JUWO houses named in residents' ads but not on the map (see "Zurich, open").
-   Paste the results back here; Claude adds them to `research/zurich/comments.json` with source, year and language.
-
-0c. [ ] **Reddit: real people's rents, ratings and tips.** Many gaps need human feedback rather than official pages: mainly **rent actually paid and comments/ratings**, and maybe also **when the application period really opens and tips to get a room**. Reddit is the best place for that, but Claude can't fetch it (the search tool blocks reddit.com; curl to the `.json` endpoints isn't reliable). Workarounds: Claude in Chrome (read only in the user's own Chrome: no sign-in, posting or voting) or the user asks Gemini. Subreddits: r/ethz, r/zurich, r/askswitzerland, r/TUM, r/munich, r/heilbronn. Discussions about getting around the block, not readable here, to read first:
-   - https://www.reddit.com/r/ClaudeAI/comments/1w8skpx/how_do_you_deal_with_reddit_being_off_limits/
-   - https://www.reddit.com/r/ClaudeAI/comments/1xcxqw9/is_reddit_blocking_claude_access/
+0b. [ ] **You: run Gemini (Deep Research) with `research/gemini-prompt.md`** and paste its JSON answer back. One round covers: Reddit and forum accounts for all three cities (rents paid, ratings, layouts, when applications open, tips), the Zurich houses with nothing first-hand yet, Chinese sources Claude can't reach (Xiaohongshu, Zhihu, WeChat), the KTH exchange reports for ETH, and the unpublished facts in items 1–2 below and under "Zurich, open" / "Heilbronn, open". Claude then checks the links, adds experiences to "Elsewhere" and facts to "More facts".
+0c. [ ] **Reddit in Claude in Chrome** (read only in your own Chrome: no sign-in, posting or voting), after the Gemini round, to check its Reddit links and fill what it missed. Subreddits: r/ethz, r/zurich, r/askswitzerland, r/TUM, r/munich, r/heilbronn.
 
 **We don't write e-mails to providers for now.** But we can still check whether those can be answered (through Reddit in item 0c): residents often post rents, deposits and layouts there.
 
@@ -31,7 +23,7 @@ Open items first, roughly in the order worth doing. Finished work is listed unde
    - livingscience rent and Empa guesthouse price (Empa: ETH students pay the all-inclusive external price)
    - Studenten Dahei: which street number belongs to which house (ZHAW only says 10 rooms in two houses)
    - WOKO deposit: still not published; exchange students paid about CHF 1,000–1,400 (2019–2022), now shown on the map
-2. [ ] **Bathroom and kitchen sharing, last gaps:** Munich 31/31, Zurich 135/137, Heilbronn 19/24. Not published: Zurich SSWZ Schaffhauserstrasse (layout not out yet) and the Empa guesthouse; Heilbronn Albrecht, Stay4Job (site loads no text), Rosenberg Quartier (Schwarz Group says only "apartments and studios, fully furnished"), Käthchenhof, Rheno-Silesia.
+2. [ ] **Bathroom and kitchen sharing, last gaps** (rechecked Dec 2026: the providers' sites give nothing, Empa's is behind a bot check; now in the Gemini prompt): Munich 31/31, Zurich 135/137, Heilbronn 19/24. Not published: Zurich SSWZ Schaffhauserstrasse (layout not out yet) and the Empa guesthouse; Heilbronn Albrecht, Stay4Job (site loads no text), Rosenberg Quartier (Schwarz Group says only "apartments and studios, fully furnished"), Käthchenhof, Rheno-Silesia.
 
 ## Zurich, open
 
