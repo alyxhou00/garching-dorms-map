@@ -1,5 +1,5 @@
 {
- "_about": "Reddit claims from the Gemini round (Dec 2026). Gemini re-read the threads blind (Dec 2026, search snippets only; the control thread came back empty). 'recheck' says what that found: added = the claim's quote and numbers matched and it is on the map; partly = only the matching part was added; open = still unverified, check in Claude in Chrome (TODO item 1).",
+ "_about": "Reddit claims from the Gemini round (Dec 2026). Gemini re-read the threads blind (Dec 2026, search snippets only; the control thread came back empty). 'recheck' says what that found: added = the claim's quote and numbers matched and it is on the map; partly = only the matching part was added; open = still unverified, check in Claude in Chrome (TODO item 1). Updated after the Gemini Deep Research round (Dec 2026, threads opened, both controls clean): recheck is now added / partly / not used (confirmed but hearsay or general) / rejected.",
  "items": [
   {
    "city": "zurich",
@@ -11,7 +11,7 @@
    "url": "https://www.reddit.com/r/ethz/comments/13mpea5/living_science_vs_student_village/",
    "from": "A",
    "recheck": "added",
-   "recheck_note": "CHF 750 in a 6-person Student Village flat confirmed word for word. The livingscience CHF 720 / 20 m² part was not found (the private-bath line has no house)."
+   "recheck_note": "Deep Research opened the thread: livingscience CHF 720 / 20 m² / own bath / 2-person flat quoted word for word. Now on the map."
   },
   {
    "city": "zurich",
@@ -22,8 +22,8 @@
    "quote": "The room is approximately 825, in a 6-person shared apartment.",
    "url": "https://www.reddit.com/r/ethz/comments/1dizqkt/student_village_offer/",
    "from": "A",
-   "recheck": "open",
-   "recheck_note": "The offer and the sublet tip were found, the CHF 825 rent was not."
+   "recheck": "added",
+   "recheck_note": "CHF 825, 6-person flat, indefinite contract, 600–800 'normal', sublet from 2nd semester with 1 month's notice: all quoted. On the map."
   },
   {
    "city": "zurich",
@@ -35,7 +35,7 @@
    "url": "https://www.reddit.com/r/ethz/comments/1dpllvp/yet_another_housing_question/",
    "from": "A",
    "recheck": "added",
-   "recheck_note": "CHF 739, 8-person WG, 3-4 bathrooms, fixed rental period confirmed word for word. Weekly cleaner and shops not found."
+   "recheck_note": "Weekly cleaner (as far as the commenter knows), Coop 2 min, Lidl/Aldi 5 min: quoted. On the map."
   },
   {
    "city": "zurich",
@@ -46,8 +46,8 @@
    "quote": "The Woko at Meierwiesenstrasse feels like a dorm. Over a hundred student and big shared spaces. No selection process.",
    "url": "https://www.reddit.com/r/ethz/comments/oawmdr/woko_pros_and_cons_please/",
    "from": "A",
-   "recheck": "open",
-   "recheck_note": "The 'feels like a dorm, over a hundred students' quote was not found; a different Meierwiesenstrasse comment was (6 months there to settle in), single source."
+   "recheck": "added",
+   "recheck_note": "Meierwiesenstrasse 'feels like a dorm, over a hundred students, no selection' quoted word for word. On the map."
   },
   {
    "city": "zurich",
@@ -70,8 +70,8 @@
    "quote": "currently studying in Zurich and I know from personal experience from me and dozens of friends that WOKO/JUWO rooms usually go out for 600-800.-",
    "url": "https://www.reddit.com/r/zurich/comments/1t90jb9/am_i_crazy_trying_to_find_a_wg_room_in_zurich/",
    "from": "A",
-   "recheck": "open",
-   "recheck_note": "The CHF 600-800 quote and JUWO conditions were not found."
+   "recheck": "rejected",
+   "recheck_note": "Thread opened; the 'WOKO/JUWO 600-800' quote is not in it (600–800 comes from the Student Village thread). Only a 2014 Hönggerberg rent (CHF 360) and JUWO limits, not used."
   },
   {
    "city": "munich",
@@ -82,8 +82,8 @@
    "quote": "With a warm rent approx. 350€/month, to get a approx. 15m2 room in Studentenstadt is crazy.",
    "url": "https://www.reddit.com/r/Munich/comments/xwj2r0/studentenstadt_dormitory_or_garching_single_flat/",
    "from": "A",
-   "recheck": "open",
-   "recheck_note": "Only the thread's opening (unexpected Studentenwerk offer) was found; no rent, size or sharing counts."
+   "recheck": "added",
+   "recheck_note": "Studentenstadt €350 warm, 15 m², 1970 building, 10 per floor share 2 baths/2 toilets/2 kitchens, 5 min to U6: quoted. On the map."
   },
   {
    "city": "munich",
@@ -94,8 +94,8 @@
    "quote": "the waitlist to live in Olydorf or Stustadt (at least before it burned down lol) is a few years last I heard.",
    "url": "https://www.reddit.com/r/Munich/comments/ttathw/this_youtuber_claims_1150_euros_is_enough_to_live/",
    "from": "A",
-   "recheck": "open",
-   "recheck_note": "The waitlist quote is cut off before 'a few years'; no rent."
+   "recheck": "not used",
+   "recheck_note": "Quote confirmed, but it is hearsay ('last I heard'); 'Elsewhere' takes first-hand accounts only."
   },
   {
    "city": "heilbronn",
@@ -118,8 +118,8 @@
    "quote": "Every room has its own bathroom, with sink, toilet, and shower... The kitchen is shared among 10 people, meaning it can get crowded.",
    "url": "https://www.reddit.com/r/ethz/comments/uw3sa0/woko_student_house_in_ueberlandstrasse_17_dietikon/",
    "from": "B",
-   "recheck": "partly",
-   "recheck_note": "Added: old building, 1 small washing machine, kitchen shared by 10, 3 zones CHF 91, Migros 50 m, under 30 min door to door. 'Every room has its own bathroom' NOT found."
+   "recheck": "added",
+   "recheck_note": "'Every room has its own bathroom, with sink, toilet, and shower' now confirmed; train 11–15 min to HB. On the map."
   },
   {
    "city": "zurich",
@@ -130,8 +130,8 @@
    "quote": "If you like partying and noise then Bülachhof is really nice, otherwise Cäsar Ritz is a good compromise.",
    "url": "https://www.reddit.com/r/ethz/comments/oca5xx/differences_in_woko_student_houses/",
    "from": "B",
-   "recheck": "open",
-   "recheck_note": "The Bülachhof/Caesar-Ritz quote was not found."
+   "recheck": "added",
+   "recheck_note": "Bülachhof for partying, Cäsar-Ritz a compromise: quoted. On the map."
   },
   {
    "city": "munich",
@@ -154,8 +154,8 @@
    "quote": "I have a friend who got a place at Garching II in a very short period of time even though the waiting list said 2-4 Semesters.",
    "url": "https://www.reddit.com/r/tumunich/comments/1r0y51d/studentenwohnheim_schwabing/",
    "from": "B",
-   "recheck": "open",
-   "recheck_note": "The Garching II friend quote was not found."
+   "recheck": "not used",
+   "recheck_note": "Quote confirmed, but it is about a friend (hearsay)."
   },
   {
    "city": "munich",
@@ -166,8 +166,8 @@
    "quote": "I just moved into GLC and am starting my masters in informatics at TUM. I was wondering if anyone is in a similar situation",
    "url": "https://www.reddit.com/r/tumunich/comments/12irkmt/anyone_else_just_moved_into_glc_garching_living/",
    "from": "B",
-   "recheck": "open",
-   "recheck_note": "Only 'I just moved into GLC' found; nothing about the house."
+   "recheck": "added",
+   "recheck_note": "Table football in the GLC common rooms: quoted from the post. On the map."
   },
   {
    "city": "munich",
@@ -178,8 +178,8 @@
    "quote": "I shared 2 kitchens, one common room, 2 WCs (separated by gender, 2 showers each) with 20 people.",
    "url": "https://www.reddit.com/r/tumunich/comments/1r0y51d/studentenwohnheim_schwabing/",
    "from": "B",
-   "recheck": "partly",
-   "recheck_note": "Added without numbers: oldest building, urgent offer, shared kitchens, common room, gender-separated WC/showers (machine translations), janitor twice a week (original). Counts (20 people, 2 kitchens, 4 washing machines) NOT confirmed."
+   "recheck": "added",
+   "recheck_note": "Counts quoted (2 kitchens, common room, 2 WCs with 2 showers each, 20 people, 4 washing machines for 100+). The retrieved text does not name the house; Studentenstadt comes from round 1 and the snippet round. On the map with that caveat."
   },
   {
    "city": "munich",
@@ -190,8 +190,8 @@
    "quote": "The last 3 Semesters the rent was raised by 150€ respectively (440 -> 590 -> 720).",
    "url": "https://www.reddit.com/r/Munich/comments/14olsgs/opinions_on_private_student_dorms_in_munich/",
    "from": "B",
-   "recheck": "open",
-   "recheck_note": "The 440 -> 590 -> 720 quote was not found; a hearsay line about rude staff has no house."
+   "recheck": "not used",
+   "recheck_note": "440 -> 590 -> 720 quoted, but relayed from an acquaintance (hearsay)."
   },
   {
    "city": "munich",
@@ -202,8 +202,8 @@
    "quote": "It was just a studio with own kitchen and bathroom. I didn't like sharing my kitchen with 8 other people in Studentenwerk",
    "url": "https://www.reddit.com/r/Munich/comments/156ytgr/how_is_unterf%C3%B6hringen_as_a_place_to_live_as_a/",
    "from": "B",
-   "recheck": "open",
-   "recheck_note": "Only hearsay ('bad reviews') and a translated deposit fragment found."
+   "recheck": "partly",
+   "recheck_note": "'Studio with own kitchen and bathroom' quote not found; another former resident's comment (own apartment, ~€50 kept from the deposit, better than Studentenwerk) is on the map."
   },
   {
    "city": "munich",
@@ -214,8 +214,8 @@
    "quote": "try looking for Eching, Neufahrn, possibly Ismaning or Hallbergmoos. Those are small towns. Your commute would be about 25 minutes on a bus",
    "url": "https://www.reddit.com/r/tumunich/comments/1tcnrr8/how_cooked_am_i_expecting_a_studierendenwerk_room/",
    "from": "B",
-   "recheck": "open",
-   "recheck_note": "'about 25 minutes on a bus' found, town names cut off."
+   "recheck": "not used",
+   "recheck_note": "Towns near Garching quoted; a general tip with no house to attach it to."
   },
   {
    "city": "munich",
@@ -226,8 +226,8 @@
    "quote": "I used WG gesucht website, and found a nice room for 640 euro 25 min from TUM Munich campus, so I'd recommend that.",
    "url": "https://www.reddit.com/r/tumunich/comments/1vdm27l/student_housing_in_munich/",
    "from": "B",
-   "recheck": "open",
-   "recheck_note": "'I used WG gesucht website' found, the €640 part not."
+   "recheck": "not used",
+   "recheck_note": "€640 WG room quoted; a general tip with no house to attach it to."
   },
   {
    "city": "zurich",
@@ -238,8 +238,8 @@
    "quote": "Yes there is a deposit, if you change rooms within Woko they may allow you to transfer your deposit for your new contract.",
    "url": "https://www.reddit.com/r/ethz/comments/1dpllvp/yet_another_housing_question/",
    "from": "C",
-   "recheck": "open",
-   "recheck_note": "The deposit-transfer quote was not found; another commenter got the deposit back within 3 weeks."
+   "recheck": "added",
+   "recheck_note": "Deposit transfer within WOKO and refund in 3 weeks / 2+ months quoted. On the map."
   }
  ]
 }

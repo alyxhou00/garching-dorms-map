@@ -139,22 +139,47 @@
   [
    "name",
    "Student Village",
-   "A student on Reddit r/ethz (May 2023), about to move in: CHF 750 a month for a room in a 6-person flat."
+   "A student on Reddit r/ethz (May 2023), about to move in: CHF 750 a month for a room in a 6-person flat, and wondering why so much given the very loud people, very bad internet and many restrictions."
   ],
   [
    "street",
    "Caesar-Ritz-Strasse 1",
-   "A room at No. 1 offered through the ETH Housing Office (Reddit r/ethz, June 2024): CHF 739 a month in an 8-person flat with 3–4 bathrooms, for a fixed rental period."
+   "A room at No. 1 offered through the ETH Housing Office (Reddit r/ethz, June 2024): CHF 739 a month in an 8-person flat with 3–4 bathrooms, for a fixed rental period. A WOKO tenant replying: as far as they know the rent at No. 1 includes a weekly cleaner; Coop 2 min away, Lidl and Aldi 5 min."
   ],
   [
    "street",
    "Ueberlandstrasse 17",
-   "A resident on Reddit r/ethz (May 2022): the building is old and has only 1 small washing machine for the whole house; the kitchen is shared by 10 and can get crowded. Dietikon means 3 fare zones, CHF 91 a month if you are under 25. Migros 50 m away, a Lidl not far; door to door under 30 min to class."
+   "Residents on Reddit r/ethz (May 2022): every room has its own bathroom with sink, toilet and shower; the building is old and has only 1 small washing machine for the whole house; the kitchen is shared by 10 and can get crowded. 3–5 min on foot to the station, 11–15 min by train to Zürich HB; Dietikon means 3 fare zones, CHF 91 a month if you are under 25. Migros 50 m away, a Lidl not far; door to door under 30 min to class."
   ],
   [
    "op",
    "WOKO",
    "An incoming master's student on Reddit r/ethz (May 2026) booked a WOKO room with only the letter of acceptance: WOKO first gives a 6-month lease and extends it once you send in the registration number."
+  ],
+  [
+   "name",
+   "livingscience",
+   "A resident on Reddit r/ethz (May 2023): CHF 720 a month incl. expenses for a 20 m² room with its own bathroom, entered only from the room, in a 2-person flat; for about the same price they had seen a ~12 m² room in a 10-person flat at Student Village."
+  ],
+  [
+   "name",
+   "Student Village",
+   "An incoming student on Reddit r/ethz (June 2024) was offered a room at about CHF 825 in a 6-person flat, on an indefinite contract. Replies: CHF 600–800 is a normal price; you can move out or sublet from the second semester if you find someone to take over and tell WOKO 1 month ahead."
+  ],
+  [
+   "op",
+   "WOKO",
+   "A WOKO tenant on Reddit r/ethz (June 2024): got the deposit back within 3 weeks after moving out this time, a bit over 2 months after their first WOKO room; if you move to another WOKO room, WOKO may let you transfer the deposit to the new contract."
+  ],
+  [
+   "street",
+   "Meierwiesenstrasse 62",
+   "A Reddit r/ethz commenter (June 2021): Meierwiesenstrasse feels like a dorm, over a hundred students and big shared spaces, with no selection of flatmates, so it can go horribly wrong or amazingly well; in WOKO flat-shares such as Zürichbergstrasse the tenants interview you instead."
+  ],
+  [
+   "street",
+   "Bülachhof",
+   "A Reddit r/ethz commenter (July 2021): if you like partying and noise Bülachhof is really nice; otherwise Cäsar-Ritz-Strasse is a good compromise."
   ]
  ]
 }

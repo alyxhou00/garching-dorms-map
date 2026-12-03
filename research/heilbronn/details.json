@@ -464,7 +464,7 @@
   "short": "THE PLAZE",
   "op": "Private (theplaze.de)",
   "street": "Karlstraße 31, 74072 Heilbronn",
-  "url": "https://www.theplaze.de/static-page/#/home",
+  "url": "https://www.theplaze-vermietung.de/de/standorte",
   "lng": 9.2239806,
   "lat": 49.14343,
   "area": "center",
@@ -476,11 +476,11 @@
     "Yes, open to students of all Heilbronn institutions"
    ]
   ],
-  "how": "Apply via theplaze.de",
+  "how": "Rental request or waiting list on theplaze-vermietung.de",
   "when": "Not published on the website",
-  "rent": "Not published on the website",
+  "rent": "From €590 a month all-in (electricity, water, heating, Wi-Fi), furnished; types Standard, Komfort and Suite (theplaze-vermietung.de, Dec 2026)",
   "wait": "Not published on the website",
-  "note": "124 single apartments of 16–46 m² (TUM Heilbronn list). The website is a script-only page and showed no text.",
+  "note": "Run by DEMIWO Services. 124 single apartments of 16–46 m² in a renovated old building and a new building on the Allee (Karlstraße); in operation since 2018/19. About 11 min to the Bildungscampus, 8 min to the main station. Washing lounge, common rooms, Wi-Fi 25 Mbit/s; a second Heilbronn house is planned. Next move-in date listed: 1 Jan 2027.",
   "rooms": [
    {
     "kind": "studio",
@@ -494,7 +494,8 @@
   "sources": [
    "https://www.theplaze.de/static-page/#/home",
    "https://mgt.tum.de/campuses/heilbronn/living-in-heilbronn",
-   "https://www.hs-heilbronn.de/en/accommodation-for-international-students"
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students",
+   "https://www.theplaze-vermietung.de/"
   ]
  },
  {

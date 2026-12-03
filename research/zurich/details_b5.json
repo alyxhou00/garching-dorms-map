@@ -209,17 +209,17 @@
   "when": "Any time a room is free; 1 month's notice to any month-end",
   "rent": "CHF 680–890 incl. heating, electricity, Wi-Fi · room in a house-share of 5–6, 8–17 m²",
   "wait": "No list; applications by parents or friends are not answered",
-  "note": "For students of a university, ETH or university of applied sciences in Winterthur or Zurich. Fully furnished incl. bedding. Deposit 1 month's rent; stays up to 4 months pay a CHF 200 fee. Cleaning rota, no pets, no smoking, liability insurance required. Breiti 3 is No. 160 (photo captions on its page); the site does not say which of Nos. 127 and 149 is Breiti 1 or 2. All utilities included; residents clean their own rooms and share common-room duties by rota.",
+  "note": "For students of a university, ETH or university of applied sciences in Winterthur or Zurich. Fully furnished incl. bedding. Deposit 1 month's rent; stays up to 4 months pay a CHF 200 fee. Cleaning rota, no pets, no smoking, liability insurance required. Breiti 1 is No. 127 (bought 2019), Breiti 2 No. 149 (from 2022), Breiti 3 No. 160 (the operator's About page and photo captions). All utilities included; residents clean their own rooms and share common-room duties by rota.",
   "rooms": [
    {
     "kind": "wg",
-    "note": "Breiti 1 (Breitestrasse 127 or 149): 5 rooms, CHF 780–880; 1 shower and 2 WCs, kitchen, common room, laundry, garden",
+    "note": "Breiti 1 (Breitestrasse 127): 5 rooms, CHF 780–880; 1 shower and 2 WCs, kitchen, common room, laundry, garden",
     "bath": "shared by 5",
     "kitchen": "shared by 5"
    },
    {
     "kind": "wg",
-    "note": "Breiti 2 (Breitestrasse 127 or 149): 6 rooms, CHF 680–890; kitchen, common room, garden; bathrooms not described",
+    "note": "Breiti 2 (Breitestrasse 149): 6 rooms, CHF 680–890; kitchen, common room, garden; bathrooms not described",
     "bath": null,
     "kitchen": "shared by 6"
    },
@@ -257,7 +257,8 @@
    "https://studenten-dahei.ch/kontakt-contact/",
    "https://studenten-dahei.ch/breiti-1/",
    "https://studenten-dahei.ch/breiti-2/",
-   "https://studenten-dahei.ch/breiti-3/"
+   "https://studenten-dahei.ch/breiti-3/",
+   "https://studenten-dahei.ch/language/en/about-us/"
   ]
  },
  {

@@ -4,12 +4,10 @@ Open work, in the order worth doing. Finished work is in `CHANGELOG.md`.
 
 ## Next
 
-1. [ ] **Reddit in Claude in Chrome** (read only, in your own Chrome: no sign-in, posting or voting; waits for your go-ahead). Reddit is blocked in the built-in browser and in web search.
-   - First the 13 claims marked `open` and the 2 marked `partly` in `research/reddit-pending.json` (e.g. whether Ueberlandstrasse 17 rooms really have their own bath). Add what holds to `research/*/comments.json` or `data/munich.json` (`other`).
-   - Then the gaps the providers' sites don't answer (rechecked 3 Dec 2026): livingscience rent per room type (only the sample lease's three tiers are known); Empa/Eawag guesthouse price and bath/kitchen sharing; WOKO deposit; which of Breitestrasse 127 and 149 is Studenten Dahei's Breiti 1 or 2; SSWZ Schaffhauserstrasse room layout; Heilbronn layouts of Albrecht, Käthchenhof and Rheno-Silesia; Heilbronn rents of THE PLAZE, Albrecht, Studibude, Lohtor and Käthchenhof.
-   - Subreddits: r/ethz, r/zurich, r/askswitzerland, r/TUM, r/tumunich, r/munich, r/heilbronn.
-2. [ ] **Second research pass with Gemini Deep Research** (optionally ChatGPT deep research too). First-hand accounts from exchange students who went to Germany or Switzerland (university exchange-report archives), forums, blogs and Reddit, for all three cities. Output: plain text with citations, then JSON. Claude checks every link and quote before anything goes on the map. Include a control: a real thread on another topic, so an invented dorm quote from it would show. Can run alongside item 1.
-3. [ ] **Ask the providers by e-mail** (on hold: we don't write to providers for now). Whatever item 1 leaves open from its gap list.
+1. [ ] **Ask the providers by e-mail** (on hold: we don't write to providers for now). What no public source answers (rechecked 3 Dec 2026, also by Gemini Deep Research): livingscience rent per room type (one resident: CHF 720 for 20 m² with own bath in a 2-person flat, 2023); Empa/Eawag guesthouse price and sharing; WOKO deposit amount; SSWZ Schaffhauserstrasse layout and rents; Heilbronn layouts of Albrecht, Käthchenhof and Rheno-Silesia; Heilbronn rents of Albrecht, Studibude, Lohtor (only sublet ads, €550) and Käthchenhof.
+2. [ ] **More first-hand accounts** (optional): run the Part C search again with ChatGPT deep research. Gemini found only Reddit accounts this time and none for Heilbronn, the church and association houses in Munich or the non-WOKO houses in Zurich. Use controls as before (a made-up link, and a real page asked about something it doesn't contain).
+
+Reddit can't be read by Claude directly: the built-in browser, web search and Claude in Chrome all block reddit.com. Gemini can read it; check its quotes against a second run before using them.
 
 ## Bathroom and kitchen sharing
 

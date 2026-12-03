@@ -80,3 +80,29 @@ Prompt IDs T1–T17 (the prompt is not kept in the repo). Controls: **T6** is a 
 | T17 | 1vdm27l | 19 |
 
 Gap questions G1–G10 map to TODO item 1's gap list (livingscience, Empa, WOKO deposit, Studenten Dahei, SSWZ, Albrecht, Käthchenhof, Rheno-Silesia, THE PLAZE, Studibude, Lohtor).
+
+## Deep Research result (Dec 2026)
+
+Both controls were clean (T6 not reached, T12 nothing about Bülachhof). Gemini opened 15 threads; its quotes match round 1 word for word although it never saw round 1. Claims 5, 9 and 12 were already added in the snippet round.
+
+| # | Status | Note |
+|---|---|---|
+| 1 | added | Deep Research opened the thread: livingscience CHF 720 / 20 m² / own bath / 2-person flat quoted word for word. Now on the map. |
+| 2 | added | CHF 825, 6-person flat, indefinite contract, 600–800 'normal', sublet from 2nd semester with 1 month's notice: all quoted. On the map. |
+| 3 | added | Weekly cleaner (as far as the commenter knows), Coop 2 min, Lidl/Aldi 5 min: quoted. On the map. |
+| 4 | added | Meierwiesenstrasse 'feels like a dorm, over a hundred students, no selection' quoted word for word. On the map. |
+| 6 | rejected | Thread opened; the 'WOKO/JUWO 600-800' quote is not in it (600–800 comes from the Student Village thread). Only a 2014 Hönggerberg rent (CHF 360) and JUWO limits, not used. |
+| 7 | added | Studentenstadt €350 warm, 15 m², 1970 building, 10 per floor share 2 baths/2 toilets/2 kitchens, 5 min to U6: quoted. On the map. |
+| 8 | not used | Quote confirmed, but it is hearsay ('last I heard'); 'Elsewhere' takes first-hand accounts only. |
+| 10 | added | 'Every room has its own bathroom, with sink, toilet, and shower' now confirmed; train 11–15 min to HB. On the map. |
+| 11 | added | Bülachhof for partying, Cäsar-Ritz a compromise: quoted. On the map. |
+| 13 | not used | Quote confirmed, but it is about a friend (hearsay). |
+| 14 | added | Table football in the GLC common rooms: quoted from the post. On the map. |
+| 15 | added | Counts quoted (2 kitchens, common room, 2 WCs with 2 showers each, 20 people, 4 washing machines for 100+). The retrieved text does not name the house; Studentenstadt comes from round 1 and the snippet round. On the map with that caveat. |
+| 16 | not used | 440 -> 590 -> 720 quoted, but relayed from an acquaintance (hearsay). |
+| 17 | partly | 'Studio with own kitchen and bathroom' quote not found; another former resident's comment (own apartment, ~€50 kept from the deposit, better than Studentenwerk) is on the map. |
+| 18 | not used | Towns near Garching quoted; a general tip with no house to attach it to. |
+| 19 | not used | €640 WG room quoted; a general tip with no house to attach it to. |
+| 20 | added | Deposit transfer within WOKO and refund in 3 weeks / 2+ months quoted. On the map. |
+
+Not used from Part B: the "Kaution CHF 935" in WOKO's 2011 study is for a dorm in Vienna (Molkereistrasse), not a WOKO house; Empa's CHF 600/1,000 security deposit was a search snippet of a page that blocks us.
