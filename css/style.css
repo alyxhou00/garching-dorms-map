@@ -40,6 +40,25 @@ button:focus-visible, a:focus-visible, input:focus-visible, .mk-in:focus-visible
 }
 .select { padding-right: 26px; cursor: pointer; appearance: none; -webkit-appearance: none;
   background: var(--raise) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23888' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 9px center; }
+/* the open list: styled like the site where the browser allows it (Chrome/Edge 135+, customizable select);
+   elsewhere the native list, which follows color-scheme for light and dark */
+@supports (appearance: base-select) {
+  .select, .select::picker(select) { appearance: base-select; }
+  .select { display: inline-flex; align-items: center; min-height: 26px; }
+  .select::picker-icon { display: none; } /* the arrow is the background image above */
+  .select::picker(select) {
+    margin: 4px 0; padding: 4px; min-width: anchor-size(width); max-height: min(60vh, 360px); overflow-y: auto;
+    background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow);
+    opacity: 0; transform: translateY(-4px);
+    transition: opacity .12s, transform .12s, overlay .12s allow-discrete, display .12s allow-discrete;
+  }
+  .select:open::picker(select) { opacity: 1; transform: none; }
+  @starting-style { .select:open::picker(select) { opacity: 0; transform: translateY(-4px); } }
+  .select option { display: flex; align-items: center; gap: 10px; padding: 6px 10px; border-radius: 6px; font: 500 12.5px/1.3 var(--font); cursor: pointer; }
+  .select option:hover, .select option:focus-visible { background: var(--raise); outline: none; }
+  .select option:checked { font-weight: 600; }
+  .select option::checkmark { content: "✓"; order: 1; margin-left: auto; color: var(--good); font-weight: 600; }
+}
 
 /* ── map markers (the root element stays unstyled so MapLibre can position it) ── */
 .mk-in {
