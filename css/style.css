@@ -117,9 +117,8 @@ button.lg-row[aria-pressed="false"] .sw { filter: grayscale(1); }
 .lg-sec > summary::before, .offmap summary::before { content: ""; flex: none; width: 6px; height: 6px; margin: 0 2px; border: solid var(--muted); border-width: 0 1.5px 1.5px 0; transform: rotate(-45deg); transition: transform .15s; }
 .lg-sec[open] > summary::before, .offmap[open] summary::before { transform: rotate(45deg); }
 .lg-sec[open] > summary { margin-bottom: 4px; }
-.lg-pick.theme { margin-top: 6px; padding-top: 8px; border-top: 1px solid var(--line); }
 
-/* student preset, shown like an account picker */
+/* settings menu (student preset, theme) */
 .acct { position: relative; margin-left: auto; }
 .acct summary { list-style: none; cursor: pointer; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%;
   border: 1px solid var(--line); background: var(--raise); color: var(--ink); }
@@ -128,8 +127,11 @@ button.lg-row[aria-pressed="false"] .sw { filter: grayscale(1); }
 .av { flex: none; display: inline-grid; place-items: center; min-width: 22px; height: 22px; padding: 0 5px; border-radius: 11px;
   background: var(--hub, var(--ink)); color: #fff; font: 700 9px/1 var(--font); letter-spacing: .02em; }
 .acct-menu { position: absolute; right: 0; top: calc(100% + 6px); z-index: 6; width: 240px; max-width: calc(100vw - 40px); padding: 8px;
-  background: var(--panel); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); display: grid; gap: 6px; }
-.acct-head { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; padding: 0 4px; }
+  background: var(--panel); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); display: grid; gap: 8px; }
+.set-sec { display: grid; gap: 6px; }
+.set-sec + .set-sec { padding-top: 8px; border-top: 1px solid var(--line); }
+.set-sec .select { width: 100%; }
+.acct-head { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; padding: 0 4px; }
 .acct-opt { display: flex; gap: 9px; align-items: center; padding: 7px 8px; border-radius: 8px; background: var(--raise); }
 .acct-opt b { font-size: 12.5px; }
 .acct-opt::after { content: "✓"; margin-left: auto; color: var(--good); font-weight: 600; }

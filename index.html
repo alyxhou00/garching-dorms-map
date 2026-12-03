@@ -11,7 +11,7 @@
 <script>/* set the theme before the page paints; js/theme.js keeps it in step afterwards */
 try { const t = localStorage.getItem("theme"); document.documentElement.dataset.theme = t === "dark" || (t !== "light" && matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light"; } catch (e) {}
 </script>
-<link href="css/style.css?v=202612032308" rel="stylesheet">
+<link href="css/style.css?v=202612032320" rel="stylesheet">
 </head>
 <body>
 <div id="map" aria-label="Map of student dorms"></div>
@@ -23,10 +23,20 @@ try { const t = localStorage.getItem("theme"); document.documentElement.dataset.
     <select class="select" id="go-city"></select>
   </label>
     <details class="acct" id="acct">
-      <summary id="acct-btn" aria-label="Student preset"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><circle cx="8" cy="5" r="3" fill="currentColor"/><path d="M2.5 14.5c0-3 2.5-5 5.5-5s5.5 2 5.5 5z" fill="currentColor"/></svg></summary>
+      <summary id="acct-btn" aria-label="Settings" title="Settings"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M6.9 1h2.2l.35 1.8c.4.14.78.36 1.12.63l1.73-.6 1.1 1.9-1.38 1.2a4.2 4.2 0 0 1 0 1.3l1.38 1.2-1.1 1.9-1.73-.6c-.34.27-.72.49-1.12.63L9.1 15H6.9l-.35-1.8a4.2 4.2 0 0 1-1.12-.63l-1.73.6-1.1-1.9 1.38-1.2a4.2 4.2 0 0 1 0-1.3L2.6 6.53l1.1-1.9 1.73.6c.34-.27.72-.49 1.12-.63zM8 10.3a2.3 2.3 0 1 0 0-4.6 2.3 2.3 0 0 0 0 4.6z"/></svg></summary>
       <div class="acct-menu">
-        <div class="acct-head">Showing the map as</div>
-        <div class="acct-opt" aria-current="true"><span class="av" id="acct-av2" aria-hidden="true"></span><b id="acct-name2"></b></div>
+        <div class="set-sec" id="acct-student">
+          <div class="acct-head">Student preset</div>
+          <div class="acct-opt" aria-current="true"><span class="av" id="acct-av2" aria-hidden="true"></span><b id="acct-name2"></b></div>
+        </div>
+        <label class="set-sec">
+          <span class="acct-head">Theme</span>
+          <select class="select" id="theme">
+            <option value="system">System</option>
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+          </select>
+        </label>
       </div>
     </details>
   </div>
@@ -47,13 +57,6 @@ try { const t = localStorage.getItem("theme"); document.documentElement.dataset.
       <summary id="offmap-sum"></summary>
       <ul id="offmap-list"></ul>
     </details>
-    <label class="lg-pick theme">Theme
-      <select class="select" id="theme">
-        <option value="system">System</option>
-        <option value="light">Light</option>
-        <option value="dark">Dark</option>
-      </select>
-    </label>
   </div>
 </div>
 
@@ -117,13 +120,13 @@ try { const t = localStorage.getItem("theme"); document.documentElement.dataset.
 <!-- ?v= makes browsers fetch fresh files after a deploy. Bump it with: python tools/bump_version.py -->
 <script type="importmap">
 { "imports": {
-  "./js/main.js": "./js/main.js?v=202612032308",
-  "./js/data.js": "./js/data.js?v=202612032308",
-  "./js/map.js": "./js/map.js?v=202612032308",
-  "./js/panel.js": "./js/panel.js?v=202612032308",
-  "./js/legend.js": "./js/legend.js?v=202612032308",
-  "./js/util.js": "./js/util.js?v=202612032308",
-  "./js/theme.js": "./js/theme.js?v=202612032308"
+  "./js/main.js": "./js/main.js?v=202612032320",
+  "./js/data.js": "./js/data.js?v=202612032320",
+  "./js/map.js": "./js/map.js?v=202612032320",
+  "./js/panel.js": "./js/panel.js?v=202612032320",
+  "./js/legend.js": "./js/legend.js?v=202612032320",
+  "./js/util.js": "./js/util.js?v=202612032320",
+  "./js/theme.js": "./js/theme.js?v=202612032320"
 } }
 </script>
 <script type="module">import "./js/main.js";</script>

@@ -63,21 +63,19 @@ export function setupFold() {
   btn.addEventListener("click", () => set(!legend.classList.contains("folded")));
   set(isNarrow());
   $("lg-key").open = !isNarrow();
-  // the student menu closes on a click elsewhere or Escape
+  // the settings menu closes on a click elsewhere or Escape
   const acct = $("acct");
   document.addEventListener("click", e => { if (acct.open && !acct.contains(e.target)) acct.open = false; });
   acct.addEventListener("keydown", e => { if (e.key === "Escape" && acct.open) { acct.open = false; acct.querySelector("summary").focus(); } });
   return set;
 }
 
-/** The student preset of the city (one per city), shown like an account picker. */
+/** The student preset of the city (one per city), shown in the settings menu. */
 export function showStudent(st) {
-  $("acct").hidden = !st;
+  $("acct-student").hidden = !st;
   if (!st) return;
   $("acct-av2").textContent = st.initials;
   $("acct-name2").textContent = st.label;
-  $("acct-btn").title = st.label;
-  $("acct-btn").setAttribute("aria-label", `Student preset: ${st.label}`);
 }
 
 const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
