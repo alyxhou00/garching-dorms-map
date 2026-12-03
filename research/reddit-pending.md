@@ -1,6 +1,6 @@
 # Reddit claims from Gemini round 1, not yet verified
 
-Reddit was unreachable from Claude's tools (built-in browser blocks it, web search excludes it, Chrome was offline). Check each before use: in Claude in Chrome (TODO 0c) or with `gemini-reddit-check-prompt.md`.
+Reddit was unreachable from Claude's tools (built-in browser blocks it, web search excludes it, Chrome was offline). Check each before use: in Claude in Chrome (TODO 0c) or with the blind re-check prompt sent to Gemini (Dec 2026; answer pending).
 Source letter: A = …162115, B = …174320 (A plus 9 threads), C = …186047.
 
 | # | Src | City | House | Date | Claim (Gemini's words, shortened) | Thread |
@@ -28,4 +28,4 @@ Source letter: A = …162115, B = …174320 (A plus 9 threads), C = …186047.
 
 ## For Claude: the check prompt
 
-`gemini-reddit-check-prompt.md` lists the threads **without** Gemini's numbers and quotes (a blind re-read), so the answer can't just echo the claims. Item **R7 is a control**: that thread does not exist (made-up ID). If Gemini reports findings for R7, treat the whole answer as unreliable. Prompt IDs: R1–R6 = claims 1–6; R3 also covers claim 20. R8–R13 = claims 7–12; R14 = claims 13 and 15; R15 = claim 14; R16–R19 = claims 16–19.
+The re-check prompt (removed from the repo, in git history at 410db64) listed the threads **without** Gemini's numbers and quotes (a blind re-read), so the answer can't just echo the claims. Item **R7 is a control**: that thread does not exist (made-up ID). If Gemini reports findings for R7, treat the whole answer as unreliable. Prompt IDs: R1–R6 = claims 1–6; R3 also covers claim 20. R8–R13 = claims 7–12; R14 = claims 13 and 15; R15 = claim 14; R16–R19 = claims 16–19.
