@@ -56,3 +56,27 @@ Gemini could not open any thread; everything came from search-result snippets, s
 ## For Claude: the check prompt
 
 The re-check prompt (removed from the repo, in git history at 410db64) listed the threads **without** Gemini's numbers and quotes (a blind re-read), so the answer can't just echo the claims. Item **R7 is a control**: that thread does not exist (made-up ID). If Gemini reports findings for R7, treat the whole answer as unreliable. Prompt IDs: R1–R6 = claims 1–6; R3 also covers claim 20. R8–R13 = claims 7–12; R14 = claims 13 and 15; R15 = claim 14; R16–R19 = claims 16–19.
+
+## Gemini Deep Research round (Dec 2026): key for Claude
+
+Prompt IDs T1–T17 (the prompt is not kept in the repo). Controls: **T6** is a made-up thread (must come back not reached / no findings); **T12** is the real Heilbronn thread (1tvqx08) asked about WOKO Bülachhof, which it does not discuss (must come back "not in thread"). Findings on either control mean the whole answer is distrusted.
+
+| Prompt ID | Thread | Claims |
+|---|---|---|
+| T1 | 13mpea5 | 1 (livingscience part) |
+| T2 | 1dizqkt | 2 |
+| T3 | 1dpllvp | 3 (extras), 20 |
+| T4 | oawmdr | 4 |
+| T5 | 1t90jb9 | 6 |
+| T7 | xwj2r0 | 7 |
+| T8 | ttathw | 8 |
+| T9 | uw3sa0 | 10 (own bathroom?) |
+| T10 | oca5xx | 11 |
+| T11 | 1r0y51d | 13, 15 (counts) |
+| T13 | 12irkmt | 14 |
+| T14 | 14olsgs | 16 |
+| T15 | 156ytgr | 17 |
+| T16 | 1tcnrr8 | 18 |
+| T17 | 1vdm27l | 19 |
+
+Gap questions G1–G10 map to TODO item 1's gap list (livingscience, Empa, WOKO deposit, Studenten Dahei, SSWZ, Albrecht, Käthchenhof, Rheno-Silesia, THE PLAZE, Studibude, Lohtor).
