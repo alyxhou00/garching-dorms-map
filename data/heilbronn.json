@@ -1653,7 +1653,7 @@
       "lat": 49.1190196,
       "desc": "Student fraternity (Landsmannschaft) that rents rooms in its house; the website says its introductory events are for men.",
       "chips": [
-        ["no", "Men only; fraternity membership expected"]
+        ["check", "Men only; fraternity membership expected"]
       ],
       "rooms": [
         {

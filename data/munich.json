@@ -1603,7 +1603,7 @@
       "lat": 48.16055,
       "rating": "4.8 ★ (25)",
       "chips": [
-        ["no", "Men only"],
+        ["check", "Men only"],
         ["check", "Application evening"]
       ],
       "how": "Online form or PDF on deutsche-burse.de; after a check you are invited to an application evening",

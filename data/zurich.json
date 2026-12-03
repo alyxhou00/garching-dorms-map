@@ -272,7 +272,7 @@
       "url": "https://sonnegg-zh.ch/",
       "ch": "select",
       "chips": [
-        ["no", "Women only"]
+        ["check", "Women only"]
       ],
       "how": "Send the online form (asks about religion, parents and motivation); then an info session and personal meeting, on site or online",
       "when": "Not published on the website; semesters start 1 Sep and 1 Mar",
@@ -2384,7 +2384,7 @@
       "url": "https://www.villa-laetitia.ch/",
       "ch": "queue",
       "chips": [
-        ["no", "Women only"]
+        ["check", "Women only"]
       ],
       "how": "Contact the pension (villalaetitia@bluewin.ch, +41 44 261 39 62); a CHF 400 payment secures the room",
       "when": "Waiting list for 2027 not yet open (website, Dec 2026)",
@@ -2923,7 +2923,7 @@
       "url": "https://www.studentenhaeuser.ch/haus-in-der-freudenbergstrasse/",
       "ch": "select",
       "chips": [
-        ["no", "Women only"]
+        ["check", "Women only"]
       ],
       "how": "Email freudenberg16@studentenhaeuser.ch; the house parents decide",
       "when": "No vacancies for the autumn semester 2026 (website); no application dates published",
@@ -3088,7 +3088,7 @@
       "url": "https://profilia-zuerich.ch/unterkunft-wohnhaus-pro-filia/",
       "ch": "select",
       "chips": [
-        ["no", "Women only"],
+        ["check", "Women only"],
         ["check", "Age 16–25"]
       ],
       "how": "Online registration form on the house page (women only), or call Mon–Fri 9–11 / 16–17",
@@ -3172,7 +3172,7 @@
       "url": "https://profilia-zuerich.ch/unterkunft-wohngruppe-arche/",
       "ch": "select",
       "chips": [
-        ["no", "Women only"]
+        ["check", "Women only"]
       ],
       "how": "Online registration form on the house page (women only), or call Mon/Wed/Fri 17–19",
       "when": "Not published on the website",
