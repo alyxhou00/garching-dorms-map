@@ -226,7 +226,7 @@
   ],
   "how": "Register on the website and pick an apartment; currently you can only send an interest message",
   "when": "Website notice: all apartments rented, interest from March 2027",
-  "rent": "Not published on the website (all-in rent incl. utilities; furnished apartment 23–66 m²)",
+  "rent": "From €530 a month (€400 rent + €130 utilities) for Komfort 23–24 m²; Komfort L 26–31 m² €580 (€450 + €130); parking space €70 · furnished (live-and-study.com listing, Dec 2026)",
   "wait": "All apartments rented at the time of checking",
   "note": "239 apartments from 23 to 66 m², all-in rent, furnished. Operated by i Live in Aalen. Close to Südbahnhof.",
   "rooms": [
@@ -242,7 +242,8 @@
   "sources": [
    "https://www.urban-living-heilbronn.de/",
    "https://mgt.tum.de/campuses/heilbronn/living-in-heilbronn",
-   "https://www.hs-heilbronn.de/en/accommodation-for-international-students"
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students",
+   "https://www.live-and-study.com/wohnheim/i-live-urban-living-heilbronn"
   ]
  },
  {
@@ -269,7 +270,7 @@
   ],
   "how": "Register on the website and pick an apartment; currently you can only send an interest message",
   "when": "Website notice: all apartments rented, interest from March 2027",
-  "rent": "Not published on the website (all-in rent incl. utilities; furnished apartment 21–56 m²)",
+  "rent": "From €682 a month (€479 cold rent + €203 utilities flat rate) for Komfort 21–25 m²; Komfort L 26–29 m² €747; larger apartments and penthouses up to €911 + €273 · deposit 3 months' cold rent, one-off community and service fee €350",
   "wait": "All apartments rented at the time of checking",
   "note": "160 comfort apartments (21–41 m²) and 20 penthouse apartments (28–56 m²), furnished, all-in rent. About 5 min on foot from the Bildungscampus.",
   "rooms": [
@@ -285,7 +286,8 @@
   "sources": [
    "https://www.campus-living-heilbronn.de/",
    "https://mgt.tum.de/campuses/heilbronn/living-in-heilbronn",
-   "https://www.hs-heilbronn.de/en/accommodation-for-international-students"
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students",
+   "https://www.campus-living-heilbronn.de/studenten-apartment-in-heilbronn"
   ]
  },
  {
@@ -312,7 +314,7 @@
   ],
   "how": "Register on the website and select an apartment",
   "when": "Not published on the website",
-  "rent": "Not published on the website (all-in rent incl. utilities; furnished apartment 19–55 m²)",
+  "rent": "From €632 a month (€449 cold rent + €183 utilities flat rate) for Komfort 22–25 m²; Komfort L 25–33 m² from €652 (€456 + €196) · deposit 3 months' cold rent, processing fee €100",
   "wait": "Not published on the website",
   "note": "59 apartments (8 barrier-free) of 19–55 m², furnished with own kitchen and bath, lift, community room, welcome party.",
   "rooms": [
@@ -327,7 +329,8 @@
   "facts_other": [],
   "sources": [
    "https://www.i-live-hn.de/",
-   "https://www.hs-heilbronn.de/en/accommodation-for-international-students"
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students",
+   "https://www.i-live-hn.de/studenten-apartment-in-heilbronn"
   ]
  },
  {
@@ -566,7 +569,7 @@
   ],
   "how": "Apply for a room on studyliving.hn",
   "when": "Not published on the website",
-  "rent": "Not published on the website (flat rate incl. all utilities and WiFi)",
+  "rent": "€550 single room, €400 per person in a double room · all-in incl. furnishing, utilities and Wi-Fi · deposit €800",
   "wait": "Not published on the website",
   "note": "36 places in 20 rooms inside the Josef-Schwarz-Schule building on the Neckar, about 700 m from the Bildungscampus; big shared kitchen, common rooms and study areas, WeWash laundry. Street address is from the map position of the school; the website gives no address.",
   "rooms": [
@@ -584,10 +587,13 @@
    }
   ],
   "places": 36,
-  "facts_other": [],
+  "facts_other": [
+   "Leases start on the first of any month; moving out is only possible at the end of a quarter (studyliving.hn FAQ)"
+  ],
   "sources": [
    "https://studyliving.hn/en",
-   "https://www.hs-heilbronn.de/en/accommodation-for-international-students"
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students",
+   "https://studyliving.hn/en/faq/"
   ]
  },
  {
@@ -773,22 +779,23 @@
   ],
   "how": "Contact via stay4job.de",
   "when": "Not published on the website",
-  "rent": "Not published on the website",
+  "rent": "Example on the website: 19.1 m² ground-floor apartment €535 a month incl. all utilities (heating, water, electricity, cable TV, internet); shown as already rented",
   "wait": "Not published on the website",
-  "note": "15 single apartments of 18.5–39.7 m², about 500 m from the Bildungscampus (TUM list). Website did not load text.",
+  "note": "15 single apartments of 18.5–39.7 m², about 500 m from the Bildungscampus (TUM list). Each is furnished, with a kitchenette (fridge, two-ring hob, microwave) and its own bathroom with shower and WC (stay4job.de).",
   "rooms": [
    {
     "kind": "studio",
-    "note": "15 single apartments · 18.5–39.7 m²",
-    "bath": null,
-    "kitchen": null
+    "note": "15 single apartments · 18.5–39.7 m², own kitchenette and shower room",
+    "bath": "private",
+    "kitchen": "private"
    }
   ],
   "places": 15,
   "facts_other": [],
   "sources": [
    "http://www.stay4job.de/",
-   "https://mgt.tum.de/campuses/heilbronn/living-in-heilbronn"
+   "https://mgt.tum.de/campuses/heilbronn/living-in-heilbronn",
+   "http://www.stay4job.de/apartments/"
   ]
  },
  {
@@ -931,7 +938,7 @@
   "short": "Rosenberg Q.",
   "op": "Schwarz Group (Rosenberg Quartier)",
   "street": "Cäcilienstraße 10, 74072 Heilbronn",
-  "url": "https://gruppe.schwarz/en/press/archive/2022/rosenberg-quartier",
+  "url": "https://rosenberg-quartier.de/apartments-wohnungen/student-apartments",
   "lng": 9.2181424,
   "lat": 49.137407,
   "area": "center",
@@ -940,37 +947,34 @@
   "chips": [
    [
     "ok",
-    "Yes in 2024 slide deck"
-   ],
-   [
-    "check",
-    "Student status not confirmed on an official page"
+    "Yes, student apartments on the official site (Dec 2026)"
    ]
   ],
-  "how": "Via the Rosenberg Quartier rental page (link not verified)",
+  "how": "Book on the Student Apartments page of rosenberg-quartier.de",
   "when": "Not published",
-  "rent": "€545 single room; €595 or €1,025 shared apartments, incl. utilities, furnished (TUM 2024 figures)",
+  "rent": "Not published on the website (all-in: electricity, water, heating, internet). TUM 2024 figures: €545 single room; €595 or €1,025 shared apartments",
   "wait": "Not published",
-  "note": "Listed as a private dorm in the 2024 TUM slide deck; I could not find a current official page, so check it is still available to students.",
+  "note": "218 student units on the official site: 180 Standard 1-room apartments (21–26 m²), 18 Comfort (27–31 m²) and 6 two-room Studio apartments (37 m², for couples), each furnished with kitchen and bath; plus 14 rooms (21–27 m², own balcony) in 3 shared flats of 4–5 students who share kitchen, living room and roof terrace. Rent includes electricity, water, heating and internet. The quarter also lets serviced apartments (1 night to 6 months) and regular flats.",
   "rooms": [
    {
-    "kind": "wg",
-    "note": "Shared apartments €595 or €1,025 (2024)",
-    "bath": null,
-    "kitchen": null
+    "kind": "studio",
+    "note": "204 furnished apartments · 21–37 m² (180 Standard, 18 Comfort, 6 two-room Studio)",
+    "bath": "private",
+    "kitchen": "private"
    },
    {
-    "kind": "unk",
-    "note": "Single room €545 (2024)",
-    "bath": null,
-    "kitchen": null
+    "kind": "wg",
+    "note": "14 rooms 21–27 m² in 3 shared flats of 4–5 · €595 or €1,025 shared apartments (TUM 2024)",
+    "kitchen": "shared by 4–5"
    }
   ],
   "places": null,
   "facts_other": [],
   "sources": [
    "https://chn.tum.de/fileadmin/chn.tum.de/Download_Center/tum-campus-heilbronn-student-services-apartment-hunting.pdf",
-   "https://gruppe.schwarz/en/press/archive/2022/rosenberg-quartier"
+   "https://gruppe.schwarz/en/press/archive/2022/rosenberg-quartier",
+   "https://rosenberg-quartier.de/apartments-wohnungen/student-apartments",
+   "https://rosenberg-quartier.de/"
   ]
  },
  {
@@ -1005,10 +1009,13 @@
    }
   ],
   "places": 18,
-  "facts_other": [],
+  "facts_other": [
+   "Appartement Vermietung Heilbronn (appartement-heilbronn.de) lets furnished 1-room studios of about 30–40 m² and 2-room flats from 50 m² 'im Käthchenhof' in the city centre, as an alternative to a hotel; whether this is the same 18-apartment house on the Hochschule Heilbronn list is not stated"
+  ],
   "sources": [
    "https://www.hs-heilbronn.de/en/accommodation-for-international-students",
-   "https://www.immobilia-hn.de/"
+   "https://www.immobilia-hn.de/",
+   "https://appartement-heilbronn.de/"
   ]
  },
  {

@@ -349,7 +349,7 @@
       "ch": "market",
       "how": "Register on the website and pick an apartment; currently you can only send an interest message",
       "when": "Website notice: all apartments rented, interest from March 2027",
-      "rent": "Not published on the website (all-in rent incl. utilities; furnished apartment 21–56 m²)",
+      "rent": "From €682 a month (€479 cold rent + €203 utilities flat rate) for Komfort 21–25 m²; Komfort L 26–29 m² €747; larger apartments and penthouses up to €911 + €273 · deposit 3 months' cold rent, one-off community and service fee €350",
       "wait": "All apartments rented at the time of checking",
       "area": "center",
       "lng": 9.2207368,
@@ -470,7 +470,7 @@
       "ch": "market",
       "how": "Register on the website and pick an apartment; currently you can only send an interest message",
       "when": "Website notice: all apartments rented, interest from March 2027",
-      "rent": "Not published on the website (all-in rent incl. utilities; furnished apartment 23–66 m²)",
+      "rent": "From €530 a month (€400 rent + €130 utilities) for Komfort 23–24 m²; Komfort L 26–31 m² €580 (€450 + €130); parking space €70 · furnished (live-and-study.com listing, Dec 2026)",
       "wait": "All apartments rented at the time of checking",
       "area": "center",
       "lng": 9.2222808,
@@ -552,7 +552,7 @@
       "ch": "market",
       "how": "Register on the website and select an apartment",
       "when": "Not published on the website",
-      "rent": "Not published on the website (all-in rent incl. utilities; furnished apartment 19–55 m²)",
+      "rent": "From €632 a month (€449 cold rent + €183 utilities flat rate) for Komfort 22–25 m²; Komfort L 25–33 m² from €652 (€456 + €196) · deposit 3 months' cold rent, processing fee €100",
       "wait": "Not published on the website",
       "area": "center",
       "lng": 9.2263692,
@@ -744,7 +744,9 @@
         }
       ],
       "facts": [],
-      "other": [],
+      "other": [
+        "A sublet ad on rentola.de (Nov 2026): 17 m² furnished apartment, €550 a month, mid-November to end of January."
+      ],
       "apply": {
         "date": "2027-05-01",
         "text": "Estimate: spring–summer 2027 (winter contracts run from 1 Sep)"
@@ -842,19 +844,21 @@
       "ch": "market",
       "how": "Contact via stay4job.de",
       "when": "Not published on the website",
-      "rent": "Not published on the website",
+      "rent": "Example on the website: 19.1 m² ground-floor apartment €535 a month incl. all utilities (heating, water, electricity, cable TV, internet); shown as already rented",
       "wait": "Not published on the website",
       "area": "center",
       "lng": 9.2202824,
       "lat": 49.1451936,
-      "desc": "15 single apartments of 18.5–39.7 m², about 500 m from the Bildungscampus (TUM list). Website did not load text.",
+      "desc": "15 single apartments of 18.5–39.7 m², about 500 m from the Bildungscampus (TUM list). Each is furnished, with a kitchenette (fridge, two-ring hob, microwave) and its own bathroom with shower and WC (stay4job.de).",
       "chips": [
         ["ok", "Yes, all Heilbronn students"]
       ],
       "rooms": [
         {
           "kind": "studio",
-          "note": "15 single apartments · 18.5–39.7 m²"
+          "note": "15 single apartments · 18.5–39.7 m², own kitchenette and shower room",
+          "bath": "own",
+          "kitchen": "own"
         }
       ],
       "facts": [],
@@ -984,7 +988,9 @@
           "note": "18 apartments"
         }
       ],
-      "facts": [],
+      "facts": [
+        "Appartement Vermietung Heilbronn (appartement-heilbronn.de) lets furnished 1-room studios of about 30–40 m² and 2-room flats from 50 m² 'im Käthchenhof' in the city centre, as an alternative to a hotel; whether this is the same 18-apartment house on the Hochschule Heilbronn list is not stated"
+      ],
       "other": [],
       "apply": {
         "date": "2027-06-01",
@@ -1099,7 +1105,7 @@
       "ch": "market",
       "how": "Apply for a room on studyliving.hn",
       "when": "Not published on the website",
-      "rent": "Not published on the website (flat rate incl. all utilities and WiFi)",
+      "rent": "€550 single room, €400 per person in a double room · all-in incl. furnishing, utilities and Wi-Fi · deposit €800",
       "wait": "Not published on the website",
       "area": "center",
       "lng": 9.2100764,
@@ -1122,7 +1128,9 @@
           "kitchen": "shared (large kitchen)"
         }
       ],
-      "facts": [],
+      "facts": [
+        "Leases start on the first of any month; moving out is only possible at the end of a quarter (studyliving.hn FAQ)"
+      ],
       "other": [],
       "apply": {
         "date": "2027-06-01",
@@ -1249,28 +1257,30 @@
       "short": "Rosenberg Q.",
       "op": "Schwarz Group (Rosenberg Quartier)",
       "street": "Cäcilienstraße 10, 74072 Heilbronn",
-      "url": "https://gruppe.schwarz/en/press/archive/2022/rosenberg-quartier",
+      "url": "https://rosenberg-quartier.de/apartments-wohnungen/student-apartments",
       "ch": "market",
-      "how": "Via the Rosenberg Quartier rental page (link not verified)",
+      "how": "Book on the Student Apartments page of rosenberg-quartier.de",
       "when": "Not published",
-      "rent": "€545 single room; €595 or €1,025 shared apartments, incl. utilities, furnished (TUM 2024 figures)",
+      "rent": "Not published on the website (all-in: electricity, water, heating, internet). TUM 2024 figures: €545 single room; €595 or €1,025 shared apartments",
       "wait": "Not published",
       "area": "center",
       "lng": 9.2181424,
       "lat": 49.137407,
-      "desc": "Listed as a private dorm in the 2024 TUM slide deck; I could not find a current official page, so check it is still available to students.",
+      "desc": "218 student units on the official site: 180 Standard 1-room apartments (21–26 m²), 18 Comfort (27–31 m²) and 6 two-room Studio apartments (37 m², for couples), each furnished with kitchen and bath; plus 14 rooms (21–27 m², own balcony) in 3 shared flats of 4–5 students who share kitchen, living room and roof terrace. Rent includes electricity, water, heating and internet. The quarter also lets serviced apartments (1 night to 6 months) and regular flats.",
       "chips": [
-        ["ok", "Yes (TUM list, 2024)"],
-        ["check", "Student status not confirmed on an official page"]
+        ["ok", "Yes, student apartments on the official site (Dec 2026)"]
       ],
       "rooms": [
         {
-          "kind": "wg",
-          "note": "Shared apartments €595 or €1,025 (2024)"
+          "kind": "studio",
+          "note": "204 furnished apartments · 21–37 m² (180 Standard, 18 Comfort, 6 two-room Studio)",
+          "bath": "own",
+          "kitchen": "own"
         },
         {
-          "kind": "unk",
-          "note": "Single room €545 (2024)"
+          "kind": "wg",
+          "note": "14 rooms 21–27 m² in 3 shared flats of 4–5 · €595 or €1,025 shared apartments (TUM 2024)",
+          "kitchen": "shared by 4–5"
         }
       ],
       "facts": [],

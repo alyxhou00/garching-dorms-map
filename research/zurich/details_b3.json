@@ -774,7 +774,7 @@
   ],
   "how": "Online form on livingscience.ch, shown only while the waiting list is open",
   "when": "Waiting list full; the form reopens without a fixed date",
-  "rent": "Not published (Dec 2026; not in room ads either) · furnished rooms, each with own bathroom",
+  "rent": "CHF 603.90, 697.90 or 802.90 a month gross in the sample lease (net CHF 485 / 575 / 675 + fixed ancillary CHF 81–90, electricity 24, internet 8.50, deposit insurance 5.40); the lease does not say which room type pays which · deposit 3 months' gross rent",
   "wait": "Waiting lists full, no new applications (website, Dec 2026)",
   "note": "On the ETH Hönggerberg campus. 404 furnished rooms as one-room studios and rooms in 2- and 6-room WGs; every room has its own shower/WC.",
   "rooms": [
@@ -794,7 +794,8 @@
   "places": 404,
   "facts_other": [],
   "sources": [
-   "https://livingscience.ch/"
+   "https://livingscience.ch/",
+   "https://livingscience.ch/fileadmin/_content/downloads/Lease_Contract_livingscience.pdf"
   ]
  },
  {
