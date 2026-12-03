@@ -2,6 +2,7 @@
 /* global maplibregl */
 import { reduceMotion, isNarrow } from "./util.js";
 import { isDark, onThemeChange } from "./theme.js";
+import { markOf, STATUS } from "./marks.js";
 
 /** Marker colour for an allocation channel (CSS custom property per channel). */
 export const channelColor = ch => `var(--${ch})`;
@@ -107,6 +108,19 @@ function addDormMarkers(state, onSelect) {
     inner.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); onSelect(i, true); } });
     root.appendChild(inner);
     return new maplibregl.Marker({ element: root, anchor: "bottom" }).setLngLat([d.lng, d.lat]).addTo(state.map);
+  });
+}
+
+/** Show your marks on the markers: a heart (with the application status) or faded when hidden. */
+export function paintMarks(state) {
+  state.markers?.forEach((mk, i) => {
+    const d = state.dorms[i], m = markOf(state.cityId, d), root = mk.getElement(), inner = root.firstChild;
+    root.classList.toggle("fav", !!m.heart);
+    root.classList.toggle("hid", !!m.hide);
+    if (m.status) inner.dataset.status = m.status; else delete inner.dataset.status;
+    const mine = m.heart ? `, on my shortlist${m.status ? ` (${STATUS[m.status].toLowerCase()})` : ""}` : m.hide ? ", hidden by me" : "";
+    inner.setAttribute("aria-label", d.name + (d.parts ? `, made up of ${d.parts.length} parts` : "") + mine);
+    inner._w = 0; // the heart changes the width
   });
 }
 

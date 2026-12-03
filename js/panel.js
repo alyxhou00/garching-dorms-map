@@ -2,6 +2,7 @@
 /* global maplibregl */
 import { $, el, fmtDist, walkMinutes, fmtMinutes, reduceMotion } from "./util.js";
 import { channelColor, panelPadding } from "./map.js";
+import { markOf, setMark, onMarks, STATUS } from "./marks.js";
 
 const ROOM = {
   studio: ["Studio", "own kitchen · own bath"],
@@ -42,6 +43,7 @@ export function setupPanel(state) {
 
   function show(i, fly) {
     const { dorms, markers, map, city } = state;
+    saveNote(); // a note being typed belongs to the dorm shown so far
     state.cur = (i + dorms.length) % dorms.length;
     state.panelOpen = true;
     const d = dorms[state.cur];
@@ -52,6 +54,7 @@ export function setupPanel(state) {
     panel.style.setProperty("--c", channelColor(d.ch));
     panel.style.setProperty("--hub", city.hub.color);
     renderHead(d, walk);
+    renderMine(d, true);
     renderChips(d, walk);
     renderFacts(d);
     renderRooms(d);
@@ -213,6 +216,29 @@ export function setupPanel(state) {
     const r = /([\d.]+) ★ \((\d+)\)/.exec(d.rating || "");
     $("p-basis").textContent = "Google Maps: " + (r ? `${r[1]} / 5 from ${r[2]} ratings · ` : "") + d.rev.basis.replace(/ \(of \d+ ratings\)/, "") + ` Read ${state.city.reviewsRead}.`;
   }
+
+  /** Your own mark: heart, hide, application status and note. */
+  function renderMine(d, force) {
+    const m = markOf(state.cityId, d);
+    $("p-heart").setAttribute("aria-pressed", String(!!m.heart));
+    $("p-hide").setAttribute("aria-pressed", String(!!m.hide));
+    $("p-status-box").hidden = !m.heart;
+    $("p-status").value = m.status || "";
+    const note = $("p-note");
+    if (force || document.activeElement !== note) { note.value = m.note || ""; fitNote(); }
+  }
+  const fitNote = () => { const n = $("p-note"); n.style.height = "auto"; n.style.height = n.scrollHeight + 2 + "px"; };
+
+  $("p-status").replaceChildren(...Object.entries(STATUS).map(([v, t]) => { const o = el("option", null, t); o.value = v; return o; }));
+  const cur = () => state.dorms[state.cur];
+  $("p-heart").addEventListener("click", () => setMark(state.cityId, cur(), { heart: !markOf(state.cityId, cur()).heart }));
+  $("p-hide").addEventListener("click", () => setMark(state.cityId, cur(), { hide: !markOf(state.cityId, cur()).hide }));
+  $("p-status").addEventListener("change", e => setMark(state.cityId, cur(), { status: e.target.value }));
+  let noteTimer = 0, noteDorm = null;
+  const saveNote = () => { clearTimeout(noteTimer); if (noteDorm) setMark(noteDorm.city, noteDorm.d, { note: $("p-note").value.trim() }); noteDorm = null; };
+  $("p-note").addEventListener("input", () => { noteDorm = { city: state.cityId, d: cur() }; fitNote(); clearTimeout(noteTimer); noteTimer = setTimeout(saveNote, 400); });
+  $("p-note").addEventListener("blur", saveNote);
+  onMarks(() => { if (state.panelOpen && state.dorms.length) renderMine(cur()); });
 
   function close() {
     $("panel").hidden = true; state.panelOpen = false; clearParts();

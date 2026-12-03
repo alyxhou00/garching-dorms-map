@@ -2,6 +2,7 @@
 // "Zoom to" area picker, dorm search and the list of providers that are not on the map.
 import { $, el, isNarrow } from "./util.js";
 import { channelColor } from "./map.js";
+import { pref, setPref } from "./marks.js";
 
 const swatch = (cls, color) => { const i = el("i", cls); if (color) i.style.setProperty("--c", color); return i; };
 
@@ -39,6 +40,15 @@ export function buildLegend(state, data, onFilter) {
   data.areas.forEach(a => { if (!styles.has(a.style)) styles.set(a.style, a.legend); });
   styles.forEach((legend, style) => rows.push(filterRow(state, "st:" + style, swatch(`sw ln ${style}`), legend, onFilter)));
   rows.push(row(el("i", "clx", "3"), "Dorms too close together; click to zoom in"));
+  // your shortlist: show only the hearted dorms (the count is filled in by main.js)
+  const hearts = el("button", "lg-row lg-hearts");
+  hearts.type = "button"; hearts.id = "lg-hearts";
+  hearts.setAttribute("aria-pressed", String(pref("heartsOnly")));
+  const label = el("span", null, "Only my hearts (");
+  label.append(el("span", "n", "0"), ")");
+  hearts.append(el("i", "hrt", "♥"), label);
+  hearts.addEventListener("click", () => setPref("heartsOnly", !pref("heartsOnly")));
+  rows.push(hearts);
   $("legend-items").replaceChildren(...rows);
 
   const off = city.offmap || [];
