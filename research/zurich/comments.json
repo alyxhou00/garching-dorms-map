@@ -1,5 +1,5 @@
 {
- "_about": "Student comments from outside Google Maps, added to a dorm's 'other' list by build_zurich.py. Each item: [field, start of value, text]. Field is name, op or street. Sources: Reddit r/ethz, VSUZH, and exchange-student reports (University of Tokyo ETH/UZH reports 2017–2025, Tokyo Tech, PH Ludwigsburg, TU Dortmund, BOKU Wien, FU Berlin, Uni Stuttgart, TUM, Karolinska, ANU, MIT and student blogs), and Chinese-language sources (Dec 2026): Taiwanese blogs on Medium and elsewhere, PTT, National Taiwan University exchange reports, the Chinese Students' Association in Switzerland (ACSSZ) guide and forum, Douban, dayday.plus. Exchange students get WOKO rooms through their university, so rents quoted are what they paid then.",
+ "_about": "Student comments from outside Google Maps, added to a dorm's 'other' list by build_zurich.py. Each item: [field, start of value, text]. Field is name, op or street. Sources: Reddit r/ethz, VSUZH, and exchange-student reports (Seoul National University and Korea University, in Korean; University of Tokyo ETH/UZH reports 2017–2025, Tokyo Tech, PH Ludwigsburg, TU Dortmund, BOKU Wien, FU Berlin, Uni Stuttgart, TUM, Karolinska, ANU, MIT and student blogs), and Chinese-language sources (Dec 2026): Taiwanese blogs on Medium and elsewhere, PTT, National Taiwan University exchange reports, the Chinese Students' Association in Switzerland (ACSSZ) guide and forum, Douban, dayday.plus. Exchange students get WOKO rooms through their university, so rents quoted are what they paid then.",
  "items": [
   [
    "street",
@@ -74,7 +74,7 @@
   [
    "op",
    "WOKO",
-   "Deposit: WOKO does not publish the amount. Exchange students paid the first month's rent plus about CHF 1,000 (University of Tokyo, 2021/22) or about CHF 1,400 (BOKU Wien, 2019/20) before arrival, by international bank transfer (SWIFT/IBAN; Wise did not work for one student)."
+   "Deposit: WOKO does not publish the amount. Exchange students paid the first month's rent plus about CHF 1,000 (University of Tokyo, 2021/22) or about CHF 1,400 (BOKU Wien, 2019/20) before arrival; a Korea University student paid CHF 500 for a Caesar-Ritz-Strasse room (spring 2023), by international bank transfer (SWIFT/IBAN; Wise did not work for one student)."
   ],
   [
    "street",
@@ -180,6 +180,21 @@
    "street",
    "Bülachhof",
    "A Reddit r/ethz commenter (July 2021): if you like partying and noise Bülachhof is really nice; otherwise Cäsar-Ritz-Strasse is a good compromise."
+  ],
+  [
+   "street",
+   "Sonneggstrasse 27",
+   "Seoul National University ETH exchange students (in Korean, about 2019–2022 and spring 2023): 5 min on foot to the ETH main building, near the main station and the old town, so no transport pass needed. Flats of 4 share one kitchen per floor, which makes storing food and cooking easy. Very old building, but one of the best houses for location and price. No big common room, so fewer chances to meet people; no cleaning rota, agree one with your flatmates."
+  ],
+  [
+   "street",
+   "Caesar-Ritz-Strasse",
+   "Korean exchange students (in Korean). Seoul National University, ETH, autumn 2019: clean, but at the end of zone 110, very far from ETH and rural; 14 per floor share kitchen and bathrooms, and the shared spaces get dirty; would not recommend it. Korea University, UZH, spring 2023: most UZH exchange students were placed here; 13–14 per floor share 4 WCs and a kitchen; furnished, dishes included, fairly large rooms; laundry and a drying room but no dryer, and laundry often went missing. Paid a CHF 500 deposit and CHF 3,850 for Feb–June (about CHF 770 a month); damage found at the move-out inspection comes off the deposit. Over 45 min to UZH with one change; bus 61 starts at the door. Exchange students only, with frequent parties in the ground-floor common room."
+  ],
+  [
+   "street",
+   "Alte Landstrasse 98",
+   "A Seoul National University ETH exchange student (in Korean, spring 2022): every room has its own WC, a big plus; Zollikon is quiet and pretty; a direct bus to the centre, about 30 min to ETH; well heated; very satisfied. Recommends a 3-zone ZVV pass."
   ]
  ]
 }
