@@ -8,7 +8,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
-<link href="css/style.css?v=202612030000" rel="stylesheet">
+<script>/* set the theme before the page paints; js/theme.js keeps it in step afterwards */
+try { const t = localStorage.getItem("theme"); document.documentElement.dataset.theme = t === "dark" || (t !== "light" && matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light"; } catch (e) {}
+</script>
+<link href="css/style.css?v=202612031508" rel="stylesheet">
 </head>
 <body>
 <div id="map" aria-label="Map of student dorms"></div>
@@ -19,8 +22,18 @@
     <select class="select" id="go-city"></select>
   </label>
   <div class="lg-fold" id="lg-fold">
-    <b id="legend-title">Student dorms</b>
-    <div class="lg-items" id="legend-items"></div>
+    <details class="acct" id="acct">
+      <summary aria-label="Student preset"><span class="av" id="acct-av" aria-hidden="true"></span><span class="acct-name" id="acct-name"></span></summary>
+      <div class="acct-menu">
+        <div class="acct-head">Showing the map as</div>
+        <div class="acct-opt" aria-current="true"><span class="av" id="acct-av2" aria-hidden="true"></span><span><b id="acct-name2"></b><span id="acct-note"></span></span></div>
+        <p class="acct-foot">One preset per city for now: no accounts, nothing is stored.</p>
+      </div>
+    </details>
+    <details class="lg-sec" id="lg-key" open>
+      <summary><b id="legend-title">Student dorms</b></summary>
+      <div class="lg-items" id="legend-items"></div>
+    </details>
     <label class="lg-pick">Zoom to
       <select class="select" id="go-area"></select>
     </label>
@@ -33,6 +46,13 @@
       <summary id="offmap-sum"></summary>
       <ul id="offmap-list"></ul>
     </details>
+    <label class="lg-pick theme">Theme
+      <select class="select" id="theme">
+        <option value="system">System</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+      </select>
+    </label>
   </div>
 </div>
 
@@ -67,10 +87,14 @@
       <p class="cn-campus"><span id="p-campus"></span><span class="cn-src" id="p-conn-src"></span></p>
       <p class="cn-alt" id="p-also" hidden></p>
     </div>
-    <p class="note" id="p-note"></p>
+    <p class="desc" id="p-desc"></p>
     <div class="parts" id="p-parts" hidden>
       <div class="label" id="p-parts-label">Made up of</div>
       <ul id="p-parts-list"></ul>
+    </div>
+    <div class="facts" id="p-more" hidden>
+      <div class="label">More facts <span class="facts-k">from the provider, university lists, press and ads</span></div>
+      <ul id="p-more-list"></ul>
     </div>
     <div class="rev">
       <div class="label">What reviewers say</div>
@@ -78,6 +102,7 @@
       <div class="rv-row"><span class="rv-k bad">Watch out</span><ul id="p-bad"></ul></div>
       <div class="rv-basis" id="p-basis"></div>
       <div class="rv-row"><span class="rv-k other">Elsewhere</span><ul id="p-other"></ul></div>
+      <div class="rv-basis">Elsewhere: first-hand accounts from students and residents (exchange reports, blogs, forums, Reddit), newest first.</div>
     </div>
   </div>
   <div class="p-foot">
@@ -91,12 +116,13 @@
 <!-- ?v= makes browsers fetch fresh files after a deploy. Bump it with: python tools/bump_version.py -->
 <script type="importmap">
 { "imports": {
-  "./js/main.js": "./js/main.js?v=202612030000",
-  "./js/data.js": "./js/data.js?v=202612030000",
-  "./js/map.js": "./js/map.js?v=202612030000",
-  "./js/panel.js": "./js/panel.js?v=202612030000",
-  "./js/legend.js": "./js/legend.js?v=202612030000",
-  "./js/util.js": "./js/util.js?v=202612030000"
+  "./js/main.js": "./js/main.js?v=202612031508",
+  "./js/data.js": "./js/data.js?v=202612031508",
+  "./js/map.js": "./js/map.js?v=202612031508",
+  "./js/panel.js": "./js/panel.js?v=202612031508",
+  "./js/legend.js": "./js/legend.js?v=202612031508",
+  "./js/util.js": "./js/util.js?v=202612031508",
+  "./js/theme.js": "./js/theme.js?v=202612031508"
 } }
 </script>
 <script type="module">import "./js/main.js";</script>

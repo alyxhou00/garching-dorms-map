@@ -58,6 +58,7 @@ export function setupPanel(state) {
     renderConn(d, walk);
     clearParts();
     renderParts(d);
+    renderMoreFacts(d);
     renderReviews(d);
     updateCount();
 
@@ -120,8 +121,15 @@ export function setupPanel(state) {
       const v = get(d);
       return v ? [el("dt", null, label), el("dd", mono ? "num" : null, v)] : [];
     }));
-    $("p-note").textContent = d.note || "";
-    $("p-note").hidden = !d.note;
+    $("p-desc").textContent = d.desc || "";
+    $("p-desc").hidden = !d.desc;
+  }
+
+  /** Official facts (provider pages, university lists, press, ads), kept apart from experiences. */
+  function renderMoreFacts(d) {
+    const facts = d.facts || [];
+    $("p-more").hidden = !facts.length;
+    $("p-more-list").replaceChildren(...facts.map(t => el("li", null, t)));
   }
 
   function renderRooms(d) {
@@ -201,7 +209,7 @@ export function setupPanel(state) {
   function renderReviews(d) {
     list("p-good", d.rev.good, "Nothing mentioned");
     list("p-bad", d.rev.bad, "Nothing mentioned");
-    list("p-other", d.other || [], "Nothing found outside Google Maps");
+    list("p-other", d.other || [], "No first-hand accounts found outside Google Maps");
     const r = /([\d.]+) ★ \((\d+)\)/.exec(d.rating || "");
     $("p-basis").textContent = "Google Maps: " + (r ? `${r[1]} / 5 from ${r[2]} ratings · ` : "") + d.rev.basis.replace(/ \(of \d+ ratings\)/, "") + ` Read ${state.city.reviewsRead}.`;
   }

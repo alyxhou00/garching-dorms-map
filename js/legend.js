@@ -24,12 +24,12 @@ const row = (...children) => { const s = el("span", "lg-row"); s.append(...child
 export function buildLegend(state, data, onFilter) {
   const { city } = data;
   $("legend-title").textContent = city.title;
+  $("legend").style.setProperty("--hub", city.hub.color); // the hub badge and the student avatar
 
   const rows = Object.entries(data.channels).map(([id, c]) =>
     filterRow(state, "ch:" + id, swatch("sw", channelColor(id)), c.legend, onFilter));
   if (city.hub.legend) {
     const hub = row(el("i", "ux", city.hub.badge));
-    hub.style.setProperty("--hub", city.hub.color);
     if (city.lines?.length) hub.append(swatch("sw hubline"));
     hub.append(city.hub.legend);
     rows.push(hub);
@@ -56,13 +56,27 @@ export function buildLegend(state, data, onFilter) {
   $("search").value = "";
 }
 
-/** Fold the legend on phones so the map stays visible. */
+/** Fold the legend on phones so the map stays visible; its key section starts collapsed there too. */
 export function setupFold() {
   const legend = $("legend"), btn = $("lg-toggle");
   const set = folded => { legend.classList.toggle("folded", folded); btn.setAttribute("aria-expanded", String(!folded)); };
   btn.addEventListener("click", () => set(!legend.classList.contains("folded")));
   set(isNarrow());
+  $("lg-key").open = !isNarrow();
+  // the student menu closes on a click elsewhere or Escape
+  const acct = $("acct");
+  document.addEventListener("click", e => { if (acct.open && !acct.contains(e.target)) acct.open = false; });
+  acct.addEventListener("keydown", e => { if (e.key === "Escape" && acct.open) { acct.open = false; acct.querySelector("summary").focus(); } });
   return set;
+}
+
+/** The student preset of the city (one per city), shown like an account picker. */
+export function showStudent(st) {
+  $("acct").hidden = !st;
+  if (!st) return;
+  $("acct-av").textContent = $("acct-av2").textContent = st.initials;
+  $("acct-name").textContent = $("acct-name2").textContent = st.label;
+  $("acct-note").textContent = st.note;
 }
 
 const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();

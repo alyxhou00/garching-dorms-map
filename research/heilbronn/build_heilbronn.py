@@ -41,13 +41,15 @@ dorms = []
 for e in details:
     if e.get("id") == "_general" or e.get("offmap") or e["id"] in DROP:
         continue
-    x = {k: e[k] for k in ("name", "short", "op", "street", "url", "ch", "how", "when", "rent", "wait", "note", "area", "lng", "lat") if e.get(k) is not None}
+    x = {k: e[k] for k in ("name", "short", "op", "street", "url", "ch", "how", "when", "rent", "wait", "area", "lng", "lat") if e.get(k) is not None}
+    if e.get("note"): x["desc"] = e["note"]
     x["chips"] = [[k, CHIP_TEXT.get(t, t)] for k, t in e.get("chips", [])]
     x["rooms"] = [{**{k: v for k, v in r.items() if v is not None}, **({"bath": SHARE.get(r["bath"], r["bath"])} if r.get("bath") else {}),
                    **({"kitchen": SHARE.get(r["kitchen"], r["kitchen"])} if r.get("kitchen") else {})} for r in e.get("rooms", [])]
     if e.get("parts"):
         x["parts"] = e["parts"]
-    x["other"] = e.get("facts_other") or []
+    x["facts"] = e.get("facts_other") or []  # official facts; first-hand experiences come from comments.json
+    x["other"] = []
     x["apply"] = apply_of(e)
     g = google.get(e["id"])
     if g and g.get("rating"):
@@ -63,7 +65,13 @@ for e in details:
         x["also"] = t.get("also", [])
     dorms.append(x)
 
-for field, val, text in (L("comments.json") or {}).get("items", []):
+
+def newest_year(text):
+    years = [int(y) for y in re.findall(r"(?:19|20)\d\d", text)]
+    return max(years) if years else 0
+
+# "Elsewhere" order: accounts about this house first, then ones about the whole operator; each newest first
+for field, val, text in sorted((L("comments.json") or {}).get("items", []), key=lambda it: (it[0] == "op", -newest_year(it[2]))):
     for d in dorms:
         if d.get(field, "").startswith(val) and text not in d["other"]:
             d["other"].append(text)

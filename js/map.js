@@ -1,13 +1,13 @@
 // The map: base style, the city's transit line and stops, dorm markers and clustering.
 /* global maplibregl */
 import { reduceMotion, isNarrow } from "./util.js";
+import { isDark, onThemeChange } from "./theme.js";
 
 /** Marker colour for an allocation channel (CSS custom property per channel). */
 export const channelColor = ch => `var(--${ch})`;
 
 const STYLE_LIGHT = "https://tiles.openfreemap.org/styles/positron";
 const STYLE_DARK = "https://tiles.openfreemap.org/styles/dark";
-const dark = matchMedia("(prefers-color-scheme: dark)");
 
 /** Space the open panel takes up, so the map can keep things visible next to it. */
 export const panelPadding = () => isNarrow() ? { bottom: innerHeight * .56 } : { right: 380 };
@@ -15,7 +15,7 @@ const fitPadding = () => isNarrow() ? { top: 40, bottom: innerHeight * .58, left
 
 export function createMap(state) {
   const map = new maplibregl.Map({
-    container: "map", style: dark.matches ? STYLE_DARK : STYLE_LIGHT,
+    container: "map", style: isDark() ? STYLE_DARK : STYLE_LIGHT,
     center: [10, 48], zoom: 5,
     attributionControl: { compact: true }, dragRotate: false, pitchWithRotate: false
   });
@@ -27,8 +27,8 @@ export function createMap(state) {
 
   // dark tiles sometimes fail; fall back to the light style once
   let fellBack = false;
-  map.on("error", () => { if (!fellBack && dark.matches && !map.isStyleLoaded()) { fellBack = true; map.setStyle(STYLE_LIGHT); } });
-  dark.addEventListener("change", () => map.setStyle(dark.matches ? STYLE_DARK : STYLE_LIGHT));
+  map.on("error", () => { if (!fellBack && isDark() && !map.isStyleLoaded()) { fellBack = true; map.setStyle(STYLE_LIGHT); } });
+  onThemeChange(d => { fellBack = false; map.setStyle(d ? STYLE_DARK : STYLE_LIGHT); });
 
   // a new style drops our layers, so draw the lines again
   map.on("style.load", () => { state.styleReady = true; drawLines(state); });
@@ -68,7 +68,7 @@ function drawLines(state) {
     map.addSource(id, { type: "geojson", data: { type: "Feature", geometry: { type: "LineString", coordinates: coords } } });
     const layout = { "line-cap": "round", "line-join": "round" };
     map.addLayer({ id: `${id}-casing`, type: "line", source: id, layout,
-      paint: { "line-color": dark.matches ? "#15171a" : "#ffffff", "line-width": ["interpolate", ["linear"], ["zoom"], 11, 4, 16, 9], "line-opacity": .9 } });
+      paint: { "line-color": isDark() ? "#15171a" : "#ffffff", "line-width": ["interpolate", ["linear"], ["zoom"], 11, 4, 16, 9], "line-opacity": .9 } });
     map.addLayer({ id: `${id}-line`, type: "line", source: id, layout,
       paint: { "line-color": color, "line-width": ["interpolate", ["linear"], ["zoom"], 11, 2, 16, 5] } });
     drawnLines.push(id);

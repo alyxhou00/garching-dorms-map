@@ -42,9 +42,13 @@ for e in master:
     addr = (d or {}).get("street") or e["address"]
     x = {}
     if d:
-        x = {k: d[k] for k in ("name", "short", "op", "street", "url", "ch", "chips", "how", "when", "rent", "wait", "note", "rooms") if d.get(k) is not None}
+        x = {k: d[k] for k in ("name", "short", "op", "street", "url", "ch", "chips", "how", "when", "rent", "wait", "rooms") if d.get(k) is not None}
+        if d.get("note"): x["desc"] = d["note"]
         if d.get("parts"): x["parts"] = d["parts"]
-        x["other"] = d.get("facts_other") or []
+        # facts_other in the detail files are official facts (provider pages, ZHdK/ZHAW lists, press, ads);
+        # first-hand experiences come only from comments.json and go to "other"
+        x["facts"] = d.get("facts_other") or []
+        x["other"] = []
     else:
         op = e["operator"].split("(")[0].strip()
         op = {"Stiftung Jugendwohnnetz JUWO": "JUWO"}.get(op, op)
@@ -53,8 +57,8 @@ for e in master:
              "chips": [["check", "Details not researched yet"]],
              "how": "See the official page (details not researched yet)", "when": "Not researched yet",
              "rent": e.get("rent_hint") or "Not researched yet", "wait": "Not researched yet",
-             "note": " ".join(filter(None, [e.get("eligibility"), e.get("special")]))[:400],
-             "rooms": [{"kind": "unk", "note": f"{e['places']} places" if e.get("places") else ""}], "other": []}
+             "desc": " ".join(filter(None, [e.get("eligibility"), e.get("special")]))[:400],
+             "rooms": [{"kind": "unk", "note": f"{e['places']} places" if e.get("places") else ""}], "facts": [], "other": []}
     x["area"] = area_of(addr)
     x["lng"], x["lat"] = e["lng"], e["lat"]
     if e.get("approx"):
@@ -123,7 +127,13 @@ def apply_of(d):
     return {"date": "2027-12-31", "text": "No estimate yet"}
 
 COMMENTS = L("comments.json") or {}
-for field, val, text in COMMENTS.get("items", []):
+
+def newest_year(text):
+    years = [int(y) for y in re.findall(r"(?:19|20)\d\d", text)]
+    return max(years) if years else 0
+
+# "Elsewhere" order: accounts about this house first, then ones about the whole operator; each newest first
+for field, val, text in sorted(COMMENTS.get("items", []), key=lambda it: (it[0] == "op", -newest_year(it[2]))):
     for d in dorms:
         if d.get(field, "").startswith(val) and text not in d["other"]:
             d["other"].append(text)
@@ -152,17 +162,17 @@ dorms.sort(key=lambda d: (d["apply"]["date"], d["op"], d.get("campus", 999)))
 
 offmap = [
     {"name": "JUWO flat network", "url": "https://www.juwo.ch", "note": "about 2,800 rooms in ordinary rented flats across the city; age 16–28, low income"},
-    {"name": "wfs – Wohnräume für Studierende", "url": "https://wfss.ch", "note": "private; student houses and flat-shares in Zurich and the agglomeration"},
-    {"name": "DACHLADE", "url": "https://www.dachlade.ch", "note": "youth housing association in Winterthur, flats in several places"},
-    {"name": "Wohnen für Hilfe (Pro Senectute Kanton Zürich)", "url": "https://pszh.ch", "note": "a room in an older person's home; rent paid partly in help around the house; contact wfh@pszh.ch"},
-    {"name": "Student flats in the city's care centres", "url": "https://www.stadt-zuerich.ch/gesundheitszentren/de/wohnen-im-alter.html", "note": "five Gesundheitszentren für das Alter; e.g. Rebwies: 3-person WG, CHF 700 each, paid as neighbourly help"},
-    {"name": "Projekt Interim", "url": "https://www.projektinterim.ch", "note": "cheap temporary rooms in buildings awaiting renovation"},
+    {"name": "wfs – Wohnräume für Studierende", "url": "https://wfss.ch", "note": "private, since 2005; flats and rooms in Zurich and the agglomeration for students and PhDs; bed, desk and linen on request; rents not published"},
+    {"name": "DACHLADE", "url": "https://www.dachlade.ch", "note": "youth housing association in Winterthur; age 18–26 in training or study, income up to CHF 30,000/year; rooms about CHF 530–690 incl. CHF 90 service fee; apply online; 3 months' notice (Dec 2026)"},
+    {"name": "Wohnen für Hilfe (Pro Senectute Kanton Zürich)", "url": "https://pszh.ch", "note": "a room in an older person's home in the canton; no rent, help around the house agreed instead; student questionnaire, then personal matching; contact wfh@pszh.ch"},
+    {"name": "Student flats in the city's care centres", "url": "https://www.stadt-zuerich.ch/gesundheitszentren/de/wohnen-im-alter.html", "note": "Gesundheitszentren für das Alter; e.g. Rebwies: 3-person WG, CHF 700 each, paid as neighbourly help; ask on +41 44 412 11 55 or at the houses"},
+    {"name": "Projekt Interim", "url": "https://www.projektinterim.ch", "note": "cheap temporary flats in buildings awaiting renovation, with fixed end dates (listings ran to spring 2027 in Dec 2026); online request form"},
     {"name": "Intermezzo", "url": "https://www.intermezzo.ch", "note": "furnished interim flat-shares"},
-    {"name": "A/NTERIM", "url": "https://anterim.com", "note": "furnished rooms in interim-use buildings, 5+ months"},
+    {"name": "A/NTERIM", "url": "https://anterim.com", "note": "furnished rooms, studios and flat-shares in interim-use buildings, 5+ months; from about CHF 800–1,350/month; booked online (Dec 2026)"},
     {"name": "Room Estate", "url": "https://roomestate.ch", "note": "managed co-living flats in several districts"},
-    {"name": "Apartment24 / WG-Zimmer in Zürich", "url": "https://www.apartment24.ch", "note": "furnished rooms in shared flats, several towns"},
-    {"name": "bavivi", "url": "https://www.bavivi.com", "note": "furnishes ordinary flats as WGs; single rooms advertised on flatfox"},
-    {"name": "ariv Apartments (Cham, Zug)", "url": "https://www.ariv.ch", "note": "boutique serviced apartments with co-working and shared kitchen; nights to months; hotel prices"},
+    {"name": "Apartment24 / WG-Zimmer in Zürich", "url": "https://www.apartment24.ch", "note": "furnished rooms in shared flats, several towns; no debt extract or salary proof needed, address registration possible; a Zurich room listed at CHF 1,200/month (Dec 2026)"},
+    {"name": "bavivi", "url": "https://www.bavivi.com", "note": "furnishes ordinary flats as WGs on flexible leases; single rooms advertised on flatfox; its own example: CHF 1,500 + CHF 100 utilities"},
+    {"name": "ariv Apartments (Cham, Zug)", "url": "https://www.ariv.ch", "note": "boutique serviced rooms by Lake Zug with co-working, gym and shared kitchen; one night to a few months, booked online; hotel prices"},
     {"name": "Blueground", "url": "https://www.theblueground.com", "note": "furnished apartments, not student-priced"},
     {"name": "VISIONAPARTMENTS", "url": "https://www.visionapartments.com", "note": "serviced apartments, not student-priced"},
     {"name": "LivingTown", "url": "https://livingtown.ch", "note": "serviced micro-lofts, about CHF 3,000+/month"},

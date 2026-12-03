@@ -28,7 +28,7 @@ The live page is built from the `gh-pages` branch. Run `python tools/bump_versio
 
 Code: `index.html` (layout), `css/style.css` (grouped by component; colours are variables at the top), `js/` (`main.js` wiring and state, `legend.js` legend filters, area picker and search, `map.js` map, markers and clustering, `panel.js` detail panel, one render function per section, `data.js` loading). The old single-file version is on the `single-file-v1` branch.
 
-Optional dorm fields: `apply` (`{date, text}`: estimated best time to apply; the build script sorts Zurich by it) and `bath` / `kitchen` on a room type (who shares them, e.g. `"own"`, `"shared by 4"`).
+Optional dorm fields: `desc` (the short description under the connection), `facts` (official facts: provider pages, university lists, press, ads; shown as "More facts"), `other` (first-hand accounts from students and residents only; shown as "Elsewhere", the house's own accounts first, then operator-wide ones, each newest first), `apply` (`{date, text}`: estimated best time to apply; the build script sorts Zurich by it) and `bath` / `kitchen` on a room type (who shares them, e.g. `"own"`, `"shared by 4"`).
 
 ---
 

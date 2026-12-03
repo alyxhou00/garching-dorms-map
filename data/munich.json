@@ -219,7 +219,7 @@
       ],
       "rent": "€385.90–403.90 warm · room in a WG",
       "wait": "≈ 3 semesters",
-      "note": "Max. 4 semesters on a Master's, 7 on a Bachelor's. Deposit is 3× base rent. In-house pub.",
+      "desc": "Max. 4 semesters on a Master's, 7 on a Bachelor's. Deposit is 3× base rent. In-house pub.",
       "rooms": [
         {
           "kind": "wg",
@@ -247,6 +247,7 @@
           "name": "Jochbergweg 7"
         }
       ],
+      "facts": [],
       "other": [],
       "rev": {
         "good": [],
@@ -271,7 +272,7 @@
       ],
       "rent": "€340.00–369.90 warm · 2-person WG, Teilapartment, Einzelapartment",
       "wait": "≈ 4–5 semesters",
-      "note": "Glass outer walls, access by outdoor walkway. Max. 4 semesters on a Master's. Deposit is 3× base rent.",
+      "desc": "Glass outer walls, access by outdoor walkway. Max. 4 semesters on a Master's. Deposit is 3× base rent.",
       "rooms": [
         {
           "kind": "studio",
@@ -322,6 +323,7 @@
           "name": "Enzianstraße 3"
         }
       ],
+      "facts": [],
       "other": [],
       "rev": {
         "good": [
@@ -353,7 +355,7 @@
       "when": "Deadline 30 May for the winter semester",
       "rent": "from €547 · 20.6–24 m² apartment",
       "wait": "No queue. Chosen or not, each semester",
-      "note": "Home address must be outside MVV zones M–4. Enrolment in Munich needed at move-in. Stay 1–6 semesters.",
+      "desc": "Home address must be outside MVV zones M–4. Enrolment in Munich needed at move-in. Stay 1–6 semesters.",
       "rooms": [
         {
           "kind": "studio",
@@ -392,11 +394,12 @@
           "name": "Enzianstraße 7"
         }
       ],
-      "other": [
+      "facts": [
         "Residents run their own house app and wiki (Google Play, HHG wiki)",
         "Mix of students, PhDs and university staff (ESWM)",
         "The application form expects residents to take on responsibility in the community (ESWM form)"
       ],
+      "other": [],
       "rev": {
         "good": [
           "Strong community: bar nights, tutor events, movie nights",
@@ -427,7 +430,7 @@
       "when": "Any time, no deadline",
       "rent": "On request only (website) · minimum 3 semesters",
       "wait": "No list published; flats are let when free",
-      "note": "82 flats: 69 one-room apartments and 13 two-room flats for a 2-person WG. Let only to students, assistants, PhD students and university staff. Party room, underground parking.",
+      "desc": "82 flats: 69 one-room apartments and 13 two-room flats for a 2-person WG. Let only to students, assistants, PhD students and university staff. Party room, underground parking.",
       "rooms": [
         {
           "kind": "studio",
@@ -445,8 +448,10 @@
         "station": "Garching"
       },
       "campus": 9,
+      "facts": [
+        "Website: 1-room apartments ≈ 21 m² with bath and balcony; 2-person WGs ≈ 50 m² with shared kitchen-living room; rent on request, minimum 3 semesters (studentenhaus-domino.de)"
+      ],
       "other": [
-        "Website: 1-room apartments ≈ 21 m² with bath and balcony; 2-person WGs ≈ 50 m² with shared kitchen-living room; rent on request, minimum 3 semesters (studentenhaus-domino.de)",
         "A resident subletting in 2020: bright room with balcony, TUM visible from the window, park nearby, grilling on the balcony (WG-Gesucht)"
       ],
       "rev": {
@@ -478,7 +483,7 @@
       "when": "Any time, no deadline",
       "rent": "from €940 all-in · ≈ 22–48 m²",
       "wait": "No waiting list published; flats are let when free",
-      "note": "Run by Jost Verwaltung (same as GLC). For students, PhD students, lecturers and trainees. Rent includes heating, water, internet; electricity is not in the all-in list.",
+      "desc": "Run by Jost Verwaltung (same as GLC). For students, PhD students, lecturers and trainees. Rent includes heating, water, internet; electricity is not in the all-in list.",
       "rooms": [
         {
           "kind": "studio",
@@ -527,6 +532,7 @@
           "note": "Freisinger Landstraße 47a"
         }
       ],
+      "facts": [],
       "other": [
         "Two reviews from 2012: modern, almost always fully rented, residents play football and grill together (yopi.de, very old)"
       ],
@@ -563,7 +569,7 @@
       "when": "Any time, no deadline",
       "rent": "€1,220 all-in",
       "wait": "No waiting list published; flats are let when free",
-      "note": "Run by Jost Verwaltung (same as SLC). Cinema room, library, panorama sauna, roof terrace. Electricity is not in the all-in list; reviews mention extra power bills.",
+      "desc": "Run by Jost Verwaltung (same as SLC). Cinema room, library, panorama sauna, roof terrace. Electricity is not in the all-in list; reviews mention extra power bills.",
       "rooms": [
         {
           "kind": "studio",
@@ -576,6 +582,7 @@
         "station": "Garching"
       },
       "campus": 13,
+      "facts": [],
       "other": [
         "A resident subletting: supermarket, drugstore and pharmacy in the complex; U-Bahn and town centre 5 min away (WG-Gesucht)"
       ],
@@ -613,7 +620,7 @@
       "when": "Any time; the AWO says join early",
       "rent": "€349.50 incl. utilities, power and heating (internet extra) · deposit €540",
       "wait": "At least 1.5 years (AWO)",
-      "note": "Built 2012 by the AWO, a social welfare association; also called 'Studentenwohnheim Fröttmaning'. Rules: enrolled at a university in the Studierendenwerk's area, income not above the BAföG maximum, parents living outside the MVV area, apply before your 30th birthday.",
+      "desc": "Built 2012 by the AWO, a social welfare association; also called 'Studentenwohnheim Fröttmaning'. Rules: enrolled at a university in the Studierendenwerk's area, income not above the BAföG maximum, parents living outside the MVV area, apply before your 30th birthday.",
       "rooms": [
         {
           "kind": "studio",
@@ -648,9 +655,11 @@
         }
       ],
       "partsLabel": "What's inside",
-      "other": [
+      "facts": [
         "AWO website: rent €349.50, deposit €540, 'a very long waiting list', at least 1.5 years (awo-muenchen.de)",
-        "AWO: rooftop terraces with views of the Allianz Arena and the Alps; student pub in the house (awo-muenchen.de)",
+        "AWO: rooftop terraces with views of the Allianz Arena and the Alps; student pub in the house (awo-muenchen.de)"
+      ],
+      "other": [
         "Residents subletting: 20 m² single apartment for €550 incl. Wi-Fi, power and heating; WG rooms with own bath and balcony (WG-Gesucht)"
       ],
       "rev": {
@@ -678,7 +687,7 @@
       ],
       "rent": "€362.80–416.80 warm · Einzelapartment (2er-WG rooms €335.90 / €380.90)",
       "wait": "≈ 2–3 semesters",
-      "note": "Almost only studio apartments. Max. 4 semesters on a Master's. Deposit is 3× base rent.",
+      "desc": "Almost only studio apartments. Max. 4 semesters on a Master's. Deposit is 3× base rent.",
       "rooms": [
         {
           "kind": "studio",
@@ -722,7 +731,8 @@
           "note": "includes 19 larger flats"
         }
       ],
-      "other": ["STWM: residents can choose to join community life or keep to themselves (STWM)"],
+      "facts": ["STWM: residents can choose to join community life or keep to themselves (STWM)"],
+      "other": [],
       "rev": {
         "good": [],
         "bad": [],
@@ -748,7 +758,7 @@
       "when": "Deadline 30 May for the winter semester",
       "rent": "€459–479 · ≈ 15 m² room with own shower and WC",
       "wait": "No queue. Chosen or not, each semester",
-      "note": "127 single rooms, 3 double rooms (€686), 12 shared kitchens. Same ESWM rules as HHG: home address outside MVV zones M–4, stay 1–6 semesters.",
+      "desc": "127 single rooms, 3 double rooms (€686), 12 shared kitchens. Same ESWM rules as HHG: home address outside MVV zones M–4, stay 1–6 semesters.",
       "rooms": [
         {
           "kind": "part",
@@ -762,6 +772,7 @@
         "station": "Kieferngarten"
       },
       "campus": 16,
+      "facts": [],
       "other": [],
       "rev": {
         "good": [
@@ -790,7 +801,7 @@
       ],
       "rent": "€471.90–538.30 warm · Einzelapartment",
       "wait": "≈ 2–3 semesters",
-      "note": "Rented by STWM. No lift. Bus 181 to U6 Kieferngarten.",
+      "desc": "Rented by STWM. No lift. Bus 181 to U6 Kieferngarten.",
       "rooms": [
         {
           "kind": "studio",
@@ -822,9 +833,11 @@
         "station": "Freimann"
       },
       "campus": 26,
-      "other": [
-        "Residents subletting (2023): 16 m² apartment, common room on every floor, bus stop almost at the door (WG-Gesucht)",
+      "facts": [
         "The house brochure describes a resident-run bar, a study room and a Facebook group (jww19.de brochure)"
+      ],
+      "other": [
+        "Residents subletting (2023): 16 m² apartment, common room on every floor, bus stop almost at the door (WG-Gesucht)"
       ],
       "rev": {
         "good": ["Quiet and clean", "Lidl nearby", "Bus 181 to Studentenstadt"],
@@ -855,7 +868,7 @@
       "when": "Any time; earlier requests win",
       "rent": "from €660 warm (≈ 20 m²) to €790 (roof terrace) · double €1,186",
       "wait": "No list: the order requests arrive in decides",
-      "note": "422 apartments run by Grammer Immobilien. Students and trainees only; you need an enrolment certificate, liability insurance and ID. Deposit from €1,626.",
+      "desc": "422 apartments run by Grammer Immobilien. Students and trainees only; you need an enrolment certificate, liability insurance and ID. Deposit from €1,626.",
       "rooms": [
         {
           "kind": "studio",
@@ -886,8 +899,10 @@
         "station": "Freimann"
       },
       "campus": 25,
+      "facts": [
+        "Landlord website: 5 types from €660 (20 m²) to €1,186 (40 m² double); 'the order of receipt will be decisive' (wohnen-in-bayern.com)"
+      ],
       "other": [
-        "Landlord website: 5 types from €660 (20 m²) to €1,186 (40 m² double); 'the order of receipt will be decisive' (wohnen-in-bayern.com)",
         "A resident subletting in 2026: own bathroom, terrace and kitchenette; free study rooms, bike cellar and washers; quiet atmosphere (WG-Gesucht)"
       ],
       "rev": {
@@ -924,7 +939,7 @@
       "when": "Any time; earlier requests win",
       "rent": "from €657 warm (≈ 19 m²), €713 with balcony · double €1,200",
       "wait": "No list: the order requests arrive in decides",
-      "note": "482 apartments built 2015, run by Grammer Immobilien (same as Unity Alpha). Students and trainees only. Deposit from €1,700. Kitchenette with hob and fridge, no oven.",
+      "desc": "482 apartments built 2015, run by Grammer Immobilien (same as Unity Alpha). Students and trainees only. Deposit from €1,700. Kitchenette with hob and fridge, no oven.",
       "rooms": [
         {
           "kind": "studio",
@@ -967,10 +982,11 @@
           "name": "Freisinger Landstraße 90"
         }
       ],
-      "other": [
+      "facts": [
         "Landlord website: from €657 (19 m²), €713 with balcony, €1,200 double; first come, first served (wohnen-in-bayern.com)",
         "A listing describes 482 furnished apartments of 19–45 m², most with balcony, loggia or roof deck, near the Isar and the Englischer Garten; rent covers all costs (WG-Gesucht)"
       ],
+      "other": [],
       "rev": {
         "good": [
           "Next to the Isar meadows and woods",
@@ -1004,7 +1020,7 @@
       "when": "Any time, no deadline on the website",
       "rent": "€660 all-in · 20–21 m² studio",
       "wait": "Not stated on the website; office open Mon–Fri mornings (Tue until 16:00)",
-      "note": "New building of the Evangelischer Waisenhausverein, same association as Spengelhof. Deposit €940. Same rules: up to 12 semesters, €150 fee if you leave within 6 months.",
+      "desc": "New building of the Evangelischer Waisenhausverein, same association as Spengelhof. Deposit €940. Same rules: up to 12 semesters, €150 fee if you leave within 6 months.",
       "rooms": [
         {
           "kind": "studio",
@@ -1036,9 +1052,10 @@
         "station": "Freimann"
       },
       "campus": 34,
-      "other": [
+      "facts": [
         "Association website: 117 furnished studios with kitchenette and small shower room, plus a shared kitchen and common room on every floor; beach volleyball, laundry café (ewv-muenchen.de)"
       ],
+      "other": [],
       "rev": {
         "good": ["Calm area, good for students", "Clean, spacious, functional studios"],
         "bad": ["A bit far from the bus stop"],
@@ -1064,7 +1081,7 @@
       "when": "Any time, no deadline on the website",
       "rent": "€440 all-in · single room in a WG (double rooms from €650)",
       "wait": "Not stated on the website; office open Mon–Fri mornings (Tue until 16:00)",
-      "note": "Same association as Helmut-Kamm-Haus. Deposit €600. Stay up to 12 semesters; contracts run to the end of each semester. €150 fee if you leave within 6 months.",
+      "desc": "Same association as Helmut-Kamm-Haus. Deposit €600. Stay up to 12 semesters; contracts run to the end of each semester. €150 fee if you leave within 6 months.",
       "rooms": [
         {
           "kind": "wg",
@@ -1100,9 +1117,10 @@
         "station": "Freimann"
       },
       "campus": 31,
-      "other": [
+      "facts": [
         "Association website: 46 single and 3 double rooms on 8 floors, WGs of 5–8 with shared kitchen and bathrooms, one common room per floor, study and music rooms (ewv-muenchen.de)"
       ],
+      "other": [],
       "rev": {
         "good": ["Residents are glad to have a place", "Nicely redesigned outdoor area"],
         "bad": [],
@@ -1128,7 +1146,7 @@
       "when": "Any time; availability 'on request'",
       "rent": "≈ €1,003 (base from €840 + €163 heating, water, power) · ≈ 20 m² studio",
       "wait": "No list published; the website asks you to enquire",
-      "note": "76 furnished flats: studios, 2-person WGs and larger 'comfort' flats. Non-smokers, no pets. In a WG the main tenant signs and pays the whole deposit.",
+      "desc": "76 furnished flats: studios, 2-person WGs and larger 'comfort' flats. Non-smokers, no pets. In a WG the main tenant signs and pays the whole deposit.",
       "rooms": [
         {
           "kind": "studio",
@@ -1146,9 +1164,10 @@
         "station": "Freimann"
       },
       "campus": 19,
-      "other": [
+      "facts": [
         "Website: 20 m² studio from €840 + €163 costs, minimum 24 months, non-smokers (np3-muenchen.de)"
       ],
+      "other": [],
       "rev": {
         "good": [
           "2 minutes to U6 Freimann but you don't hear it; quiet street next to a cemetery",
@@ -1183,7 +1202,7 @@
       "when": "Whenever an owner advertises",
       "rent": "Set by each owner · older ads asked €595–650 for 19–21 m²",
       "wait": "No list",
-      "note": "Built 2020. City rules allow letting only to students and trainees for the length of their studies. Ads usually ask for at least 12 months.",
+      "desc": "Built 2020. City rules allow letting only to students and trainees for the length of their studies. Ads usually ask for at least 12 months.",
       "rooms": [
         {
           "kind": "studio",
@@ -1198,9 +1217,10 @@
       },
       "walkAlt": "Or bus 181 from Floriansmühlstraße to Studentenstadt (3 min).",
       "campus": 22,
-      "other": [
+      "facts": [
         "The building's flats were sold to investors as single units by the developer, so each one is let by its owner (sale listings on mapio.net)"
       ],
+      "other": [],
       "rev": {
         "good": ["New building with common rooms"],
         "bad": [
@@ -1230,7 +1250,7 @@
       "when": "No published deadline",
       "rent": "€815–920 all-in · ≈ 20 m² apartment (by balcony/terrace)",
       "wait": "Not stated on the website; ask by phone or the contact form",
-      "note": "Run by KüSt Invest II GmbH, built 2013. For students, trainees and interns. Deposit €1,935–2,250. Net rent rises 2.5% a year. Very close to U6 Freimann.",
+      "desc": "Run by KüSt Invest II GmbH, built 2013. For students, trainees and interns. Deposit €1,935–2,250. Net rent rises 2.5% a year. Very close to U6 Freimann.",
       "rooms": [
         {
           "kind": "studio",
@@ -1267,10 +1287,11 @@
         }
       ],
       "partsLabel": "Apartment types",
-      "other": [
+      "facts": [
         "Website: all-inclusive rent (heating, power, 60 Mbit/s Wi-Fi); stay until you finish your studies; subletting allowed for up to 12 months; deposit returned about 6 weeks after moving out (studentenwohnheim-schwabing.com)",
         "Party room with table football and darts, barbecue area, fitness room, own solar panels; supervisor on site weekdays 8–15 (studentenwohnheim-schwabing.com)"
       ],
+      "other": [],
       "rev": {
         "good": [
           "Quiet; very close to the U-Bahn",
@@ -1298,7 +1319,7 @@
       ],
       "rent": "€283.20–480.70 warm · room in a WG (apartments €401.10–505.50)",
       "wait": "≈ 3–4 semesters",
-      "note": "Germany's largest student housing complex, next to the Englischer Garten. Many houses are empty while being renovated.",
+      "desc": "Germany's largest student housing complex, next to the Englischer Garten. Many houses are empty while being renovated.",
       "rooms": [
         {
           "kind": "wg",
@@ -1362,10 +1383,12 @@
           "note": "multi-purpose hall, reopened 2025 after renovation"
         }
       ],
-      "other": [
+      "facts": [
         "Houses 9 and 12 are being renovated by BayernHeim: 1,025 apartments, finished 2027–2028 (Bavarian government, Apr 2026)",
         "Goldbeck was hired in Nov 2026 to renovate houses 10 and 13 (konii.de)",
-        "STWM has been doing urgent repairs in the Altstadt (kitchens, showers, common rooms) since Feb 2026 (STWM)",
+        "STWM has been doing urgent repairs in the Altstadt (kitchens, showers, common rooms) since Feb 2026 (STWM)"
+      ],
+      "other": [
         "A University of Tokyo exchange student (LMU, 2019/20) lived a year in Hans-Seidel-Haus ('Grünhaus'): single room; everything is run by students: a kiosk (open one hour a day), gym, music room, the café Brotladen, a common room with beer on a tab, a library and parties. How lively the common rooms are depends on the house and floor."
       ],
       "rev": {
@@ -1399,7 +1422,7 @@
       ],
       "rent": "€429.80–447.30 warm · Einzelapartment (WG rooms €436.10–461.10)",
       "wait": "≈ 4 semesters",
-      "note": "Rented by STWM. U6 Alte Heide or Studentenstadt.",
+      "desc": "Rented by STWM. U6 Alte Heide or Studentenstadt.",
       "rooms": [
         {
           "kind": "studio",
@@ -1434,6 +1457,7 @@
         "station": "Alte Heide"
       },
       "campus": 26,
+      "facts": [],
       "other": [],
       "rev": {
         "good": ["Modern and clean; good value for Munich", "Good common-room parties"],
@@ -1464,7 +1488,7 @@
       "when": "15 May – 30 June (winter) · 1 Dec – 31 Jan (summer)",
       "rent": "€339 (washbasin only) or €426 (own bath) · deposit €600 / €760",
       "wait": "No waiting list: apply again each semester",
-      "note": "170 rooms, international dorm run by the archdiocese. Income limit: BAföG maximum + 30% (currently €1,289 a month). They send no receipts or rejections; results by mid/late July (winter) or February (summer).",
+      "desc": "170 rooms, international dorm run by the archdiocese. Income limit: BAföG maximum + 30% (currently €1,289 a month). They send no receipts or rejections; results by mid/late July (winter) or February (summer).",
       "rooms": [
         {
           "kind": "room",
@@ -1482,10 +1506,11 @@
         "station": "Nordfriedhof"
       },
       "campus": 24,
-      "other": [
+      "facts": [
         "House page: online application 15 May–30 June / 1 Dec–31 Jan; €339 or €426; income ≤ €1,289 (erzbistum-muenchen.de)",
         "LMU list (Aug 2026): 127 rooms with washbasin and corridor shower/WC for €329, 38 with own shower/WC for €413, 5 wheelchair-accessible rooms (LMU). An older archdiocese list still says 103 rooms for €217–300."
       ],
+      "other": [],
       "rev": {
         "good": [],
         "bad": [],
@@ -1509,7 +1534,7 @@
       ],
       "rent": "€350.00–465.10 warm · room in a WG (apartments €362.90–418.30)",
       "wait": "≈ 4 semesters",
-      "note": "U6 Dietlindenstraße. Known for its parties.",
+      "desc": "U6 Dietlindenstraße. Known for its parties.",
       "rooms": [
         {
           "kind": "wg",
@@ -1535,6 +1560,7 @@
           "note": "several houses around a shared atrium; WG rooms and single apartments"
         }
       ],
+      "facts": [],
       "other": [],
       "rev": {
         "good": [
@@ -1569,7 +1595,7 @@
       "when": "Any time; move-in on 1 Oct or 1 Apr",
       "rent": "€200–305 warm · room (house website, last updated 2018)",
       "wait": "Not stated; the first semester is a trial",
-      "note": "Run by an association; for male students only, per LMU's list. Near U3/U6 Münchner Freiheit and Giselastraße.",
+      "desc": "Run by an association; for male students only, per LMU's list. Near U3/U6 Münchner Freiheit and Giselastraße.",
       "rooms": [
         {
           "kind": "room",
@@ -1583,11 +1609,12 @@
         "station": "Münchner Freiheit"
       },
       "campus": 32,
-      "other": [
+      "facts": [
         "House website: application evening after a first check; rooms let from 1 Oct and 1 Apr; one trial semester, then yearly extensions (deutsche-burse.de)",
         "House website: rooms of 10–20 m² with a washbasin; showers, WCs and a new kitchen on every floor; first contract 6 months, then extendable (deutsche-burse.de)",
         "LMU's list of dorms (Aug 2026) puts it under 'only for male students' (LMU)"
       ],
+      "other": [],
       "rev": {
         "good": [
           "Cheap for such a central location",
@@ -1617,7 +1644,7 @@
       "when": "Must arrive by 15 July (winter) / 15 January (summer)",
       "rent": "€389–571 (cold €234–416 + €155 costs) + own electricity",
       "wait": "Chosen each semester; no carry-over list",
-      "note": "120 places, mixed dorm, reopened 2023 after renovation. Students on BAföG or with little money are preferred; 20% of rooms for international students (max. 3 per country). Residents' speakers pre-select, then the management decides.",
+      "desc": "120 places, mixed dorm, reopened 2023 after renovation. Students on BAföG or with little money are preferred; 20% of rooms for international students (max. 3 per country). Residents' speakers pre-select, then the management decides.",
       "rooms": [
         {
           "kind": "room",
@@ -1631,10 +1658,11 @@
         "station": "Münchner Freiheit"
       },
       "campus": 33,
-      "other": [
+      "facts": [
         "House website: postal applications only; deadlines 15 July and 15 January; rooms 8.5–12 m² with washbasin, showers and kitchens on each floor (prm-heim.de)",
         "LMU's list of dorms (Aug 2026): 91 rooms, €184–276 (LMU)"
       ],
+      "other": [],
       "rev": {
         "good": ["Freshly renovated; quiet, pleasant area", "Nice people, relaxed atmosphere (older reviews)"],
         "bad": [
@@ -1662,7 +1690,7 @@
       ],
       "rent": "€378.10–390.30 warm · room in a 3–5er WG (Teilapartment €378.40–420.30)",
       "wait": "≈ 1–2 semesters",
-      "note": "Shortest STWM wait around here. U2 Dülferstraße; Garching needs a change of line.",
+      "desc": "Shortest STWM wait around here. U2 Dülferstraße; Garching needs a change of line.",
       "rooms": [
         {
           "kind": "wg",
@@ -1715,6 +1743,7 @@
           "note": "Felsennelkenanger 7, 9, 11 … 21; family flats on the ground floor, WGs higher up; open corridors at no. 21"
         }
       ],
+      "facts": [],
       "other": [],
       "rev": {
         "good": [
@@ -1749,7 +1778,7 @@
       "when": "Any time; fully booked right now",
       "rent": "€765 (21 m²) – €1,155 (43 m²) incl. all costs · 7 types",
       "wait": "Fully booked at the moment (website)",
-      "note": "118 apartments, built 2010. For students, trainees, interns and PhD students. You need proof of studies, liability insurance and a co-signer living in Germany. Lounge bar, 3 seminar rooms, gym.",
+      "desc": "118 apartments, built 2010. For students, trainees, interns and PhD students. You need proof of studies, liability insurance and a co-signer living in Germany. Lounge bar, 3 seminar rooms, gym.",
       "rooms": [
         {
           "kind": "studio",
@@ -1781,9 +1810,10 @@
         "station": "Nordfriedhof"
       },
       "campus": 38,
-      "other": [
+      "facts": [
         "Uni Apart website: 7 types from Studio SI/SA (21 m², €765) to Sky Suite (43 m², €1,155), all with fitted kitchen with oven and own bath (uniapart.de)"
       ],
+      "other": [],
       "rev": {
         "good": [
           "Large furnished apartments (Studio L) with own bath; many stay for years",
@@ -1817,7 +1847,7 @@
       "when": "Any time; fully booked right now",
       "rent": "Not listed while fully booked (Zwillingstr. costs €765–1,155)",
       "wait": "Fully booked (website); one review mentions about a year",
-      "note": "74 apartments of 20–32 m², built 2004, same company as Zwillingstraße and same rules. Bus stop at the door, lounge, garden.",
+      "desc": "74 apartments of 20–32 m², built 2004, same company as Zwillingstraße and same rules. Bus stop at the door, lounge, garden.",
       "rooms": [
         {
           "kind": "studio",
@@ -1844,9 +1874,10 @@
         "station": "Dietlindenstraße"
       },
       "campus": 34,
-      "other": [
+      "facts": [
         "Uni Apart website: 74 apartments of 20–32 m², currently fully booked (uniapart.de)"
       ],
+      "other": [],
       "rev": {
         "good": [
           "Bus stop at the door; supermarkets around the corner",
@@ -1877,7 +1908,7 @@
       ],
       "rent": "€391.10–487.10 warm · Einzelapartment (2er-WG rooms €441.15 / €489.85)",
       "wait": "≈ 4–5 semesters (WG rooms 1–2)",
-      "note": "Former 1972 Olympic Village, U3 Olympiazentrum. The largest STWM complex after Studentenstadt.",
+      "desc": "Former 1972 Olympic Village, U3 Olympiazentrum. The largest STWM complex after Studentenstadt.",
       "rooms": [
         {
           "kind": "studio",
@@ -1928,6 +1959,7 @@
           "lat": 48.17995
         }
       ],
+      "facts": [],
       "other": [
         "Exchange students' favourite (University of Tokyo LMU reports 2019–2025, Tokyo Tech 2018/19 and 2022/23, UQ, LMU blog 2024): every room is private with its own kitchen and bathroom; you get either a high-rise apartment or a two-storey bungalow with balcony (assigned, not chosen; the apartments are said to be roomier). Quiet, with student-run bars and parties; supermarket, bakery and shops inside the village; U3 Olympiazentrum a few minutes away, LMU main building 10–15 min. No air conditioning; bring or buy kitchen gear. Rent paid about €350–370 a month (2019–2024). Far from Garching: about 40 min to the informatics campus."
       ],
@@ -1964,7 +1996,7 @@
       "when": "Any time, no deadline",
       "rent": "≈ €420 all-in · deposit ≈ €840 (application leaflet)",
       "wait": "A committee decides; then a waiting list (always full)",
-      "note": "84 residents near the Olympiapark, self-run with a house bar. Only students of Munich's public universities; the house expects political interest and help with running the dorm.",
+      "desc": "84 residents near the Olympiapark, self-run with a house bar. Only students of Munich's public universities; the house expects political interest and help with running the dorm.",
       "rooms": [
         {
           "kind": "studio",
@@ -1996,10 +2028,11 @@
         "station": "Dietlindenstraße"
       },
       "campus": 40,
-      "other": [
+      "facts": [
         "House leaflet: committee of residents and the head decides; accepted applicants wait on a list; first contract 12 months on trial, then 2 more years (marchionini.net)",
         "House website: hexagonal 20 m² rooms with own bath and kitchenette, fully furnished; roof terrace, bar, kitchen and workshop (marchionini.net)"
       ],
+      "other": [],
       "rev": {
         "good": ["Great community; several call it the best dorm in Munich", "Popular house bar"],
         "bad": ["Hexagonal rooms look striking but are hard to furnish"],
@@ -2025,7 +2058,7 @@
       "when": "Any time, while flats are free",
       "rent": "€830 all-in (Apian 1, ≈ 20 m²) or €950 (Apian 2, ≈ 24 m²) · incl. €230 costs",
       "wait": "No list: flats are let while any are free",
-      "note": "Two private houses in Unterföhring, across the Isar from the U6 (bus 233 to Studentenstadt). Apian 1 is for students only; Apian 2 also takes nursing and social-care staff. The town owns 17 flats in Apian 2 (house B) and lets them itself for €450 + costs.",
+      "desc": "Two private houses in Unterföhring, across the Isar from the U6 (bus 233 to Studentenstadt). Apian 1 is for students only; Apian 2 also takes nursing and social-care staff. The town owns 17 flats in Apian 2 (house B) and lets them itself for €450 + costs.",
       "rooms": [
         {
           "kind": "studio",
@@ -2070,10 +2103,11 @@
           "note": "17 furnished flats of 23.7 m² for €450 + heating and costs; students, trainees, town staff and social jobs; max. 8 years; town hall allocates in rounds"
         }
       ],
-      "other": [
+      "facts": [
         "Unterföhring town paper (Apr 2026): the town bought 17 flats in Apian 2 house B and lets them for €450 + costs; written applications to the town hall, decided by the housing committee (unterfoehring.de)",
         "Operator website: let 'at any time, while stocks last'; furnished, kitchenette with ceramic hob and fridge, own bath with daylight; security service and video surveillance (apian-aparthaus.de)"
       ],
+      "other": [],
       "rev": {
         "good": [],
         "bad": [
@@ -2103,7 +2137,7 @@
       ],
       "rent": "€399.50–420.40 warm · room in a WG (bath shared by two €431.30–438.20; own bath €445.30)",
       "wait": "≈ 1 semester",
-      "note": "171 places next to the regatta lake, opened 1997, first meant for vet students. S1 Oberschleißheim for Munich; bus 292 for Garching. Max. 7 semesters on a Bachelor's, 4 on a Master's. Deposit is 3× base rent.",
+      "desc": "171 places next to the regatta lake, opened 1997, first meant for vet students. S1 Oberschleißheim for Munich; bus 292 for Garching. Max. 7 semesters on a Bachelor's, 4 on a Master's. Deposit is 3× base rent.",
       "rooms": [
         {
           "kind": "wg",
@@ -2144,10 +2178,11 @@
         "station": "Garching-Hochbrück"
       },
       "campus": 37,
-      "other": [
+      "facts": [
         "STWM: Munich, Garching and Weihenstephan are each about 25 min away by public transport; communal kitchens and a common room (studierendenwerk-muenchen-oberbayern.de)",
         "DAAD hall finder: 171 furnished places; single rooms share shower, WC and kitchen in their group (daad.de)"
       ],
+      "other": [],
       "rev": {
         "good": [
           "Friendly people; good for studying and for parties",
@@ -2177,7 +2212,7 @@
       "when": "Whenever a flat is advertised",
       "rent": "≈ €660–830 cold for 18–25.5 m² (ads), plus utilities · one WG-Gesucht ad: €817 for 19 m²",
       "wait": "No list: flats are let as they come free",
-      "note": "New building by Baugeschäft Mayr (MAYRBAU), finished 2025: 85 furnished flats of 20–35 m², half reserved for students. Bus 690 or X660 from the door reaches Garching-Forschungszentrum in 4–5 min.",
+      "desc": "New building by Baugeschäft Mayr (MAYRBAU), finished 2025: 85 furnished flats of 20–35 m², half reserved for students. Bus 690 or X660 from the door reaches Garching-Forschungszentrum in 4–5 min.",
       "rooms": [
         {
           "kind": "studio",
@@ -2204,10 +2239,11 @@
         "station": "Garching-Forschungszentrum"
       },
       "campus": 5,
-      "other": [
+      "facts": [
         "Eching town press release (Jul 2025): 85 furnished units, 50% for student housing; common room, free laundry, cellar for each flat, about 60 underground parking spaces; KfW 40 Plus with groundwater heat pump and solar (eching.de)",
         "Letting ads: student flats only for students; kitchenette with combi microwave, ceramic hob and fridge, shower and WC; some ground-floor flats with a terrace (immowelt.de)"
       ],
+      "other": [],
       "rev": {
         "good": [],
         "bad": [

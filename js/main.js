@@ -2,7 +2,8 @@
 import { $, el } from "./util.js";
 import { loadCities, loadCity } from "./data.js";
 import { createMap, showCity, fitDorms } from "./map.js";
-import { buildLegend, setupFold, setupSearch } from "./legend.js";
+import { buildLegend, setupFold, setupSearch, showStudent } from "./legend.js";
+import { setupTheme } from "./theme.js";
 import { setupPanel } from "./panel.js";
 
 /**
@@ -18,6 +19,7 @@ const state = {
 
 async function start() {
   const cities = await loadCities();
+  setupTheme($("theme")); // before the map, so it starts with the right tiles
   createMap(state);
   const panel = setupPanel(state);
   setupFold();
@@ -55,6 +57,7 @@ async function start() {
     document.title = data.city.title;
     $("map").setAttribute("aria-label", `Map of ${data.city.description || data.city.title}`);
     buildLegend(state, data, onFilter);
+    showStudent(entry.student);
     showCity(state, panel.show);
     if (state.dorms.length) panel.show(0, false); else panel.close();
     if (location.hash.slice(1) !== entry.id) history.replaceState(null, "", "#" + entry.id);

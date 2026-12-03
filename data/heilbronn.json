@@ -103,10 +103,10 @@
       "when": "Applications are possible about 9 months ahead; allocation and tenancy agreements start 15 July (winter semester) and 15 January (summer semester)",
       "rent": "€399–405 incl. utilities, internet and IP-TV · furnished single apartment (about 20 m²)",
       "wait": "Very limited capacity and long waiting lists, per the university's own note for Bildungscampus students (hs-heilbronn.de)",
-      "note": "Built 2018, 82 single apartments, washers/dryers in the building, 2 wheelchair-suitable rooms, bicycle parking, very limited car parking. Fixed-term contract, minimum one semester.",
       "area": "center",
       "lng": 9.2183995,
       "lat": 49.1376343,
+      "desc": "Built 2018, 82 single apartments, washers/dryers in the building, 2 wheelchair-suitable rooms, bicycle parking, very limited car parking. Fixed-term contract, minimum one semester.",
       "chips": [
         ["ok", "Yes, TUM Heilbronn students"],
         ["check", "Long waiting list; one application per person per semester"]
@@ -119,9 +119,11 @@
           "kitchen": "own"
         }
       ],
-      "other": [
+      "facts": [
         "TUM Heilbronn lists the walk to campus as 14 min and the rent as €319.50 in a 2024 slide deck (TUM Service Point PDF, outdated)",
-        "The STW page says about 2 km to the Bildungscampus, with good bus connections (stw.uni-heidelberg.de)",
+        "The STW page says about 2 km to the Bildungscampus, with good bus connections (stw.uni-heidelberg.de)"
+      ],
+      "other": [
         "The TUM Heilbronn student council's first-semester guide warns that living in the public dorms is often not a good experience (loud neighbours, sanitary problems)."
       ],
       "apply": {
@@ -175,10 +177,10 @@
       "when": "Applications are possible about 9 months ahead; allocation and tenancy agreements start 15 July (winter semester) and 15 January (summer semester)",
       "rent": "€370–410 incl. utilities and internet · furnished room in a 2-person flat €370, single room with own bath €380 (€410 with balcony)",
       "wait": "Waiting list; about 100-150 rooms free up per semester change across all three halls and applications are about twice that (STW info sheet, May 2026)",
-      "note": "Built 1978, 238 rooms, next to Campus Sontheim of Hochschule Heilbronn and about 26 min on foot from the Bildungscampus (TUM guide). Washing machine, dryer, communal room with table tennis, parking available. Fixed-term contract, minimum one semester.",
       "area": "city",
       "lng": 9.2045603,
       "lat": 49.121955,
+      "desc": "Built 1978, 238 rooms, next to Campus Sontheim of Hochschule Heilbronn and about 26 min on foot from the Bildungscampus (TUM guide). Washing machine, dryer, communal room with table tennis, parking available. Fixed-term contract, minimum one semester.",
       "chips": [
         ["ok", "Yes, TUM Heilbronn students"],
         ["check", "Long waiting list; one application per person per semester"]
@@ -197,9 +199,11 @@
           "kitchen": "shared by 2"
         }
       ],
-      "other": [
+      "facts": [
         "TUM lists €297-315 for this hall in a 2024 slide deck (TUM Service Point PDF, outdated)",
-        "DHBW International Office describes a 4-person suite option with 2 bathrooms in one STW hall (heilbronn.dhbw.de)",
+        "DHBW International Office describes a 4-person suite option with 2 bathrooms in one STW hall (heilbronn.dhbw.de)"
+      ],
+      "other": [
         "The TUM Heilbronn student council's first-semester guide warns that living in the public dorms is often not a good experience (loud neighbours, sanitary problems)."
       ],
       "apply": {
@@ -264,10 +268,10 @@
       "when": "Applications are possible about 9 months ahead; allocation and tenancy agreements start 15 July (winter semester) and 15 January (summer semester)",
       "rent": "€296–375 incl. utilities and internet · room in a 2-4 person flat €296–310, single apartment €360–375",
       "wait": "Waiting list; about 100-150 rooms free up per semester change across all three halls and applications are about twice that (STW info sheet, May 2026)",
-      "note": "Built 1992, 134 places, several study rooms, washing machine and dryer, parking and bicycle parking; no wheelchair-suitable rooms. Cheapest of the STW halls but about 26 min on foot from the Bildungscampus (TUM guide, for Max-Planck-Str.). The Heilbronn STW office is in this building.",
       "area": "city",
       "lng": 9.2048977,
       "lat": 49.1224311,
+      "desc": "Built 1992, 134 places, several study rooms, washing machine and dryer, parking and bicycle parking; no wheelchair-suitable rooms. Cheapest of the STW halls but about 26 min on foot from the Bildungscampus (TUM guide, for Max-Planck-Str.). The Heilbronn STW office is in this building.",
       "chips": [
         ["ok", "Yes, TUM Heilbronn students"],
         ["check", "Long waiting list; one application per person per semester"]
@@ -286,8 +290,8 @@
           "kitchen": "own"
         }
       ],
+      "facts": ["TUM lists €231-253 in a 2024 slide deck (TUM Service Point PDF, outdated)"],
       "other": [
-        "TUM lists €231-253 in a 2024 slide deck (TUM Service Point PDF, outdated)",
         "The TUM Heilbronn student council's first-semester guide warns that living in the public dorms is often not a good experience (loud neighbours, sanitary problems)."
       ],
       "apply": {
@@ -347,10 +351,10 @@
       "when": "Website notice: all apartments rented, interest from March 2027",
       "rent": "Not published on the website (all-in rent incl. utilities; furnished apartment 21–56 m²)",
       "wait": "All apartments rented at the time of checking",
-      "note": "160 comfort apartments (21–41 m²) and 20 penthouse apartments (28–56 m²), furnished, all-in rent. About 5 min on foot from the Bildungscampus.",
       "area": "center",
       "lng": 9.2207368,
       "lat": 49.1477424,
+      "desc": "160 comfort apartments (21–41 m²) and 20 penthouse apartments (28–56 m²), furnished, all-in rent. About 5 min on foot from the Bildungscampus.",
       "chips": [
         ["ok", "Yes, students"],
         ["check", "Website says all apartments are rented (Dec 2026); waiting for March 2027"]
@@ -363,6 +367,7 @@
           "kitchen": "own"
         }
       ],
+      "facts": [],
       "other": [],
       "apply": {
         "date": "2027-03-01",
@@ -404,10 +409,10 @@
       "when": "Apartments show their occupied-until date; free or soon-free ones can be requested",
       "rent": "€439–666 incl. utilities · furnished single apartment 18–35 m²",
       "wait": "Many apartments are occupied until 2027-2028; ask for the next free one",
-      "note": "106 apartments, minimum rental period 6 months, shared kitchen, three study rooms, bicycle and laundry rooms, car parking €64/month. Five minutes on foot from the Bildungscampus.",
       "area": "center",
       "lng": 9.22182,
       "lat": 49.147705,
+      "desc": "106 apartments, minimum rental period 6 months, shared kitchen, three study rooms, bicycle and laundry rooms, car parking €64/month. Five minutes on foot from the Bildungscampus.",
       "chips": [
         ["ok", "Yes, all Heilbronn students"]
       ],
@@ -418,6 +423,7 @@
           "bath": "own"
         }
       ],
+      "facts": [],
       "other": [],
       "apply": {
         "date": "2027-03-01",
@@ -466,10 +472,10 @@
       "when": "Website notice: all apartments rented, interest from March 2027",
       "rent": "Not published on the website (all-in rent incl. utilities; furnished apartment 23–66 m²)",
       "wait": "All apartments rented at the time of checking",
-      "note": "239 apartments from 23 to 66 m², all-in rent, furnished. Operated by i Live in Aalen. Close to Südbahnhof.",
       "area": "center",
       "lng": 9.2222808,
       "lat": 49.1312022,
+      "desc": "239 apartments from 23 to 66 m², all-in rent, furnished. Operated by i Live in Aalen. Close to Südbahnhof.",
       "chips": [
         ["ok", "Yes, students"],
         ["check", "Website says all apartments are rented (Dec 2026); waiting for March 2027"]
@@ -482,6 +488,7 @@
           "kitchen": "own"
         }
       ],
+      "facts": [],
       "other": [
         "A resident sublet advert showed €717 warm for one apartment, deposit €1,539 (listing found via search, unverified)"
       ],
@@ -547,10 +554,10 @@
       "when": "Not published on the website",
       "rent": "Not published on the website (all-in rent incl. utilities; furnished apartment 19–55 m²)",
       "wait": "Not published on the website",
-      "note": "59 apartments (8 barrier-free) of 19–55 m², furnished with own kitchen and bath, lift, community room, welcome party.",
       "area": "center",
       "lng": 9.2263692,
       "lat": 49.1318497,
+      "desc": "59 apartments (8 barrier-free) of 19–55 m², furnished with own kitchen and bath, lift, community room, welcome party.",
       "chips": [
         ["ok", "Yes, students"],
         ["check", "Availability not published"]
@@ -563,6 +570,7 @@
           "kitchen": "own"
         }
       ],
+      "facts": [],
       "other": [],
       "apply": {
         "date": "2027-03-01",
@@ -627,10 +635,10 @@
       "when": "Apartments show their occupied-until date; free or soon-free ones can be requested",
       "rent": "€410–637 incl. utilities and internet · furnished single apartment 18–32 m²",
       "wait": "Many apartments occupied until 2027-2028",
-      "note": "80 places, basic furniture (bed, desk, chair, wardrobe), bicycle and laundry rooms, car parking €60 (underground) or €35 (outdoor) per month.",
       "area": "city",
       "lng": 9.2062891,
       "lat": 49.1222143,
+      "desc": "80 places, basic furniture (bed, desk, chair, wardrobe), bicycle and laundry rooms, car parking €60 (underground) or €35 (outdoor) per month.",
       "chips": [
         ["ok", "Yes, students"],
         ["check", "Next to Campus Sontheim, far from the Bildungscampus"]
@@ -642,6 +650,7 @@
           "bath": "own"
         }
       ],
+      "facts": [],
       "other": [],
       "apply": {
         "date": "2027-03-01",
@@ -709,10 +718,10 @@
       "when": "Contracts run by semester: winter 1 Sep–28 Feb, summer 1 Mar–31 Aug",
       "rent": "Not published on the website (apartment, comfort and double categories)",
       "wait": "Not published on the website",
-      "note": "Former hotel converted in 2015, 114 apartments of 15–40 m², furnished, own bath, many with a mini kitchen; some WGs for 2-4 people; deposit due before key handover; internet 10 Mbit per room. 100 m from the market square and about 400 m from the Bildungscampus.",
       "area": "center",
       "lng": 9.2173382,
       "lat": 49.1436606,
+      "desc": "Former hotel converted in 2015, 114 apartments of 15–40 m², furnished, own bath, many with a mini kitchen; some WGs for 2-4 people; deposit due before key handover; internet 10 Mbit per room. 100 m from the market square and about 400 m from the Bildungscampus.",
       "chips": [
         ["ok", "Yes, all Heilbronn students"]
       ],
@@ -734,6 +743,7 @@
           "note": "A few apartments for 2-4 people"
         }
       ],
+      "facts": [],
       "other": [],
       "apply": {
         "date": "2027-05-01",
@@ -779,10 +789,10 @@
       "when": "Not published on the website",
       "rent": "Not published on the website",
       "wait": "Not published on the website",
-      "note": "24 apartments, listed in the TUM Heilbronn dorm list with e-mail contact only.",
       "area": "center",
       "lng": 9.2198495,
       "lat": 49.1482978,
+      "desc": "24 apartments, listed in the TUM Heilbronn dorm list with e-mail contact only.",
       "chips": [
         ["ok", "Yes, all Heilbronn students"]
       ],
@@ -792,6 +802,7 @@
           "note": "24 apartments, type not confirmed"
         }
       ],
+      "facts": [],
       "other": [],
       "apply": {
         "date": "2027-06-01",
@@ -833,10 +844,10 @@
       "when": "Not published on the website",
       "rent": "Not published on the website",
       "wait": "Not published on the website",
-      "note": "15 single apartments of 18.5–39.7 m², about 500 m from the Bildungscampus (TUM list). Website did not load text.",
       "area": "center",
       "lng": 9.2202824,
       "lat": 49.1451936,
+      "desc": "15 single apartments of 18.5–39.7 m², about 500 m from the Bildungscampus (TUM list). Website did not load text.",
       "chips": [
         ["ok", "Yes, all Heilbronn students"]
       ],
@@ -846,6 +857,7 @@
           "note": "15 single apartments · 18.5–39.7 m²"
         }
       ],
+      "facts": [],
       "other": [],
       "apply": {
         "date": "2027-06-01",
@@ -887,10 +899,10 @@
       "when": "Not published on the website",
       "rent": "Not published on the website",
       "wait": "Not published on the website",
-      "note": "124 single apartments of 16–46 m² (TUM Heilbronn list). The website is a script-only page and showed no text.",
       "area": "center",
       "lng": 9.2239806,
       "lat": 49.14343,
+      "desc": "124 single apartments of 16–46 m² (TUM Heilbronn list). The website is a script-only page and showed no text.",
       "chips": [
         ["ok", "Yes, all Heilbronn students"]
       ],
@@ -901,6 +913,7 @@
           "bath": "own"
         }
       ],
+      "facts": [],
       "other": [],
       "apply": {
         "date": "2027-06-01",
@@ -958,10 +971,10 @@
       "when": "Not published on the website",
       "rent": "Not published on the website",
       "wait": "Not published on the website",
-      "note": "18 apartments (HHN list). The site shows only the company imprint. Coordinates approximate.",
       "area": "center",
       "lng": 9.2175839,
       "lat": 49.1425163,
+      "desc": "18 apartments (HHN list). The site shows only the company imprint. Coordinates approximate.",
       "chips": [
         ["ok", "Yes, all Heilbronn students"]
       ],
@@ -971,6 +984,7 @@
           "note": "18 apartments"
         }
       ],
+      "facts": [],
       "other": [],
       "apply": {
         "date": "2027-06-01",
@@ -1012,10 +1026,10 @@
       "when": "Not published on the website",
       "rent": "€460–863 warm, furnished: 1-room apartment 20–37 m² €460–863, 2-room €767, penthouse €1,116–1,349 (WG rooms €330–355 only for SLK nurse trainees)",
       "wait": "Not published on the website",
-      "note": "150 furnished micro-apartments next to the SLK clinic and the Am Gesundbrunnen outdoor pool in Neckargartach, each with balcony or roof terrace; bring your own mattress. Common rooms for cooking and studying, laundry with washers and dryers, lift, bike parking, city bus. 2/3-person WGs only for SLK nurse trainees. Google lists it as 'Wohnheim Stadtsiedlung' at Am Gesundbrunnen 34.",
       "area": "city",
       "lng": 9.1940358,
       "lat": 49.1551206,
+      "desc": "150 furnished micro-apartments next to the SLK clinic and the Am Gesundbrunnen outdoor pool in Neckargartach, each with balcony or roof terrace; bring your own mattress. Common rooms for cooking and studying, laundry with washers and dryers, lift, bike parking, city bus. 2/3-person WGs only for SLK nurse trainees. Google lists it as 'Wohnheim Stadtsiedlung' at Am Gesundbrunnen 34.",
       "chips": [
         ["ok", "Yes, students"],
         ["check", "Far from the Bildungscampus, in Neckargartach"]
@@ -1034,6 +1048,7 @@
           "kitchen": "own fitted kitchen"
         }
       ],
+      "facts": [],
       "other": [],
       "apply": {
         "date": "2027-06-01",
@@ -1086,10 +1101,10 @@
       "when": "Not published on the website",
       "rent": "Not published on the website (flat rate incl. all utilities and WiFi)",
       "wait": "Not published on the website",
-      "note": "36 places in 20 rooms inside the Josef-Schwarz-Schule building on the Neckar, about 700 m from the Bildungscampus; big shared kitchen, common rooms and study areas, WeWash laundry. Street address is from the map position of the school; the website gives no address.",
       "area": "center",
       "lng": 9.2100764,
       "lat": 49.1454069,
+      "desc": "36 places in 20 rooms inside the Josef-Schwarz-Schule building on the Neckar, about 700 m from the Bildungscampus; big shared kitchen, common rooms and study areas, WeWash laundry. Street address is from the map position of the school; the website gives no address.",
       "chips": [
         ["ok", "Yes, all Heilbronn students"]
       ],
@@ -1107,6 +1122,7 @@
           "kitchen": "shared (large kitchen)"
         }
       ],
+      "facts": [],
       "other": [],
       "apply": {
         "date": "2027-06-01",
@@ -1159,10 +1175,10 @@
       "when": "Not published on the website",
       "rent": "From €425 base rent + €140 service flat rate (water, heating, power, internet, TV) · comfort apartment about 24 m² with balcony",
       "wait": "Not published on the website",
-      "note": "89 apartments: 80 comfort apartments (about 24 m²) and 9 penthouse apartments (about 40 m², from €900 + €250 service). Furnished with fitted kitchen, lounge bar, learning lounges, fitness room, laundry.",
       "area": "center",
       "lng": 9.2086243,
       "lat": 49.1396156,
+      "desc": "89 apartments: 80 comfort apartments (about 24 m²) and 9 penthouse apartments (about 40 m², from €900 + €250 service). Furnished with fitted kitchen, lounge bar, learning lounges, fitness room, laundry.",
       "chips": [
         ["ok", "Yes, all Heilbronn students"]
       ],
@@ -1180,6 +1196,7 @@
           "kitchen": "own"
         }
       ],
+      "facts": [],
       "other": [],
       "apply": {
         "date": "2027-06-01",
@@ -1238,10 +1255,10 @@
       "when": "Not published",
       "rent": "€545 single room; €595 or €1,025 shared apartments, incl. utilities, furnished (TUM 2024 figures)",
       "wait": "Not published",
-      "note": "Listed as a private dorm in the 2024 TUM slide deck; I could not find a current official page, so check it is still available to students.",
       "area": "center",
       "lng": 9.2181424,
       "lat": 49.137407,
+      "desc": "Listed as a private dorm in the 2024 TUM slide deck; I could not find a current official page, so check it is still available to students.",
       "chips": [
         ["ok", "Yes (TUM list, 2024)"],
         ["check", "Student status not confirmed on an official page"]
@@ -1256,6 +1273,7 @@
           "note": "Single room €545 (2024)"
         }
       ],
+      "facts": [],
       "other": [],
       "apply": {
         "date": "2027-06-01",
@@ -1308,10 +1326,10 @@
       "when": "Not published on the website",
       "rent": "€475.50–520.50 incl. utilities, internet and phone · furnished single apartment (partner apartment €755.50); figures from the TUM 2024 slide deck",
       "wait": "Not published on the website",
-      "note": "212 furnished apartments (3 barrier-free); the site says the minimum rental period is short and the rent fixed. Washers/dryers via WeWash, 94 car spaces, free bicycle cellar. 16-22 min on foot to the Bildungscampus (TUM guide). The public broadcasting fee is extra.",
       "area": "center",
       "lng": 9.2191238,
       "lat": 49.1351035,
+      "desc": "212 furnished apartments (3 barrier-free); the site says the minimum rental period is short and the rent fixed. Washers/dryers via WeWash, 94 car spaces, free bicycle cellar. 16-22 min on foot to the Bildungscampus (TUM guide). The public broadcasting fee is extra.",
       "chips": [
         ["ok", "Yes, all Heilbronn students"]
       ],
@@ -1329,9 +1347,10 @@
           "kitchen": "private (per apartment)"
         }
       ],
-      "other": [
+      "facts": [
         "TUM lists 205 single apartments and 7 double apartments (TUM Campus Heilbronn page)"
       ],
+      "other": [],
       "apply": {
         "date": "2027-06-01",
         "text": "Estimate: as soon as you are admitted, at the latest in August 2027 (TUM: private dorm places are rare; start two months before the semester)"
@@ -1387,10 +1406,10 @@
       "when": "Not published on the website",
       "rent": "Not published on the website",
       "wait": "Not published on the website",
-      "note": "12 single apartments of 18.3–27 m² (2 barrier-free); tram/bus stop 1 min away; about 4 km to the city centre and Bildungscampus.",
       "area": "city",
       "lng": 9.1911008,
       "lat": 49.1397183,
+      "desc": "12 single apartments of 18.3–27 m² (2 barrier-free); tram/bus stop 1 min away; about 4 km to the city centre and Bildungscampus.",
       "chips": [
         ["ok", "Yes, students"],
         ["check", "About 4 km from the Bildungscampus, in Böckingen"]
@@ -1403,6 +1422,7 @@
           "kitchen": "own kitchenette (basement flats: shared kitchen)"
         }
       ],
+      "facts": [],
       "other": [],
       "apply": {
         "date": "2027-06-01",
@@ -1460,10 +1480,10 @@
       "when": "Not published on the website",
       "rent": "About €400 incl. utilities and internet · furnished single apartment about 22 m² (TUM 2024 figure)",
       "wait": "Not published on the website",
-      "note": "53 one-room apartments of 21–26 m² with own shower bath and kitchenette, furnished except dishes, bedding and mattress; 3 wheelchair apartments; coin laundry.",
       "area": "city",
       "lng": 9.2044543,
       "lat": 49.1265986,
+      "desc": "53 one-room apartments of 21–26 m² with own shower bath and kitchenette, furnished except dishes, bedding and mattress; 3 wheelchair apartments; coin laundry.",
       "chips": [
         ["ok", "Yes, all Heilbronn students"]
       ],
@@ -1475,6 +1495,7 @@
           "kitchen": "private (kitchenette)"
         }
       ],
+      "facts": [],
       "other": [],
       "apply": {
         "date": "2027-06-01",
@@ -1527,10 +1548,10 @@
       "when": "Not published on the website",
       "rent": "About €400 incl. utilities and internet · furnished single apartment (TUM 2024 figure)",
       "wait": "Not published on the website",
-      "note": "47 one-room apartments (2 wheelchair) and one 3-room flat for a WG, all furnished with shower bath, kitchenette and balcony or loggia; lift, community room.",
       "area": "city",
       "lng": 9.2069216,
       "lat": 49.1207405,
+      "desc": "47 one-room apartments (2 wheelchair) and one 3-room flat for a WG, all furnished with shower bath, kitchenette and balcony or loggia; lift, community room.",
       "chips": [
         ["ok", "Yes, all Heilbronn students"]
       ],
@@ -1546,6 +1567,7 @@
           "note": "1 three-room flat for a WG"
         }
       ],
+      "facts": [],
       "other": [],
       "apply": {
         "date": "2027-06-01",
@@ -1604,10 +1626,10 @@
       "when": "Not published",
       "rent": "Not published on the website",
       "wait": "Not published on the website",
-      "note": "Student fraternity (Landsmannschaft) that rents rooms in its house; the website says its introductory events are for men.",
       "area": "city",
       "lng": 9.1900108,
       "lat": 49.1190196,
+      "desc": "Student fraternity (Landsmannschaft) that rents rooms in its house; the website says its introductory events are for men.",
       "chips": [
         ["no", "Men only; fraternity membership expected"]
       ],
@@ -1617,6 +1639,7 @@
           "note": "Rooms in the fraternity house"
         }
       ],
+      "facts": [],
       "other": [],
       "apply": {
         "date": "2027-06-01",
@@ -1669,10 +1692,10 @@
       "when": "Not published on the website",
       "rent": "About €350 base rent + about €100–115 flat-rate utilities, internet and TV · WG room",
       "wait": "Not published on the website",
-      "note": "70–74 rooms in about 17 shared flats in renovated old buildings in the city centre and nearby; the point is the shared living rooms. The map position is a placeholder at the Wollhaus; individual houses are not listed.",
       "area": "city",
       "lng": 9.2200355,
       "lat": 49.1384603,
+      "desc": "70–74 rooms in about 17 shared flats in renovated old buildings in the city centre and nearby; the point is the shared living rooms. The map position is a placeholder at the Wollhaus; individual houses are not listed.",
       "chips": [
         ["ok", "Yes, students"],
         ["check", "Flatmates are chosen via request"]
@@ -1684,6 +1707,7 @@
           "kitchen": "shared in the flat"
         }
       ],
+      "facts": [],
       "other": [],
       "apply": {
         "date": "2027-08-01",
@@ -1736,10 +1760,10 @@
       "when": "Terms of 1 or 6 months, flexible stay",
       "rent": "€190–250 flat rate incl. all ancillary costs and WiFi · bed in a shared room",
       "wait": "Not published on the website",
-      "note": "Fully furnished, shared bedrooms, bathrooms and kitchens; rooms for 2 to 8 people, some separated by gender. About 2.4 km from the Bildungscampus, central.",
       "area": "center",
       "lng": 9.2200355,
       "lat": 49.1384603,
+      "desc": "Fully furnished, shared bedrooms, bathrooms and kitchens; rooms for 2 to 8 people, some separated by gender. About 2.4 km from the Bildungscampus, central.",
       "chips": [
         ["ok", "Yes, all Heilbronn students"],
         ["check", "Shared bedrooms for 2-8 people"]
@@ -1752,6 +1776,7 @@
           "kitchen": "shared"
         }
       ],
+      "facts": [],
       "other": [],
       "apply": {
         "date": "2027-08-15",

@@ -18,20 +18,19 @@
   --panel-w: 350px;
   color-scheme: light;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #15171a; --panel: #1c1d20; --raise: #2a2b2f; --ink: #ecebe6; --muted: #a29e94; --line: #34353a;
-    --queue: #e0805c; --no: #e57a66; --select: #79a6c8; --market: #8fb185; --good: #6cc08d; --warn: #e0b05a;
-    --shadow: 0 8px 30px rgba(0,0,0,.45);
-    color-scheme: dark;
-  }
+/* dark theme: js/theme.js (and the inline script in index.html) sets data-theme from the user's choice or the system */
+:root[data-theme="dark"] {
+  --bg: #15171a; --panel: #1c1d20; --raise: #2a2b2f; --ink: #ecebe6; --muted: #a29e94; --line: #34353a;
+  --queue: #e0805c; --no: #e57a66; --select: #79a6c8; --market: #8fb185; --good: #6cc08d; --warn: #e0b05a;
+  --shadow: 0 8px 30px rgba(0,0,0,.45);
+  color-scheme: dark;
 }
 
 /* ── base ───────────────────────────────────────────────── */
 * { box-sizing: border-box; }
 html, body { height: 100%; margin: 0; }
 body { background: var(--bg); color: var(--ink); font: 14px/1.5 var(--font); -webkit-font-smoothing: antialiased; }
-#map { position: absolute; inset: 0; }
+#map { position: absolute; inset: 0; z-index: 0; } /* own stacking context: markers stay under the legend and panel */
 [hidden] { display: none !important; }
 button:focus-visible, a:focus-visible, input:focus-visible, .mk-in:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .select, .search input {
@@ -78,7 +77,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, .mk-in:focus-visible
   font-size: 11.5px; font-weight: 500; color: var(--hub); white-space: nowrap;
   text-shadow: 0 0 3px var(--panel), 0 0 3px var(--panel), 0 0 3px var(--panel);
 }
-@media (prefers-color-scheme: dark) { .stn .s { color: color-mix(in srgb, var(--hub) 50%, #fff); } }
+[data-theme="dark"] .stn .s { color: color-mix(in srgb, var(--hub) 50%, #fff); }
 body.far .stn:not(.keep) .s { display: none; }
 
 /* part dots for the open dorm */
@@ -111,6 +110,32 @@ button.lg-row[aria-pressed="false"] .sw { filter: grayscale(1); }
 .legend .ux { display: inline-grid; place-items: center; min-width: 14px; height: 14px; padding: 0 2px; border-radius: 3px; background: var(--hub); color: #fff; font: 700 9px/1 var(--font); }
 .legend .clx { display: inline-grid; place-items: center; width: 16px; height: 16px; border-radius: 8px; background: var(--ink); color: var(--panel); font: 600 9px/1 var(--font); }
 .lg-fold { display: grid; gap: 4px; }
+/* collapsible legend sections */
+.lg-sec > summary, .offmap summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 6px; border-radius: 6px; }
+.lg-sec > summary::-webkit-details-marker, .offmap summary::-webkit-details-marker, .acct summary::-webkit-details-marker { display: none; }
+.lg-sec > summary::before, .offmap summary::before { content: ""; flex: none; width: 6px; height: 6px; margin: 0 2px; border: solid var(--muted); border-width: 0 1.5px 1.5px 0; transform: rotate(-45deg); transition: transform .15s; }
+.lg-sec[open] > summary::before, .offmap[open] summary::before { transform: rotate(45deg); }
+.lg-sec[open] > summary { margin-bottom: 4px; }
+.lg-pick.theme { margin-top: 6px; padding-top: 8px; border-top: 1px solid var(--line); }
+
+/* student preset, shown like an account picker */
+.acct { position: relative; }
+.acct summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; padding: 3px 26px 3px 3px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--raise) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23888' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 9px center;
+  color: var(--ink); font-weight: 500; max-width: 100%; }
+.acct summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.av { flex: none; display: inline-grid; place-items: center; min-width: 22px; height: 22px; padding: 0 5px; border-radius: 11px;
+  background: var(--hub, var(--ink)); color: #fff; font: 700 9px/1 var(--font); letter-spacing: .02em; }
+.acct-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.acct-menu { position: absolute; left: 0; top: calc(100% + 6px); z-index: 6; width: 280px; max-width: calc(100vw - 40px); padding: 8px;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); display: grid; gap: 6px; }
+.acct-head { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; padding: 0 4px; }
+.acct-opt { display: flex; gap: 9px; align-items: flex-start; padding: 7px 8px; border-radius: 8px; background: var(--raise); }
+.acct-opt > span:last-child { display: grid; gap: 2px; }
+.acct-opt b { font-size: 12.5px; }
+.acct-opt .av { margin-top: 1px; }
+.acct-opt::after { content: "✓"; margin-left: auto; color: var(--good); font-weight: 600; }
+.acct-foot { margin: 0; padding: 0 4px; font-size: 11.5px; }
 .lg-toggle { display: none; }
 
 /* search */
@@ -125,7 +150,7 @@ button.lg-row[aria-pressed="false"] .sw { filter: grayscale(1); }
 
 /* providers without one address */
 .offmap { margin-top: 4px; }
-.offmap summary { cursor: pointer; color: var(--ink); font-weight: 500; }
+.offmap summary { color: var(--ink); font-weight: 500; }
 .offmap ul { margin: 6px 0 0; padding: 0 0 0 14px; display: grid; gap: 4px; max-height: 40vh; overflow-y: auto; }
 .offmap a { color: var(--ink); }
 
@@ -177,7 +202,13 @@ dt { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: v
 dd { margin: 0; font-size: 13.5px; }
 .num { font-family: var(--mono); font-size: 12.5px; font-variant-numeric: tabular-nums; }
 .sec { margin-top: 14px; }
-.note { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 12px; margin: 0; }
+.desc { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 12px; margin: 0; }
+/* official facts, between the description and the reviews */
+.facts { display: grid; gap: 6px; border-top: 1px solid var(--line); padding-top: 12px; }
+.facts-k { color: var(--muted); opacity: .8; }
+.facts ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; font-size: 12.5px; }
+.facts li { padding-left: 12px; position: relative; }
+.facts li::before { content: ""; position: absolute; left: 0; top: .6em; width: 5px; height: 5px; border-radius: 1px; background: var(--line); }
 
 /* room types */
 .rooms { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 7px; }
@@ -229,7 +260,7 @@ button.pt-name:hover { text-decoration-color: var(--c); }
 /* ── map controls ───────────────────────────────────────── */
 .maplibregl-ctrl-group { background: var(--panel) !important; border: 1px solid var(--line); box-shadow: var(--shadow) !important; }
 .maplibregl-ctrl-group button + button { border-top-color: var(--line) !important; }
-@media (prefers-color-scheme: dark) { .maplibregl-ctrl-icon { filter: invert(1); } }
+[data-theme="dark"] .maplibregl-ctrl-icon { filter: invert(1); }
 
 /* ── small screens: panel becomes a bottom sheet, legend folds away ── */
 @media (max-width: 640px) {
@@ -241,6 +272,9 @@ button.pt-name:hover { text-decoration-color: var(--c); }
   .lg-toggle { display: inline-grid; place-items: center; position: absolute; top: 6px; right: 6px; width: 30px; height: 30px;
     border: 0; border-radius: 8px; background: var(--raise); color: var(--ink); cursor: pointer; font: 600 14px/1 var(--font); }
   .legend.folded .lg-fold { display: none; }
+  /* unfolded, the legend sits above the bottom sheet and scrolls within the screen; fold it to get back to the panel */
+  .legend:not(.folded) { z-index: 5; max-height: calc(100dvh - 16px); overflow-y: auto; overscroll-behavior: contain; }
+  .acct-menu { position: static; width: auto; margin-top: 6px; box-shadow: none; }
   .legend .lg-pick.city { padding-right: 36px; }
   .maplibregl-ctrl-bottom-left { display: none; }
 }

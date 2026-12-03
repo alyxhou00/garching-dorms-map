@@ -78,6 +78,11 @@ def check(cid, data):
         km = math.hypot((lng - clng) * 111 * math.cos(math.radians(clat)), (lat - clat) * 111)
         if km > MAX_KM:
             errs.append(f"{tag}: coordinates {lat},{lng} are {km:.0f} km from the city")
+        if "note" in d:
+            errs.append(f"{tag}: 'note' is now called 'desc'")
+        for k in ("facts", "other"):  # facts: official / provider facts; other: first-hand experiences
+            if not isinstance(d.get(k, []), list) or not all(isinstance(t, str) and t for t in d.get(k, [])):
+                errs.append(f"{tag}: {k} must be a list of texts")
         for c in d.get("chips", []):
             if not (isinstance(c, list) and len(c) == 2 and c[0] in ("ok", "check", "no")):
                 errs.append(f"{tag}: bad chip {c}")

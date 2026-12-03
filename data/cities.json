@@ -1,5 +1,8 @@
 [
-  { "id": "munich", "label": "Munich (Garching)", "file": "data/munich.json" },
-  { "id": "zurich", "label": "Zurich", "file": "data/zurich.json" },
-  { "id": "heilbronn", "label": "Heilbronn", "file": "data/heilbronn.json" }
+  { "id": "munich", "label": "Munich (Garching)", "file": "data/munich.json",
+    "student": { "label": "TUM (Garching) Student", "initials": "TUM", "note": "Travel times to TUM Garching-Forschungszentrum; “Can you apply?” is for a TUM student." } },
+  { "id": "zurich", "label": "Zurich", "file": "data/zurich.json",
+    "student": { "label": "ETH Zurich Student", "initials": "ETH", "note": "Travel times to ETH Zentrum (CAB), also Hönggerberg and UZH Informatik; “Can you apply?” is for an ETH student." } },
+  { "id": "heilbronn", "label": "Heilbronn", "file": "data/heilbronn.json",
+    "student": { "label": "TUM Heilbronn Student", "initials": "TUM", "note": "Travel times to TUM Campus Heilbronn (Bildungscampus); “Can you apply?” is for a TUM student." } }
 ]

@@ -39,16 +39,6 @@ Open items first, roughly in the order worth doing. Finished work is listed unde
    - WOKO deposit: still not published; exchange students paid about CHF 1,000–1,400 (2019–2022), now shown on the map
 2. [ ] **Bathroom and kitchen sharing, last gaps:** Munich 31/31, Zurich 135/137, Heilbronn 19/24. Not published: Zurich SSWZ Schaffhauserstrasse (layout not out yet) and the Empa guesthouse; Heilbronn Albrecht, Stay4Job (site loads no text), Rosenberg Quartier (Schwarz Group says only "apartments and studios, fully furnished"), Käthchenhof, Rheno-Silesia.
 
-## Interface
-
-- [ ] **Zurich: unfinished dorms in the top-left panel.** Some Zurich entries listed in the top-left panel are unfinished; find them and fill in the missing details.
-- [ ] **Collapsible legend:** the top-left panel's legend sections pile up and block the map; make them collapsible (collapsed by default on small screens).
-- [ ] **Theme toggle:** let users choose System | Light | Dark (remember the choice in localStorage; System follows `prefers-color-scheme`).
-- [ ] **Student preset per city:** show it like an account picker where you choose a student preset per city. It's a static site with no accounts, so each city offers only one preset: TUM (Garching) Student for Munich/Garching, ETH Zurich Student for Zurich, TUM Heilbronn Student for Heilbronn.
-- [ ] **Mobile-friendly:** check the whole interface on a phone (legend, panel, pickers, map controls) and fix what breaks.
-
-- [ ] **Refactor, all dorms in all cities: split facts from experiences in "Elsewhere".** The panel's "What reviewers say → Elsewhere" list (each dorm's `other` field) mixes two kinds of text: provider/official facts (e.g. "Built 2011 by the Werner H. Spross foundation…", annual-report figures, layouts from the provider's site) and real experiences from students and renters (exchange reports, blogs, Reddit, forum posts). Keep only first-hand experiences under "Elsewhere". Move the facts into a new section placed right after the dorm's description (the `note` field, shown as the unlabelled paragraph `#p-note`, e.g. "Under-30 age limit (city youth-housing loan). Near Altstetten station…") and its "Made up of" parts, and before "What reviewers say" (the Google Maps section). Suggested name "More from the provider" or "Facts"; data field e.g. `facts`. Go through `data/munich.json`, `research/zurich/comments.json` + `build_zurich.py` (and the detail files that feed `other`) and `research/heilbronn/build_heilbronn.py`; tag each item fact or experience; update `js/panel.js`, `index.html` and `tools/check_data.py`. Also organize the bullet points of the "Elsewhere" comments themselves (e.g. group or order them by source and year, merge overlaps), though this will be needed less often once the facts are moved out. Also rename `#p-note` (and the `note` field behind it) to something meaningful, e.g. `#p-desc` / `desc` for the dorm's description.
-
 ## Zurich, open
 
 - [ ] **JUWO flats not on the map**: residents' ads name JUWO houses at Regensbergstrasse 164 (8050), Wiesendangerstrasse (8003), Hardturmstrasse 8 (8005) and Am Stadtrand 31 (8600 Dübendorf). JUWO publishes no house list; check whether they are whole JUWO houses worth a marker.
@@ -63,6 +53,12 @@ Open items first, roughly in the order worth doing. Finished work is listed unde
   - approximate markers for Käthchenhof, Wohnraum Heilbronn (scattered flats) and WH|1
 
 ## Done
+
+- **Interface and "Elsewhere" refactor** (Dec 2026):
+  - Legend: the key ("Student dorms in …") and "Not on the map" fold open and shut; the key starts folded on phones. Theme picker System | Light | Dark (stored in localStorage; System follows the OS; the map tiles switch too). Student preset per city, shown like an account picker (TUM (Garching) Student, ETH Zurich Student, TUM Heilbronn Student; set in `data/cities.json`).
+  - Phone check (375 px): fixed the open dorm's marker drawing over the legend, and the unfolded legend running under the bottom sheet (it now sits on top and scrolls).
+  - Zurich "Not on the map" entries filled in from the providers' own sites (DACHLADE ages, income limit and rents; A/NTERIM and Apartment24 prices; Wohnen für Hilfe, Projekt Interim, wfs, bavivi, ariv terms). JUWO, Intermezzo, Room Estate, Blueground, VISIONAPARTMENTS and LivingTown show no readable terms without JavaScript.
+  - Each dorm now has `desc` (was `note`, shown as `#p-desc`), `facts` (official facts: provider pages, university lists, press, ads; panel section "More facts" after "Made up of") and `other` ("Elsewhere": first-hand accounts only). Zurich and Heilbronn: `facts_other` in the detail files → `facts`, `comments.json` → `other`; Munich split by hand (8 first-hand items). "Elsewhere" lists the house's own accounts first, then operator-wide ones, each newest first. `tools/check_data.py` rejects the old `note` field.
 
 - **Zurich blogs, Chinese first** (Dec 2026): Taiwanese Medium blogs (BOBO's ETH series, 麻糬的異鄉日記), Jayinnn's ETH exchange blog, PTT, National Taiwan University UZH reports (7), dayday.plus, Douban, and the Chinese Students' Association in Switzerland (ACSSZ): its guide (Docmost; read through `POST /api/shares/page-info`) and forum (Flarum; `/api/discussions?filter[q]=`). English: UZH 2021 and UBC 2018 exchange blogs. Added to `research/zurich/comments.json`: Meierwiesenstrasse 62, Caesar-Ritz-Strasse, Bächlerstrasse 44, Alte Landstrasse 98 ("Beugi"), Freilagerstrasse 90, Sonneggstrasse 17, Student Village, livingscience, a WOKO pattern note (small flats rated well, building-wide kitchens worst) and how JUWO viewings work. Searches by house name in Simplified Chinese found mostly sublet ads, used only for dated rents. Nothing first-hand found for the non-WOKO houses (Justinus, Rötelstrasse 100, Mousson, Rotary-Haus, Danho, Vinzenz, ALV, Maximilianeum).
 
