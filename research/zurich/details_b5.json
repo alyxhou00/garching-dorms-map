@@ -209,11 +209,25 @@
   "when": "Any time a room is free; 1 month's notice to any month-end",
   "rent": "CHF 680–890 incl. heating, electricity, Wi-Fi · room in a house-share of 5–6, 8–17 m²",
   "wait": "No list; applications by parents or friends are not answered",
-  "note": "For students of a university, ETH or university of applied sciences in Winterthur or Zurich. Fully furnished incl. bedding. Deposit 1 month's rent; stays up to 4 months pay a CHF 200 fee. Cleaning rota, no pets, no smoking, liability insurance required.",
+  "note": "For students of a university, ETH or university of applied sciences in Winterthur or Zurich. Fully furnished incl. bedding. Deposit 1 month's rent; stays up to 4 months pay a CHF 200 fee. Cleaning rota, no pets, no smoking, liability insurance required. Breiti 3 is No. 160 (photo captions on its page); the site does not say which of Nos. 127 and 149 is Breiti 1 or 2. All utilities included; residents clean their own rooms and share common-room duties by rota.",
   "rooms": [
    {
     "kind": "wg",
-    "note": "17 rooms in 3 houses (website also says 16): 8–17 m², CHF 680–890; shared kitchen, showers, common room, garden"
+    "note": "Breiti 1 (Breitestrasse 127 or 149): 5 rooms, CHF 780–880; 1 shower and 2 WCs, kitchen, common room, laundry, garden",
+    "bath": "shared by 5",
+    "kitchen": "shared by 5"
+   },
+   {
+    "kind": "wg",
+    "note": "Breiti 2 (Breitestrasse 127 or 149): 6 rooms, CHF 680–890; kitchen, common room, garden; bathrooms not described",
+    "bath": null,
+    "kitchen": "shared by 6"
+   },
+   {
+    "kind": "wg",
+    "note": "Breiti 3 (Breitestrasse 160): 6 rooms, CHF 680–890; 2 showers and 3 WCs, kitchen, common room, laundry, garden",
+    "bath": "shared by 6 (2 showers, 3 WCs)",
+    "kitchen": "shared by 6"
    }
   ],
   "parts": [
@@ -240,7 +254,10 @@
    "https://studenten-dahei.ch/unsere-haeuser/",
    "https://studenten-dahei.ch/bedingungen-information/",
    "https://studenten-dahei.ch/wie-komme-ich-zu-meinem-zimmer/",
-   "https://studenten-dahei.ch/kontakt-contact/"
+   "https://studenten-dahei.ch/kontakt-contact/",
+   "https://studenten-dahei.ch/breiti-1/",
+   "https://studenten-dahei.ch/breiti-2/",
+   "https://studenten-dahei.ch/breiti-3/"
   ]
  },
  {

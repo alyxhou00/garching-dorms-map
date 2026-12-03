@@ -1,5 +1,5 @@
 {
- "_about": "Reddit claims from the Gemini round (Dec 2026). Gemini re-read the threads blind (Dec 2026, search snippets only; the control thread came back empty). 'recheck' says what that found: added = the claim's quote and numbers matched and it is on the map; partly = only the matching part was added; open = still unverified, check in Claude in Chrome (TODO 0c).",
+ "_about": "Reddit claims from the Gemini round (Dec 2026). Gemini re-read the threads blind (Dec 2026, search snippets only; the control thread came back empty). 'recheck' says what that found: added = the claim's quote and numbers matched and it is on the map; partly = only the matching part was added; open = still unverified, check in Claude in Chrome (TODO item 1).",
  "items": [
   {
    "city": "zurich",

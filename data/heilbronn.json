@@ -205,6 +205,8 @@
         "DHBW International Office describes a 4-person suite option with 2 bathrooms in one STW hall (heilbronn.dhbw.de)"
       ],
       "other": [
+        "A Taiwanese exchange student at Hochschule Heilbronn (Soochow University report, in Traditional Chinese, spring 2025): most exchange students that semester lived here, in 2-person flats with own rooms and a shared bathroom and kitchen. Furnished (mattress, desk, shelves, wardrobe, Wi-Fi), small fridge, a small bathroom. No washing machines in No. 27: laundry is at No. 31 with a prepaid card (€5 card deposit, €1.70 a wash, €1 a dry). Recommends the dorm for meeting other exchange students.",
+        "Another Soochow University exchange student (in Traditional Chinese, autumn 2023), house not named but a 10-min walk from Campus Sontheim: a 2-person shared flat at €342 a month incl. utilities, own room, bathroom and kitchen shared with the flatmate. Laundry in the basement (€1.70 a wash, €1 a dry). Quiet residential area with Lidl, EDEKA, Penny and dm; 10 min by bus to the centre. Rooms and flatmates are assigned, not chosen.",
         "The TUM Heilbronn student council's first-semester guide warns that living in the public dorms is often not a good experience (loud neighbours, sanitary problems).",
         "An incoming student on Reddit r/germany (summer 2026) had no answer for months; asked by e-mail, the Studierendenwerk said it sends room offers from August to September."
       ],
@@ -294,6 +296,7 @@
       ],
       "facts": ["TUM lists €231-253 in a 2024 slide deck (TUM Service Point PDF, outdated)"],
       "other": [
+        "Another Soochow University exchange student (in Traditional Chinese, autumn 2023), house not named but a 10-min walk from Campus Sontheim: a 2-person shared flat at €342 a month incl. utilities, own room, bathroom and kitchen shared with the flatmate. Laundry in the basement (€1.70 a wash, €1 a dry). Quiet residential area with Lidl, EDEKA, Penny and dm; 10 min by bus to the centre. Rooms and flatmates are assigned, not chosen.",
         "The TUM Heilbronn student council's first-semester guide warns that living in the public dorms is often not a good experience (loud neighbours, sanitary problems).",
         "An incoming student on Reddit r/germany (summer 2026) had no answer for months; asked by e-mail, the Studierendenwerk said it sends room offers from August to September."
       ],
@@ -724,7 +727,7 @@
       "area": "center",
       "lng": 9.2173382,
       "lat": 49.1436606,
-      "desc": "Former hotel converted in 2015, 114 apartments of 15–40 m², furnished, own bath, many with a mini kitchen; some WGs for 2-4 people; deposit due before key handover; internet 10 Mbit per room. 100 m from the market square and about 400 m from the Bildungscampus.",
+      "desc": "Former hotel converted in 2015, 114 apartments of 15–40 m², furnished, own bath, many with a mini kitchen; some WGs for 2-4 people; deposit due before key handover; internet 10 Mbit per room; coin-operated washing machines and dryers in the basement. 100 m from the market square and about 400 m from the Bildungscampus.",
       "chips": [
         ["ok", "Yes, all Heilbronn students"]
       ],
@@ -845,7 +848,7 @@
       "street": "Schäfergasse 3, 74072 Heilbronn",
       "url": "http://www.stay4job.de/",
       "ch": "market",
-      "how": "Contact via stay4job.de",
+      "how": "Ask to be put on the waiting list via stay4job.de",
       "when": "Not published on the website",
       "rent": "Example on the website: 19.1 m² ground-floor apartment €535 a month incl. all utilities (heating, water, electricity, cable TV, internet); shown as already rented",
       "wait": "Not published on the website",
@@ -854,7 +857,11 @@
       "lat": 49.1451936,
       "desc": "15 single apartments of 18.5–39.7 m², about 500 m from the Bildungscampus (TUM list). Each is furnished, with a kitchenette (fridge, two-ring hob, microwave) and its own bathroom with shower and WC (stay4job.de).",
       "chips": [
-        ["ok", "Yes, all Heilbronn students"]
+        [
+          "ok",
+          "Yes, but not student-only: a city apartment house (renovated 2016) on the TUM Heilbronn list"
+        ],
+        ["check", "All apartments let; waiting list (Dec 2026)"]
       ],
       "rooms": [
         {
@@ -981,7 +988,7 @@
       "area": "center",
       "lng": 9.2175839,
       "lat": 49.1425163,
-      "desc": "18 apartments (HHN list). The site shows only the company imprint. Coordinates approximate.",
+      "desc": "18 apartments (HHN list). The site shows only the company imprint. The marker is on the Käthchenhof courtyard behind the Käthchenhaus (Marktplatz 1); the exact entrance is not published.",
       "chips": [
         ["ok", "Yes, all Heilbronn students"]
       ],
@@ -1710,7 +1717,7 @@
       "area": "city",
       "lng": 9.2200355,
       "lat": 49.1384603,
-      "desc": "70–74 rooms in about 17 shared flats in renovated old buildings in the city centre and nearby; the point is the shared living rooms. The map position is a placeholder at the Wollhaus; individual houses are not listed.",
+      "desc": "70–74 rooms in about 17 shared flats (about 18 m² on average) in renovated old buildings in the city centre and nearby; the point is the shared living rooms. The map position is a placeholder at the Wollhaus; individual houses are not listed.",
       "chips": [
         ["ok", "Yes, students"],
         ["check", "Flatmates are chosen via request"]
@@ -1768,7 +1775,7 @@
       "name": "WH|1 Wollhaus Living",
       "short": "WH|1",
       "op": "Private (wollhaus-living.de)",
-      "street": "Near Am Wollhaus, 74072 Heilbronn (exact address not published)",
+      "street": "In the Wollhaus building (Am Wollhaus), 74072 Heilbronn",
       "url": "https://www.wollhaus-living.de/en",
       "ch": "market",
       "how": "Apply on wollhaus-living.de",
@@ -1778,17 +1785,20 @@
       "area": "center",
       "lng": 9.2200355,
       "lat": 49.1384603,
-      "desc": "Fully furnished, shared bedrooms, bathrooms and kitchens; rooms for 2 to 8 people, some separated by gender. About 2.4 km from the Bildungscampus, central.",
+      "desc": "Run by Schwarz Campus Service. 138 bed places in 30 dormitory rooms spread over 6 units, inside the Wollhaus building in the centre; rooms for 2 to 8 people, mostly bunk beds, each with a locker and wardrobe; one unit is barrier-free and gender-neutral. Each unit has a communal kitchen (own fridge and cupboard compartment) and lounge; one large sanitary area with showers and women's, men's and accessible WCs. Laundry (WeWash app), drying room, bicycle room; no parking. No deposit. Contracts of 1 to 6 months, renewable with a current certificate of studies. About 2.4 km from the Bildungscampus.",
       "chips": [
-        ["ok", "Yes, all Heilbronn students"],
+        [
+          "ok",
+          "Yes, students of 42 Heilbronn and international students of the Bildungscampus institutions"
+        ],
         ["check", "Shared bedrooms for 2-8 people"]
       ],
       "rooms": [
         {
           "kind": "room",
-          "note": "Shared rooms for 2–8 people · €190–250",
-          "bath": "shared",
-          "kitchen": "shared"
+          "note": "Beds in 30 shared rooms for 2–8 · €190–250",
+          "bath": "shared (one sanitary area for the house)",
+          "kitchen": "shared (per unit)"
         }
       ],
       "facts": [],

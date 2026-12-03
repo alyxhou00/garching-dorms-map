@@ -1,10 +1,12 @@
 # Zurich research files
 
-Intermediate data behind `data/zurich.json` (Dec 2026), kept so the research can continue.
+Sources behind `data/zurich.json`. `build_zurich.py` reads the files below and overwrites `data/zurich.json`; run it after every change, then `python tools/check_data.py --fix`.
 
-- `master.json`: all candidate residences, with id, address, coordinates and group
-- `details_b*.json`: official details per batch (`details_b3` is missing, see TODO.md)
-- `google_g*.json`: Google Maps rating and reviews (`g3` is partial)
+- `master.json`: all residences, with id, address, coordinates and group
+- `details_b*.json`: official details per batch (provider pages, university lists, press); edit these by hand
+- `comments.json`: first-hand student accounts, shown as "Elsewhere" (`[field, start of value, text]`; field is `name`, `op` or `street`)
+- `sharing.json`, `sharing_rooms.json`: who shares bath and kitchen
+- `google_g?.json`: Google Maps rating and review summaries
 - `transit.json`: search.ch connections per id, filled by `transit_master.py`
-- `build_zurich.py`: merges all of the above into `data/zurich.json`; run it again after adding results
-- `brief_*.md`, `recipe_gmaps.md`: the instructions given to research agents
+- `agent-briefs/`: instructions and batch inputs given to research subagents (Dec 2026); not read by the build
+- `raw/`: one-off inputs (OpenStreetMap dump, WOKO property list, gap-search candidates). `raw/make_b3.py` generated the first `details_b3.json`; don't rerun it, it would overwrite later hand edits

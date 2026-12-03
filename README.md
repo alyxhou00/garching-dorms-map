@@ -12,9 +12,22 @@ Basemap: OpenFreeMap, © OpenMapTiles, data © OpenStreetMap contributors. U6 tr
 
 ---
 
+### Where things are
+
+| Path | What it is |
+|---|---|
+| `index.html`, `css/`, `js/` | The page itself (see "Code" below) |
+| `data/` | What the page shows: `cities.json` plus one file per city. `munich.json` is edited by hand; `zurich.json` and `heilbronn.json` are **generated**, don't edit them |
+| `research/zurich/` | Sources for `data/zurich.json`: `details_b*.json` (official facts), `comments.json` (student accounts), `sharing*.json`, `google_g?.json`, `transit.json`, `master.json`; `build_zurich.py` merges them. `agent-briefs/` holds the instructions given to research subagents; `raw/` holds one-off inputs |
+| `research/heilbronn/` | Sources for `data/heilbronn.json`: `details.json`, `comments.json`, `google.json`, `transit.json`; `build_heilbronn.py` merges them |
+| `research/reddit-pending.*` | Reddit claims not yet verified, with what each check found |
+| `tools/` | `check_data.py` (checks and formats the data), `bump_version.py` (cache busting before publishing), `transit_*.py` (travel times) |
+| `TODO.md` | Open work |
+| `CHANGELOG.md` | Finished work, newest first |
+
 ### How to add a dorm
 
-Add one object to `dorms` in the city's file (`data/munich.json`, `data/zurich.json`), copying an existing entry. You need at least `short` (map label), `name`, `area` (an `id` from `areas`), `ch` (`queue` waiting list, `select` the house chooses, `market` first come first served), `lng`/`lat`, `chips`, `how`, `when`, `rent`, `wait`, `rooms` and `rev`. Dorms that share rules can use `"template": "<id>"` from `templates` instead of `how` and `when`. A new area only needs one entry in `areas`.
+**Munich:** add one object to `dorms` in `data/munich.json`, copying an existing entry. **Zurich and Heilbronn:** add it to the research files instead (`research/zurich/details_b*.json` and `master.json`, or `research/heilbronn/details.json`), then run the city's build script; the data file is overwritten on every build. You need at least `short` (map label), `name`, `area` (an `id` from `areas`), `ch` (`queue` waiting list, `select` the house chooses, `market` first come first served), `lng`/`lat`, `chips`, `how`, `when`, `rent`, `wait`, `rooms` and `rev`. Dorms that share rules can use `"template": "<id>"` from `templates` instead of `how` and `when`. A new area only needs one entry in `areas`.
 
 Then run `python tools/check_data.py --fix`: it checks the fields and ids and keeps the file format consistent. For Zurich, `python tools/transit_zurich.py <short>` fills in the connection and travel times; for Heilbronn, `python tools/transit_heilbronn.py` then `python research/heilbronn/build_heilbronn.py`.
 

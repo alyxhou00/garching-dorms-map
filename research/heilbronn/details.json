@@ -519,7 +519,7 @@
   "when": "Contracts run by semester: winter 1 Sep–28 Feb, summer 1 Mar–31 Aug",
   "rent": "Not published on the website (apartment, comfort and double categories)",
   "wait": "Not published on the website",
-  "note": "Former hotel converted in 2015, 114 apartments of 15–40 m², furnished, own bath, many with a mini kitchen; some WGs for 2-4 people; deposit due before key handover; internet 10 Mbit per room. 100 m from the market square and about 400 m from the Bildungscampus.",
+  "note": "Former hotel converted in 2015, 114 apartments of 15–40 m², furnished, own bath, many with a mini kitchen; some WGs for 2-4 people; deposit due before key handover; internet 10 Mbit per room; coin-operated washing machines and dryers in the basement. 100 m from the market square and about 400 m from the Bildungscampus.",
   "rooms": [
    {
     "kind": "studio",
@@ -601,7 +601,7 @@
   "name": "WH|1 Wollhaus Living",
   "short": "WH|1",
   "op": "Private (wollhaus-living.de)",
-  "street": "Near Am Wollhaus, 74072 Heilbronn (exact address not published)",
+  "street": "In the Wollhaus building (Am Wollhaus), 74072 Heilbronn",
   "url": "https://www.wollhaus-living.de/en",
   "lng": 9.2200355,
   "lat": 49.1384603,
@@ -611,7 +611,7 @@
   "chips": [
    [
     "ok",
-    "Yes, any Heilbronn institution"
+    "Yes, students of 42 Heilbronn and international students of the Bildungscampus institutions"
    ],
    [
     "check",
@@ -622,20 +622,21 @@
   "when": "Terms of 1 or 6 months, flexible stay",
   "rent": "€190–250 flat rate incl. all ancillary costs and WiFi · bed in a shared room",
   "wait": "Not published on the website",
-  "note": "Fully furnished, shared bedrooms, bathrooms and kitchens; rooms for 2 to 8 people, some separated by gender. About 2.4 km from the Bildungscampus, central.",
+  "note": "Run by Schwarz Campus Service. 138 bed places in 30 dormitory rooms spread over 6 units, inside the Wollhaus building in the centre; rooms for 2 to 8 people, mostly bunk beds, each with a locker and wardrobe; one unit is barrier-free and gender-neutral. Each unit has a communal kitchen (own fridge and cupboard compartment) and lounge; one large sanitary area with showers and women's, men's and accessible WCs. Laundry (WeWash app), drying room, bicycle room; no parking. No deposit. Contracts of 1 to 6 months, renewable with a current certificate of studies. About 2.4 km from the Bildungscampus.",
   "rooms": [
    {
     "kind": "room",
-    "note": "Shared rooms for 2–8 people · €190–250",
-    "bath": "shared",
-    "kitchen": "shared"
+    "note": "Beds in 30 shared rooms for 2–8 · €190–250",
+    "bath": "shared (one sanitary area for the house)",
+    "kitchen": "shared (per unit)"
    }
   ],
-  "places": null,
+  "places": 138,
   "facts_other": [],
   "sources": [
    "https://www.wollhaus-living.de/en",
-   "https://www.hs-heilbronn.de/en/accommodation-for-international-students"
+   "https://www.hs-heilbronn.de/en/accommodation-for-international-students",
+   "https://www.wollhaus-living.de/en/faq"
   ]
  },
  {
@@ -774,10 +775,14 @@
   "chips": [
    [
     "ok",
-    "Yes, open to students of all Heilbronn institutions"
+    "Yes, but not student-only: a city apartment house (renovated 2016) on the TUM Heilbronn list"
+   ],
+   [
+    "check",
+    "All apartments let; waiting list (Dec 2026)"
    ]
   ],
-  "how": "Contact via stay4job.de",
+  "how": "Ask to be put on the waiting list via stay4job.de",
   "when": "Not published on the website",
   "rent": "Example on the website: 19.1 m² ground-floor apartment €535 a month incl. all utilities (heating, water, electricity, cable TV, internet); shown as already rented",
   "wait": "Not published on the website",
@@ -867,7 +872,7 @@
   "when": "Not published on the website",
   "rent": "About €350 base rent + about €100–115 flat-rate utilities, internet and TV · WG room",
   "wait": "Not published on the website",
-  "note": "70–74 rooms in about 17 shared flats in renovated old buildings in the city centre and nearby; the point is the shared living rooms. The map position is a placeholder at the Wollhaus; individual houses are not listed.",
+  "note": "70–74 rooms in about 17 shared flats (about 18 m² on average) in renovated old buildings in the city centre and nearby; the point is the shared living rooms. The map position is a placeholder at the Wollhaus; individual houses are not listed.",
   "rooms": [
    {
     "kind": "wg",
@@ -999,7 +1004,7 @@
   "when": "Not published on the website",
   "rent": "Not published on the website",
   "wait": "Not published on the website",
-  "note": "18 apartments (HHN list). The site shows only the company imprint. Coordinates approximate.",
+  "note": "18 apartments (HHN list). The site shows only the company imprint. The marker is on the Käthchenhof courtyard behind the Käthchenhaus (Marktplatz 1); the exact entrance is not published.",
   "rooms": [
    {
     "kind": "unk",

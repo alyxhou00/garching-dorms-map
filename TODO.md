@@ -1,6 +1,21 @@
-# Research to do
+# To do
 
-Open items first, roughly in the order worth doing. Finished work is listed under **Done** at the bottom.
+Open work, in the order worth doing. Finished work is in `CHANGELOG.md`.
+
+## Next
+
+1. [ ] **Reddit in Claude in Chrome** (read only, in your own Chrome: no sign-in, posting or voting; waits for your go-ahead). Reddit is blocked in the built-in browser and in web search.
+   - First the 13 claims marked `open` and the 2 marked `partly` in `research/reddit-pending.json` (e.g. whether Ueberlandstrasse 17 rooms really have their own bath). Add what holds to `research/*/comments.json` or `data/munich.json` (`other`).
+   - Then the gaps the providers' sites don't answer (rechecked 3 Dec 2026): livingscience rent per room type (only the sample lease's three tiers are known); Empa/Eawag guesthouse price and bath/kitchen sharing; WOKO deposit; which of Breitestrasse 127 and 149 is Studenten Dahei's Breiti 1 or 2; SSWZ Schaffhauserstrasse room layout; Heilbronn layouts of Albrecht, Käthchenhof and Rheno-Silesia; Heilbronn rents of THE PLAZE, Albrecht, Studibude, Lohtor and Käthchenhof.
+   - Subreddits: r/ethz, r/zurich, r/askswitzerland, r/TUM, r/tumunich, r/munich, r/heilbronn.
+2. [ ] **Second research pass with Gemini Deep Research** (optionally ChatGPT deep research too). First-hand accounts from exchange students who went to Germany or Switzerland (university exchange-report archives), forums, blogs and Reddit, for all three cities. Output: plain text with citations, then JSON. Claude checks every link and quote before anything goes on the map. Include a control: a real thread on another topic, so an invented dorm quote from it would show. Can run alongside item 1.
+3. [ ] **Ask the providers by e-mail** (on hold: we don't write to providers for now). Whatever item 1 leaves open from its gap list.
+
+## Bathroom and kitchen sharing
+
+Known for Munich 31/31, Zurich 135/137, Heilbronn 21/24 (3 Dec 2026). Missing: Zurich SSWZ Schaffhauserstrasse (not open yet) and the Empa guesthouse; Heilbronn Albrecht, Käthchenhof, Rheno-Silesia. All three Heilbronn houses publish nothing; they are in item 1.
+
+## How we work
 
 **Token budget (learned Dec 2026):** the first Zurich run used about 10 research subagents in parallel. Each inherited Opus and used 150–300k tokens, and the run hit the usage limit. Since then:
 
@@ -9,66 +24,3 @@ Open items first, roughly in the order worth doing. Finished work is listed unde
 - Ask for compact JSON.
 - Use scripts (curl, Overpass, search.ch, EFA-BW, Nominatim) wherever they can do the job.
 - Avoid subagents that browse pages one by one. Fetch pages with `curl` and extract only the needed fields, or use APIs and the search tool's snippets. Use the browser only where nothing else works (Google Maps, WOKO's JavaScript pages).
-
-## Next
-
-0. [ ] **Blog pass for Heilbronn** (Zurich and Munich done Dec 2026, see Done). Same steps as Munich: NTU expo has no Heilbronn partner, so start with Taiwanese and Chinese blogs ("海爾布隆 宿舍", "Heilbronn 宿舍 TUM", "海尔布隆 宿舍 体验"), then English and German ("Heilbronn Wohnheim Erfahrung", r/heilbronn via snippets). Add to `research/heilbronn/comments.json` with source, year and language. Expect little: the campus is new.
-
-0c. [ ] **Reddit in Claude in Chrome** (read only in your own Chrome: no sign-in, posting or voting). First check the 13 Reddit claims still marked `open` in `research/reddit-pending.json` (Gemini's blind re-check could only read search snippets; Reddit was unreachable from the built-in browser and web search; also check the 2 marked `partly`, e.g. whether Ueberlandstrasse rooms really have their own bath), add the ones that hold to `comments.json` / `data/munich.json`, then fill what it missed. Subreddits: r/ethz, r/zurich, r/askswitzerland, r/TUM, r/munich, r/heilbronn.
-0d. [ ] **Second research pass with Gemini Deep Research (and optionally ChatGPT deep research)**, Deep Research switched on (it helped in the Reddit re-check). Search first-hand accounts from exchange students who went to Germany or Switzerland (university exchange-report archives, as with the U Tokyo and KTH reports), forums, blogs and Reddit posts, for all three cities. Same output as before: plain text with citations, then JSON; Claude checks every link and quote before anything goes on the map. The Gemini Reddit re-check is done (Dec 2026); the open claims can go to Chrome in parallel.
-
-**We don't write e-mails to providers for now.** But we can still check whether those can be answered (through Reddit in item 0c): residents often post rents, deposits and layouts there.
-
-1. [ ] **Zurich, ask the providers:**
-   - livingscience rent and Empa guesthouse price (Empa: ETH students pay the all-inclusive external price)
-   - Studenten Dahei: which street number belongs to which house (ZHAW only says 10 rooms in two houses)
-   - WOKO deposit: still not published; exchange students paid about CHF 1,000–1,400 (2019–2022), now shown on the map
-2. [ ] **Bathroom and kitchen sharing, last gaps** (rechecked Dec 2026: the providers' sites give nothing, Empa's is behind a bot check; now in the Gemini prompt): Munich 31/31, Zurich 135/137, Heilbronn 19/24. Not published: Zurich SSWZ Schaffhauserstrasse (layout not out yet) and the Empa guesthouse; Heilbronn Albrecht, Stay4Job (site loads no text), Rosenberg Quartier (Schwarz Group says only "apartments and studios, fully furnished"), Käthchenhof, Rheno-Silesia.
-
-## Zurich, open
-
-- [ ] **JUWO flats not on the map**: residents' ads name JUWO houses at Regensbergstrasse 164 (8050), Wiesendangerstrasse (8003), Hardturmstrasse 8 (8005) and Am Stadtrand 31 (8600 Dübendorf). JUWO publishes no house list; check whether they are whole JUWO houses worth a marker.
-- [ ] **KTH exchange reports**: the PDF links found by search (`kth.se/polopoly_fs/...ETH...pdf`) return an HTML page to curl; try once in the browser.
-
-## Heilbronn, open
-
-- [ ] **Rents not published**: THE PLAZE, Stay4Job, Albrecht, Studibude, Lohtor, Käthchenhof, E|1 and the three i Live houses (rechecked Dec 2026; one i Live sublet ad showed €513 + €204 utilities, not used). W|27, GEWO and Rosenberg rents are TUM 2024 figures.
-- [ ] **Unconfirmed**:
-  - whether Rosenberg Quartier still takes students (its Google listing is a hotel; the TUM deck of Aug 2024 still lists it)
-  - whether Stay4Job is student housing (Google lists it as a condominium)
-  - approximate markers for Käthchenhof, Wohnraum Heilbronn (scattered flats) and WH|1
-
-## Done
-
-- **Gemini Reddit re-check (Dec 2026).** Blind re-read of the round-1 threads (links only, with a fake control thread that came back empty). Snippets only. Added where quote and numbers matched: Student Village CHF 750 (6-person flat), Caesar-Ritz-Strasse 1 CHF 739 (8-person flat, 3–4 bathrooms), Ueberlandstrasse 17 (1 washing machine, kitchen for 10, 3 zones CHF 91), WOKO 6-month lease with only the acceptance letter, W|27 rejections and Studierendenwerk Heilbronn offers in Aug–Sep, DOMINO €517 warm, Studentenstadt oldest building (no counts). 13 claims still open.
-- **Gemini round 1 checked (Dec 2026).** Three Gemini answers cross-checked against the cited pages; only verified items added. Heilbronn: rents for the three i Live houses, E|1 (€550/€400, deposit €800), Stay4Job (€535 example, own kitchenette and bath), Rosenberg Quartier layout (204 apartments + 14 WG rooms, student page confirmed), Käthchenhof studios (other landlord), Lohtor sublet ad. Zurich: livingscience lease rents, SSWZ tender duration, ACSSZ sublet ads for Student Village and Uetlibergstrasse 111. Rejected: Rheno-Silesia 'shared, separated by gender' (the HHN text is about WH|1), Käthchenhof address (Heilbronn Marketing's office), Am Wollhaus 1, THE PLAZE prices (page unreadable), Airbnb layouts, Empa (bot check), KTH Scribd quotes.
-
-- **Munich blogs, Chinese first** (Dec 2026): all 42 National Taiwan University exchange reports for TUM (EU-54) and LMU (EU-55), 2022/23–2025/26; Taiwanese blogs (pixnet, blogspot, vocus, Medium, PTT/Dcard); Douban and Zhihu snippets; an English Medium post and an LMU exchange blog (2024); iAgora housing reviews. Added to `data/munich.json` "Elsewhere": Studentenstadt (3), Olympisches Dorf (3), Garching I/II (an unnamed Garching STWM house, 2022/23), GLC and SLC (rents in 2021). Most reports name houses that are not on the map (Großhadern, Stiftsbogen); nothing first-hand found for the private houses (DOMINO, Unity, NP3, My Room Active, Uni Apart, Apian), the church and association houses or the STWM houses on the U6 besides Studentenstadt. No Munich Chinese students' association guide with an API turned up.
-- **Interface and "Elsewhere" refactor** (Dec 2026):
-  - Legend: the key ("Student dorms in …") and "Not on the map" fold open and shut; the key starts folded on phones. Theme picker System | Light | Dark (stored in localStorage; System follows the OS; the map tiles switch too). Student preset per city, shown like an account picker (TUM (Garching) Student, ETH Zurich Student, TUM Heilbronn Student; set in `data/cities.json`).
-  - Phone check (375 px): fixed the open dorm's marker drawing over the legend, and the unfolded legend running under the bottom sheet (it now sits on top and scrolls).
-  - Zurich "Not on the map" entries filled in from the providers' own sites (DACHLADE ages, income limit and rents; A/NTERIM and Apartment24 prices; Wohnen für Hilfe, Projekt Interim, wfs, bavivi, ariv terms). JUWO, Intermezzo, Room Estate, Blueground, VISIONAPARTMENTS and LivingTown show no readable terms without JavaScript.
-  - Each dorm now has `desc` (was `note`, shown as `#p-desc`), `facts` (official facts: provider pages, university lists, press, ads; panel section "More facts" after "Made up of") and `other` ("Elsewhere": first-hand accounts only). Zurich and Heilbronn: `facts_other` in the detail files → `facts`, `comments.json` → `other`; Munich split by hand (8 first-hand items). "Elsewhere" lists the house's own accounts first, then operator-wide ones, each newest first. `tools/check_data.py` rejects the old `note` field.
-
-- **Zurich blogs, Chinese first** (Dec 2026): Taiwanese Medium blogs (BOBO's ETH series, 麻糬的異鄉日記), Jayinnn's ETH exchange blog, PTT, National Taiwan University UZH reports (7), dayday.plus, Douban, and the Chinese Students' Association in Switzerland (ACSSZ): its guide (Docmost; read through `POST /api/shares/page-info`) and forum (Flarum; `/api/discussions?filter[q]=`). English: UZH 2021 and UBC 2018 exchange blogs. Added to `research/zurich/comments.json`: Meierwiesenstrasse 62, Caesar-Ritz-Strasse, Bächlerstrasse 44, Alte Landstrasse 98 ("Beugi"), Freilagerstrasse 90, Sonneggstrasse 17, Student Village, livingscience, a WOKO pattern note (small flats rated well, building-wide kitchens worst) and how JUWO viewings work. Searches by house name in Simplified Chinese found mostly sublet ads, used only for dated rents. Nothing first-hand found for the non-WOKO houses (Justinus, Rötelstrasse 100, Mousson, Rotary-Haus, Danho, Vinzenz, ALV, Maximilianeum).
-
-- **Exchange-student reports, full pass** (Dec 2026): about 45 Zurich and 20 Munich reports read (all University of Tokyo ETH/UZH/LMU report collections 2017–2025, Tokyo Tech, Hokkaido, German Erasmus reports from FU Berlin, Stuttgart, Hamburg, Charité, Frankfurt, TUM, plus Karolinska, ANU, UQ, MIT, LMU and student blogs). Zurich comments with rents paid added for Bülachhof, Caesar-Ritz-Strasse, Meierwiesenstrasse 62, Culmannstrasse 26, Sonneggstrasse, Ueberlandstrasse 17, Bächlerstrasse 44, Alte Landstrasse 98 and the WOKO deposit; Munich for Olympisches Dorf and Studentenstadt (`data/munich.json`). No missing dorm found: exchange students are placed in WOKO (Zurich) or Studierendenwerk (Munich) houses already on the maps. HU Berlin reports (bot check) and KTH reports (login) could not be read.
-
-- **Student comments, second pass** (Dec 2026): exchange-student reports (PH Ludwigsburg 2024/25, University of Tokyo about 2024, TU Dortmund 2019, BOKU Wien 2019/20) added for Cäsar-Ritz-Strasse, Bülachhof, Alte Landstrasse 98 and the WOKO deposit (`research/zurich/comments.json`). HU Berlin reports sit behind a bot check and KTH reports behind a login, so they were skipped. ZS, Polykum and the Housing Office pages had no first-hand dorm accounts. Heilbronn: no student reviews beyond the student council's warning; TUM's own guides add only general advice.
-- **Heilbronn** (Dec 2026): best time to apply for moving in on 1 Oct 2027, shown in an "Apply" row; the map list is now sorted by it, as for Zurich. Stadtsiedlung micro-apartments confirmed at Am Gesundbrunnen 34 (the site names the pool and SLK clinic next door), marker fixed, full rent table (€460–1,349) and own kitchen and bath added. E|1 marker is exact (geocoded school address).
-
-- **Zurich**
-  - 134 dorms with official details and travel times to ETH Zentrum, Hönggerberg and UZH BIN (search.ch). No placeholders left (JUWO, Hönggerberg, betahouse and Empa filled in with curl, `research/zurich/make_b3.py`).
-  - Sorted by the estimated best time to apply for moving in on 1 Sep 2027; each dorm shows its estimate in an "Apply" row.
-  - Google Maps for 71 of 134 houses (batches 1–4). Batch 4 read only 3–10 written reviews per listing; unsure matches: City Pop 2Night (hotel listing), Haus Justinus (listed as a hotel), Empa guesthouse.
-  - Gap check, first pass (web search and OpenStreetMap): added OST Studentenwohnheim II (Oberseestrasse 101) as a second building of the OST dorm. Not student housing: Leimbachstrasse 160 (refugees). Nothing public found, so not added: Oase Studentenheim (Freiestrasse 38), Foyer St. Anton (a church building in OSM), Helveterhaus / Moussonstrasse 16, a Kolpinghaus, Fuhrstrasse 42 and Rötibodenstrasse 2/4 in Wädenswil. Context: the city may fund new student flats with CHF 40 million until 2033; no opening dates yet.
-  - Compared with WOKO's full property list (78 properties, `research/zurich/woko_properties.json`, read in the browser, Dec 2026): every one is on the map. Settled from it: Rebhüsliweg has 65 rooms; Am Wasser has 4 studios (56 rooms in all). Google Maps "student dormitory" searches for Zurich and Winterthur found one house we lacked, **Turicerhaus** (Nordstrasse 22, AV Turicia, 20 rooms, CHF 300–600), now added. The unnamed "dormitory" buildings in OpenStreetMap (Winterthur St. Gallerstrasse 30, Klosterstrasse 14, Grüzefeldstrasse 27/29, Bleichestrasse 9, Eichgutstrasse 15; Zurich Rötelstrasse 98, Forchstrasse 91) are not WOKO houses and have no student listing on Google, so they were left out.
-  - University lists (Dec 2026): the ZHdK guide (Oct 2023) names 11 providers, all already on the map; VSUZH, UZH and ETH pages point only to WOKO, JUWO, the Housing Office and portals; the Housing Office's "further search alternatives" needs an ETH login. Not found as student housing: Foyer Hottingen, CVJM/YMCA. Fraternity houses: only Turicerhaus. The Ius Alumni House is WOKO Sophienstrasse 1 (law students, apply by 15 May). Open questions settled: Hillel-Haus is at Guggachstrasse 25 (Google entry matches the AKL description); Turicerhaus is for AV Turicia members; Türmlihuus applies through room ads; SSWZ Schaffhauserstrasse plans completion in 2027; Student Village rents from room ads (about CHF 775–985). Added off the map: Wohnen für Hilfe (Pro Senectute) and student flats in the city's care centres.
-- **Zug** (Dec 2026), as the area "Zug & Rotkreuz" on the Zurich map: PH Zug Studi-WG (Rägetenweg 4, 17 rooms, CHF 600–1,135; PH Zug students first) and HSLU's two houses in Rotkreuz (Suurstoffi 12 + 18, 74 rooms; Dreilinden, new from Sept 2026), which HSLU books for its own students. About 60–70 min door to door to ETH Zentrum. No other student house found in Zug, Baar or Cham; ariv (Cham) added off the map. Google Maps not yet looked up for these three.
-- **Bathroom and kitchen sharing** (Dec 2026): WOKO houses from the woko.ch house descriptions (`research/zurich/sharing.json`); the other Zurich houses and Munich from each house's own description (`research/zurich/sharing_rooms.json`, `data/munich.json`). Munich STWM houses follow STWM's own room-type definitions (studio: own bath and kitchenette; apartment with shared kitchen: own bath; doublet / 2-person flat: shared by 2).
-- **Student comments, first pass** (Dec 2026): Reddit r/ethz remarks on Freilagerstrasse, Bächlerstrasse and living on Hönggerberg; the VSUZH tip on where WOKO/JUWO flats post free rooms; the TUM Heilbronn student council's warning about the public dorms (`research/*/comments.json`).
-- **Second pass on WOKO details** (Dec 2026): dropped 8 notes that quoted one-off resident sublet ads (they go stale within weeks); corrected Binz 111 (417 units, about 237 for students, moved in Sept 2018); kept annual-report facts.
-- **When to search and apply** (Dec 2026): answered in Traditional Chinese and Thai in `research/zurich/apply-timing.md`.
-- **Google Maps, small houses** (Dec 2026, batch 5, `research/zurich/google_g5.json`): all 137 Zurich houses now looked up. Of the 66 left, only Ius Alumni-Haus (4.0 ★, 3) and THE FLAG (hotel listing, 4.4 ★, 1,567 guest reviews) have their own listing; the small WOKO/JUWO houses and the three Zug houses have none. Turicerhaus reviews read (5.0 ★, 10).
-- **Heilbronn**: third city with 24 residences (`research/heilbronn/details.json`), travel times to TUM Campus Heilbronn from EFA-BW (`tools/transit_heilbronn.py`), Google Maps for all 24 (21 with a listing).
-- **Code**: refactor (CSS by component, colours as variables, one render function per panel section, data checks in `tools/check_data.py`, U6 names dropped, mobile layout); legend rows hide and show their dorms; search box; editable dorm number.

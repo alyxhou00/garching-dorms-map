@@ -1,6 +1,6 @@
 # Reddit claims from Gemini round 1
 
-Reddit was unreachable from Claude's tools (built-in browser blocks it, web search excludes it, Chrome was offline). Check each before use: in Claude in Chrome (TODO 0c) or with the blind re-check prompt sent to Gemini (Dec 2026, done: see the status table below).
+Reddit was unreachable from Claude's tools (built-in browser blocks it, web search excludes it, Chrome was offline). Check each before use: in Claude in Chrome (TODO item 1) or with the blind re-check prompt sent to Gemini (Dec 2026, done: see the status table below).
 Source letter: A = …162115, B = …174320 (A plus 9 threads), C = …186047.
 
 | # | Src | City | House | Date | Claim (Gemini's words, shortened) | Thread |

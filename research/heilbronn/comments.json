@@ -1,5 +1,5 @@
 {
- "_about": "Student comments from outside Google Maps, added to a dorm's 'other' list by build_heilbronn.py. Each item: [field, start of value, text].",
+ "_about": "Student comments from outside Google Maps, added to a dorm's 'other' list by build_heilbronn.py. Each item: [field, start of value, text]. Sources: the TUM Heilbronn student council guide, Reddit r/germany, sublet ads, and Taiwanese exchange reports (Soochow University, Hochschule Heilbronn, 2023–2025).",
  "items": [
   [
    "op",
@@ -25,6 +25,16 @@
    "op",
    "Studierendenwerk Heidelberg",
    "An incoming student on Reddit r/germany (summer 2026) had no answer for months; asked by e-mail, the Studierendenwerk said it sends room offers from August to September."
+  ],
+  [
+   "name",
+   "Wohnheim Max-Planck-Straße 27",
+   "A Taiwanese exchange student at Hochschule Heilbronn (Soochow University report, in Traditional Chinese, spring 2025): most exchange students that semester lived here, in 2-person flats with own rooms and a shared bathroom and kitchen. Furnished (mattress, desk, shelves, wardrobe, Wi-Fi), small fridge, a small bathroom. No washing machines in No. 27: laundry is at No. 31 with a prepaid card (€5 card deposit, €1.70 a wash, €1 a dry). Recommends the dorm for meeting other exchange students."
+  ],
+  [
+   "street",
+   "Max-Planck-Straße",
+   "Another Soochow University exchange student (in Traditional Chinese, autumn 2023), house not named but a 10-min walk from Campus Sontheim: a 2-person shared flat at €342 a month incl. utilities, own room, bathroom and kitchen shared with the flatmate. Laundry in the basement (€1.70 a wash, €1 a dry). Quiet residential area with Lidl, EDEKA, Penny and dm; 10 min by bus to the centre. Rooms and flatmates are assigned, not chosen."
   ]
  ]
 }
