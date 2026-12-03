@@ -1,6 +1,6 @@
-# Reddit claims from Gemini round 1, not yet verified
+# Reddit claims from Gemini round 1
 
-Reddit was unreachable from Claude's tools (built-in browser blocks it, web search excludes it, Chrome was offline). Check each before use: in Claude in Chrome (TODO 0c) or with the blind re-check prompt sent to Gemini (Dec 2026; answer pending).
+Reddit was unreachable from Claude's tools (built-in browser blocks it, web search excludes it, Chrome was offline). Check each before use: in Claude in Chrome (TODO 0c) or with the blind re-check prompt sent to Gemini (Dec 2026, done: see the status table below).
 Source letter: A = …162115, B = …174320 (A plus 9 threads), C = …186047.
 
 | # | Src | City | House | Date | Claim (Gemini's words, shortened) | Thread |
@@ -25,6 +25,33 @@ Source letter: A = …162115, B = …174320 (A plus 9 threads), C = …186047.
 | 18 | B | munich | general | 2026-05 | TUM students on r/tumunich recommend searching for shared flats (WGs) in nearby towns like Eching, Neufahrn, Ismaning, or Hallbergmoos (~25 min by bus or sub-5 km bike ride to Garching) to save €100+/month compared to Garching or central Munich. Quote: “try looking for Eching, Neufahrn, possibly Ismaning or Hallbergmoos. Those are small towns. Your commute would be about 25 minutes on a bus” | [1tcnrr8](https://www.reddit.com/r/tumunich/comments/1tcnrr8/how_cooked_am_i_expecting_a_studierendenwerk_room/) |
 | 19 | B | munich | general | 2026-08 | TUM student on r/tumunich notes Studierendenwerk dorms in Munich have a 4–6 semester waitlist; private WG rooms cost around €640–800/month within 25–45 min of campus, and WG-Gesucht Plus helps stand out among 50+ applicants. Quote: “I used WG gesucht website, and found a nice room for 640 euro 25 min from TUM Munich campus, so I'd recommend that.” | [1vdm27l](https://www.reddit.com/r/tumunich/comments/1vdm27l/student_housing_in_munich/) |
 | 20 | C | zurich | general | 2024-06 | ETH Reddit commenter confirms WOKO requires a security deposit, and notes that if you switch rooms within WOKO, they may allow transferring your existing deposit to the new contract. Quote: “Yes there is a deposit, if you change rooms within Woko they may allow you to transfer your deposit for your new contract.” | [1dpllvp](https://www.reddit.com/r/ethz/comments/1dpllvp/yet_another_housing_question/) |
+
+## Blind re-check by Gemini (Dec 2026)
+
+Gemini could not open any thread; everything came from search-result snippets, some only in machine translation. The control thread R7 came back `not_reached` with no findings. A claim counts as confirmed only if the snippet has the same quote and the numbers appear inside it. 7 of 20 went on the map (5 in full, 2 in part); the 13 open ones still need Claude in Chrome.
+
+| # | Status | What the re-check found |
+|---|---|---|
+| 1 | added | CHF 750 in a 6-person Student Village flat confirmed word for word. The livingscience CHF 720 / 20 m² part was not found (the private-bath line has no house). |
+| 2 | open | The offer and the sublet tip were found, the CHF 825 rent was not. |
+| 3 | added | CHF 739, 8-person WG, 3-4 bathrooms, fixed rental period confirmed word for word. Weekly cleaner and shops not found. |
+| 4 | open | The 'feels like a dorm, over a hundred students' quote was not found; a different Meierwiesenstrasse comment was (6 months there to settle in), single source. |
+| 5 | added | 6-month lease with only the acceptance letter, extended with the registration number: confirmed word for word. |
+| 6 | open | The CHF 600-800 quote and JUWO conditions were not found. |
+| 7 | open | Only the thread's opening (unexpected Studentenwerk offer) was found; no rent, size or sharing counts. |
+| 8 | open | The waitlist quote is cut off before 'a few years'; no rent. |
+| 9 | added | W|27 rejections and the Studierendenwerk's August-September offers confirmed word for word. |
+| 10 | partly | Added: old building, 1 small washing machine, kitchen shared by 10, 3 zones CHF 91, Migros 50 m, under 30 min door to door. 'Every room has its own bathroom' NOT found. |
+| 11 | open | The Bülachhof/Caesar-Ritz quote was not found. |
+| 12 | added | €517 warm, room in a 2-person flat, confirmed; the house name only in a machine translation of the same post. |
+| 13 | open | The Garching II friend quote was not found. |
+| 14 | open | Only 'I just moved into GLC' found; nothing about the house. |
+| 15 | partly | Added without numbers: oldest building, urgent offer, shared kitchens, common room, gender-separated WC/showers (machine translations), janitor twice a week (original). Counts (20 people, 2 kitchens, 4 washing machines) NOT confirmed. |
+| 16 | open | The 440 -> 590 -> 720 quote was not found; a hearsay line about rude staff has no house. |
+| 17 | open | Only hearsay ('bad reviews') and a translated deposit fragment found. |
+| 18 | open | 'about 25 minutes on a bus' found, town names cut off. |
+| 19 | open | 'I used WG gesucht website' found, the €640 part not. |
+| 20 | open | The deposit-transfer quote was not found; another commenter got the deposit back within 3 weeks. |
 
 ## For Claude: the check prompt
 

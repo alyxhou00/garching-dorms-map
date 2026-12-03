@@ -1,5 +1,5 @@
 {
- "_about": "Reddit claims from the Gemini round (Dec 2026), NOT verified: Reddit was unreachable from this machine's tools. Check each quote in Claude in Chrome before using it.",
+ "_about": "Reddit claims from the Gemini round (Dec 2026). Gemini re-read the threads blind (Dec 2026, search snippets only; the control thread came back empty). 'recheck' says what that found: added = the claim's quote and numbers matched and it is on the map; partly = only the matching part was added; open = still unverified, check in Claude in Chrome (TODO 0c).",
  "items": [
   {
    "city": "zurich",
@@ -9,7 +9,9 @@
    "text": "ETH Reddit residents compare Student Village and livingscience: one pays CHF 750/month in a 6-person Student Village flat and criticizes loud flatmates, bad internet, and restrictions, while another pays CHF 720/month inclusive for a 20 m² room with private bathroom in a 2-person flat.",
    "quote": "My rent is 720chf (with expenses included) for a 20m2 and private bathroom only accessible from the room in a 2 person flat.",
    "url": "https://www.reddit.com/r/ethz/comments/13mpea5/living_science_vs_student_village/",
-   "from": "A"
+   "from": "A",
+   "recheck": "added",
+   "recheck_note": "CHF 750 in a 6-person Student Village flat confirmed word for word. The livingscience CHF 720 / 20 m² part was not found (the private-bath line has no house)."
   },
   {
    "city": "zurich",
@@ -19,7 +21,9 @@
    "text": "ETH student offered a Student Village room at ~CHF 825/month in a 6-person shared flat; commenters note CHF 600–800 is normal and indefinite WOKO-managed contracts can be ended or sublet with 1 month's notice if you find a replacement.",
    "quote": "The room is approximately 825, in a 6-person shared apartment.",
    "url": "https://www.reddit.com/r/ethz/comments/1dizqkt/student_village_offer/",
-   "from": "A"
+   "from": "A",
+   "recheck": "open",
+   "recheck_note": "The offer and the sublet tip were found, the CHF 825 rent was not."
   },
   {
    "city": "zurich",
@@ -29,7 +33,9 @@
    "text": "ETH student offered a WOKO room at Cäsar-Ritz-Strasse 1 for CHF 739/month (includes weekly cleaner) in an 8-person flat with 3–4 bathrooms. Resident notes ~30 min commute to center, nearby Coop/Lidl/Aldi, and WOKO deposits refund within 3 weeks to 2+ months.",
    "quote": "It costs 739 chf and is situated in 8 persons WG with 3-4 bathrooms.",
    "url": "https://www.reddit.com/r/ethz/comments/1dpllvp/yet_another_housing_question/",
-   "from": "A"
+   "from": "A",
+   "recheck": "added",
+   "recheck_note": "CHF 739, 8-person WG, 3-4 bathrooms, fixed rental period confirmed word for word. Weekly cleaner and shops not found."
   },
   {
    "city": "zurich",
@@ -39,7 +45,9 @@
    "text": "ETH Reddit residents contrast WOKO houses: Meierwiesenstrasse feels like a large dorm with over 100 students, big shared spaces, and no flatmate selection, whereas Zürichbergstrasse works like a shared flat with a living room, rooftop, and tenant interviews.",
    "quote": "The Woko at Meierwiesenstrasse feels like a dorm. Over a hundred student and big shared spaces. No selection process.",
    "url": "https://www.reddit.com/r/ethz/comments/oawmdr/woko_pros_and_cons_please/",
-   "from": "A"
+   "from": "A",
+   "recheck": "open",
+   "recheck_note": "The 'feels like a dorm, over a hundred students' quote was not found; a different Meierwiesenstrasse comment was (6 months there to settle in), single source."
   },
   {
    "city": "zurich",
@@ -49,7 +57,9 @@
    "text": "Incoming ETH Master's students on r/ethz confirm you can accept a WOKO room offer in May/June using only an acceptance letter before receiving a matriculation number; WOKO issues an initial 6-month lease and extends it once enrollment is submitted.",
    "quote": "They initially give you the lease for 6 months and then when you submit the registration number, they extend it to the full duration.",
    "url": "https://www.reddit.com/r/ethz/comments/1t8r0zz/booking_woko_housing_with_only_an_acceptance/",
-   "from": "A"
+   "from": "A",
+   "recheck": "added",
+   "recheck_note": "6-month lease with only the acceptance letter, extended with the registration number: confirmed word for word."
   },
   {
    "city": "zurich",
@@ -59,7 +69,9 @@
    "text": "Zurich students on r/zurich report WOKO and JUWO rooms typically cost CHF 600–800/month (older WOKO rooms can be under CHF 400). JUWO requires being a student under age 28 earning under CHF 30,000/year, while free-market WG rooms start around CHF 850.",
    "quote": "currently studying in Zurich and I know from personal experience from me and dozens of friends that WOKO/JUWO rooms usually go out for 600-800.-",
    "url": "https://www.reddit.com/r/zurich/comments/1t90jb9/am_i_crazy_trying_to_find_a_wg_room_in_zurich/",
-   "from": "A"
+   "from": "A",
+   "recheck": "open",
+   "recheck_note": "The CHF 600-800 quote and JUWO conditions were not found."
   },
   {
    "city": "munich",
@@ -69,7 +81,9 @@
    "text": "Munich resident compares a ~15 m² room in Studentenstadt (~€350/month warm; 1970s building, 10 students per floor sharing 2 bathrooms, 2 toilets, and 2 kitchens; free laundry; 5 min to U6; messy shared fridge) with a newer 27 m² private studio in Garching (>€900/month warm).",
    "quote": "With a warm rent approx. 350€/month, to get a approx. 15m2 room in Studentenstadt is crazy.",
    "url": "https://www.reddit.com/r/Munich/comments/xwj2r0/studentenstadt_dormitory_or_garching_single_flat/",
-   "from": "A"
+   "from": "A",
+   "recheck": "open",
+   "recheck_note": "Only the thread's opening (unexpected Studentenwerk offer) was found; no rent, size or sharing counts."
   },
   {
    "city": "munich",
@@ -79,7 +93,9 @@
    "text": "Munich Reddit user notes Studentenwerk dorm rooms at Olympisches Dorf (Olydorf) and Studentenstadt cost only around €350/month, but carry a multi-year waiting list.",
    "quote": "the waitlist to live in Olydorf or Stustadt (at least before it burned down lol) is a few years last I heard.",
    "url": "https://www.reddit.com/r/Munich/comments/ttathw/this_youtuber_claims_1150_euros_is_enough_to_live/",
-   "from": "A"
+   "from": "A",
+   "recheck": "open",
+   "recheck_note": "The waitlist quote is cut off before 'a few years'; no rent."
   },
   {
    "city": "heilbronn",
@@ -89,7 +105,9 @@
    "text": "Incoming Heilbronn student reports Studierendenwerk sends room offers in August–September (and removes unplaced applicants from the waitlist after one semester), W|27 rejects quickly due to high demand, and i Live sent an offer that exceeded their budget.",
    "quote": "I applied to w27 numerous times every time a room opened up, but I always got rejected a few days later",
    "url": "https://www.reddit.com/r/germany/comments/1tvqx08/need_help_understanding_housing_in_heilbronn/",
-   "from": "A"
+   "from": "A",
+   "recheck": "added",
+   "recheck_note": "W|27 rejections and the Studierendenwerk's August-September offers confirmed word for word."
   },
   {
    "city": "zurich",
@@ -99,7 +117,9 @@
    "text": "Resident at WOKO Ueberlandstrasse 17 in Dietikon notes every room has a private bathroom (sink, toilet, shower), while the kitchen is shared by 10 people and the old building has only 1 small washing machine. Train to Zürich HB takes 11–15 min (3 transit zones, CHF 91–125/month).",
    "quote": "Every room has its own bathroom, with sink, toilet, and shower... The kitchen is shared among 10 people, meaning it can get crowded.",
    "url": "https://www.reddit.com/r/ethz/comments/uw3sa0/woko_student_house_in_ueberlandstrasse_17_dietikon/",
-   "from": "B"
+   "from": "B",
+   "recheck": "partly",
+   "recheck_note": "Added: old building, 1 small washing machine, kitchen shared by 10, 3 zones CHF 91, Migros 50 m, under 30 min door to door. 'Every room has its own bathroom' NOT found."
   },
   {
    "city": "zurich",
@@ -109,7 +129,9 @@
    "text": "ETH Reddit resident comparing WOKO houses notes Bülachhof suits students who like partying and noise, whereas Cäsar-Ritz-Strasse offers a quieter middle ground.",
    "quote": "If you like partying and noise then Bülachhof is really nice, otherwise Cäsar Ritz is a good compromise.",
    "url": "https://www.reddit.com/r/ethz/comments/oca5xx/differences_in_woko_student_houses/",
-   "from": "B"
+   "from": "B",
+   "recheck": "open",
+   "recheck_note": "The Bülachhof/Caesar-Ritz quote was not found."
   },
   {
    "city": "munich",
@@ -119,7 +141,9 @@
    "text": "TUM student moving out of Studentenhaus DOMINO in Garching advertises their room in a 2-person shared flat for €517/month warm, calling it a great deal for studying in Garching.",
    "quote": "The room is a shared two person flat costing 517€ warm in the “Studentenhaus DOMINO” and honestly a great deal for anyone studying in Garching.",
    "url": "https://www.reddit.com/r/tumunich/comments/1kds2e4/uhhhm_im_moving_aaand_you_can_have_my_room_p/",
-   "from": "B"
+   "from": "B",
+   "recheck": "added",
+   "recheck_note": "€517 warm, room in a 2-person flat, confirmed; the house name only in a machine translation of the same post."
   },
   {
    "city": "munich",
@@ -129,7 +153,9 @@
    "text": "TUM student on r/tumunich reports a friend received a room at Garching II very quickly despite the official 2–4 semester waiting list estimate, calling it a really nice dorm.",
    "quote": "I have a friend who got a place at Garching II in a very short period of time even though the waiting list said 2-4 Semesters.",
    "url": "https://www.reddit.com/r/tumunich/comments/1r0y51d/studentenwohnheim_schwabing/",
-   "from": "B"
+   "from": "B",
+   "recheck": "open",
+   "recheck_note": "The Garching II friend quote was not found."
   },
   {
    "city": "munich",
@@ -139,7 +165,9 @@
    "text": "Incoming TUM Informatics master's student who just moved into Garching Living Center (GLC) notes common rooms with table football for meeting neighbors.",
    "quote": "I just moved into GLC and am starting my masters in informatics at TUM. I was wondering if anyone is in a similar situation",
    "url": "https://www.reddit.com/r/tumunich/comments/12irkmt/anyone_else_just_moved_into_glc_garching_living/",
-   "from": "B"
+   "from": "B",
+   "recheck": "open",
+   "recheck_note": "Only 'I just moved into GLC' found; nothing about the house."
   },
   {
    "city": "munich",
@@ -149,7 +177,9 @@
    "text": "Resident in Studentenstadt's oldest building got a room after a 1-year (2-semester) wait via flash offer; shares 2 kitchens, 1 common room, and 2 gender-separated WC/shower rooms (2 showers each) with 20 people, plus 4 washing machines for 100+ residents. Notes frequent parties, broken elevator, and janitor cleaning twice weekly.",
    "quote": "I shared 2 kitchens, one common room, 2 WCs (separated by gender, 2 showers each) with 20 people.",
    "url": "https://www.reddit.com/r/tumunich/comments/1r0y51d/studentenwohnheim_schwabing/",
-   "from": "B"
+   "from": "B",
+   "recheck": "partly",
+   "recheck_note": "Added without numbers: oldest building, urgent offer, shared kitchens, common room, gender-separated WC/showers (machine translations), janitor twice a week (original). Counts (20 people, 2 kitchens, 4 washing machines) NOT confirmed."
   },
   {
    "city": "munich",
@@ -159,7 +189,9 @@
    "text": "Residents on r/tumunich and r/Munich warn against Apian Aparthaus in Unterföhring, reporting repeated €150/semester rent hikes (from €440 to €590 to €720), strict quiet rules, rude management/Hausmeister, slow internet, 7 a.m. construction noise, and lack of student community.",
    "quote": "The last 3 Semesters the rent was raised by 150€ respectively (440 -> 590 -> 720).",
    "url": "https://www.reddit.com/r/Munich/comments/14olsgs/opinions_on_private_student_dorms_in_munich/",
-   "from": "B"
+   "from": "B",
+   "recheck": "open",
+   "recheck_note": "The 440 -> 590 -> 720 quote was not found; a hearsay line about rude staff has no house."
   },
   {
    "city": "munich",
@@ -169,7 +201,9 @@
    "text": "Former Apian Aparthaus resident notes it is a quiet studio with private kitchen and bathroom, better than sharing a dirty Studentenwerk kitchen with 8 people, though far from the city with poor night transit and a €50 deposit deduction on move-out.",
    "quote": "It was just a studio with own kitchen and bathroom. I didn't like sharing my kitchen with 8 other people in Studentenwerk",
    "url": "https://www.reddit.com/r/Munich/comments/156ytgr/how_is_unterf%C3%B6hringen_as_a_place_to_live_as_a/",
-   "from": "B"
+   "from": "B",
+   "recheck": "open",
+   "recheck_note": "Only hearsay ('bad reviews') and a translated deposit fragment found."
   },
   {
    "city": "munich",
@@ -179,7 +213,9 @@
    "text": "TUM students on r/tumunich recommend searching for shared flats (WGs) in nearby towns like Eching, Neufahrn, Ismaning, or Hallbergmoos (~25 min by bus or sub-5 km bike ride to Garching) to save €100+/month compared to Garching or central Munich.",
    "quote": "try looking for Eching, Neufahrn, possibly Ismaning or Hallbergmoos. Those are small towns. Your commute would be about 25 minutes on a bus",
    "url": "https://www.reddit.com/r/tumunich/comments/1tcnrr8/how_cooked_am_i_expecting_a_studierendenwerk_room/",
-   "from": "B"
+   "from": "B",
+   "recheck": "open",
+   "recheck_note": "'about 25 minutes on a bus' found, town names cut off."
   },
   {
    "city": "munich",
@@ -189,7 +225,9 @@
    "text": "TUM student on r/tumunich notes Studierendenwerk dorms in Munich have a 4–6 semester waitlist; private WG rooms cost around €640–800/month within 25–45 min of campus, and WG-Gesucht Plus helps stand out among 50+ applicants.",
    "quote": "I used WG gesucht website, and found a nice room for 640 euro 25 min from TUM Munich campus, so I'd recommend that.",
    "url": "https://www.reddit.com/r/tumunich/comments/1vdm27l/student_housing_in_munich/",
-   "from": "B"
+   "from": "B",
+   "recheck": "open",
+   "recheck_note": "'I used WG gesucht website' found, the €640 part not."
   },
   {
    "city": "zurich",
@@ -199,7 +237,9 @@
    "text": "ETH Reddit commenter confirms WOKO requires a security deposit, and notes that if you switch rooms within WOKO, they may allow transferring your existing deposit to the new contract.",
    "quote": "Yes there is a deposit, if you change rooms within Woko they may allow you to transfer your deposit for your new contract.",
    "url": "https://www.reddit.com/r/ethz/comments/1dpllvp/yet_another_housing_question/",
-   "from": "C"
+   "from": "C",
+   "recheck": "open",
+   "recheck_note": "The deposit-transfer quote was not found; another commenter got the deposit back within 3 weeks."
   }
  ]
 }
