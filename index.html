@@ -11,25 +11,26 @@
 <script>/* set the theme before the page paints; js/theme.js keeps it in step afterwards */
 try { const t = localStorage.getItem("theme"); document.documentElement.dataset.theme = t === "dark" || (t !== "light" && matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light"; } catch (e) {}
 </script>
-<link href="css/style.css?v=202612032239" rel="stylesheet">
+<link href="css/style.css?v=202612032256" rel="stylesheet">
 </head>
 <body>
 <div id="map" aria-label="Map of student dorms"></div>
 
 <div class="legend" id="legend" aria-label="Legend">
   <button class="lg-toggle" id="lg-toggle" type="button" aria-expanded="true" aria-controls="lg-fold" aria-label="Show or hide the legend">≡</button>
+  <div class="lg-top">
   <label class="lg-pick city">City
     <select class="select" id="go-city"></select>
   </label>
-  <div class="lg-fold" id="lg-fold">
     <details class="acct" id="acct">
-      <summary aria-label="Student preset"><span class="av" id="acct-av" aria-hidden="true"></span><span class="acct-name" id="acct-name"></span></summary>
+      <summary id="acct-btn" aria-label="Student preset"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><circle cx="8" cy="5" r="3" fill="currentColor"/><path d="M2.5 14.5c0-3 2.5-5 5.5-5s5.5 2 5.5 5z" fill="currentColor"/></svg></summary>
       <div class="acct-menu">
         <div class="acct-head">Showing the map as</div>
-        <div class="acct-opt" aria-current="true"><span class="av" id="acct-av2" aria-hidden="true"></span><span><b id="acct-name2"></b><span id="acct-note"></span></span></div>
-        <p class="acct-foot">One preset per city for now: no accounts, nothing is stored.</p>
+        <div class="acct-opt" aria-current="true"><span class="av" id="acct-av2" aria-hidden="true"></span><b id="acct-name2"></b></div>
       </div>
     </details>
+  </div>
+  <div class="lg-fold" id="lg-fold">
     <details class="lg-sec" id="lg-key" open>
       <summary><b id="legend-title">Student dorms</b></summary>
       <div class="lg-items" id="legend-items"></div>
@@ -116,13 +117,13 @@ try { const t = localStorage.getItem("theme"); document.documentElement.dataset.
 <!-- ?v= makes browsers fetch fresh files after a deploy. Bump it with: python tools/bump_version.py -->
 <script type="importmap">
 { "imports": {
-  "./js/main.js": "./js/main.js?v=202612032239",
-  "./js/data.js": "./js/data.js?v=202612032239",
-  "./js/map.js": "./js/map.js?v=202612032239",
-  "./js/panel.js": "./js/panel.js?v=202612032239",
-  "./js/legend.js": "./js/legend.js?v=202612032239",
-  "./js/util.js": "./js/util.js?v=202612032239",
-  "./js/theme.js": "./js/theme.js?v=202612032239"
+  "./js/main.js": "./js/main.js?v=202612032256",
+  "./js/data.js": "./js/data.js?v=202612032256",
+  "./js/map.js": "./js/map.js?v=202612032256",
+  "./js/panel.js": "./js/panel.js?v=202612032256",
+  "./js/legend.js": "./js/legend.js?v=202612032256",
+  "./js/util.js": "./js/util.js?v=202612032256",
+  "./js/theme.js": "./js/theme.js?v=202612032256"
 } }
 </script>
 <script type="module">import "./js/main.js";</script>

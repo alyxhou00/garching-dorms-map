@@ -100,7 +100,8 @@ button.lg-row:hover { background: var(--raise); }
 button.lg-row[aria-pressed="false"] { opacity: .45; text-decoration: line-through; }
 button.lg-row[aria-pressed="false"] .sw { filter: grayscale(1); }
 .lg-pick { display: flex; align-items: center; gap: 8px; margin-top: 4px; }
-.lg-pick.city { margin: 0 0 4px; }
+.lg-top { display: flex; align-items: center; gap: 8px; margin: 0 0 4px; }
+.lg-pick.city { margin: 0; }
 .sw { flex: none; width: 10px; height: 10px; border-radius: 3px; background: var(--c); }
 .sw.ln { background: transparent; border: 1.5px solid var(--muted); width: 14px; height: 10px; }
 .sw.ln.dashed { border-style: dashed; }
@@ -120,22 +121,18 @@ button.lg-row[aria-pressed="false"] .sw { filter: grayscale(1); }
 
 /* student preset, shown like an account picker */
 .acct { position: relative; }
-.acct summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; padding: 3px 26px 3px 3px; border-radius: 999px;
-  border: 1px solid var(--line); background: var(--raise) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23888' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 9px center;
-  color: var(--ink); font-weight: 500; max-width: 100%; }
+.acct summary { list-style: none; cursor: pointer; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%;
+  border: 1px solid var(--line); background: var(--raise); color: var(--ink); }
+.acct summary:hover, .acct[open] summary { background: var(--line); }
 .acct summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .av { flex: none; display: inline-grid; place-items: center; min-width: 22px; height: 22px; padding: 0 5px; border-radius: 11px;
   background: var(--hub, var(--ink)); color: #fff; font: 700 9px/1 var(--font); letter-spacing: .02em; }
-.acct-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.acct-menu { position: absolute; left: 0; top: calc(100% + 6px); z-index: 6; width: 280px; max-width: calc(100vw - 40px); padding: 8px;
+.acct-menu { position: absolute; left: 0; top: calc(100% + 6px); z-index: 6; width: 240px; max-width: calc(100vw - 40px); padding: 8px;
   background: var(--panel); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); display: grid; gap: 6px; }
 .acct-head { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; padding: 0 4px; }
-.acct-opt { display: flex; gap: 9px; align-items: flex-start; padding: 7px 8px; border-radius: 8px; background: var(--raise); }
-.acct-opt > span:last-child { display: grid; gap: 2px; }
+.acct-opt { display: flex; gap: 9px; align-items: center; padding: 7px 8px; border-radius: 8px; background: var(--raise); }
 .acct-opt b { font-size: 12.5px; }
-.acct-opt .av { margin-top: 1px; }
 .acct-opt::after { content: "✓"; margin-left: auto; color: var(--good); font-weight: 600; }
-.acct-foot { margin: 0; padding: 0 4px; font-size: 11.5px; }
 .lg-toggle { display: none; }
 
 /* search */
@@ -274,8 +271,10 @@ button.pt-name:hover { text-decoration-color: var(--c); }
   .legend.folded .lg-fold { display: none; }
   /* unfolded, the legend sits above the bottom sheet and scrolls within the screen; fold it to get back to the panel */
   .legend:not(.folded) { z-index: 5; max-height: calc(100dvh - 16px); overflow-y: auto; overscroll-behavior: contain; }
-  .acct-menu { position: static; width: auto; margin-top: 6px; box-shadow: none; }
-  .legend .lg-pick.city { padding-right: 36px; }
+  .legend .lg-top { padding-right: 36px; }
+  /* the student menu spans the legend's width, under the City row */
+  .acct { position: static; }
+  .acct-menu { left: 8px; right: 8px; top: 44px; width: auto; max-width: none; }
   .maplibregl-ctrl-bottom-left { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

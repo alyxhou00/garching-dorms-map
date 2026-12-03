@@ -74,9 +74,10 @@ export function setupFold() {
 export function showStudent(st) {
   $("acct").hidden = !st;
   if (!st) return;
-  $("acct-av").textContent = $("acct-av2").textContent = st.initials;
-  $("acct-name").textContent = $("acct-name2").textContent = st.label;
-  $("acct-note").textContent = st.note;
+  $("acct-av2").textContent = st.initials;
+  $("acct-name2").textContent = st.label;
+  $("acct-btn").title = st.label;
+  $("acct-btn").setAttribute("aria-label", `Student preset: ${st.label}`);
 }
 
 const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
