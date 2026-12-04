@@ -2446,6 +2446,113 @@
         "basis": "not looked up yet (see TODO.md)."
       },
       "url": "https://www.campusviva.de/mieten/muenchen-ii/"
+    },
+    {
+      "short": "House of Co",
+      "name": "THE HOUSE OF CO München",
+      "area": "far",
+      "ch": "market",
+      "op": "Private",
+      "street": "Schleißheimer Straße 323, 80809 München",
+      "lng": 11.56583,
+      "lat": 48.18663,
+      "rating": "Not looked up yet",
+      "chips": [
+        ["check", "Also rents to company staff"],
+        ["check", "Bus X35, not U6"]
+      ],
+      "how": "Availability check and request form on house-of-co.com",
+      "when": "Any time; pick a move-in date in the form",
+      "rent": "From €819 a month all-in (Munich Jugendinfo list, Sep 2026) · furnished studio",
+      "wait": "Not stated",
+      "desc": "Co-living house in Milbertshofen for students and people on longer projects: small courtyard, multi-purpose room and gym. Bus stop 120 m away.",
+      "rooms": [
+        {
+          "kind": "studio",
+          "note": "80 furnished 1-room apartments in 2 categories, each with kitchenette and shower room",
+          "bath": "own",
+          "kitchen": "own kitchenette"
+        }
+      ],
+      "conn": {
+        "station": "Studentenstadt",
+        "door": 16,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Anhalter Platz",
+            "time": "6 min"
+          },
+          {
+            "kind": "bus",
+            "line": "X35",
+            "text": "Anhalter Platz → Studentenstadt",
+            "time": "10 min"
+          }
+        ],
+        "alt": "Or bus 177 from Curt-Mezger-Platz to Studentenstadt, as from Uni Apart next door."
+      },
+      "walk": {
+        "m": 3157,
+        "station": "Studentenstadt"
+      },
+      "campus": 37,
+      "facts": [
+        "House website: 80 furnished 1-room apartments with kitchenette and shower room; multi-purpose room, gym, courtyard (house-of-co.com)",
+        "Munich Jugendinfo accommodation list (Sep 2026): from €819 a month (jugendinfo-muenchen.de)",
+        "Door to Garching-Forschungszentrum: 37 min by X35 and U6 (EFA timetable, Monday 7:30–8:15)"
+      ],
+      "other": [],
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "url": "https://www.house-of-co.com/muenchen"
+    },
+    {
+      "short": "Kaiserstr. 3b",
+      "name": "Studentenwohnheim Kaiserstraße 3b",
+      "area": "north",
+      "ch": "market",
+      "op": "Private",
+      "street": "Kaiserstraße 3b, 80801 München",
+      "lng": 11.58458,
+      "lat": 48.16009,
+      "rating": "Not looked up yet",
+      "chips": [
+        ["check", "Students up to 30 only"],
+        ["check", "Max. 6 months; renovation coming"]
+      ],
+      "how": "Reserve a specific room online on studentenwohnheime-muc.de (small reservation fee)",
+      "when": "Any time; rooms are listed online when free",
+      "rent": "Warm rent incl. internet; price shown when booking (not published) · plus electricity €20–40",
+      "wait": "Short: rooms are booked online first come, first served",
+      "desc": "Unrenovated rear building right at Münchner Freiheit, run by the family firm behind studentenwohnheime-muc.de (also Clemensstr., Emanuelstr. and Gabelsberger Str.). Short stays only: extension is unlikely because of a coming renovation; rent rises with every extension.",
+      "rooms": [
+        {
+          "kind": "studio",
+          "note": "16 furnished apartments, four per floor, each with bath, kitchenette and balcony",
+          "bath": "own",
+          "kitchen": "own kitchenette"
+        }
+      ],
+      "walk": {
+        "m": 244,
+        "station": "Münchner Freiheit"
+      },
+      "campus": 33,
+      "facts": [
+        "Operator website: 16 furnished rooms (K01–K34), unrenovated rear building, bookable for at most 6 months; extension probably impossible because of renovation (studentenwohnheime-muc.de)",
+        "Operator website: only students, max. 30 years old; warm rent incl. internet, electricity extra (studentenwohnheime-muc.de)"
+      ],
+      "other": [],
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "url": "https://studentenwohnheime-muc.de/DE/Studentenwohnheim/haeuser.aspx"
     }
   ]
 }
