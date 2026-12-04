@@ -5060,64 +5060,6 @@
    }
   ]
  },
- "other-ost-campus-rapperswil-jona-student-residen": {
-  "conn": {
-   "door": 68,
-   "steps": [
-    {
-     "kind": "walk",
-     "text": "to the stop Jona, Schachen",
-     "time": "9 min"
-    },
-    {
-     "kind": "bus",
-     "line": "991",
-     "text": "Jona, Schachen → Jona, Bahnhof",
-     "time": "3 min",
-     "color": "#e30052"
-    },
-    {
-     "kind": "walk",
-     "text": "to the stop Jona",
-     "time": "2 min"
-    },
-    {
-     "kind": "s",
-     "line": "S15",
-     "text": "Jona → Zürich HB",
-     "time": "34 min",
-     "color": "#039"
-    },
-    {
-     "kind": "walk",
-     "text": "to the stop Bahnhofplatz/HB",
-     "time": "7 min"
-    },
-    {
-     "kind": "tram",
-     "line": "6",
-     "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
-     "time": "5 min",
-     "color": "#ca7d3c"
-    },
-    {
-     "kind": "walk",
-     "text": "to CAB",
-     "time": "3 min"
-    }
-   ]
-  },
-  "also": [
-   {
-    "to": "ETH Hönggerberg",
-    "min": 73
-   },
-   {
-    "to": "UZH Informatik (Oerlikon)",
-    "min": 61
-   }
-  ]
- },
  "coliving-city-pop-altstetten": {
   "conn": {
    "door": 28,
@@ -5921,6 +5863,236 @@
    {
     "to": "UZH Informatik (Oerlikon)",
     "min": 67
+   }
+  ]
+ },
+ "coliving-tomodomo-banyan": {
+  "conn": {
+   "door": 28,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Glattpark, Glattpark",
+     "time": "5 min"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Glattpark, Glattpark → Haldenbach",
+     "time": "19 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "4 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 29
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 10
+   }
+  ]
+ },
+ "coliving-tomodomo-sommerau": {
+  "conn": {
+   "door": 33,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Dietikon",
+     "time": "6 min"
+    },
+    {
+     "kind": "s",
+     "line": "S19",
+     "text": "Dietikon → Zürich HB",
+     "time": "11 min",
+     "color": "#039"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bahnhofplatz/HB",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
+     "time": "6 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 31
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 32
+   }
+  ]
+ },
+ "coliving-tomodomo-vuelo": {
+  "conn": {
+   "door": 38,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Kloten",
+     "time": "7 min"
+    },
+    {
+     "kind": "s",
+     "line": "S7",
+     "text": "Kloten → Zürich Oerlikon",
+     "time": "7 min",
+     "color": "#039"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Zürich Oerlikon, Bahnhof Ost",
+     "time": "5 min"
+    },
+    {
+     "kind": "tram",
+     "line": "10",
+     "text": "Zürich Oerlikon, Bahnhof Ost → ETH/Universitätsspital",
+     "time": "16 min",
+     "color": "#e12472"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 35
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 21
+   }
+  ]
+ },
+ "other-ost-campus-rapperswil-jona-student-residen": {
+  "conn": {
+   "door": 66,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Jona, Weiden",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "991",
+     "text": "Jona, Weiden → Jona, Bahnhof",
+     "time": "6 min",
+     "color": "#e30052"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Jona",
+     "time": "2 min"
+    },
+    {
+     "kind": "s",
+     "line": "S15",
+     "text": "Jona → Zürich HB",
+     "time": "34 min",
+     "color": "#039"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bahnhofplatz/HB",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
+     "time": "5 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 77
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 64
+   }
+  ]
+ },
+ "juwo-fogo-vulkanplatz": {
+  "conn": {
+   "door": 27,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Zürich Altstetten",
+     "time": "6 min"
+    },
+    {
+     "kind": "s",
+     "line": "S19",
+     "text": "Zürich Altstetten → Zürich HB",
+     "time": "5 min",
+     "color": "#039"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Bahnhofplatz/HB",
+     "time": "7 min"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
+     "time": "6 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 21
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 25
    }
   ]
  }

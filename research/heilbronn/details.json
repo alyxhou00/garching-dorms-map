@@ -602,10 +602,10 @@
   "name": "WH|1 Wollhaus Living",
   "short": "WH|1",
   "op": "Private (wollhaus-living.de)",
-  "street": "In the Wollhaus building (Am Wollhaus), 74072 Heilbronn",
+  "street": "Am Wollhaus 1 (Wollhaus centre), 74072 Heilbronn",
   "url": "https://www.wollhaus-living.de/en",
-  "lng": 9.2200355,
-  "lat": 49.1384603,
+  "lng": 9.21993,
+  "lat": 49.13922,
   "area": "center",
   "ch": "market",
   "ch_why": "Private; book a bed in a shared room.",
@@ -852,11 +852,9 @@
   "name": "Wohnraum Heilbronn (WG rooms)",
   "short": "Wohnraum HN",
   "op": "Wohnraum Heilbronn GbR",
-  "street": "Various addresses in Heilbronn (not published)",
+  "street": "Several old buildings in and near the city centre (addresses not published; office: Werderstraße 138, 74074 Heilbronn)",
   "url": "http://www.wohnraum-heilbronn.de/",
-  "lng": 9.2200355,
-  "lat": 49.1384603,
-  "area": "city",
+  "area": "anywhere",
   "ch": "select",
   "ch_why": "Two private landlords rent WG rooms and want the right fit; you send a request.",
   "chips": [
@@ -873,7 +871,7 @@
   "when": "Not published on the website",
   "rent": "About €350 base rent + about €100–115 flat-rate utilities, internet and TV · WG room",
   "wait": "Not published on the website",
-  "note": "70–74 rooms in about 17 shared flats (about 18 m² on average) in renovated old buildings in the city centre and nearby; the point is the shared living rooms. The map position is a placeholder at the Wollhaus; individual houses are not listed.",
+  "note": "70–74 rooms in about 17 shared flats (about 18 m² on average) in renovated old buildings in the city centre and nearby; the point is the shared living rooms. Two private landlords; the houses are not listed, so this entry has no marker. (It is not the Wollhaus, where WH|1 and the Neufeld WG rooms are.)",
   "rooms": [
    {
     "kind": "wg",
@@ -888,7 +886,8 @@
    "http://www.wohnraum-heilbronn.de/",
    "https://mgt.tum.de/campuses/heilbronn/living-in-heilbronn",
    "https://www.hs-heilbronn.de/en/accommodation-for-international-students"
-  ]
+  ],
+  "noaddr": true
  },
  {
   "id": "stadtsiedlung-mikroapartments",
@@ -945,8 +944,8 @@
   "op": "Schwarz Group (Rosenberg Quartier)",
   "street": "Cäcilienstraße 10, 74072 Heilbronn",
   "url": "https://rosenberg-quartier.de/apartments-wohnungen/student-apartments",
-  "lng": 9.2181424,
-  "lat": 49.137407,
+  "lng": 9.21428,
+  "lat": 49.137,
   "area": "center",
   "ch": "market",
   "ch_why": "Private residential quarter; rented as apartments.",
@@ -960,7 +959,7 @@
   "when": "Not published",
   "rent": "Not published on the website (all-in: electricity, water, heating, internet). TUM 2024 figures: €545 single room; €595 or €1,025 shared apartments",
   "wait": "Not published",
-  "note": "218 student units on the official site: 180 Standard 1-room apartments (21–26 m²), 18 Comfort (27–31 m²) and 6 two-room Studio apartments (37 m², for couples), each furnished with kitchen and bath; plus 14 rooms (21–27 m², own balcony) in 3 shared flats of 4–5 students who share kitchen, living room and roof terrace. Rent includes electricity, water, heating and internet. The quarter also lets serviced apartments (1 night to 6 months) and regular flats.",
+  "note": "218 student units on the official site: 180 Standard 1-room apartments (21–26 m²), 18 Comfort (27–31 m²) and 6 two-room Studio apartments (37 m², for couples), each furnished with kitchen and bath; plus 14 rooms (21–27 m², own balcony) in 3 shared flats of 4–5 students who share kitchen, living room and roof terrace. Rent includes electricity, water, heating and internet. The quarter also lets serviced apartments (1 night to 6 months) and regular flats. The quarter lies between Süd-, Cäcilien- and Rosenbergstraße on the former KACO site; the marker is at the entrance Cäcilienstraße 10.",
   "rooms": [
    {
     "kind": "studio",
@@ -1154,6 +1153,427 @@
   "name": "Planned dorm at Kaiser-Friedrich-Platz (not open)",
   "url": "https://www.echo24.de/heilbronn/heilbronn-neues-wohnheim-am-hauptbahnhof-studenten-fachkraefte-plan-kaiser-friedrich-platz-94319401.html",
   "note": "City council approved in May 2026 a private building with about 230 furnished apartments for students, trainees and professionals near the main station; not built yet."
+ },
+ {
+  "chips": [
+   [
+    "ok",
+    "Yes, students (on the Studierendenwerk Heidelberg list of private halls)"
+   ],
+   [
+    "check",
+    "Bring your own mattress and bedding"
+   ]
+  ],
+  "facts_other": [],
+  "how": "Pick a free room on shareside.de and send a non-binding request",
+  "when": "Rooms are listed with their free-from date; minimum lease 6 months",
+  "wait": "Not published on the website",
+  "rent": "€505–605 a month warm (electricity, water, heating, internet included) plus a one-off €149 furnishing fee · furnished WG room 11.8–21.3 m² (shareside.de, Dec 2026)",
+  "id": "shareside",
+  "name": "shareside Heilbronn (WG One / WG Two)",
+  "short": "shareside",
+  "op": "shareside Management GmbH",
+  "street": "Paulinenstraße 41 + 43, 74076 Heilbronn",
+  "url": "https://www.shareside.de/standorte/heilbronn",
+  "lat": 49.14917,
+  "lng": 9.22124,
+  "area": "center",
+  "ch": "market",
+  "ch_why": "Private; request a free room online, first come first served.",
+  "note": "Two renovated buildings with 33 flat-shares and 97 furnished WG rooms (desk, bed frame, wardrobe, chair; no mattress). Every flat has a fitted kitchen; some flats are women-only. Laundry in the basement, bicycle cellar, underground car park (extra). Tram stop in front of the house; under 500 m to the Bildungscampus.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "97 rooms in 33 WGs · 11.8–21.3 m² · €505–605",
+    "bath": "shared in the flat",
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "places": 97,
+  "sources": [
+   "https://www.shareside.de/standorte/heilbronn",
+   "https://www.stw.uni-heidelberg.de/wp-content/uploads/2025/06/wo-in-hd-andere-traeger-aussenstellen.pdf"
+  ]
+ },
+ {
+  "chips": [
+   [
+    "ok",
+    "Yes, students"
+   ],
+   [
+    "check",
+    "Deposit of three months' rent, paid in cash"
+   ]
+  ],
+  "facts_other": [],
+  "how": "Ask for a room via studenticum.com",
+  "when": "Not published on the website",
+  "wait": "Not published on the website",
+  "rent": "€520–595 a month all inclusive · furnished single room 14–18 m² (studenticum.com, Dec 2026)",
+  "id": "studenticum",
+  "name": "Studenticum",
+  "short": "Studenticum",
+  "op": "Studenticum (private)",
+  "street": "Heidelberger Straße 32/1, 74080 Heilbronn (Böckingen)",
+  "url": "https://studenticum.com/",
+  "lat": 49.14298,
+  "lng": 9.19102,
+  "area": "city",
+  "ch": "market",
+  "ch_why": "Private small house; ask the landlord.",
+  "note": "Small student house in Böckingen: 10 furnished single rooms, each with its own cellar room; shared kitchen, bathrooms and lounge.",
+  "rooms": [
+   {
+    "kind": "room",
+    "note": "10 single rooms · 14–18 m² · €520–595",
+    "bath": "shared",
+    "kitchen": "shared (house)"
+   }
+  ],
+  "places": 10,
+  "sources": [
+   "https://studenticum.com/",
+   "https://studenticum.com/?page_id=33",
+   "https://www.heilbronn.dhbw.de/studium/rund-ums-studium/organisatorisches/wohnen-in-heilbronn/"
+  ]
+ },
+ {
+  "chips": [
+   [
+    "ok",
+    "Yes, students (on the DHBW Heilbronn list)"
+   ],
+   [
+    "check",
+    "Six houses in different parts of the city; the marker is at Jakobgasse"
+   ]
+  ],
+  "facts_other": [],
+  "how": "Ask for a room via efde-gmbh.de",
+  "when": "Not published on the website",
+  "wait": "Not published on the website",
+  "rent": "Not published on the website",
+  "id": "efde-wg",
+  "name": "efde student WG rooms",
+  "short": "efde WGs",
+  "op": "EFDE GmbH",
+  "street": "Jakobgasse 5 + 7, 74072 Heilbronn, and five more houses: Allee 41, Gildenstraße 11 + 13, Metzer Straße 24, Schickhardtstraße 28, Sülmerstraße 51",
+  "url": "https://efde-gmbh.de/studenten-wg-zimmer/",
+  "lat": 49.14426,
+  "lng": 9.22182,
+  "area": "center",
+  "ch": "market",
+  "ch_why": "Private landlord; ask for a free room.",
+  "note": "Furnished single and double rooms in flat-shares, with monthly cleaning of the shared areas (DHBW list). The company's student WG rooms are in six houses; the marker is at Jakobgasse 5 + 7 in the centre (also the company address). Its separate furnished apartments are aimed at business travellers.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "WG rooms in six houses",
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "sources": [
+   "https://efde-gmbh.de/studenten-wg-zimmer/",
+   "https://www.heilbronn.dhbw.de/studium/rund-ums-studium/organisatorisches/wohnen-in-heilbronn/"
+  ]
+ },
+ {
+  "chips": [
+   [
+    "ok",
+    "Yes, students (DHBW list)"
+   ],
+   [
+    "check",
+    "Not the same as WH|1 (bunk-bed rooms in the same building)"
+   ]
+  ],
+  "facts_other": [],
+  "how": "E-mail the Wollhaus management (address on the DHBW Heilbronn housing page)",
+  "when": "Not published on the website",
+  "wait": "Not published on the website",
+  "rent": "€450–650 a month warm · WG room 9–30 m², furniture on request (DHBW list)",
+  "id": "wollhaus-wg",
+  "name": "WG rooms in the Wollhaus (Neufeld)",
+  "short": "Wollhaus WGs",
+  "op": "Neufeld Immobilien (Wollhaus management)",
+  "street": "Siebeneichgasse 7 / Am Wollhaus, 74072 Heilbronn",
+  "url": "https://www.heilbronn.dhbw.de/studium/rund-ums-studium/organisatorisches/wohnen-in-heilbronn/",
+  "lat": 49.14001,
+  "lng": 9.2194,
+  "area": "center",
+  "ch": "market",
+  "ch_why": "Private; ask the Wollhaus management.",
+  "note": "75 rooms for students in several flat-shares directly in the Wollhaus building; shared kitchen, WC and bathroom; washing machine. Owned by Neufeld Immobilien, which bought the Wollhaus in 2023 and plans to rebuild it (target 2028). Letting ads give Siebeneichgasse 7/8.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "75 rooms · 9–30 m² · €450–650",
+    "bath": "shared in the flat",
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "places": 75,
+  "sources": [
+   "https://www.heilbronn.dhbw.de/studium/rund-ums-studium/organisatorisches/wohnen-in-heilbronn/",
+   "https://www.immobilo.de/mieten/wg/heilbronner-kernstadt",
+   "https://blocherpartners.com/en/projects/wollhaus-heilbronn"
+  ]
+ },
+ {
+  "chips": [
+   [
+    "ok",
+    "On the DHBW Heilbronn list"
+   ],
+   [
+    "check",
+    "Not student-only: the building also lets rooms to company workers"
+   ]
+  ],
+  "facts_other": [],
+  "how": "Apply by e-mail (address on the DHBW Heilbronn housing page)",
+  "when": "Not published on the website",
+  "wait": "Not published on the website",
+  "rent": "€400–780 a month · WG room 13–22 m² (DHBW list)",
+  "id": "alte-druckerei",
+  "name": "WG rooms in the Alte Druckerei",
+  "short": "Alte Druckerei",
+  "op": "Private (Schrembs)",
+  "street": "Roßkampffstraße 13, 74072 Heilbronn",
+  "url": "https://www.heilbronn.dhbw.de/studium/rund-ums-studium/organisatorisches/wohnen-in-heilbronn/",
+  "lat": 49.14156,
+  "lng": 9.21028,
+  "area": "center",
+  "ch": "market",
+  "ch_why": "Private landlord.",
+  "note": "WG rooms in a converted former print works near the main station.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "WG rooms 13–22 m² · €400–780",
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "sources": [
+   "https://www.heilbronn.dhbw.de/studium/rund-ums-studium/organisatorisches/wohnen-in-heilbronn/",
+   "https://www.monteurzimmer.de/en/apartment/74072-heilbronn-b34709eac3"
+  ]
+ },
+ {
+  "chips": [
+   [
+    "ok",
+    "On the DHBW Heilbronn list"
+   ],
+   [
+    "check",
+    "A hotel; whether the apartments are still let long-term is not confirmed"
+   ]
+  ],
+  "facts_other": [],
+  "how": "Ask the hotel",
+  "when": "Not published on the website",
+  "wait": "Not published on the website",
+  "rent": "Not published on the website",
+  "id": "hotel-zur-post",
+  "name": "Hotel zur Post apartments",
+  "short": "Hotel zur Post",
+  "op": "Hotel zur Post",
+  "street": "Bismarckstraße 11, 74072 Heilbronn",
+  "url": "https://www.hotel-zur-post-heilbronn.com/",
+  "lat": 49.1403,
+  "lng": 9.22555,
+  "area": "center",
+  "ch": "market",
+  "ch_why": "Ask the hotel.",
+  "note": "Eight single apartments let by the hotel, about 2 km from the Bildungscampus (DHBW list).",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "8 single apartments"
+   }
+  ],
+  "places": 8,
+  "sources": [
+   "https://www.heilbronn.dhbw.de/studium/rund-ums-studium/organisatorisches/wohnen-in-heilbronn/"
+  ]
+ },
+ {
+  "chips": [
+   [
+    "ok",
+    "On the DHBW Heilbronn list"
+   ],
+   [
+    "check",
+    "An ordinary flat-share, not a student house"
+   ]
+  ],
+  "facts_other": [],
+  "how": "Answer the WG-Gesucht ad",
+  "when": "Not published on the website",
+  "wait": "Not published on the website",
+  "rent": "€600 a month incl. heating, water, electricity and internet (DHBW list)",
+  "id": "leuschner-3",
+  "name": "WG Wilhelm-Leuschner-Straße 3",
+  "short": "Leuschnerstr. 3",
+  "op": "Private",
+  "street": "Wilhelm-Leuschner-Straße 3, 74080 Heilbronn (Böckingen)",
+  "url": "https://www.wg-gesucht.de/11733328.html",
+  "lat": 49.1421,
+  "lng": 9.19543,
+  "area": "city",
+  "ch": "market",
+  "ch_why": "Private ad.",
+  "note": "Six WG rooms with fitted kitchen and balcony, newly furnished.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "6 WG rooms · €600",
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "places": 6,
+  "sources": [
+   "https://www.heilbronn.dhbw.de/studium/rund-ums-studium/organisatorisches/wohnen-in-heilbronn/"
+  ]
+ },
+ {
+  "chips": [
+   [
+    "ok",
+    "On the DHBW Heilbronn list"
+   ],
+   [
+    "check",
+    "Town not stated in the ad (the landlord's phone is outside Heilbronn); Heilbronn assumed"
+   ]
+  ],
+  "facts_other": [],
+  "how": "E-mail or phone the landlord (contact on the DHBW Heilbronn housing page)",
+  "when": "Not published on the website",
+  "wait": "Not published on the website",
+  "rent": "€390–410 a month incl. utilities, heating and washing machine (DHBW list)",
+  "id": "garten-78",
+  "name": "WG rooms Gartenstraße 78",
+  "short": "Gartenstr. 78",
+  "op": "Private",
+  "street": "Gartenstraße 78, 74076 Heilbronn",
+  "url": "https://www.heilbronn.dhbw.de/studium/rund-ums-studium/organisatorisches/wohnen-in-heilbronn/",
+  "lat": 49.14657,
+  "lng": 9.22567,
+  "area": "center",
+  "ch": "market",
+  "ch_why": "Private landlord.",
+  "note": "Fully furnished WG rooms of 13–17 m².",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "WG rooms 13–17 m² · €390–410",
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "sources": [
+   "https://www.heilbronn.dhbw.de/studium/rund-ums-studium/organisatorisches/wohnen-in-heilbronn/"
+  ]
+ },
+ {
+  "chips": [
+   [
+    "ok",
+    "On the DHBW Heilbronn list"
+   ],
+   [
+    "check",
+    "In Weinsberg, about 7 km east of the campus"
+   ]
+  ],
+  "facts_other": [],
+  "how": "Apply by e-mail (address on the DHBW Heilbronn housing page)",
+  "when": "Not published on the website",
+  "wait": "Not published on the website",
+  "rent": "€700–750 a month incl. all utilities · furnished apartment 19–25 m² (DHBW list)",
+  "id": "weinsberg-schwab-12",
+  "name": "Apartments Schwabstraße 12, Weinsberg",
+  "short": "Weinsberg Schwabstr.",
+  "op": "Private (agentoro)",
+  "street": "Schwabstraße 12, 74189 Weinsberg",
+  "url": "https://bit.ly/AppartementWeinsberg",
+  "lat": 49.14839,
+  "lng": 9.28893,
+  "area": "towns",
+  "ch": "market",
+  "ch_why": "Private landlord.",
+  "note": "16 fully furnished apartments.",
+  "rooms": [
+   {
+    "kind": "studio",
+    "note": "16 apartments · 19–25 m² · €700–750"
+   }
+  ],
+  "places": 16,
+  "sources": [
+   "https://www.heilbronn.dhbw.de/studium/rund-ums-studium/organisatorisches/wohnen-in-heilbronn/"
+  ]
+ },
+ {
+  "chips": [
+   [
+    "ok",
+    "On the DHBW Heilbronn list"
+   ]
+  ],
+  "facts_other": [],
+  "how": "Ask via the WG's website",
+  "when": "Not published on the website",
+  "wait": "Not published on the website",
+  "rent": "Not published on the website",
+  "id": "wg-sonnenbrunnen",
+  "name": "WG Sonnenbrunnen",
+  "short": "WG Sonnenbrunnen",
+  "op": "Private",
+  "street": "Böckingen (street not published)",
+  "url": "https://wg-sonnenbrunnen.jimdosite.com/",
+  "noaddr": true,
+  "area": "anywhere",
+  "ch": "market",
+  "ch_why": "Private landlord.",
+  "note": "Ten freshly renovated, furnished rooms of 7–19 m² in a 6-person and a 4-person flat-share in Böckingen, with fast Wi-Fi (DHBW list).",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "10 rooms · 7–19 m²",
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "places": 10,
+  "sources": [
+   "https://www.heilbronn.dhbw.de/studium/rund-ums-studium/organisatorisches/wohnen-in-heilbronn/"
+  ]
+ },
+ {
+  "id": "planned-0",
+  "offmap": true,
+  "name": "Planned student apartments, Otto-Linne-Straße (Neckarbogen)",
+  "url": "https://primfo.de/projekt/studentenwohnen-kostenoptimierung-durch-serielle-bauweise/",
+  "note": "Stadtsiedlung Heilbronn is building about 255 student apartments (18–68 m²); expected autumn 2027."
+ },
+ {
+  "id": "planned-1",
+  "offmap": true,
+  "name": "Planned student hall, Olgastraße / Badstraße",
+  "url": "https://www.heilbronn.de/kommunikation/pressemitteilungen/details/artikel/mehr-wohnraum-fuer-studierende.html",
+  "note": "Dieter Schwarz Stiftung; building plan started Sept 2025 for a hall of up to 12 storeys on the former Schwabenhaus site."
+ },
+ {
+  "id": "planned-2",
+  "offmap": true,
+  "name": "Planned student housing, Bildungscampus West (Baufeld K)",
+  "url": "https://www.heilbronn.de/kommunikation/pressemitteilungen/details/artikel/mehr-wohnraum-fuer-studierende.html",
+  "note": "Dieter Schwarz Stiftung; two buildings between Fügerstraße and Edisonstraße; building plan started Sept 2025."
  },
  {
   "id": "_general",

@@ -19,6 +19,8 @@ SHARE = {"private": "own", "Private": "own"}
 AREAS = [
     {"id": "center", "label": "Centre & Bildungscampus", "style": "solid", "legend": "Solid · centre, walk or short ride to campus", "town": "Heilbronn"},
     {"id": "city", "label": "Rest of Heilbronn", "style": "dashed", "legend": "Dashed · elsewhere in Heilbronn (Sontheim, Böckingen, Neckargartach)", "town": "Heilbronn"},
+    {"id": "towns", "label": "Towns next to Heilbronn", "style": "dotted", "legend": "Dotted · towns next to Heilbronn (Weinsberg)", "town": "Weinsberg"},
+    {"id": "anywhere", "label": "No fixed address", "style": "none", "legend": "No fixed address · in the list, not on the map", "town": ""},
 ]
 
 # Best time to apply for moving in on 1 Oct 2027 (TUM winter semester 2027/28). Key: dorm id prefix or operator.
@@ -42,6 +44,8 @@ for e in details:
     if e.get("id") == "_general" or e.get("offmap") or e["id"] in DROP:
         continue
     x = {k: e[k] for k in ("name", "short", "op", "street", "url", "ch", "how", "when", "rent", "wait", "area", "lng", "lat") if e.get(k) is not None}
+    if e.get("noaddr"):  # houses not published: in the list, no marker
+        x["offmap"] = True
     if e.get("note"): x["desc"] = e["note"]
     x["chips"] = [[k, CHIP_TEXT.get(t, t)] for k, t in e.get("chips", [])]
     x["rooms"] = [{**{k: v for k, v in r.items() if v is not None}, **({"bath": SHARE.get(r["bath"], r["bath"])} if r.get("bath") else {}),
@@ -76,11 +80,11 @@ for field, val, text in sorted((L("comments.json") or {}).get("items", []), key=
         if d.get(field, "").startswith(val) and text not in d["other"]:
             d["other"].append(text)
 
-dorms.sort(key=lambda d: (d["apply"]["date"], d.get("campus", 999)))
+dorms.sort(key=lambda d: (d.get("offmap", False), d["apply"]["date"], d.get("campus", 999)))
 
 offmap = [{"name": o["name"], "url": o["url"], "note": re.sub(r"\s+", " ", o.get("note", ""))[:160]} for o in details if o.get("offmap")]
 pad = .008
-lngs, lats = [d["lng"] for d in dorms], [d["lat"] for d in dorms]
+lngs, lats = [d["lng"] for d in dorms if not d.get("offmap")], [d["lat"] for d in dorms if not d.get("offmap")]
 city = {
     "title": "Student dorms in Heilbronn",
     "description": "student dorms in Heilbronn, with travel times to TUM Campus Heilbronn",

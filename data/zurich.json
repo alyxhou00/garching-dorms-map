@@ -756,7 +756,7 @@
       "name": "JUWO Rötelstrasse 48",
       "short": "Rötelstr. 48",
       "op": "JUWO",
-      "street": "Rötelstrasse 48, Zürich",
+      "street": "Rötelstrasse 48, 8057 Zürich",
       "url": "https://www.juwo.ch/de/wohnangebot/",
       "ch": "queue",
       "chips": [
@@ -780,7 +780,7 @@
         "Students' tip (VSUZH, 2025): JUWO and WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal, not only on their own sites; write a personal message, not a copy-paste.",
         "How JUWO works (Chinese Students' Association guide, Apr 2026, and Douban, 2022, both in Simplified Chinese): JUWO lists no rooms online. After you register and upload proof of enrolment (invitations start only within 3 months of the start date), it e-mails viewing invitations, first come first served; viewings are mostly online on Teams and in German. Reply deadlines are very short. Clicking 'interested' after a viewing is binding: turning down the offer later costs CHF 200. JUWO flats come unfurnished. Rents seen in residents' ads 2023–2026 (ACSSZ forum, in Simplified Chinese): CHF 390–620 for a room in a shared flat, CHF 790–1,150 for a whole studio or small flat."
       ],
-      "area": "zentrum",
+      "area": "north",
       "lng": 8.534609,
       "lat": 47.392955,
       "rating": "No Google listing",
@@ -839,7 +839,7 @@
       "name": "JUWO Asternweg 4",
       "short": "Asternweg 4",
       "op": "JUWO",
-      "street": "Asternweg 4, Zürich",
+      "street": "Asternweg 4, 8057 Zürich",
       "url": "https://www.juwo.ch/de/wohnangebot/",
       "ch": "queue",
       "chips": [
@@ -863,7 +863,7 @@
         "Students' tip (VSUZH, 2025): JUWO and WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal, not only on their own sites; write a personal message, not a copy-paste.",
         "How JUWO works (Chinese Students' Association guide, Apr 2026, and Douban, 2022, both in Simplified Chinese): JUWO lists no rooms online. After you register and upload proof of enrolment (invitations start only within 3 months of the start date), it e-mails viewing invitations, first come first served; viewings are mostly online on Teams and in German. Reply deadlines are very short. Clicking 'interested' after a viewing is binding: turning down the offer later costs CHF 200. JUWO flats come unfurnished. Rents seen in residents' ads 2023–2026 (ACSSZ forum, in Simplified Chinese): CHF 390–620 for a room in a shared flat, CHF 790–1,150 for a whole studio or small flat."
       ],
-      "area": "zentrum",
+      "area": "north",
       "lng": 8.545499,
       "lat": 47.40452,
       "rating": "No Google listing",
@@ -1396,6 +1396,97 @@
       }
     },
     {
+      "name": "JUWO at FOGO – Leben am Vulkanplatz",
+      "short": "FOGO Vulkanplatz",
+      "op": "JUWO",
+      "street": "FOGO, Vulkanplatz (houses 12, 14, 18), 8048 Zürich",
+      "url": "https://www.juwo.ch/de/wohnangebot/",
+      "ch": "queue",
+      "chips": [
+        ["check", "Age 16–28, income under CHF 30,000/yr"],
+        ["check", "Shared with refugee housing (AOZ) on one estate"]
+      ],
+      "how": "Create an account in the JUWO portal and upload ID or permit, proof of enrolment and a co-financing form; JUWO then emails flat offers with an online viewing (Teams)",
+      "when": "Register any time; offers come only from 3 months before the wanted move-in date",
+      "rent": "≈ CHF 600 per person incl. utilities (JUWO average) · unfurnished flats and WGs",
+      "wait": "Several months until an offer (JUWO FAQ); free flats are not advertised publicly",
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "Over 100 places in 3- and 5-person WGs",
+          "kitchen": "shared in the flat"
+        }
+      ],
+      "desc": "No deposit (a co-financing confirmation instead). Flats are unfurnished. JUWO rarely lets single WG rooms, so the best chance is to register as a \"new WG\" with friends. You cannot pick the house: an offer can be any JUWO flat.",
+      "facts": [
+        "FOGO is a joint project of Stiftung Einfach Wohnen, AOZ and JUWO; JUWO's WGs are in houses 12, 14 and 18 (fogo.ch)",
+        "Next to Zürich-Altstetten station"
+      ],
+      "other": [
+        "Students' tip (VSUZH, 2025): JUWO and WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal, not only on their own sites; write a personal message, not a copy-paste.",
+        "How JUWO works (Chinese Students' Association guide, Apr 2026, and Douban, 2022, both in Simplified Chinese): JUWO lists no rooms online. After you register and upload proof of enrolment (invitations start only within 3 months of the start date), it e-mails viewing invitations, first come first served; viewings are mostly online on Teams and in German. Reply deadlines are very short. Clicking 'interested' after a viewing is binding: turning down the offer later costs CHF 200. JUWO flats come unfurnished. Rents seen in residents' ads 2023–2026 (ACSSZ forum, in Simplified Chinese): CHF 390–620 for a room in a shared flat, CHF 790–1,150 for a whole studio or small flat."
+      ],
+      "area": "west",
+      "lng": 8.49135,
+      "lat": 47.39226,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 27,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Zürich Altstetten",
+            "time": "6 min"
+          },
+          {
+            "kind": "s",
+            "line": "S19",
+            "text": "Zürich Altstetten → Zürich HB",
+            "time": "5 min",
+            "color": "#039"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Bahnhofplatz/HB",
+            "time": "7 min"
+          },
+          {
+            "kind": "tram",
+            "line": "6",
+            "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
+            "time": "6 min",
+            "color": "#ca7d3c"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 27,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 21
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 25
+        }
+      ],
+      "apply": {
+        "date": "2027-03-31",
+        "text": "Register right after admission (end of March); offers come from June for 1 Sep"
+      }
+    },
+    {
       "name": "JUWO Haus Eber (Herdernstrasse 56)",
       "short": "Haus Eber",
       "op": "JUWO",
@@ -1665,7 +1756,7 @@
       "name": "JUWO Steinackerweg 14",
       "short": "Steinackerweg 14",
       "op": "JUWO",
-      "street": "Steinackerweg 14, Zürich",
+      "street": "Steinackerweg 14, 8047 Zürich",
       "url": "https://www.juwo.ch/de/wohnangebot/",
       "ch": "queue",
       "chips": [
@@ -1689,7 +1780,7 @@
         "Students' tip (VSUZH, 2025): JUWO and WOKO flat-shares often advertise free rooms on wgzimmer.ch and the ETH/UZH Housing Office portal, not only on their own sites; write a personal message, not a copy-paste.",
         "How JUWO works (Chinese Students' Association guide, Apr 2026, and Douban, 2022, both in Simplified Chinese): JUWO lists no rooms online. After you register and upload proof of enrolment (invitations start only within 3 months of the start date), it e-mails viewing invitations, first come first served; viewings are mostly online on Teams and in German. Reply deadlines are very short. Clicking 'interested' after a viewing is binding: turning down the offer later costs CHF 200. JUWO flats come unfurnished. Rents seen in residents' ads 2023–2026 (ACSSZ forum, in Simplified Chinese): CHF 390–620 for a room in a shared flat, CHF 790–1,150 for a whole studio or small flat."
       ],
-      "area": "zentrum",
+      "area": "west",
       "lng": 8.486881,
       "lat": 47.371875,
       "rating": "No Google listing",
@@ -2518,8 +2609,8 @@
       "facts": [],
       "other": [],
       "area": "lake",
-      "lng": 8.8356,
-      "lat": 47.224647,
+      "lng": 8.83651,
+      "lat": 47.22241,
       "rating": "4.4 ★ (28)",
       "rev": {
         "good": [
@@ -2533,18 +2624,18 @@
       },
       "conn": {
         "station": "ETH Zentrum",
-        "door": 68,
+        "door": 66,
         "steps": [
           {
             "kind": "walk",
-            "text": "to the stop Jona, Schachen",
-            "time": "9 min"
+            "text": "to the stop Jona, Weiden",
+            "time": "4 min"
           },
           {
             "kind": "bus",
             "line": "991",
-            "text": "Jona, Schachen → Jona, Bahnhof",
-            "time": "3 min",
+            "text": "Jona, Weiden → Jona, Bahnhof",
+            "time": "6 min",
             "color": "#e30052"
           },
           {
@@ -2578,15 +2669,15 @@
           }
         ]
       },
-      "campus": 68,
+      "campus": 66,
       "also": [
         {
           "to": "ETH Hönggerberg",
-          "min": 73
+          "min": 77
         },
         {
           "to": "UZH Informatik (Oerlikon)",
-          "min": 61
+          "min": 64
         }
       ],
       "apply": {
@@ -12011,6 +12102,164 @@
       }
     },
     {
+      "name": "TomoDomo Banyan",
+      "short": "TomoDomo Banyan",
+      "op": "TomoDomo",
+      "street": "Schärenmoosstrasse 99, 8052 Zürich",
+      "url": "https://www.tomodomo.ch/banyan",
+      "ch": "select",
+      "chips": [
+        ["check", "Anyone; no student rate"],
+        ["check", "~CHF 1,574/month all-incl."]
+      ],
+      "how": "Choose Tenna on tomodomo.ch, send a video application or book an intro call (reply within 3 days), then pick and book a room",
+      "when": "Any time; immediate move-in often possible",
+      "rent": "from CHF 1,574/month all-incl. (website, 2026); CHF 150/month opening discount advertised · suite with own bath, shared kitchen",
+      "wait": "No list; rooms shown with availability on the website (Dec 2026)",
+      "rooms": [
+        {
+          "kind": "part",
+          "note": "Furnished suites with own bathroom; 9 shared kitchens"
+        }
+      ],
+      "desc": "New coliving house in Oerlikon (Kreis 11), opened April 2026: furnished suites with own bathroom and walk-in closet, 9 shared kitchens, 142 m² lounge with coworking, garden, two rooms for yoga/fitness. All-inclusive rent (Wi-Fi, utilities, weekly cleaning of shared spaces). Not student-only; aimed at young professionals.",
+      "facts": [
+        "Address Schärenmoosstrasse 99, 8052 Zürich and opening 1 April 2026 on tomodomo.ch"
+      ],
+      "other": [],
+      "area": "north",
+      "lng": 8.558407,
+      "lat": 47.418827,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 28,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Glattpark, Glattpark",
+            "time": "5 min"
+          },
+          {
+            "kind": "tram",
+            "line": "10",
+            "text": "Glattpark, Glattpark → Haldenbach",
+            "time": "19 min",
+            "color": "#e12472"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "4 min"
+          }
+        ]
+      },
+      "campus": 28,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 29
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 10
+        }
+      ],
+      "apply": {
+        "date": "2027-08-01",
+        "text": "August 2027, as a fallback (move-in often immediate)"
+      }
+    },
+    {
+      "name": "TomoDomo Sommerau",
+      "short": "TomoDomo Sommerau",
+      "op": "TomoDomo",
+      "street": "Zürcherstrasse 72, 8953 Dietikon",
+      "url": "https://www.tomodomo.ch/sommerau",
+      "ch": "select",
+      "chips": [
+        ["check", "Anyone; no student rate"],
+        ["check", "~CHF 1,455/month all-incl."]
+      ],
+      "how": "Choose Tenna on tomodomo.ch, send a video application or book an intro call (reply within 3 days), then pick and book a room",
+      "when": "Any time; immediate move-in often possible",
+      "rent": "from CHF 1,455/month all-incl. (website, 2026) · suite with own bath, shared kitchen",
+      "wait": "No list; rooms shown with availability on the website (Dec 2026)",
+      "rooms": [
+        {
+          "kind": "part",
+          "note": "Furnished suites with own bathroom; 5 shared kitchens"
+        }
+      ],
+      "desc": "Coliving in the former Sommerau-Ticino hotel, 1 min from Dietikon station (11 min to Zürich HB): furnished suites with own bathroom, 5 shared kitchens, 246 m² lounge and coworking, yoga room, garden terrace. All-inclusive rent. Not student-only.",
+      "facts": [],
+      "other": [],
+      "area": "towns",
+      "lng": 8.405616,
+      "lat": 47.402557,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 33,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Dietikon",
+            "time": "6 min"
+          },
+          {
+            "kind": "s",
+            "line": "S19",
+            "text": "Dietikon → Zürich HB",
+            "time": "11 min",
+            "color": "#039"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Bahnhofplatz/HB",
+            "time": "7 min"
+          },
+          {
+            "kind": "tram",
+            "line": "6",
+            "text": "Bahnhofplatz/HB → ETH/Universitätsspital",
+            "time": "6 min",
+            "color": "#ca7d3c"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 33,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 31
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 32
+        }
+      ],
+      "apply": {
+        "date": "2027-08-01",
+        "text": "August 2027, as a fallback (move-in often immediate)"
+      }
+    },
+    {
       "name": "TomoDomo Tenna",
       "short": "TomoDomo Tenna",
       "op": "TomoDomo",
@@ -12097,6 +12346,90 @@
         {
           "to": "UZH Informatik (Oerlikon)",
           "min": 19
+        }
+      ],
+      "apply": {
+        "date": "2027-08-01",
+        "text": "August 2027, as a fallback (move-in often immediate)"
+      }
+    },
+    {
+      "name": "TomoDomo Vuelo",
+      "short": "TomoDomo Vuelo",
+      "op": "TomoDomo",
+      "street": "Marktgasse 19, 8302 Kloten",
+      "url": "https://www.tomodomo.ch/vuelo",
+      "ch": "select",
+      "chips": [
+        ["check", "Anyone; no student rate"],
+        ["check", "~CHF 1,399/month all-incl."]
+      ],
+      "how": "Choose Tenna on tomodomo.ch, send a video application or book an intro call (reply within 3 days), then pick and book a room",
+      "when": "Any time; immediate move-in often possible",
+      "rent": "from CHF 1,399/month all-incl. (website, 2026) · suite, shared kitchen",
+      "wait": "No list; rooms shown with availability on the website (Dec 2026)",
+      "rooms": [
+        {
+          "kind": "part",
+          "note": "38 suites; 2 shared kitchens"
+        }
+      ],
+      "desc": "Coliving house in Kloten town centre (15 min by train to Zürich HB): 38 furnished suites for about 40 residents, two large common rooms with kitchen, lounge and terrace. All-inclusive rent. Not student-only. Street address from portal ads (homegate.ch, comparis.ch); TomoDomo's site gives only 'Kloten'.",
+      "facts": ["Address Marktgasse 19, 8302 Kloten from a portal ad by TomoDomo (homegate.ch)"],
+      "other": [],
+      "area": "towns",
+      "lng": 8.584444,
+      "lat": 47.449966,
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 38,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Kloten",
+            "time": "7 min"
+          },
+          {
+            "kind": "s",
+            "line": "S7",
+            "text": "Kloten → Zürich Oerlikon",
+            "time": "7 min",
+            "color": "#039"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Zürich Oerlikon, Bahnhof Ost",
+            "time": "5 min"
+          },
+          {
+            "kind": "tram",
+            "line": "10",
+            "text": "Zürich Oerlikon, Bahnhof Ost → ETH/Universitätsspital",
+            "time": "16 min",
+            "color": "#e12472"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 38,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 35
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 21
         }
       ],
       "apply": {

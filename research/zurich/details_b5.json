@@ -791,5 +791,163 @@
    "https://flatfox.ch/en/flat/buhlstrasse-10-8055-zurich/85594092",
    "https://flatfox.ch/en/flat/gotthelfstrasse-48-8003-zurich/85570593"
   ]
+ },
+ {
+  "id": "coliving-tomodomo-banyan",
+  "name": "TomoDomo Banyan",
+  "short": "TomoDomo Banyan",
+  "op": "TomoDomo",
+  "street": "Schärenmoosstrasse 99, 8052 Zürich",
+  "url": "https://www.tomodomo.ch/banyan",
+  "ch": "select",
+  "ch_why": "You send a video application or have an intro call and a personal interview; TomoDomo decides if it's a 'match'.",
+  "chips": [
+   [
+    "check",
+    "Anyone; no student rate"
+   ],
+   [
+    "check",
+    "~CHF 1,574/month all-incl."
+   ]
+  ],
+  "how": "Choose Tenna on tomodomo.ch, send a video application or book an intro call (reply within 3 days), then pick and book a room",
+  "when": "Any time; immediate move-in often possible",
+  "rent": "from CHF 1,574/month all-incl. (website, 2026); CHF 150/month opening discount advertised · suite with own bath, shared kitchen",
+  "wait": "No list; rooms shown with availability on the website (Dec 2026)",
+  "note": "New coliving house in Oerlikon (Kreis 11), opened April 2026: furnished suites with own bathroom and walk-in closet, 9 shared kitchens, 142 m² lounge with coworking, garden, two rooms for yoga/fitness. All-inclusive rent (Wi-Fi, utilities, weekly cleaning of shared spaces). Not student-only; aimed at young professionals.",
+  "rooms": [
+   {
+    "kind": "part",
+    "note": "Furnished suites with own bathroom; 9 shared kitchens"
+   }
+  ],
+  "places": null,
+  "facts_other": [
+   "Address Schärenmoosstrasse 99, 8052 Zürich and opening 1 April 2026 on tomodomo.ch"
+  ],
+  "sources": [
+   "https://www.tomodomo.ch/banyan",
+   "https://www.tomodomo.ch/our-communities"
+  ]
+ },
+ {
+  "id": "coliving-tomodomo-sommerau",
+  "name": "TomoDomo Sommerau",
+  "short": "TomoDomo Sommerau",
+  "op": "TomoDomo",
+  "street": "Zürcherstrasse 72, 8953 Dietikon",
+  "url": "https://www.tomodomo.ch/sommerau",
+  "ch": "select",
+  "ch_why": "You send a video application or have an intro call and a personal interview; TomoDomo decides if it's a 'match'.",
+  "chips": [
+   [
+    "check",
+    "Anyone; no student rate"
+   ],
+   [
+    "check",
+    "~CHF 1,455/month all-incl."
+   ]
+  ],
+  "how": "Choose Tenna on tomodomo.ch, send a video application or book an intro call (reply within 3 days), then pick and book a room",
+  "when": "Any time; immediate move-in often possible",
+  "rent": "from CHF 1,455/month all-incl. (website, 2026) · suite with own bath, shared kitchen",
+  "wait": "No list; rooms shown with availability on the website (Dec 2026)",
+  "note": "Coliving in the former Sommerau-Ticino hotel, 1 min from Dietikon station (11 min to Zürich HB): furnished suites with own bathroom, 5 shared kitchens, 246 m² lounge and coworking, yoga room, garden terrace. All-inclusive rent. Not student-only.",
+  "rooms": [
+   {
+    "kind": "part",
+    "note": "Furnished suites with own bathroom; 5 shared kitchens"
+   }
+  ],
+  "places": null,
+  "facts_other": [],
+  "sources": [
+   "https://www.tomodomo.ch/sommerau",
+   "https://www.tomodomo.ch/our-communities"
+  ]
+ },
+ {
+  "id": "coliving-tomodomo-vuelo",
+  "name": "TomoDomo Vuelo",
+  "short": "TomoDomo Vuelo",
+  "op": "TomoDomo",
+  "street": "Marktgasse 19, 8302 Kloten",
+  "url": "https://www.tomodomo.ch/vuelo",
+  "ch": "select",
+  "ch_why": "You send a video application or have an intro call and a personal interview; TomoDomo decides if it's a 'match'.",
+  "chips": [
+   [
+    "check",
+    "Anyone; no student rate"
+   ],
+   [
+    "check",
+    "~CHF 1,399/month all-incl."
+   ]
+  ],
+  "how": "Choose Tenna on tomodomo.ch, send a video application or book an intro call (reply within 3 days), then pick and book a room",
+  "when": "Any time; immediate move-in often possible",
+  "rent": "from CHF 1,399/month all-incl. (website, 2026) · suite, shared kitchen",
+  "wait": "No list; rooms shown with availability on the website (Dec 2026)",
+  "note": "Coliving house in Kloten town centre (15 min by train to Zürich HB): 38 furnished suites for about 40 residents, two large common rooms with kitchen, lounge and terrace. All-inclusive rent. Not student-only. Street address from portal ads (homegate.ch, comparis.ch); TomoDomo's site gives only 'Kloten'.",
+  "rooms": [
+   {
+    "kind": "part",
+    "note": "38 suites; 2 shared kitchens"
+   }
+  ],
+  "places": 40,
+  "facts_other": [
+   "Address Marktgasse 19, 8302 Kloten from a portal ad by TomoDomo (homegate.ch)"
+  ],
+  "sources": [
+   "https://www.tomodomo.ch/vuelo",
+   "https://www.homegate.ch/rent/4002895210"
+  ]
+ },
+ {
+  "id": "juwo-fogo-vulkanplatz",
+  "name": "JUWO at FOGO – Leben am Vulkanplatz",
+  "short": "FOGO Vulkanplatz",
+  "op": "JUWO",
+  "street": "FOGO, Vulkanplatz (houses 12, 14, 18), 8048 Zürich",
+  "url": "https://www.juwo.ch/de/wohnangebot/",
+  "ch": "queue",
+  "ch_why": "Register in the JUWO portal; JUWO sends flat offers to your account in turn.",
+  "chips": [
+   [
+    "check",
+    "Age 16–28, income under CHF 30,000/yr"
+   ],
+   [
+    "check",
+    "Shared with refugee housing (AOZ) on one estate"
+   ]
+  ],
+  "how": "Create an account in the JUWO portal and upload ID or permit, proof of enrolment and a co-financing form; JUWO then emails flat offers with an online viewing (Teams)",
+  "when": "Register any time; offers come only from 3 months before the wanted move-in date",
+  "rent": "≈ CHF 600 per person incl. utilities (JUWO average) · unfurnished flats and WGs",
+  "wait": "Several months until an offer (JUWO FAQ); free flats are not advertised publicly",
+  "note": "No deposit (a co-financing confirmation instead). Flats are unfurnished. JUWO rarely lets single WG rooms, so the best chance is to register as a \"new WG\" with friends. You cannot pick the house: an offer can be any JUWO flat.",
+  "rooms": [
+   {
+    "kind": "wg",
+    "note": "Over 100 places in 3- and 5-person WGs",
+    "bath": null,
+    "kitchen": "shared in the flat"
+   }
+  ],
+  "places": 100,
+  "facts_other": [
+   "FOGO is a joint project of Stiftung Einfach Wohnen, AOZ and JUWO; JUWO's WGs are in houses 12, 14 and 18 (fogo.ch)",
+   "Next to Zürich-Altstetten station"
+  ],
+  "sources": [
+   "https://www.fogo.ch/",
+   "https://www.juwo.ch/de/wohnangebot/",
+   "https://www.juwo.ch/de/faq/faq-portal.php"
+  ]
  }
 ]

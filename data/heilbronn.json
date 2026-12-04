@@ -4,7 +4,7 @@
     "description": "student dorms in Heilbronn, with travel times to TUM Campus Heilbronn",
     "view": [
       [9.182, 49.111],
-      [9.2344, 49.1631]
+      [9.2969, 49.1631]
     ],
     "campus": "TUM Campus Heilbronn (Bildungscampus 2)",
     "transitSource": "EFA-BW timetable (HNV), Monday about 8:00",
@@ -60,6 +60,21 @@
         "name": "Planned dorm at Kaiser-Friedrich-Platz (not open)",
         "url": "https://www.echo24.de/heilbronn/heilbronn-neues-wohnheim-am-hauptbahnhof-studenten-fachkraefte-plan-kaiser-friedrich-platz-94319401.html",
         "note": "City council approved in May 2026 a private building with about 230 furnished apartments for students, trainees and professionals near the main station; not bui"
+      },
+      {
+        "name": "Planned student apartments, Otto-Linne-Straße (Neckarbogen)",
+        "url": "https://primfo.de/projekt/studentenwohnen-kostenoptimierung-durch-serielle-bauweise/",
+        "note": "Stadtsiedlung Heilbronn is building about 255 student apartments (18–68 m²); expected autumn 2027."
+      },
+      {
+        "name": "Planned student hall, Olgastraße / Badstraße",
+        "url": "https://www.heilbronn.de/kommunikation/pressemitteilungen/details/artikel/mehr-wohnraum-fuer-studierende.html",
+        "note": "Dieter Schwarz Stiftung; building plan started Sept 2025 for a hall of up to 12 storeys on the former Schwabenhaus site."
+      },
+      {
+        "name": "Planned student housing, Bildungscampus West (Baufeld K)",
+        "url": "https://www.heilbronn.de/kommunikation/pressemitteilungen/details/artikel/mehr-wohnraum-fuer-studierende.html",
+        "note": "Dieter Schwarz Stiftung; two buildings between Fügerstraße and Edisonstraße; building plan started Sept 2025."
       }
     ]
   },
@@ -77,6 +92,20 @@
       "style": "dashed",
       "legend": "Dashed · elsewhere in Heilbronn (Sontheim, Böckingen, Neckargartach)",
       "town": "Heilbronn"
+    },
+    {
+      "id": "towns",
+      "label": "Towns next to Heilbronn",
+      "style": "dotted",
+      "legend": "Dotted · towns next to Heilbronn (Weinsberg)",
+      "town": "Weinsberg"
+    },
+    {
+      "id": "anywhere",
+      "label": "No fixed address",
+      "style": "none",
+      "legend": "No fixed address · in the list, not on the map",
+      "town": ""
     }
   ],
   "channels": {
@@ -903,6 +932,64 @@
       ]
     },
     {
+      "name": "shareside Heilbronn (WG One / WG Two)",
+      "short": "shareside",
+      "op": "shareside Management GmbH",
+      "street": "Paulinenstraße 41 + 43, 74076 Heilbronn",
+      "url": "https://www.shareside.de/standorte/heilbronn",
+      "ch": "market",
+      "how": "Pick a free room on shareside.de and send a non-binding request",
+      "when": "Rooms are listed with their free-from date; minimum lease 6 months",
+      "rent": "€505–605 a month warm (electricity, water, heating, internet included) plus a one-off €149 furnishing fee · furnished WG room 11.8–21.3 m² (shareside.de, Dec 2026)",
+      "wait": "Not published on the website",
+      "area": "center",
+      "lng": 9.22124,
+      "lat": 49.14917,
+      "desc": "Two renovated buildings with 33 flat-shares and 97 furnished WG rooms (desk, bed frame, wardrobe, chair; no mattress). Every flat has a fitted kitchen; some flats are women-only. Laundry in the basement, bicycle cellar, underground car park (extra). Tram stop in front of the house; under 500 m to the Bildungscampus.",
+      "chips": [
+        ["ok", "Yes, students (on the Studierendenwerk Heidelberg list of private halls)"],
+        ["check", "Bring your own mattress and bedding"]
+      ],
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "97 rooms in 33 WGs · 11.8–21.3 m² · €505–605",
+          "bath": "shared in the flat",
+          "kitchen": "shared in the flat"
+        }
+      ],
+      "facts": [],
+      "other": [],
+      "apply": {
+        "date": "2027-06-01",
+        "text": "Estimate: as soon as you are admitted, at the latest in August 2027 (TUM: private dorm places are rare; start two months before the semester)"
+      },
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "TUM Campus Heilbronn",
+        "door": 8,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to Bildungscampus",
+            "time": "8 min"
+          }
+        ]
+      },
+      "campus": 8,
+      "also": [
+        {
+          "to": "TUM Etzelstraße 38",
+          "min": 14
+        }
+      ]
+    },
+    {
       "name": "THE PLAZE",
       "short": "THE PLAZE",
       "op": "Private (theplaze.de)",
@@ -975,6 +1062,74 @@
       ]
     },
     {
+      "name": "efde student WG rooms",
+      "short": "efde WGs",
+      "op": "EFDE GmbH",
+      "street": "Jakobgasse 5 + 7, 74072 Heilbronn, and five more houses: Allee 41, Gildenstraße 11 + 13, Metzer Straße 24, Schickhardtstraße 28, Sülmerstraße 51",
+      "url": "https://efde-gmbh.de/studenten-wg-zimmer/",
+      "ch": "market",
+      "how": "Ask for a room via efde-gmbh.de",
+      "when": "Not published on the website",
+      "rent": "Not published on the website",
+      "wait": "Not published on the website",
+      "area": "center",
+      "lng": 9.22182,
+      "lat": 49.14426,
+      "desc": "Furnished single and double rooms in flat-shares, with monthly cleaning of the shared areas (DHBW list). The company's student WG rooms are in six houses; the marker is at Jakobgasse 5 + 7 in the centre (also the company address). Its separate furnished apartments are aimed at business travellers.",
+      "chips": [
+        ["ok", "Yes, students (on the DHBW Heilbronn list)"],
+        ["check", "Six houses in different parts of the city; the marker is at Jakobgasse"]
+      ],
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "WG rooms in six houses",
+          "kitchen": "shared in the flat"
+        }
+      ],
+      "facts": [],
+      "other": [],
+      "apply": {
+        "date": "2027-06-01",
+        "text": "Estimate: as soon as you are admitted, at the latest in August 2027 (TUM: private dorm places are rare; start two months before the semester)"
+      },
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "TUM Campus Heilbronn",
+        "door": 9,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Heilbronn Berliner Platz Ost",
+            "time": "3 min"
+          },
+          {
+            "kind": "bus",
+            "line": "42",
+            "text": "Heilbronn Berliner Platz Ost → Heilbronn Hallenbad Soleo",
+            "time": "1 min"
+          },
+          {
+            "kind": "walk",
+            "text": "to Bildungscampus",
+            "time": "5 min"
+          }
+        ]
+      },
+      "campus": 9,
+      "also": [
+        {
+          "to": "TUM Etzelstraße 38",
+          "min": 12
+        }
+      ]
+    },
+    {
       "name": "Appartmenthaus am Käthchenhof",
       "short": "Käthchenhof",
       "op": "Immobilia Heilbronn",
@@ -1028,6 +1183,66 @@
         {
           "to": "TUM Etzelstraße 38",
           "min": 16
+        }
+      ]
+    },
+    {
+      "name": "WG rooms Gartenstraße 78",
+      "short": "Gartenstr. 78",
+      "op": "Private",
+      "street": "Gartenstraße 78, 74076 Heilbronn",
+      "url": "https://www.heilbronn.dhbw.de/studium/rund-ums-studium/organisatorisches/wohnen-in-heilbronn/",
+      "ch": "market",
+      "how": "E-mail or phone the landlord (contact on the DHBW Heilbronn housing page)",
+      "when": "Not published on the website",
+      "rent": "€390–410 a month incl. utilities, heating and washing machine (DHBW list)",
+      "wait": "Not published on the website",
+      "area": "center",
+      "lng": 9.22567,
+      "lat": 49.14657,
+      "desc": "Fully furnished WG rooms of 13–17 m².",
+      "chips": [
+        ["ok", "On the DHBW Heilbronn list"],
+        [
+          "check",
+          "Town not stated in the ad (the landlord's phone is outside Heilbronn); Heilbronn assumed"
+        ]
+      ],
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "WG rooms 13–17 m² · €390–410",
+          "kitchen": "shared in the flat"
+        }
+      ],
+      "facts": [],
+      "other": [],
+      "apply": {
+        "date": "2027-06-01",
+        "text": "Estimate: as soon as you are admitted, at the latest in August 2027 (TUM: private dorm places are rare; start two months before the semester)"
+      },
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "TUM Campus Heilbronn",
+        "door": 11,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to Bildungscampus",
+            "time": "11 min"
+          }
+        ]
+      },
+      "campus": 11,
+      "also": [
+        {
+          "to": "TUM Etzelstraße 38",
+          "min": 15
         }
       ]
     },
@@ -1107,6 +1322,75 @@
       ]
     },
     {
+      "name": "WG rooms in the Wollhaus (Neufeld)",
+      "short": "Wollhaus WGs",
+      "op": "Neufeld Immobilien (Wollhaus management)",
+      "street": "Siebeneichgasse 7 / Am Wollhaus, 74072 Heilbronn",
+      "url": "https://www.heilbronn.dhbw.de/studium/rund-ums-studium/organisatorisches/wohnen-in-heilbronn/",
+      "ch": "market",
+      "how": "E-mail the Wollhaus management (address on the DHBW Heilbronn housing page)",
+      "when": "Not published on the website",
+      "rent": "€450–650 a month warm · WG room 9–30 m², furniture on request (DHBW list)",
+      "wait": "Not published on the website",
+      "area": "center",
+      "lng": 9.2194,
+      "lat": 49.14001,
+      "desc": "75 rooms for students in several flat-shares directly in the Wollhaus building; shared kitchen, WC and bathroom; washing machine. Owned by Neufeld Immobilien, which bought the Wollhaus in 2023 and plans to rebuild it (target 2028). Letting ads give Siebeneichgasse 7/8.",
+      "chips": [
+        ["ok", "Yes, students (DHBW list)"],
+        ["check", "Not the same as WH|1 (bunk-bed rooms in the same building)"]
+      ],
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "75 rooms · 9–30 m² · €450–650",
+          "bath": "shared in the flat",
+          "kitchen": "shared in the flat"
+        }
+      ],
+      "facts": [],
+      "other": [],
+      "apply": {
+        "date": "2027-06-01",
+        "text": "Estimate: as soon as you are admitted, at the latest in August 2027 (TUM: private dorm places are rare; start two months before the semester)"
+      },
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "TUM Campus Heilbronn",
+        "door": 13,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Heilbronn Allee Post Ost",
+            "time": "4 min"
+          },
+          {
+            "kind": "bus",
+            "line": "31",
+            "text": "Heilbronn Allee Post Ost → Heilbronn Hallenbad Soleo",
+            "time": "4 min"
+          },
+          {
+            "kind": "walk",
+            "text": "to Bildungscampus",
+            "time": "5 min"
+          }
+        ]
+      },
+      "campus": 13,
+      "also": [
+        {
+          "to": "TUM Etzelstraße 38",
+          "min": 16
+        }
+      ]
+    },
+    {
       "name": "E|1 Student Residence (Josef-Schwarz-Schule)",
       "short": "E|1",
       "op": "Private (studyliving.hn)",
@@ -1179,6 +1463,73 @@
         {
           "to": "TUM Etzelstraße 38",
           "min": 16
+        }
+      ]
+    },
+    {
+      "name": "Hotel zur Post apartments",
+      "short": "Hotel zur Post",
+      "op": "Hotel zur Post",
+      "street": "Bismarckstraße 11, 74072 Heilbronn",
+      "url": "https://www.hotel-zur-post-heilbronn.com/",
+      "ch": "market",
+      "how": "Ask the hotel",
+      "when": "Not published on the website",
+      "rent": "Not published on the website",
+      "wait": "Not published on the website",
+      "area": "center",
+      "lng": 9.22555,
+      "lat": 49.1403,
+      "desc": "Eight single apartments let by the hotel, about 2 km from the Bildungscampus (DHBW list).",
+      "chips": [
+        ["ok", "On the DHBW Heilbronn list"],
+        ["check", "A hotel; whether the apartments are still let long-term is not confirmed"]
+      ],
+      "rooms": [
+        {
+          "kind": "studio",
+          "note": "8 single apartments"
+        }
+      ],
+      "facts": [],
+      "other": [],
+      "apply": {
+        "date": "2027-06-01",
+        "text": "Estimate: as soon as you are admitted, at the latest in August 2027 (TUM: private dorm places are rare; start two months before the semester)"
+      },
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "TUM Campus Heilbronn",
+        "door": 14,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Heilbronn Harmonie/Kunsthalle",
+            "time": "7 min"
+          },
+          {
+            "kind": "bus",
+            "line": "5",
+            "text": "Heilbronn Harmonie/Kunsthalle → Heilbronn Hallenbad Soleo",
+            "time": "2 min"
+          },
+          {
+            "kind": "walk",
+            "text": "to Bildungscampus",
+            "time": "5 min"
+          }
+        ]
+      },
+      "campus": 14,
+      "also": [
+        {
+          "to": "TUM Etzelstraße 38",
+          "min": 17
         }
       ]
     },
@@ -1263,34 +1614,29 @@
       ]
     },
     {
-      "name": "Rosenberg Quartier (Cäcilienstraße 10)",
-      "short": "Rosenberg Q.",
-      "op": "Schwarz Group (Rosenberg Quartier)",
-      "street": "Cäcilienstraße 10, 74072 Heilbronn",
-      "url": "https://rosenberg-quartier.de/apartments-wohnungen/student-apartments",
+      "name": "WG rooms in the Alte Druckerei",
+      "short": "Alte Druckerei",
+      "op": "Private (Schrembs)",
+      "street": "Roßkampffstraße 13, 74072 Heilbronn",
+      "url": "https://www.heilbronn.dhbw.de/studium/rund-ums-studium/organisatorisches/wohnen-in-heilbronn/",
       "ch": "market",
-      "how": "Book on the Student Apartments page of rosenberg-quartier.de",
-      "when": "Not published",
-      "rent": "Not published on the website (all-in: electricity, water, heating, internet). TUM 2024 figures: €545 single room; €595 or €1,025 shared apartments",
-      "wait": "Not published",
+      "how": "Apply by e-mail (address on the DHBW Heilbronn housing page)",
+      "when": "Not published on the website",
+      "rent": "€400–780 a month · WG room 13–22 m² (DHBW list)",
+      "wait": "Not published on the website",
       "area": "center",
-      "lng": 9.2181424,
-      "lat": 49.137407,
-      "desc": "218 student units on the official site: 180 Standard 1-room apartments (21–26 m²), 18 Comfort (27–31 m²) and 6 two-room Studio apartments (37 m², for couples), each furnished with kitchen and bath; plus 14 rooms (21–27 m², own balcony) in 3 shared flats of 4–5 students who share kitchen, living room and roof terrace. Rent includes electricity, water, heating and internet. The quarter also lets serviced apartments (1 night to 6 months) and regular flats.",
+      "lng": 9.21028,
+      "lat": 49.14156,
+      "desc": "WG rooms in a converted former print works near the main station.",
       "chips": [
-        ["ok", "Yes, student apartments on the official site (Dec 2026)"]
+        ["ok", "On the DHBW Heilbronn list"],
+        ["check", "Not student-only: the building also lets rooms to company workers"]
       ],
       "rooms": [
         {
-          "kind": "studio",
-          "note": "204 furnished apartments · 21–37 m² (180 Standard, 18 Comfort, 6 two-room Studio)",
-          "bath": "own",
-          "kitchen": "own"
-        },
-        {
           "kind": "wg",
-          "note": "14 rooms 21–27 m² in 3 shared flats of 4–5 · €595 or €1,025 shared apartments (TUM 2024)",
-          "kitchen": "shared by 4–5"
+          "note": "WG rooms 13–22 m² · €400–780",
+          "kitchen": "shared in the flat"
         }
       ],
       "facts": [],
@@ -1299,11 +1645,11 @@
         "date": "2027-06-01",
         "text": "Estimate: as soon as you are admitted, at the latest in August 2027 (TUM: private dorm places are rare; start two months before the semester)"
       },
-      "rating": "No own listing",
+      "rating": "Not looked up yet",
       "rev": {
         "good": [],
         "bad": [],
-        "basis": "the only Google listing is the Rosenberg Quartier hotel at Cäcilienstraße 10 (4.3 ★, 111 ratings), not the student rooms, so no reviews."
+        "basis": "not looked up yet (see TODO.md)."
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
@@ -1311,19 +1657,19 @@
         "steps": [
           {
             "kind": "walk",
-            "text": "to the stop Heilbronn Cäcilienstraße Ost",
-            "time": "4 min"
+            "text": "to the stop Heilbronn Hbf/Willy-Brandt-Pl.",
+            "time": "5 min"
           },
           {
-            "kind": "bus",
-            "line": "31",
-            "text": "Heilbronn Cäcilienstraße Ost → Heilbronn Hallenbad Soleo",
-            "time": "8 min"
+            "kind": "s",
+            "line": "S4",
+            "text": "Heilbronn Hbf/Willy-Brandt-Pl. → Heilbronn  Rathaus",
+            "time": "2 min"
           },
           {
             "kind": "walk",
             "text": "to Bildungscampus",
-            "time": "5 min"
+            "time": "10 min"
           }
         ]
       },
@@ -1331,7 +1677,7 @@
       "also": [
         {
           "to": "TUM Etzelstraße 38",
-          "min": 18
+          "min": 21
         }
       ]
     },
@@ -1492,6 +1838,216 @@
       ]
     },
     {
+      "name": "Rosenberg Quartier (Cäcilienstraße 10)",
+      "short": "Rosenberg Q.",
+      "op": "Schwarz Group (Rosenberg Quartier)",
+      "street": "Cäcilienstraße 10, 74072 Heilbronn",
+      "url": "https://rosenberg-quartier.de/apartments-wohnungen/student-apartments",
+      "ch": "market",
+      "how": "Book on the Student Apartments page of rosenberg-quartier.de",
+      "when": "Not published",
+      "rent": "Not published on the website (all-in: electricity, water, heating, internet). TUM 2024 figures: €545 single room; €595 or €1,025 shared apartments",
+      "wait": "Not published",
+      "area": "center",
+      "lng": 9.21428,
+      "lat": 49.137,
+      "desc": "218 student units on the official site: 180 Standard 1-room apartments (21–26 m²), 18 Comfort (27–31 m²) and 6 two-room Studio apartments (37 m², for couples), each furnished with kitchen and bath; plus 14 rooms (21–27 m², own balcony) in 3 shared flats of 4–5 students who share kitchen, living room and roof terrace. Rent includes electricity, water, heating and internet. The quarter also lets serviced apartments (1 night to 6 months) and regular flats. The quarter lies between Süd-, Cäcilien- and Rosenbergstraße on the former KACO site; the marker is at the entrance Cäcilienstraße 10.",
+      "chips": [
+        ["ok", "Yes, student apartments on the official site (Dec 2026)"]
+      ],
+      "rooms": [
+        {
+          "kind": "studio",
+          "note": "204 furnished apartments · 21–37 m² (180 Standard, 18 Comfort, 6 two-room Studio)",
+          "bath": "own",
+          "kitchen": "own"
+        },
+        {
+          "kind": "wg",
+          "note": "14 rooms 21–27 m² in 3 shared flats of 4–5 · €595 or €1,025 shared apartments (TUM 2024)",
+          "kitchen": "shared by 4–5"
+        }
+      ],
+      "facts": [],
+      "other": [],
+      "apply": {
+        "date": "2027-06-01",
+        "text": "Estimate: as soon as you are admitted, at the latest in August 2027 (TUM: private dorm places are rare; start two months before the semester)"
+      },
+      "rating": "No own listing",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "the only Google listing is the Rosenberg Quartier hotel at Cäcilienstraße 10 (4.3 ★, 111 ratings), not the student rooms, so no reviews."
+      },
+      "conn": {
+        "station": "TUM Campus Heilbronn",
+        "door": 21,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Heilbronn Allee Post Ost",
+            "time": "12 min"
+          },
+          {
+            "kind": "bus",
+            "line": "31",
+            "text": "Heilbronn Allee Post Ost → Heilbronn Hallenbad Soleo",
+            "time": "4 min"
+          },
+          {
+            "kind": "walk",
+            "text": "to Bildungscampus",
+            "time": "5 min"
+          }
+        ]
+      },
+      "campus": 21,
+      "also": [
+        {
+          "to": "TUM Etzelstraße 38",
+          "min": 23
+        }
+      ]
+    },
+    {
+      "name": "Studenticum",
+      "short": "Studenticum",
+      "op": "Studenticum (private)",
+      "street": "Heidelberger Straße 32/1, 74080 Heilbronn (Böckingen)",
+      "url": "https://studenticum.com/",
+      "ch": "market",
+      "how": "Ask for a room via studenticum.com",
+      "when": "Not published on the website",
+      "rent": "€520–595 a month all inclusive · furnished single room 14–18 m² (studenticum.com, Dec 2026)",
+      "wait": "Not published on the website",
+      "area": "city",
+      "lng": 9.19102,
+      "lat": 49.14298,
+      "desc": "Small student house in Böckingen: 10 furnished single rooms, each with its own cellar room; shared kitchen, bathrooms and lounge.",
+      "chips": [
+        ["ok", "Yes, students"],
+        ["check", "Deposit of three months' rent, paid in cash"]
+      ],
+      "rooms": [
+        {
+          "kind": "room",
+          "note": "10 single rooms · 14–18 m² · €520–595",
+          "bath": "shared",
+          "kitchen": "shared (house)"
+        }
+      ],
+      "facts": [],
+      "other": [],
+      "apply": {
+        "date": "2027-06-01",
+        "text": "Estimate: as soon as you are admitted, at the latest in August 2027 (TUM: private dorm places are rare; start two months before the semester)"
+      },
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "TUM Campus Heilbronn",
+        "door": 21,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Böckingen Grünewaldschule",
+            "time": "2 min"
+          },
+          {
+            "kind": "bus",
+            "line": "683",
+            "text": "Böckingen Grünewaldschule → Heilbronn  Rathaus",
+            "time": "9 min"
+          },
+          {
+            "kind": "walk",
+            "text": "to Bildungscampus",
+            "time": "10 min"
+          }
+        ]
+      },
+      "campus": 21,
+      "also": [
+        {
+          "to": "TUM Etzelstraße 38",
+          "min": 25
+        }
+      ]
+    },
+    {
+      "name": "WG Wilhelm-Leuschner-Straße 3",
+      "short": "Leuschnerstr. 3",
+      "op": "Private",
+      "street": "Wilhelm-Leuschner-Straße 3, 74080 Heilbronn (Böckingen)",
+      "url": "https://www.wg-gesucht.de/11733328.html",
+      "ch": "market",
+      "how": "Answer the WG-Gesucht ad",
+      "when": "Not published on the website",
+      "rent": "€600 a month incl. heating, water, electricity and internet (DHBW list)",
+      "wait": "Not published on the website",
+      "area": "city",
+      "lng": 9.19543,
+      "lat": 49.1421,
+      "desc": "Six WG rooms with fitted kitchen and balcony, newly furnished.",
+      "chips": [
+        ["ok", "On the DHBW Heilbronn list"],
+        ["check", "An ordinary flat-share, not a student house"]
+      ],
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "6 WG rooms · €600",
+          "kitchen": "shared in the flat"
+        }
+      ],
+      "facts": [],
+      "other": [],
+      "apply": {
+        "date": "2027-06-01",
+        "text": "Estimate: as soon as you are admitted, at the latest in August 2027 (TUM: private dorm places are rare; start two months before the semester)"
+      },
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "TUM Campus Heilbronn",
+        "door": 21,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Böckingen W-Leuschner-Str Süd",
+            "time": "3 min"
+          },
+          {
+            "kind": "bus",
+            "line": "1",
+            "text": "Böckingen W-Leuschner-Str Süd → Heilbronn  Rathaus",
+            "time": "8 min"
+          },
+          {
+            "kind": "walk",
+            "text": "to Bildungscampus",
+            "time": "10 min"
+          }
+        ]
+      },
+      "campus": 21,
+      "also": [
+        {
+          "to": "TUM Etzelstraße 38",
+          "min": 23
+        }
+      ]
+    },
+    {
       "name": "Apartmenthaus I (APP one)",
       "short": "APP one",
       "op": "GEWO Heilbronn",
@@ -1638,6 +2194,84 @@
       ]
     },
     {
+      "name": "Apartments Schwabstraße 12, Weinsberg",
+      "short": "Weinsberg Schwabstr.",
+      "op": "Private (agentoro)",
+      "street": "Schwabstraße 12, 74189 Weinsberg",
+      "url": "https://bit.ly/AppartementWeinsberg",
+      "ch": "market",
+      "how": "Apply by e-mail (address on the DHBW Heilbronn housing page)",
+      "when": "Not published on the website",
+      "rent": "€700–750 a month incl. all utilities · furnished apartment 19–25 m² (DHBW list)",
+      "wait": "Not published on the website",
+      "area": "towns",
+      "lng": 9.28893,
+      "lat": 49.14839,
+      "desc": "16 fully furnished apartments.",
+      "chips": [
+        ["ok", "On the DHBW Heilbronn list"],
+        ["check", "In Weinsberg, about 7 km east of the campus"]
+      ],
+      "rooms": [
+        {
+          "kind": "studio",
+          "note": "16 apartments · 19–25 m² · €700–750"
+        }
+      ],
+      "facts": [],
+      "other": [],
+      "apply": {
+        "date": "2027-06-01",
+        "text": "Estimate: as soon as you are admitted, at the latest in August 2027 (TUM: private dorm places are rare; start two months before the semester)"
+      },
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "conn": {
+        "station": "TUM Campus Heilbronn",
+        "door": 25,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Weinsberg",
+            "time": "5 min"
+          },
+          {
+            "kind": "s",
+            "line": "S4",
+            "text": "Weinsberg → Heilbronn Harmonie (Stadtbahn)",
+            "time": "10 min"
+          },
+          {
+            "kind": "walk",
+            "text": "to the stop Heilbronn Harmonie/Kunsthalle",
+            "time": "1 min"
+          },
+          {
+            "kind": "bus",
+            "line": "42",
+            "text": "Heilbronn Harmonie/Kunsthalle → Heilbronn Hallenbad Soleo",
+            "time": "2 min"
+          },
+          {
+            "kind": "walk",
+            "text": "to Bildungscampus",
+            "time": "5 min"
+          }
+        ]
+      },
+      "campus": 25,
+      "also": [
+        {
+          "to": "TUM Etzelstraße 38",
+          "min": 31
+        }
+      ]
+    },
+    {
       "name": "Landsmannschaft Rheno-Silesia (Verbindungshaus)",
       "short": "Rheno-Silesia",
       "op": "Landsmannschaft Rheno-Silesia e.V.",
@@ -1704,78 +2338,10 @@
       ]
     },
     {
-      "name": "Wohnraum Heilbronn (WG rooms)",
-      "short": "Wohnraum HN",
-      "op": "Wohnraum Heilbronn GbR",
-      "street": "Various addresses in Heilbronn (not published)",
-      "url": "http://www.wohnraum-heilbronn.de/",
-      "ch": "select",
-      "how": "Send an enquiry for a specific WG room on wohnraum-heilbronn.de",
-      "when": "Not published on the website",
-      "rent": "About €350 base rent + about €100–115 flat-rate utilities, internet and TV · WG room",
-      "wait": "Not published on the website",
-      "area": "city",
-      "lng": 9.2200355,
-      "lat": 49.1384603,
-      "desc": "70–74 rooms in about 17 shared flats (about 18 m² on average) in renovated old buildings in the city centre and nearby; the point is the shared living rooms. The map position is a placeholder at the Wollhaus; individual houses are not listed.",
-      "chips": [
-        ["ok", "Yes, students"],
-        ["check", "Flatmates are chosen via request"]
-      ],
-      "rooms": [
-        {
-          "kind": "wg",
-          "note": "WG rooms · about €350 + €100–115",
-          "kitchen": "shared in the flat"
-        }
-      ],
-      "facts": [],
-      "other": [],
-      "apply": {
-        "date": "2027-08-01",
-        "text": "Estimate: August–September 2027 (WG rooms let as they come free)"
-      },
-      "rating": "No Google listing",
-      "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "no own listing for this scattered WG offer; search only showed general WG and hotel listings."
-      },
-      "conn": {
-        "station": "TUM Campus Heilbronn",
-        "door": 15,
-        "steps": [
-          {
-            "kind": "walk",
-            "text": "to the stop Heilbronn Allee Post Ost",
-            "time": "6 min"
-          },
-          {
-            "kind": "bus",
-            "line": "31",
-            "text": "Heilbronn Allee Post Ost → Heilbronn Hallenbad Soleo",
-            "time": "4 min"
-          },
-          {
-            "kind": "walk",
-            "text": "to Bildungscampus",
-            "time": "5 min"
-          }
-        ]
-      },
-      "campus": 15,
-      "also": [
-        {
-          "to": "TUM Etzelstraße 38",
-          "min": 16
-        }
-      ]
-    },
-    {
       "name": "WH|1 Wollhaus Living",
       "short": "WH|1",
       "op": "Private (wollhaus-living.de)",
-      "street": "In the Wollhaus building (Am Wollhaus), 74072 Heilbronn",
+      "street": "Am Wollhaus 1 (Wollhaus centre), 74072 Heilbronn",
       "url": "https://www.wollhaus-living.de/en",
       "ch": "market",
       "how": "Apply on wollhaus-living.de",
@@ -1783,8 +2349,8 @@
       "rent": "€190–250 flat rate incl. all ancillary costs and WiFi · bed in a shared room",
       "wait": "Not published on the website",
       "area": "center",
-      "lng": 9.2200355,
-      "lat": 49.1384603,
+      "lng": 9.21993,
+      "lat": 49.13922,
       "desc": "Run by Schwarz Campus Service. 138 bed places in 30 dormitory rooms spread over 6 units, inside the Wollhaus building in the centre; rooms for 2 to 8 people, mostly bunk beds, each with a locker and wardrobe; one unit is barrier-free and gender-neutral. Each unit has a communal kitchen (own fridge and cupboard compartment) and lounge; one large sanitary area with showers and women's, men's and accessible WCs. Laundry (WeWash app), drying room, bicycle room; no parking. No deposit. Contracts of 1 to 6 months, renewable with a current certificate of studies. About 2.4 km from the Bildungscampus.",
       "chips": [
         [
@@ -1815,18 +2381,18 @@
       },
       "conn": {
         "station": "TUM Campus Heilbronn",
-        "door": 15,
+        "door": 13,
         "steps": [
           {
             "kind": "walk",
-            "text": "to the stop Heilbronn Allee Post Ost",
+            "text": "to the stop Heilbronn Harmonie/Kunsthalle",
             "time": "6 min"
           },
           {
             "kind": "bus",
-            "line": "31",
-            "text": "Heilbronn Allee Post Ost → Heilbronn Hallenbad Soleo",
-            "time": "4 min"
+            "line": "5",
+            "text": "Heilbronn Harmonie/Kunsthalle → Heilbronn Hallenbad Soleo",
+            "time": "2 min"
           },
           {
             "kind": "walk",
@@ -1835,13 +2401,88 @@
           }
         ]
       },
-      "campus": 15,
+      "campus": 13,
       "also": [
         {
           "to": "TUM Etzelstraße 38",
           "min": 16
         }
       ]
+    },
+    {
+      "name": "WG Sonnenbrunnen",
+      "short": "WG Sonnenbrunnen",
+      "op": "Private",
+      "street": "Böckingen (street not published)",
+      "url": "https://wg-sonnenbrunnen.jimdosite.com/",
+      "ch": "market",
+      "how": "Ask via the WG's website",
+      "when": "Not published on the website",
+      "rent": "Not published on the website",
+      "wait": "Not published on the website",
+      "area": "anywhere",
+      "offmap": true,
+      "desc": "Ten freshly renovated, furnished rooms of 7–19 m² in a 6-person and a 4-person flat-share in Böckingen, with fast Wi-Fi (DHBW list).",
+      "chips": [
+        ["ok", "On the DHBW Heilbronn list"]
+      ],
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "10 rooms · 7–19 m²",
+          "kitchen": "shared in the flat"
+        }
+      ],
+      "facts": [],
+      "other": [],
+      "apply": {
+        "date": "2027-06-01",
+        "text": "Estimate: as soon as you are admitted, at the latest in August 2027 (TUM: private dorm places are rare; start two months before the semester)"
+      },
+      "rating": "Not looked up yet",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      }
+    },
+    {
+      "name": "Wohnraum Heilbronn (WG rooms)",
+      "short": "Wohnraum HN",
+      "op": "Wohnraum Heilbronn GbR",
+      "street": "Several old buildings in and near the city centre (addresses not published; office: Werderstraße 138, 74074 Heilbronn)",
+      "url": "http://www.wohnraum-heilbronn.de/",
+      "ch": "select",
+      "how": "Send an enquiry for a specific WG room on wohnraum-heilbronn.de",
+      "when": "Not published on the website",
+      "rent": "About €350 base rent + about €100–115 flat-rate utilities, internet and TV · WG room",
+      "wait": "Not published on the website",
+      "area": "anywhere",
+      "offmap": true,
+      "desc": "70–74 rooms in about 17 shared flats (about 18 m² on average) in renovated old buildings in the city centre and nearby; the point is the shared living rooms. Two private landlords; the houses are not listed, so this entry has no marker. (It is not the Wollhaus, where WH|1 and the Neufeld WG rooms are.)",
+      "chips": [
+        ["ok", "Yes, students"],
+        ["check", "Flatmates are chosen via request"]
+      ],
+      "rooms": [
+        {
+          "kind": "wg",
+          "note": "WG rooms · about €350 + €100–115",
+          "kitchen": "shared in the flat"
+        }
+      ],
+      "facts": [],
+      "other": [],
+      "apply": {
+        "date": "2027-08-01",
+        "text": "Estimate: August–September 2027 (WG rooms let as they come free)"
+      },
+      "rating": "No Google listing",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "no own listing for this scattered WG offer; search only showed general WG and hotel listings."
+      }
     }
   ]
 }

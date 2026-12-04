@@ -375,18 +375,18 @@
  },
  "wh1-wollhaus-living": {
   "conn": {
-   "door": 15,
+   "door": 13,
    "steps": [
     {
      "kind": "walk",
-     "text": "to the stop Heilbronn Allee Post Ost",
+     "text": "to the stop Heilbronn Harmonie/Kunsthalle",
      "time": "6 min"
     },
     {
      "kind": "bus",
-     "line": "31",
-     "text": "Heilbronn Allee Post Ost → Heilbronn Hallenbad Soleo",
-     "time": "4 min"
+     "line": "5",
+     "text": "Heilbronn Harmonie/Kunsthalle → Heilbronn Hallenbad Soleo",
+     "time": "2 min"
     },
     {
      "kind": "walk",
@@ -531,35 +531,6 @@
    }
   ]
  },
- "wohnraum-heilbronn": {
-  "conn": {
-   "door": 15,
-   "steps": [
-    {
-     "kind": "walk",
-     "text": "to the stop Heilbronn Allee Post Ost",
-     "time": "6 min"
-    },
-    {
-     "kind": "bus",
-     "line": "31",
-     "text": "Heilbronn Allee Post Ost → Heilbronn Hallenbad Soleo",
-     "time": "4 min"
-    },
-    {
-     "kind": "walk",
-     "text": "to Bildungscampus",
-     "time": "5 min"
-    }
-   ]
-  },
-  "also": [
-   {
-    "to": "TUM Etzelstraße 38",
-    "min": 16
-   }
-  ]
- },
  "stadtsiedlung-mikroapartments": {
   "conn": {
    "door": 13,
@@ -591,18 +562,18 @@
  },
  "rosenberg-quartier": {
   "conn": {
-   "door": 17,
+   "door": 21,
    "steps": [
     {
      "kind": "walk",
-     "text": "to the stop Heilbronn Cäcilienstraße Ost",
-     "time": "4 min"
+     "text": "to the stop Heilbronn Allee Post Ost",
+     "time": "12 min"
     },
     {
      "kind": "bus",
      "line": "31",
-     "text": "Heilbronn Cäcilienstraße Ost → Heilbronn Hallenbad Soleo",
-     "time": "8 min"
+     "text": "Heilbronn Allee Post Ost → Heilbronn Hallenbad Soleo",
+     "time": "4 min"
     },
     {
      "kind": "walk",
@@ -614,7 +585,7 @@
   "also": [
    {
     "to": "TUM Etzelstraße 38",
-    "min": 18
+    "min": 23
    }
   ]
  },
@@ -691,6 +662,256 @@
    {
     "to": "TUM Etzelstraße 38",
     "min": 24
+   }
+  ]
+ },
+ "shareside": {
+  "conn": {
+   "door": 8,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "8 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 14
+   }
+  ]
+ },
+ "studenticum": {
+  "conn": {
+   "door": 21,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Böckingen Grünewaldschule",
+     "time": "2 min"
+    },
+    {
+     "kind": "bus",
+     "line": "683",
+     "text": "Böckingen Grünewaldschule → Heilbronn  Rathaus",
+     "time": "9 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "10 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 25
+   }
+  ]
+ },
+ "efde-wg": {
+  "conn": {
+   "door": 9,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Heilbronn Berliner Platz Ost",
+     "time": "3 min"
+    },
+    {
+     "kind": "bus",
+     "line": "42",
+     "text": "Heilbronn Berliner Platz Ost → Heilbronn Hallenbad Soleo",
+     "time": "1 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "5 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 12
+   }
+  ]
+ },
+ "wollhaus-wg": {
+  "conn": {
+   "door": 13,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Heilbronn Allee Post Ost",
+     "time": "4 min"
+    },
+    {
+     "kind": "bus",
+     "line": "31",
+     "text": "Heilbronn Allee Post Ost → Heilbronn Hallenbad Soleo",
+     "time": "4 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "5 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 16
+   }
+  ]
+ },
+ "alte-druckerei": {
+  "conn": {
+   "door": 17,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Heilbronn Hbf/Willy-Brandt-Pl.",
+     "time": "5 min"
+    },
+    {
+     "kind": "s",
+     "line": "S4",
+     "text": "Heilbronn Hbf/Willy-Brandt-Pl. → Heilbronn  Rathaus",
+     "time": "2 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "10 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 21
+   }
+  ]
+ },
+ "hotel-zur-post": {
+  "conn": {
+   "door": 14,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Heilbronn Harmonie/Kunsthalle",
+     "time": "7 min"
+    },
+    {
+     "kind": "bus",
+     "line": "5",
+     "text": "Heilbronn Harmonie/Kunsthalle → Heilbronn Hallenbad Soleo",
+     "time": "2 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "5 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 17
+   }
+  ]
+ },
+ "leuschner-3": {
+  "conn": {
+   "door": 21,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Böckingen W-Leuschner-Str Süd",
+     "time": "3 min"
+    },
+    {
+     "kind": "bus",
+     "line": "1",
+     "text": "Böckingen W-Leuschner-Str Süd → Heilbronn  Rathaus",
+     "time": "8 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "10 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 23
+   }
+  ]
+ },
+ "garten-78": {
+  "conn": {
+   "door": 11,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "11 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 15
+   }
+  ]
+ },
+ "weinsberg-schwab-12": {
+  "conn": {
+   "door": 25,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Weinsberg",
+     "time": "5 min"
+    },
+    {
+     "kind": "s",
+     "line": "S4",
+     "text": "Weinsberg → Heilbronn Harmonie (Stadtbahn)",
+     "time": "10 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to the stop Heilbronn Harmonie/Kunsthalle",
+     "time": "1 min"
+    },
+    {
+     "kind": "bus",
+     "line": "42",
+     "text": "Heilbronn Harmonie/Kunsthalle → Heilbronn Hallenbad Soleo",
+     "time": "2 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "5 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 31
    }
   ]
  }

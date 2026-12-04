@@ -1538,7 +1538,7 @@
  {
   "name": "JUWO Asternweg 4",
   "operator": "Stiftung Jugendwohnnetz JUWO",
-  "address": "Asternweg 4, Zürich",
+  "address": "Asternweg 4, 8057 Zürich",
   "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
   "places": 12,
   "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
@@ -1739,7 +1739,7 @@
  {
   "name": "JUWO Rötelstrasse 48",
   "operator": "Stiftung Jugendwohnnetz JUWO",
-  "address": "Rötelstrasse 48, Zürich",
+  "address": "Rötelstrasse 48, 8057 Zürich",
   "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
   "places": 14,
   "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
@@ -1811,7 +1811,7 @@
  {
   "name": "JUWO Steinackerweg 14",
   "operator": "Stiftung Jugendwohnnetz JUWO",
-  "address": "Steinackerweg 14, Zürich",
+  "address": "Steinackerweg 14, 8047 Zürich",
   "url": "https://www.juwo.ch/de/juwo-liegenschaften/",
   "places": 12,
   "eligibility": "JUWO: age 16-28, in education/training, gross income max. CHF 30,000/yr.",
@@ -2367,14 +2367,14 @@
  {
   "name": "OST Campus Rapperswil-Jona student residences (Eichwies)",
   "operator": "Unknown (shown on OST campus map)",
-  "address": "Eichwiesstrasse 6, 10, 18b, 8645 Jona (Rapperswil-Jona SG)",
+  "address": "Oberseestrasse 99/101, 8645 Rapperswil-Jona",
   "url": "https://www.ost.ch/en/university-of-applied-sciences/campus/rapperswil-jona-campus",
   "places": null,
   "eligibility": "Presumably OST students (unverified)",
   "special": "Two 'Studentenwohnheime' marked next to Techpark Eichwies on the OST campus plan; operator, size and eligibility not found",
   "rent_hint": null,
-  "lat": 47.224647,
-  "lng": 8.8356,
+  "lat": 47.22241,
+  "lng": 8.83651,
   "group": "other",
   "status": "borderline",
   "sources": [
@@ -2683,5 +2683,81 @@
    "https://www.ariv.ch/faq"
   ],
   "id": "zug-ariv-cham"
+ },
+ {
+  "name": "TomoDomo Banyan",
+  "operator": "TomoDomo Coliving",
+  "address": "Schärenmoosstrasse 99, 8052 Zürich",
+  "url": "https://www.tomodomo.ch/banyan",
+  "places": null,
+  "eligibility": "Anyone",
+  "special": "Coliving, all-inclusive suites",
+  "rent_hint": "from CHF 1,574/month all-incl.",
+  "lat": 47.418827,
+  "lng": 8.558407,
+  "group": "coliving",
+  "status": "borderline",
+  "sources": [
+   "https://www.tomodomo.ch/banyan",
+   "https://www.tomodomo.ch/our-communities"
+  ],
+  "id": "coliving-tomodomo-banyan"
+ },
+ {
+  "name": "TomoDomo Sommerau",
+  "operator": "TomoDomo Coliving",
+  "address": "Zürcherstrasse 72, 8953 Dietikon",
+  "url": "https://www.tomodomo.ch/sommerau",
+  "places": null,
+  "eligibility": "Anyone",
+  "special": "Coliving, all-inclusive suites",
+  "rent_hint": "from CHF 1,455/month all-incl.",
+  "lat": 47.402557,
+  "lng": 8.405616,
+  "group": "coliving",
+  "status": "borderline",
+  "sources": [
+   "https://www.tomodomo.ch/sommerau",
+   "https://www.tomodomo.ch/our-communities"
+  ],
+  "id": "coliving-tomodomo-sommerau"
+ },
+ {
+  "name": "TomoDomo Vuelo",
+  "operator": "TomoDomo Coliving",
+  "address": "Marktgasse 19, 8302 Kloten",
+  "url": "https://www.tomodomo.ch/vuelo",
+  "places": 40,
+  "eligibility": "Anyone",
+  "special": "Coliving, all-inclusive suites",
+  "rent_hint": "from CHF 1,399/month all-incl.",
+  "lat": 47.449966,
+  "lng": 8.584444,
+  "group": "coliving",
+  "status": "borderline",
+  "sources": [
+   "https://www.tomodomo.ch/vuelo",
+   "https://www.homegate.ch/rent/4002895210"
+  ],
+  "id": "coliving-tomodomo-vuelo"
+ },
+ {
+  "name": "JUWO at FOGO – Leben am Vulkanplatz",
+  "operator": "Stiftung Jugendwohnnetz JUWO",
+  "address": "FOGO, Vulkanplatz (houses 12, 14, 18), 8048 Zürich",
+  "url": "https://www.fogo.ch/",
+  "places": 100,
+  "eligibility": "JUWO: age 16-28, in education/training (study, apprenticeship, internship), gross income max. CHF 30,000/yr.",
+  "special": "FOGO: a timber housing estate at Vulkanplatz by Zürich-Altstetten station, shared by JUWO (3- and 5-person WGs for young people in training) and AOZ (housing for refugees).",
+  "rent_hint": null,
+  "lat": 47.39226,
+  "lng": 8.49135,
+  "group": "juwo",
+  "status": "open",
+  "sources": [
+   "https://www.fogo.ch/",
+   "https://juwo.ch/de/immobilienpartner/dienstleistungen/"
+  ],
+  "id": "juwo-fogo-vulkanplatz"
  }
 ]

@@ -935,7 +935,7 @@
       "area": "north",
       "ch": "market",
       "op": "Private",
-      "street": "Freisinger Landstraße 86–90, 80939 München",
+      "street": "Freisinger Landstraße 84–90, 80939 München",
       "lng": 11.62752,
       "lat": 48.20016,
       "rating": "3.6 ★ (103)",
@@ -2274,6 +2274,178 @@
         "basis": "the only written review."
       },
       "url": "https://www.eching.de/news/fertigstellung-und-bezug-der-neuen-wohnanlage-in-dietersheim/"
+    },
+    {
+      "short": "Campus Viva VI",
+      "name": "Campus Viva München VI",
+      "area": "far",
+      "ch": "market",
+      "op": "Private",
+      "street": "Am Oberwiesenfeld 9, 80809 München",
+      "lng": 11.54521,
+      "lat": 48.18721,
+      "rating": "Not looked up yet",
+      "chips": [
+        ["ok", "Yes"],
+        ["check", "Guarantor and Schufa needed"],
+        ["check", "U3 or bus X35, not U6"]
+      ],
+      "how": "Email the self-disclosure form, ID, a guarantor's ID and payslips, a Schufa report and a rent-debt-free certificate to rent-muenchen@campus-viva.de",
+      "when": "Any time; the website shows no current availability",
+      "rent": "From €700 plus utilities · 1-room apartment; deposit 3 months' rent",
+      "wait": "Not stated",
+      "desc": "Private student apartment house near the Olympiapark, 50 m from U3 Oberwiesenfeld. Shared lounge, TV room, fitness area, laundry, courtyard and hourly concierge.",
+      "rooms": [
+        {
+          "kind": "studio",
+          "note": "310 apartments of about 21–26 m² with kitchenette and shower room",
+          "bath": "own",
+          "kitchen": "own kitchenette"
+        }
+      ],
+      "conn": {
+        "station": "Studentenstadt",
+        "door": 16,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Oberwiesenfeld",
+            "time": "3 min"
+          },
+          {
+            "kind": "bus",
+            "line": "X35",
+            "text": "Oberwiesenfeld → Studentenstadt",
+            "time": "13 min"
+          }
+        ],
+        "alt": "Or take the U3 from Oberwiesenfeld and change to the U6 at Münchner Freiheit."
+      },
+      "walk": {
+        "m": 4681,
+        "station": "Studentenstadt"
+      },
+      "campus": 37,
+      "facts": [
+        "House website: 310 one-room apartments of about 21–26 m², from €700 plus utilities, deposit 3 months' rent, parking €86–118 (campusviva.de)",
+        "House website: 50 m to the U3 stop; application by email with guarantor documents (campusviva.de)",
+        "Door to Garching-Forschungszentrum: 37 min by X35 and U6 (EFA timetable, Monday 7:30–8:15)"
+      ],
+      "other": [],
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "url": "https://www.campusviva.de/mieten/muenchen-vi/"
+    },
+    {
+      "short": "Sophie-Barat-Haus",
+      "name": "Sophie-Barat-Haus",
+      "area": "north",
+      "ch": "select",
+      "op": "Church",
+      "street": "Franz-Joseph-Straße 4, 80801 München",
+      "lng": 11.58355,
+      "lat": 48.15754,
+      "rating": "Not looked up yet",
+      "chips": [
+        ["check", "Women only"],
+        ["check", "Apply in a window each semester"]
+      ],
+      "how": "Online form linked on the house page, plus a photo and an enrolment certificate by email to sbh@eomuc.de",
+      "when": "15 May – 30 Jun for winter, 1 Dec – 31 Jan for summer; apply again for each semester",
+      "rent": "€296–401 · furnished room, by size; deposit €400",
+      "wait": "No waiting list; no confirmations or rejections are sent",
+      "desc": "Run by the Archdiocese of Munich and Freising for female students of any origin or religion, in Schwabing next to the English Garden. Residents take on project groups and house jobs. Income may not exceed the BAföG maximum + 30 %.",
+      "rooms": [
+        {
+          "kind": "room",
+          "note": "107 furnished single rooms with washbasin; WC and showers on the corridor",
+          "bath": "shared on the corridor",
+          "kitchen": "shared"
+        }
+      ],
+      "walk": {
+        "m": 120,
+        "station": "Giselastraße"
+      },
+      "campus": 30,
+      "facts": [
+        "House website: 107 furnished single rooms, €296–401 by size, deposit €400; women students only (erzbistum-muenchen.de)",
+        "House website: application windows 15.05.–30.06. (winter) and 01.12.–31.01. (summer); no waiting list (erzbistum-muenchen.de)",
+        "TUM lists it under halls for women (tum.de)"
+      ],
+      "other": [],
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "url": "https://www.erzbistum-muenchen.de/sophie-barat-haus"
+    },
+    {
+      "short": "Campus Viva II",
+      "name": "Campus Viva München II",
+      "area": "far",
+      "ch": "market",
+      "op": "Private",
+      "street": "Moosacher Straße 7 + 9, 80809 München",
+      "lng": 11.56458,
+      "lat": 48.1869,
+      "rating": "Not looked up yet",
+      "chips": [
+        ["ok", "Yes"],
+        ["check", "Guarantor and Schufa needed"],
+        ["check", "Bus X35, not U6"]
+      ],
+      "how": "Email the self-disclosure form, ID, a guarantor's ID and payslips, a Schufa report and a rent-debt-free certificate to rent-muenchen@campus-viva.de",
+      "when": "Any time; the website shows no current availability",
+      "rent": "From €700 plus utilities · 1- or 1.5-room apartment; deposit 3 months' rent",
+      "wait": "Not stated",
+      "desc": "Private student apartment house in Milbertshofen (Am Riesenfeld), same company and rules as Campus Viva VI. Concierge, cooking, TV and fitness lounges, laundry; some apartments with balcony or winter garden.",
+      "rooms": [
+        {
+          "kind": "studio",
+          "note": "159 furnished apartments of about 22–47 m² with kitchenette and shower room",
+          "bath": "own",
+          "kitchen": "own kitchenette"
+        }
+      ],
+      "conn": {
+        "station": "Studentenstadt",
+        "door": 14,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Anhalter Platz",
+            "time": "4 min"
+          },
+          {
+            "kind": "bus",
+            "line": "X35",
+            "text": "Anhalter Platz → Studentenstadt",
+            "time": "10 min"
+          }
+        ],
+        "alt": "Or walk to U2/U3 Scheidplatz and change to the U6 at Münchner Freiheit."
+      },
+      "walk": {
+        "m": 3253,
+        "station": "Studentenstadt"
+      },
+      "campus": 35,
+      "facts": [
+        "House website: 159 furnished 1- and 1.5-room apartments of about 22–47 m², from €700 plus utilities, deposit 3 months' rent (campusviva.de)",
+        "Door to Garching-Forschungszentrum: 35 min by X35 and U6 (EFA timetable, Monday 7:30–8:15)"
+      ],
+      "other": [],
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "not looked up yet (see TODO.md)."
+      },
+      "url": "https://www.campusviva.de/mieten/muenchen-ii/"
     }
   ]
 }
