@@ -33,7 +33,6 @@ APPLY = {
     "lohtor": ("2027-05-01", "Estimate: spring–summer 2027 (winter contracts run from 1 Sep)"),
     "wh1-wollhaus-living": ("2027-08-15", "Any time (1- or 6-month stays); useful as a stopgap while searching"),
     "wohnraum-heilbronn": ("2027-08-01", "Estimate: August–September 2027 (WG rooms let as they come free)"),
-    "rheno-silesia": ("2027-06-01", "Ask the fraternity (men only, membership expected)"),
 }
 def apply_of(e):
     a = APPLY.get(e["id"]) or APPLY.get(e["op"]) or PRIVATE

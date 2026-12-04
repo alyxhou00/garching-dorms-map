@@ -436,7 +436,8 @@
       "ch": "queue",
       "chips": [
         ["check", "Max. age 28; no PhD"],
-        ["check", "Long waiting list"]
+        ["check", "Long waiting list"],
+        ["check", "Fraternity clubroom in the house; no membership needed"]
       ],
       "how": "Online registration form only (no calls or emails); you are contacted when a room is offered",
       "when": "Any time; few move-outs expected in the coming months (website)",
@@ -3716,7 +3717,7 @@
       "ch": "select",
       "chips": [
         ["ok", "Yes, students"],
-        ["check", "Fraternity membership 'welcome'"]
+        ["check", "Fraternity alumni house; membership welcome, not needed"]
       ],
       "how": "Apply by e-mail to wegas@titania.ch (the 'Bewerben' page only gives this contact)",
       "when": "When a flat is free; no dates published",

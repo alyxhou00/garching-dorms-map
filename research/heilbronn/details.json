@@ -1024,44 +1024,6 @@
   ]
  },
  {
-  "id": "rheno-silesia",
-  "name": "Landsmannschaft Rheno-Silesia (Verbindungshaus)",
-  "short": "Rheno-Silesia",
-  "op": "Landsmannschaft Rheno-Silesia e.V.",
-  "street": "Auf dem Bau 6, 74081 Heilbronn",
-  "url": "https://rheno-silesia.de/wohnen/",
-  "lng": 9.1900108,
-  "lat": 49.1190196,
-  "area": "city",
-  "ch": "select",
-  "ch_why": "Fraternity house; members and house choose.",
-  "chips": [
-   [
-    "check",
-    "Men only; fraternity membership expected"
-   ]
-  ],
-  "how": "Contact the fraternity through the website",
-  "when": "Not published",
-  "rent": "Not published on the website",
-  "wait": "Not published on the website",
-  "note": "Student fraternity (Landsmannschaft) that rents rooms in its house; the website says its introductory events are for men.",
-  "rooms": [
-   {
-    "kind": "unk",
-    "note": "Rooms in the fraternity house",
-    "bath": null,
-    "kitchen": null
-   }
-  ],
-  "places": null,
-  "facts_other": [],
-  "sources": [
-   "https://rheno-silesia.de/wohnen/",
-   "https://www.hs-heilbronn.de/en/accommodation-for-international-students"
-  ]
- },
- {
   "id": "pension-heilbronn",
   "name": "Pension Heilbronn",
   "short": "Pension",

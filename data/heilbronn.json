@@ -3,7 +3,7 @@
     "title": "Student dorms in Heilbronn",
     "description": "student dorms in Heilbronn, with travel times to TUM Campus Heilbronn",
     "view": [
-      [9.182, 49.111],
+      [9.183, 49.1127],
       [9.2969, 49.1631]
     ],
     "campus": "TUM Campus Heilbronn (Bildungscampus 2)",
@@ -2268,72 +2268,6 @@
         {
           "to": "TUM Etzelstraße 38",
           "min": 31
-        }
-      ]
-    },
-    {
-      "name": "Landsmannschaft Rheno-Silesia (Verbindungshaus)",
-      "short": "Rheno-Silesia",
-      "op": "Landsmannschaft Rheno-Silesia e.V.",
-      "street": "Auf dem Bau 6, 74081 Heilbronn",
-      "url": "https://rheno-silesia.de/wohnen/",
-      "ch": "select",
-      "how": "Contact the fraternity through the website",
-      "when": "Not published",
-      "rent": "Not published on the website",
-      "wait": "Not published on the website",
-      "area": "city",
-      "lng": 9.1900108,
-      "lat": 49.1190196,
-      "desc": "Student fraternity (Landsmannschaft) that rents rooms in its house; the website says its introductory events are for men.",
-      "chips": [
-        ["check", "Men only; fraternity membership expected"]
-      ],
-      "rooms": [
-        {
-          "kind": "unk",
-          "note": "Rooms in the fraternity house"
-        }
-      ],
-      "facts": [],
-      "other": [],
-      "apply": {
-        "date": "2027-06-01",
-        "text": "Ask the fraternity (men only, membership expected)"
-      },
-      "rating": "5.0 ★ (10)",
-      "rev": {
-        "good": ["Weekly open Wednesday Stammtisch", "Friendly people, nice conversations"],
-        "bad": [],
-        "basis": "3 written reviews read (of 10 ratings), newest 2 months ago; this is a fraternity house (Verbindungshaus), not a standard dorm."
-      },
-      "conn": {
-        "station": "TUM Campus Heilbronn",
-        "door": 26,
-        "steps": [
-          {
-            "kind": "walk",
-            "text": "to the stop Sontheim Ackermann",
-            "time": "4 min"
-          },
-          {
-            "kind": "bus",
-            "line": "32",
-            "text": "Sontheim Ackermann → Heilbronn Hallenbad Soleo",
-            "time": "17 min"
-          },
-          {
-            "kind": "walk",
-            "text": "to Bildungscampus",
-            "time": "5 min"
-          }
-        ]
-      },
-      "campus": 26,
-      "also": [
-        {
-          "to": "TUM Etzelstraße 38",
-          "min": 29
         }
       ]
     },

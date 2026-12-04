@@ -706,40 +706,5 @@
   "raw": [],
   "shared_listing": null,
   "other_residences_seen": []
- },
- {
-  "id": "rheno-silesia",
-  "listing": "Landsmannschaft Rheno-Silesia Wismar zu Heilbronn (Student union, Auf dem Bau 6)",
-  "maps_url": "https://www.google.com/maps/place/Landsmannschaft+Rheno-Silesia+Wismar+zu+Heilbronn/@49.11912,9.19009,17z",
-  "rating": "5.0 ★ (10)",
-  "rev": {
-   "good": [
-    "weekly open Wednesday Stammtisch",
-    "friendly people, nice conversations"
-   ],
-   "bad": [],
-   "basis": "3 written reviews read (of 10 ratings), newest 2 months ago; this is a fraternity house (Verbindungshaus), not a standard dorm."
-  },
-  "raw": [
-   {
-    "stars": null,
-    "age": "2 months ago",
-    "text": "Open Stammtisch every Wednesday; great people and conversations."
-   },
-   {
-    "stars": null,
-    "age": "3 years ago",
-    "text": "Wednesday Stammtisch from 20:00, always great people."
-   },
-   {
-    "stars": null,
-    "age": "7 years ago",
-    "text": "Open to students, usually Wednesdays from 19:00."
-   }
-  ],
-  "shared_listing": null,
-  "other_residences_seen": [
-   "Landsmannschaft Rhenania Karlsruhe (4.5 ★ 24, student union, not Heilbronn)"
-  ]
  }
 ]

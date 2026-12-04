@@ -607,35 +607,6 @@
    }
   ]
  },
- "rheno-silesia": {
-  "conn": {
-   "door": 26,
-   "steps": [
-    {
-     "kind": "walk",
-     "text": "to the stop Sontheim Ackermann",
-     "time": "4 min"
-    },
-    {
-     "kind": "bus",
-     "line": "32",
-     "text": "Sontheim Ackermann → Heilbronn Hallenbad Soleo",
-     "time": "17 min"
-    },
-    {
-     "kind": "walk",
-     "text": "to Bildungscampus",
-     "time": "5 min"
-    }
-   ]
-  },
-  "also": [
-   {
-    "to": "TUM Etzelstraße 38",
-    "min": 29
-   }
-  ]
- },
  "pension-heilbronn": {
   "conn": {
    "door": 22,
