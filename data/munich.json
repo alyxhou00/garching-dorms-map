@@ -9,6 +9,13 @@
     "campus": "Garching-Forschungszentrum",
     "transitSource": "MVG route planner, Monday about 8:00",
     "reviewsRead": "Nov 2026",
+    "offmap": [
+      {
+        "name": "Planned: Leinthal Studios, Leinthalerstraße 16+18 (Freimann)",
+        "url": "https://www.neubaukompass.com/property/leinthal-studios-63-muenchen",
+        "note": "63 furnished student apartments being built, sold to investors flat by flat (Schirmer Real Estate); no rents, operator or opening date published yet (expected 2027)."
+      }
+    ],
     "hub": {
       "name": "U6",
       "badge": "U",
@@ -1297,7 +1304,8 @@
       "partsLabel": "Apartment types",
       "facts": [
         "Website: all-inclusive rent (heating, power, 60 Mbit/s Wi-Fi); stay until you finish your studies; subletting allowed for up to 12 months; deposit returned about 6 weeks after moving out (studentenwohnheim-schwabing.com)",
-        "Party room with table football and darts, barbecue area, fitness room, own solar panels; supervisor on site weekdays 8–15 (studentenwohnheim-schwabing.com)"
+        "Party room with table football and darts, barbecue area, fitness room, own solar panels; supervisor on site weekdays 8–15 (studentenwohnheim-schwabing.com)",
+        "Built as 'Campus Viva München IV': the developer lists 130 apartments on a plot at Georg-Wopfner-Straße 3 that it sold on (2009–10); builder MUC Campus IV GmbH, finished 2012. Directory entries under that name are this house (campusviva.de, muenchenarchitektur.com)"
       ],
       "other": [],
       "rev": {
@@ -2125,6 +2133,7 @@
       ],
       "facts": [
         "Unterföhring town paper (Apr 2026): the town bought 17 flats in Apian 2 house B and lets them for €450 + costs; written applications to the town hall, decided by the housing committee (unterfoehring.de)",
+        "Unterföhring town notice (2 Jul 2026): 9 of the 17 town flats still free; applications closed 27 Aug 2026; flats 1, 9 and 17 barrier-free (unterfoehring.de)",
         "Operator website: let 'at any time, while stocks last'; furnished, kitchenette with ceramic hob and fridge, own bath with daylight; security service and video surveillance (apian-aparthaus.de)"
       ],
       "other": [
@@ -2284,7 +2293,7 @@
       "street": "Am Oberwiesenfeld 9, 80809 München",
       "lng": 11.54521,
       "lat": 48.18721,
-      "rating": "Not looked up yet",
+      "rating": "3.3 ★ (45)",
       "chips": [
         ["ok", "Yes"],
         ["check", "Guarantor and Schufa needed"],
@@ -2334,8 +2343,13 @@
       "other": [],
       "rev": {
         "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "bad": [
+          "Overpriced for the size",
+          "Upkeep slow: defects stay unfixed until you chase the management",
+          "Anonymous atmosphere; noise from neighbours and hotel guests",
+          "Applicants told rooms were free, then that all were full"
+        ],
+        "basis": "listing \"Campus Viva VI\"; newest reviews read (Dec 2026), mostly German, most 5–11 months old."
       },
       "url": "https://www.campusviva.de/mieten/muenchen-vi/"
     },
@@ -2348,7 +2362,7 @@
       "street": "Franz-Joseph-Straße 4, 80801 München",
       "lng": 11.58355,
       "lat": 48.15754,
-      "rating": "Not looked up yet",
+      "rating": "4.4 ★ (18)",
       "chips": [
         ["check", "Women only"],
         ["check", "Apply in a window each semester"]
@@ -2378,9 +2392,12 @@
       ],
       "other": [],
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": ["Quiet and clean", "Central, close to LMU"],
+        "bad": [
+          "Strict house rules: not for people who party or have many guests",
+          "Selective: there is an admission procedure"
+        ],
+        "basis": "3 written reviews read (of 18 ratings), 1–9 years old."
       },
       "url": "https://www.erzbistum-muenchen.de/sophie-barat-haus"
     },
@@ -2393,7 +2410,7 @@
       "street": "Moosacher Straße 7 + 9, 80809 München",
       "lng": 11.56458,
       "lat": 48.1869,
-      "rating": "Not looked up yet",
+      "rating": "2.7 ★ (6)",
       "chips": [
         ["ok", "Yes"],
         ["check", "Guarantor and Schufa needed"],
@@ -2441,9 +2458,15 @@
       ],
       "other": [],
       "rev": {
-        "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "good": [
+          "Rooms a bit larger and cheaper than other private halls (resident of 3 years)",
+          "Underground car park"
+        ],
+        "bad": [
+          "Management hard to reach; applicants turned away without explanation",
+          "Rude to non-German residents; broken shower not fixed (one review)"
+        ],
+        "basis": "listing \"Campus Viva Wohnheim\" (Moosacher Str. 7–9); 3 written reviews read (of 6), 2–4 years old."
       },
       "url": "https://www.campusviva.de/mieten/muenchen-ii/"
     },
@@ -2456,7 +2479,7 @@
       "street": "Schleißheimer Straße 323, 80809 München",
       "lng": 11.56583,
       "lat": 48.18663,
-      "rating": "Not looked up yet",
+      "rating": "1.0 ★ (4) · 2.6 ★ (26) as YOUNIQ",
       "chips": [
         ["check", "Also rents to company staff"],
         ["check", "Bus X35, not U6"]
@@ -2505,8 +2528,13 @@
       "other": [],
       "rev": {
         "good": [],
-        "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "bad": [
+          "Hot water fails again and again; repairs take days or weeks (resident of 2 years, 2026)",
+          "€819 for 17 m² called indecent",
+          "Sunken paving left unrepaired for 10+ months",
+          "Under the old YOUNIQ name: e-mails unanswered, a €2,075 deposit not returned"
+        ],
+        "basis": "two listings at the address: \"THE HOUSE OF CO München\" (4 reviews, all read) and the older \"YOUNIQ München\" (26; newest 3 read), Dec 2026."
       },
       "url": "https://www.house-of-co.com/muenchen"
     },
@@ -2519,7 +2547,7 @@
       "street": "Kaiserstraße 3b, 80801 München",
       "lng": 11.58458,
       "lat": 48.16009,
-      "rating": "Not looked up yet",
+      "rating": "No Google listing",
       "chips": [
         ["check", "Students up to 30 only"],
         ["check", "Max. 6 months; renovation coming"]
@@ -2550,7 +2578,7 @@
       "rev": {
         "good": [],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "no listing for the house itself; the operator's Emanuelstraße house has its own (3.7 ★, 18)."
       },
       "url": "https://studentenwohnheime-muc.de/DE/Studentenwohnheim/haeuser.aspx"
     }

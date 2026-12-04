@@ -6095,5 +6095,46 @@
     "min": 25
    }
   ]
+ },
+ "other-esh-hirzenbach": {
+  "conn": {
+   "door": 24,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Glattwiesen",
+     "time": "3 min"
+    },
+    {
+     "kind": "tram",
+     "line": "7",
+     "text": "Glattwiesen → Haldenegg",
+     "time": "16 min",
+     "color": "#000000"
+    },
+    {
+     "kind": "tram",
+     "line": "6",
+     "text": "Haldenegg → ETH/Universitätsspital",
+     "time": "1 min",
+     "color": "#ca7d3c"
+    },
+    {
+     "kind": "walk",
+     "text": "to CAB",
+     "time": "3 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "ETH Hönggerberg",
+    "min": 29
+   },
+   {
+    "to": "UZH Informatik (Oerlikon)",
+    "min": 19
+   }
+  ]
  }
 }

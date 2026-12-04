@@ -885,5 +885,34 @@
     "min": 31
    }
   ]
+ },
+ "wg-sonnenbrunnen": {
+  "conn": {
+   "door": 20,
+   "steps": [
+    {
+     "kind": "walk",
+     "text": "to the stop Böckingen Sonnenbrunnen",
+     "time": "4 min"
+    },
+    {
+     "kind": "s",
+     "line": "S41",
+     "text": "Böckingen Sonnenbrunnen → Heilbronn  Rathaus",
+     "time": "6 min"
+    },
+    {
+     "kind": "walk",
+     "text": "to Bildungscampus",
+     "time": "10 min"
+    }
+   ]
+  },
+  "also": [
+   {
+    "to": "TUM Etzelstraße 38",
+    "min": 26
+   }
+  ]
  }
 }

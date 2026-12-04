@@ -11,7 +11,7 @@
 <script>/* set the theme before the page paints; js/theme.js keeps it in step afterwards */
 try { const t = localStorage.getItem("theme"); document.documentElement.dataset.theme = t === "dark" || (t !== "light" && matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light"; } catch (e) {}
 </script>
-<link href="css/style.css?v=202612041421" rel="stylesheet">
+<link href="css/style.css?v=202612041448" rel="stylesheet">
 </head>
 <body>
 <div id="map" aria-label="Map of student dorms"></div>
@@ -143,14 +143,14 @@ try { const t = localStorage.getItem("theme"); document.documentElement.dataset.
 <!-- ?v= makes browsers fetch fresh files after a deploy. Bump it with: python tools/bump_version.py -->
 <script type="importmap">
 { "imports": {
-  "./js/main.js": "./js/main.js?v=202612041421",
-  "./js/data.js": "./js/data.js?v=202612041421",
-  "./js/map.js": "./js/map.js?v=202612041421",
-  "./js/panel.js": "./js/panel.js?v=202612041421",
-  "./js/legend.js": "./js/legend.js?v=202612041421",
-  "./js/util.js": "./js/util.js?v=202612041421",
-  "./js/marks.js": "./js/marks.js?v=202612041421",
-  "./js/theme.js": "./js/theme.js?v=202612041421"
+  "./js/main.js": "./js/main.js?v=202612041448",
+  "./js/data.js": "./js/data.js?v=202612041448",
+  "./js/map.js": "./js/map.js?v=202612041448",
+  "./js/panel.js": "./js/panel.js?v=202612041448",
+  "./js/legend.js": "./js/legend.js?v=202612041448",
+  "./js/util.js": "./js/util.js?v=202612041448",
+  "./js/marks.js": "./js/marks.js?v=202612041448",
+  "./js/theme.js": "./js/theme.js?v=202612041448"
 } }
 </script>
 <script type="module">import "./js/main.js";</script>

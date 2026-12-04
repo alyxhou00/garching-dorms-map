@@ -1488,33 +1488,36 @@
     "On the DHBW Heilbronn list"
    ]
   ],
-  "facts_other": [],
-  "how": "Ask via the WG's website",
-  "when": "Not published on the website",
-  "wait": "Not published on the website",
-  "rent": "Not published on the website",
+  "facts_other": [
+   "WG website: rent €230–380 cold by room size (7–19 m²), minimum 6 months, furnished, move in any time; 6-person flat on ground/first floor, 4-person flat in the attic; laundry in the cellar (wg-sonnenbrunnen.jimdosite.com)"
+  ],
+  "how": "Request form on the WG's website; send the documents it asks for, then the landlord decides",
+  "when": "Any time: rooms are furnished and can be moved into straight away; minimum stay 6 months",
+  "wait": "Not published",
+  "rent": "€230–380 a month cold, by room size (7–19 m²) · plus utilities (not published); cellar €20, bike space €5",
   "id": "wg-sonnenbrunnen",
   "name": "WG Sonnenbrunnen",
   "short": "WG Sonnenbrunnen",
   "op": "Private",
-  "street": "Böckingen (street not published)",
+  "street": "Ludwigsburger Straße 4/3, 74080 Heilbronn (Böckingen)",
   "url": "https://wg-sonnenbrunnen.jimdosite.com/",
-  "noaddr": true,
-  "area": "anywhere",
+  "area": "city",
   "ch": "market",
   "ch_why": "Private landlord.",
-  "note": "Ten freshly renovated, furnished rooms of 7–19 m² in a 6-person and a 4-person flat-share in Böckingen, with fast Wi-Fi (DHBW list).",
+  "note": "Ten freshly renovated, furnished rooms of 7–19 m² in a house in Böckingen: a 6-person flat-share on the ground and first floor and a 4-person one in the attic, shared laundry with washing machine in the cellar. Each room has bed, desk, wardrobe and Wi-Fi up to 1,000 Mbit/s. S-Bahn and bus about a minute away (Sonnenbrunnen).",
   "rooms": [
    {
     "kind": "wg",
-    "note": "10 rooms · 7–19 m²",
+    "note": "10 furnished rooms · 7–19 m² · €230–380 cold",
     "kitchen": "shared in the flat"
    }
   ],
   "places": 10,
   "sources": [
    "https://www.heilbronn.dhbw.de/studium/rund-ums-studium/organisatorisches/wohnen-in-heilbronn/"
-  ]
+  ],
+  "lng": 9.1904518,
+  "lat": 49.1398975
  },
  {
   "id": "planned-0",

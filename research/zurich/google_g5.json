@@ -682,5 +682,76 @@
    "bad": [],
    "basis": "4 written reviews read (of 10 ratings), most over 5 years old; newest 2 years ago."
   }
+ },
+ {
+  "id": "juwo-fogo-vulkanplatz",
+  "listing": null,
+  "rating": "4.4 ★ (19)",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "listing for the whole FOGO complex (run with AOZ), not for JUWO's flats; few short reviews, too little to summarise."
+  }
+ },
+ {
+  "id": "coliving-tomodomo-banyan",
+  "listing": null,
+  "rating": "4.7 ★ (13)",
+  "rev": {
+   "good": [
+    "Strong community; good if you are new in Zurich",
+    "Modern, clean, tastefully furnished flats and common rooms",
+    "Friendly team"
+   ],
+   "bad": [],
+   "basis": "newest reviews read (Dec 2026), 1–2 months old; the operator answers every review."
+  }
+ },
+ {
+  "id": "coliving-tomodomo-sommerau",
+  "listing": null,
+  "rating": "5.0 ★ (3)",
+  "rev": {
+   "good": [
+    "Clean, quiet and well kept",
+    "Staff respond quickly"
+   ],
+   "bad": [],
+   "basis": "3 reviews, 2 months old; too few to rely on."
+  }
+ },
+ {
+  "id": "coliving-tomodomo-vuelo",
+  "listing": null,
+  "rating": "5.0 ★ (11)",
+  "rev": {
+   "good": [
+    "Nice rooms, friendly people",
+    "Many events organised by the managers",
+    "Close to Kloten station"
+   ],
+   "bad": [],
+   "basis": "newest reviews read (Dec 2026), 1–5 months old."
+  }
+ },
+ {
+  "id": "zug-ariv-cham",
+  "listing": null,
+  "rating": "4.2 ★ (140)",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "hotel listing (\"Ariv Design Hotel & Apartments Zug\"): reviews from short-stay guests, not long-term residents; not summarised."
+  }
+ },
+ {
+  "id": "other-esh-hirzenbach",
+  "listing": null,
+  "rating": "No Google listing",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "no listing for the house itself (searched the name and Stettbachstrasse 125)."
+  }
  }
 ]

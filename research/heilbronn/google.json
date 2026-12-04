@@ -706,5 +706,155 @@
   "raw": [],
   "shared_listing": null,
   "other_residences_seen": []
+ },
+ {
+  "id": "shareside",
+  "listing": null,
+  "maps_url": null,
+  "rating": "3.7 ★ (11)",
+  "rev": {
+   "good": [
+    "Pleasant, quiet flatmates (2026)",
+    "Helpful caretaker"
+   ],
+   "bad": [
+    "Many things break, often (resident of 3 years)"
+   ],
+   "basis": "listing \"shareside Studentenwohnheim WG One / WG Two\"; 3 newest reviews read, 7 months–2 years old."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "efde-wg",
+  "listing": null,
+  "maps_url": null,
+  "rating": "4.5 ★ (39)",
+  "rev": {
+   "good": [
+    "Clean accommodation",
+    "Attentive service"
+   ],
+   "bad": [
+    "Hard for international students: staff did not speak English (one review, disputed by the owner)"
+   ],
+   "basis": "listing \"Apartments Heilbronn – Efde GmbH\" (Jakobgasse 7), covers all their flats and short-stay apartments."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "garten-78",
+  "listing": null,
+  "maps_url": null,
+  "rating": "No Google listing",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "no listing at the address."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "wollhaus-wg",
+  "listing": null,
+  "maps_url": null,
+  "rating": "No Google listing",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "no listing for the flats."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "hotel-zur-post",
+  "listing": null,
+  "maps_url": null,
+  "rating": "4.5 ★ (255)",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "hotel listing (Bismarckstraße 5): reviews from hotel guests, not from apartment tenants; not summarised."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "alte-druckerei",
+  "listing": null,
+  "maps_url": null,
+  "rating": "No Google listing",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "no listing for the flats."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "studenticum",
+  "listing": null,
+  "maps_url": null,
+  "rating": "No Google listing",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "no listing at the address."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "leuschner-3",
+  "listing": null,
+  "maps_url": null,
+  "rating": "No Google listing",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "no listing at the address."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "weinsberg-schwab-12",
+  "listing": null,
+  "maps_url": null,
+  "rating": "No Google listing",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "no listing for the apartments (the building lists only shops)."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
+ },
+ {
+  "id": "wg-sonnenbrunnen",
+  "listing": null,
+  "maps_url": null,
+  "rating": "No Google listing",
+  "rev": {
+   "good": [],
+   "bad": [],
+   "basis": "no listing at Ludwigsburger Str. 4/3 or under the WG's name."
+  },
+  "raw": [],
+  "shared_listing": null,
+  "other_residences_seen": []
  }
 ]

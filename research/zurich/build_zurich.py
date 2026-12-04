@@ -10,7 +10,8 @@ google = {g["id"]: g for f in sorted(glob.glob("google_g?.json")) for g in L(f)}
 transit = L("transit.json") or {}
 city = L(OUT)["city"]
 
-DROP = {"coliving-tomodomo-domo-central", "coliving-bavivi-z-rich"}
+DROP = {"coliving-tomodomo-domo-central", "coliving-bavivi-z-rich",
+        "other-turicerhaus"}  # fraternity house: rooms only for AV Turicia members (no fraternity houses, 4 Dec 2026)
 AREAS = [
     ("zentrum", "Zentrum & university quarter", "solid", "Solid · near ETH/UZH Zentrum", "8001 8006 8032 8044 8092 8008"),
     ("north", "Oerlikon & the north", "dashed", "Dashed · elsewhere in the city of Zurich", "8037 8050 8051 8052 8057 8046"),
@@ -108,6 +109,7 @@ APPLY = [
     (None, "PRO FILIA", "2027-05-15", "Estimate: May–June 2027 (no dates published)"),
     (None, "Wintimmo", "2027-06-01", "About June 2027: contracts end only on 31 Aug with 3 months' notice"),
     (None, "Rotary", "2027-06-01", "From June 2027 (requests for the winter semester)"),
+    ("Evangelisches Studienhaus", None, "2027-05-01", "Estimate: apply in spring for the autumn semester"),
     (None, "WOKO", "2027-06-15", "Mid-June to about 21 July 2027: rooms for 1 Sep are posted in summer; the proposal is due 6 weeks before move-in"),
     (None, "SSWZ", "2027-06-15", "Like WOKO, mid-June to July 2027, if the house is finished"),
     (None, "Titania", "2027-06-15", "Estimate: June–July 2027, when a flat comes free"),

@@ -2759,5 +2759,24 @@
    "https://juwo.ch/de/immobilienpartner/dienstleistungen/"
   ],
   "id": "juwo-fogo-vulkanplatz"
+ },
+ {
+  "name": "Evangelisches Studienhaus Zürich (ESH)",
+  "operator": "Verein Evangelisches Studienhaus Zürich",
+  "address": "Stettbachstrasse 125F, 8051 Zürich",
+  "url": "https://www.eshzuerich.ch",
+  "places": 6,
+  "eligibility": "UZH students with a Christian outlook; theology students first.",
+  "special": "Flat-share in the former Hirzenbach parsonage, opened Sept 2022.",
+  "rent_hint": "CHF 550–660",
+  "lat": 47.400438,
+  "lng": 8.5829131,
+  "group": "other",
+  "status": "open",
+  "sources": [
+   "https://www.eshzuerich.ch",
+   "https://reformiert.info/de/recherche/studienhaus-in-einem-ehemaligen-pfarrhaus-in-zuerich-hirzenbach-eroeffnet-21623.html"
+  ],
+  "id": "other-esh-hirzenbach"
  }
 ]

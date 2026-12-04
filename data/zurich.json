@@ -1430,11 +1430,11 @@
       "area": "west",
       "lng": 8.49135,
       "lat": 47.39226,
-      "rating": "Not looked up yet",
+      "rating": "4.4 ★ (19)",
       "rev": {
         "good": [],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "listing for the whole FOGO complex (run with AOZ), not for JUWO's flats; few short reviews, too little to summarise."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -3103,6 +3103,89 @@
       }
     },
     {
+      "name": "Evangelisches Studienhaus Zürich (ESH)",
+      "short": "ESH Hirzenbach",
+      "op": "Verein ESH (Hirzenbach parish)",
+      "street": "Stettbachstrasse 125F, 8051 Zürich",
+      "url": "https://www.eshzuerich.ch",
+      "ch": "select",
+      "chips": [
+        ["check", "UZH students with a Christian outlook; theology first"]
+      ],
+      "how": "Apply with the form on eshzuerich.ch; the house's manager and the flat choose",
+      "when": "Not published; apply when you know your semester (rooms come free at semester changes)",
+      "rent": "CHF 550–660 a month · furnished room in a 6-room flat-share; plus food and cleaning",
+      "wait": "Not published (6 rooms only)",
+      "rooms": [
+        {
+          "kind": "room",
+          "note": "6 furnished rooms in a three-storey terraced house: two gardens, balcony, large living room, laundry in the cellar",
+          "bath": "shared",
+          "kitchen": "shared in the flat"
+        }
+      ],
+      "desc": "A flat-share for 6 students in the former parsonage of the Reformed parish of Hirzenbach, opened in Sept 2022. Meant for UZH students who share a Christian outlook; theology students come first, others may apply. Shared prayer times and dinners; residents are asked to join in parish life. 5 min on foot to tram stop Probstei. The house is meant to move into the parish's new Stefansviertel building later.",
+      "facts": [
+        "House website: rooms in a terraced house at Stettbachstrasse 125F with six rooms, CHF 550–660; UZH students with a Christian outlook, theology students first, other subjects welcome to apply (eshzuerich.ch)",
+        "reformiert.info (29 Nov 2022): opened in Sept 2022 with six students; run by an association linked to the UZH theology faculty and the Hirzenbach parish; to move into the Stefansviertel new building once it is finished"
+      ],
+      "other": [],
+      "area": "north",
+      "lng": 8.5829131,
+      "lat": 47.400438,
+      "rating": "No Google listing",
+      "rev": {
+        "good": [],
+        "bad": [],
+        "basis": "no listing for the house itself (searched the name and Stettbachstrasse 125)."
+      },
+      "conn": {
+        "station": "ETH Zentrum",
+        "door": 24,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Glattwiesen",
+            "time": "3 min"
+          },
+          {
+            "kind": "tram",
+            "line": "7",
+            "text": "Glattwiesen → Haldenegg",
+            "time": "16 min",
+            "color": "#000000"
+          },
+          {
+            "kind": "tram",
+            "line": "6",
+            "text": "Haldenegg → ETH/Universitätsspital",
+            "time": "1 min",
+            "color": "#ca7d3c"
+          },
+          {
+            "kind": "walk",
+            "text": "to CAB",
+            "time": "3 min"
+          }
+        ]
+      },
+      "campus": 24,
+      "also": [
+        {
+          "to": "ETH Hönggerberg",
+          "min": 29
+        },
+        {
+          "to": "UZH Informatik (Oerlikon)",
+          "min": 19
+        }
+      ],
+      "apply": {
+        "date": "2027-05-01",
+        "text": "Estimate: apply in spring for the autumn semester"
+      }
+    },
+    {
       "name": "Wohnhaus PRO FILIA",
       "short": "PRO FILIA",
       "op": "PRO FILIA Zürich",
@@ -3543,87 +3626,6 @@
       "apply": {
         "date": "2027-06-01",
         "text": "From June 2027 (requests for the winter semester)"
-      }
-    },
-    {
-      "name": "Turicerhaus",
-      "short": "Turicerhaus",
-      "op": "Genossenschaft Turicerhaus (AV Turicia)",
-      "street": "Nordstrasse 22, 8006 Zürich",
-      "url": "https://turicia.ch/index.asp?inc=fuer_interessierte/wohnen_im_turicerhaus.asp",
-      "ch": "select",
-      "chips": [
-        ["ok", "Yes, students"],
-        ["check", "For members of AV Turicia (student society)"]
-      ],
-      "how": "Contact the house head (Hauschef) through the Turicia website; living here means joining the society",
-      "when": "Not published; ask when a room comes free",
-      "rent": "CHF 300–600 depending on room size",
-      "wait": "Not published",
-      "rooms": [
-        {
-          "kind": "room",
-          "note": "20 rooms, partly furnished · CHF 300–600",
-          "bath": "shared on the floor",
-          "kitchen": "one for the house (about 20)"
-        }
-      ],
-      "desc": "20 rooms of different sizes, partly furnished, with WLAN and a washbasin; showers and WCs on each floor; one shared kitchen on the 2nd floor; a party cellar used by the association. Founded 1963 to give students at Zurich universities cheap rooms near the universities. The association says the house is open to every member who is still studying, so expect to join AV Turicia (a colour-bearing student society founded 1860, weekly evening meetings, commitment expected).",
-      "facts": ["Google Maps lists it as a student dormitory, 5.0 ★ from 10 ratings (Dec 2026)"],
-      "other": [],
-      "area": "zentrum",
-      "lng": 8.5387203,
-      "lat": 47.3851912,
-      "rating": "5.0 ★ (10)",
-      "rev": {
-        "good": ["Friendly people", "Good memories of the house", "Nice basement area", "Lively parties"],
-        "bad": [],
-        "basis": "4 written reviews read (of 10 ratings), most over 5 years old; newest 2 years ago."
-      },
-      "conn": {
-        "station": "ETH Zentrum",
-        "door": 17,
-        "steps": [
-          {
-            "kind": "walk",
-            "text": "to the stop Ottikerstrasse",
-            "time": "8 min"
-          },
-          {
-            "kind": "tram",
-            "line": "7",
-            "text": "Ottikerstrasse → Haldenegg",
-            "time": "2 min",
-            "color": "#000000"
-          },
-          {
-            "kind": "tram",
-            "line": "10",
-            "text": "Haldenegg → ETH/Universitätsspital",
-            "time": "2 min",
-            "color": "#e12472"
-          },
-          {
-            "kind": "walk",
-            "text": "to CAB",
-            "time": "3 min"
-          }
-        ]
-      },
-      "campus": 17,
-      "also": [
-        {
-          "to": "ETH Hönggerberg",
-          "min": 22
-        },
-        {
-          "to": "UZH Informatik (Oerlikon)",
-          "min": 21
-        }
-      ],
-      "apply": {
-        "date": "2027-06-15",
-        "text": "Estimate: ask the house head in spring; rooms come free for the autumn semester"
       }
     },
     {
@@ -12131,11 +12133,15 @@
       "area": "north",
       "lng": 8.558407,
       "lat": 47.418827,
-      "rating": "Not looked up yet",
+      "rating": "4.7 ★ (13)",
       "rev": {
-        "good": [],
+        "good": [
+          "Strong community; good if you are new in Zurich",
+          "Modern, clean, tastefully furnished flats and common rooms",
+          "Friendly team"
+        ],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "newest reviews read (Dec 2026), 1–2 months old; the operator answers every review."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -12203,11 +12209,11 @@
       "area": "towns",
       "lng": 8.405616,
       "lat": 47.402557,
-      "rating": "Not looked up yet",
+      "rating": "5.0 ★ (3)",
       "rev": {
-        "good": [],
+        "good": ["Clean, quiet and well kept", "Staff respond quickly"],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "3 reviews, 2 months old; too few to rely on."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -12381,11 +12387,11 @@
       "area": "towns",
       "lng": 8.584444,
       "lat": 47.449966,
-      "rating": "Not looked up yet",
+      "rating": "5.0 ★ (11)",
       "rev": {
-        "good": [],
+        "good": ["Nice rooms, friendly people", "Many events organised by the managers", "Close to Kloten station"],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "newest reviews read (Dec 2026), 1–5 months old."
       },
       "conn": {
         "station": "ETH Zentrum",
@@ -12469,11 +12475,11 @@
       "area": "zug",
       "lng": 8.454912,
       "lat": 47.19184,
-      "rating": "Not looked up yet",
+      "rating": "4.2 ★ (140)",
       "rev": {
         "good": [],
         "bad": [],
-        "basis": "not looked up yet (see TODO.md)."
+        "basis": "hotel listing (\"Ariv Design Hotel & Apartments Zug\"): reviews from short-stay guests, not long-term residents; not summarised."
       },
       "conn": {
         "station": "ETH Zentrum",
