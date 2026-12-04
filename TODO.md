@@ -23,7 +23,16 @@ Known for Munich 31/31, Zurich 135/137, Heilbronn 21/24 (3 Dec 2026). Missing: Z
 
 **We never write to providers.** As the site's developers and the dataset's annotators we use only public sources (provider websites, university lists, press, ads, first-hand accounts); we don't e-mail, call or use contact forms to ask providers anything. What no public source answers is listed under Known gaps.
 
-**Edit the sources, not the generated files.** `data/zurich.json` and `data/heilbronn.json` are rebuilt from `research/<city>/` by `build_zurich.py` / `build_heilbronn.py`; anything written straight into them (a new dorm, a Google rating, a transit time) is silently lost on the next build. Put changes into the research files (`master.json` + `details_b*.json`, `google_g?.json`, `transit.json`; for Heilbronn `details.json`, `google.json`, `transit.json`), then run the build. The transit tools also write only to the research files (Heilbronn) or reformat the whole data file (Zurich), so rebuild afterwards. Before committing, rebuild and check that the data file doesn't change. Only `data/munich.json` is edited by hand.
+**Edit the sources, not the generated files.** Anything written straight into a generated file is lost on the next build, without any warning. This happened once (4 Dec 2026: a new dorm and Google ratings went into `data/zurich.json` and had to be moved back to the sources).
+
+| City | Generated? | Edit here | Then run |
+|---|---|---|---|
+| Munich | No | `data/munich.json` | `python tools/check_data.py --fix` |
+| Zurich | Yes | `research/zurich/`: new dorm in `master.json` + `details_b*.json`; rating in `google_g?.json`; travel times in `transit.json`; apply dates in `APPLY` in `build_zurich.py` | `python research/zurich/build_zurich.py`, then `check_data.py --fix` |
+| Heilbronn | Yes | `research/heilbronn/`: dorm in `details.json`; rating in `google.json`; travel times in `transit.json` | `python research/heilbronn/build_heilbronn.py`, then `check_data.py --fix` |
+
+- `tools/transit_zurich.py` writes into `data/zurich.json`, so copy its result into `research/zurich/transit.json` (or use `research/zurich/transit_master.py`, which writes there). `tools/transit_heilbronn.py` already writes to `research/heilbronn/transit.json`.
+- Before committing: rebuild Zurich and Heilbronn and check with `git diff data/` that nothing you meant to keep disappears.
 
 **Token budget (learned Dec 2026):** the first Zurich run used about 10 research subagents in parallel. Each inherited Opus and used 150–300k tokens, and the run hit the usage limit. Since then:
 
