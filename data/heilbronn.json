@@ -59,7 +59,7 @@
       {
         "name": "Planned dorm at Kaiser-Friedrich-Platz (not open)",
         "url": "https://www.echo24.de/heilbronn/heilbronn-neues-wohnheim-am-hauptbahnhof-studenten-fachkraefte-plan-kaiser-friedrich-platz-94319401.html",
-        "note": "City council approved in May 2026 a private building with about 230 furnished apartments for students, trainees and professionals near the main station; not bui"
+        "note": "City council approved in May 2026 a private building by Wilhelmsbau AG at Frankfurter Straße 25 with about 230 furnished apartments for students, trainees and p"
       },
       {
         "name": "Planned student apartments, Otto-Linne-Straße (Neckarbogen)",
@@ -493,6 +493,86 @@
         {
           "to": "TUM Etzelstraße 38",
           "min": 12
+        }
+      ]
+    },
+    {
+      "name": "PUROpartment",
+      "short": "PUROpartment",
+      "op": "i Live",
+      "street": "Weststraße 26, 74072 Heilbronn",
+      "url": "https://puropartment.de/",
+      "ch": "market",
+      "how": "Register on puropartment.de, choose an apartment and return the signed contract",
+      "when": "Not published on the website",
+      "rent": "From €425 base rent + €140 service flat rate (water, heating, power, internet, TV) · comfort apartment about 24 m² with balcony",
+      "wait": "Not published on the website",
+      "area": "center",
+      "lng": 9.2086243,
+      "lat": 49.1396156,
+      "desc": "89 apartments: 80 comfort apartments (about 24 m²) and 9 penthouse apartments (about 40 m², from €900 + €250 service). Furnished with fitted kitchen, lounge bar, learning lounges, fitness room, laundry.",
+      "chips": [
+        ["ok", "Yes, all Heilbronn students"]
+      ],
+      "rooms": [
+        {
+          "kind": "studio",
+          "note": "80 comfort apartments about 24 m² · from €565 all-in",
+          "bath": "own",
+          "kitchen": "own"
+        },
+        {
+          "kind": "studio",
+          "note": "9 penthouse apartments about 40 m² · from €1,150 all-in",
+          "bath": "own",
+          "kitchen": "own"
+        }
+      ],
+      "facts": [],
+      "other": [],
+      "apply": {
+        "date": "2027-03-01",
+        "text": "From March 2027, when the website takes requests for the next term"
+      },
+      "rating": "4.3 ★ (26)",
+      "rev": {
+        "good": [
+          "Modern design, everything needed",
+          "Community atmosphere",
+          "Friendly, quick management",
+          "Small gym and lounges",
+          "Central location"
+        ],
+        "bad": ["One 1-star review about property management (3 months ago)"],
+        "basis": "3 written reviews read (of 26 ratings), newest 3 months ago."
+      },
+      "conn": {
+        "station": "TUM Campus Heilbronn",
+        "door": 17,
+        "steps": [
+          {
+            "kind": "walk",
+            "text": "to the stop Heilbronn Hbf/Willy-Brandt-Pl.",
+            "time": "5 min"
+          },
+          {
+            "kind": "s",
+            "line": "S4",
+            "text": "Heilbronn Hbf/Willy-Brandt-Pl. → Heilbronn  Rathaus",
+            "time": "2 min"
+          },
+          {
+            "kind": "walk",
+            "text": "to Bildungscampus",
+            "time": "10 min"
+          }
+        ]
+      },
+      "campus": 17,
+      "also": [
+        {
+          "to": "TUM Etzelstraße 38",
+          "min": 23
         }
       ]
     },
@@ -1532,86 +1612,6 @@
         {
           "to": "TUM Etzelstraße 38",
           "min": 17
-        }
-      ]
-    },
-    {
-      "name": "PUROpartment",
-      "short": "PUROpartment",
-      "op": "PUROpartment (private)",
-      "street": "Weststraße 26, 74072 Heilbronn",
-      "url": "https://puropartment.de/",
-      "ch": "market",
-      "how": "Register on puropartment.de, choose an apartment and return the signed contract",
-      "when": "Not published on the website",
-      "rent": "From €425 base rent + €140 service flat rate (water, heating, power, internet, TV) · comfort apartment about 24 m² with balcony",
-      "wait": "Not published on the website",
-      "area": "center",
-      "lng": 9.2086243,
-      "lat": 49.1396156,
-      "desc": "89 apartments: 80 comfort apartments (about 24 m²) and 9 penthouse apartments (about 40 m², from €900 + €250 service). Furnished with fitted kitchen, lounge bar, learning lounges, fitness room, laundry.",
-      "chips": [
-        ["ok", "Yes, all Heilbronn students"]
-      ],
-      "rooms": [
-        {
-          "kind": "studio",
-          "note": "80 comfort apartments about 24 m² · from €565 all-in",
-          "bath": "own",
-          "kitchen": "own"
-        },
-        {
-          "kind": "studio",
-          "note": "9 penthouse apartments about 40 m² · from €1,150 all-in",
-          "bath": "own",
-          "kitchen": "own"
-        }
-      ],
-      "facts": [],
-      "other": [],
-      "apply": {
-        "date": "2027-06-01",
-        "text": "Estimate: as soon as you are admitted, at the latest in August 2027 (TUM: private dorm places are rare; start two months before the semester)"
-      },
-      "rating": "4.3 ★ (26)",
-      "rev": {
-        "good": [
-          "Modern design, everything needed",
-          "Community atmosphere",
-          "Friendly, quick management",
-          "Small gym and lounges",
-          "Central location"
-        ],
-        "bad": ["One 1-star review about property management (3 months ago)"],
-        "basis": "3 written reviews read (of 26 ratings), newest 3 months ago."
-      },
-      "conn": {
-        "station": "TUM Campus Heilbronn",
-        "door": 17,
-        "steps": [
-          {
-            "kind": "walk",
-            "text": "to the stop Heilbronn Hbf/Willy-Brandt-Pl.",
-            "time": "5 min"
-          },
-          {
-            "kind": "s",
-            "line": "S4",
-            "text": "Heilbronn Hbf/Willy-Brandt-Pl. → Heilbronn  Rathaus",
-            "time": "2 min"
-          },
-          {
-            "kind": "walk",
-            "text": "to Bildungscampus",
-            "time": "10 min"
-          }
-        ]
-      },
-      "campus": 17,
-      "also": [
-        {
-          "to": "TUM Etzelstraße 38",
-          "min": 23
         }
       ]
     },
